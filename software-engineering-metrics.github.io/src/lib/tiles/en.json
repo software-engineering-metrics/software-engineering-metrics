@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Avoid metrics that backfire",
+  "text": "Learn why a measure that becomes a target stops being useful, and how to pick numbers that guide rather than distort.",
+  "link": "Read about Goodhart's law"
+ },
+ {
+  "title": "Track how fast and safely you ship",
+  "text": "Use four proven delivery measures to see how quickly changes reach users and how often they go wrong.",
+  "link": "Read about the DORA metrics"
+ },
+ {
+  "title": "Measure people, not just code",
+  "text": "See satisfaction, collaboration and focus alongside output for a fuller picture of how teams are doing.",
+  "link": "Read about the SPACE framework"
+ },
+ {
+  "title": "Balance reliability with speed",
+  "text": "Set clear targets for service health and use error budgets to decide when to ship and when to fix.",
+  "link": "Read about SLOs and error budgets"
+ },
+ {
+  "title": "Know whether AI is really helping",
+  "text": "Measure the effect of AI coding tools on speed and quality without being fooled by inflated numbers.",
+  "link": "Read about measuring AI"
+ },
+ {
+  "title": "Introduce metrics without fear",
+  "text": "Roll out measurement so teams trust it, use it to improve, and never feel watched.",
+  "link": "Read about rolling out metrics"
+ }
+]

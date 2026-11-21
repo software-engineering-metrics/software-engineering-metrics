@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Evitar métricas que saem pela culatra",
+  "text": "Entenda por que uma medida que vira meta deixa de servir e como escolher números que orientam em vez de distorcer.",
+  "link": "Ler sobre a lei de Goodhart"
+ },
+ {
+  "title": "Acompanhar a rapidez e a segurança das entregas",
+  "text": "Quatro medidas comprovadas mostram a rapidez com que as mudanças chegam aos usuários e a frequência com que falham.",
+  "link": "Ler sobre as métricas DORA"
+ },
+ {
+  "title": "Medir pessoas, não só código",
+  "text": "Veja satisfação, colaboração e foco junto com a produção para um retrato mais completo das equipes.",
+  "link": "Ler sobre o framework SPACE"
+ },
+ {
+  "title": "Equilibrar confiabilidade e velocidade",
+  "text": "Defina metas claras de saúde do serviço e use orçamentos de erro para decidir quando entregar e quando corrigir.",
+  "link": "Ler sobre SLOs e orçamentos de erro"
+ },
+ {
+  "title": "Saber se a IA realmente ajuda",
+  "text": "Meça o efeito das ferramentas de código com IA na velocidade e na qualidade sem se enganar com números inflados.",
+  "link": "Ler sobre como medir a IA"
+ },
+ {
+  "title": "Introduzir métricas sem medo",
+  "text": "Implante a medição para que as equipes confiem nela, a usem para melhorar e nunca se sintam vigiadas.",
+  "link": "Ler sobre a implantação de métricas"
+ }
+]

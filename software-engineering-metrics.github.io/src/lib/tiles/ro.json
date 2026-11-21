@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Evită indicatorii care se întorc împotriva ta",
+  "text": "Înțelege de ce o măsură devenită țintă încetează să mai fie utilă și cum alegi cifre care ghidează, nu deformează.",
+  "link": "Citește despre legea lui Goodhart"
+ },
+ {
+  "title": "Urmărește cât de repede și de sigur livrezi",
+  "text": "Patru măsuri verificate arată cât de repede ajung schimbările la utilizatori și cât de des merg prost.",
+  "link": "Citește despre metricile DORA"
+ },
+ {
+  "title": "Măsoară oamenii, nu doar codul",
+  "text": "Vezi satisfacția, colaborarea și concentrarea alături de rezultate pentru o imagine mai completă a echipelor.",
+  "link": "Citește despre cadrul SPACE"
+ },
+ {
+  "title": "Echilibrează fiabilitatea și viteza",
+  "text": "Stabilește ținte clare pentru sănătatea serviciului și folosește bugetele de erori ca să decizi când livrezi și când repari.",
+  "link": "Citește despre SLO și bugete de erori"
+ },
+ {
+  "title": "Află dacă IA chiar ajută",
+  "text": "Măsoară efectul instrumentelor de cod cu IA asupra vitezei și calității fără să te lași păcălit de cifre umflate.",
+  "link": "Citește despre măsurarea IA"
+ },
+ {
+  "title": "Introdu metrici fără teamă",
+  "text": "Introdu măsurarea astfel încât echipele să aibă încredere în ea, s-o folosească pentru a se îmbunătăți și să nu se simtă niciodată urmărite.",
+  "link": "Citește despre introducerea metricilor"
+ }
+]

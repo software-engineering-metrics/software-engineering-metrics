@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Undgå målinger, der slår tilbage",
+  "text": "Forstå hvorfor et mål, der bliver til et mål at nå, holder op med at virke, og hvordan du vælger tal, der vejleder frem for at forvride.",
+  "link": "Læs om Goodharts lov"
+ },
+ {
+  "title": "Følg hvor hurtigt og sikkert I leverer",
+  "text": "Fire gennemprøvede mål viser, hvor hurtigt ændringer når brugerne, og hvor ofte noget går galt.",
+  "link": "Læs om DORA-målene"
+ },
+ {
+  "title": "Mål mennesker, ikke kun kode",
+  "text": "Se tilfredshed, samarbejde og fokus ved siden af resultatet for et mere fuldstændigt billede af teamene.",
+  "link": "Læs om SPACE-rammeværket"
+ },
+ {
+  "title": "Balancer driftsikkerhed og tempo",
+  "text": "Sæt klare mål for tjenestens tilstand, og brug fejlbudgetter til at afgøre, hvornår I leverer, og hvornår I retter.",
+  "link": "Læs om SLO'er og fejlbudgetter"
+ },
+ {
+  "title": "Vid om AI virkelig hjælper",
+  "text": "Mål AI-kodeværktøjers effekt på tempo og kvalitet uden at lade dig narre af oppustede tal.",
+  "link": "Læs om at måle AI"
+ },
+ {
+  "title": "Indfør målinger uden frygt",
+  "text": "Indfør måling, så teamene stoler på den, bruger den til at forbedre sig og aldrig føler sig overvåget.",
+  "link": "Læs om at indføre målinger"
+ }
+]

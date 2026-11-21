@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Evitare metriche che si ritorcono contro",
+  "text": "Scopri perché una misura che diventa obiettivo smette di servire e come scegliere numeri che guidano invece di distorcere.",
+  "link": "Leggi la legge di Goodhart"
+ },
+ {
+  "title": "Seguire velocità e sicurezza dei rilasci",
+  "text": "Quattro misure collaudate mostrano quanto in fretta le modifiche raggiungono gli utenti e quanto spesso falliscono.",
+  "link": "Leggi le metriche DORA"
+ },
+ {
+  "title": "Misurare le persone, non solo il codice",
+  "text": "Osserva soddisfazione, collaborazione e concentrazione insieme al risultato per un quadro più completo dei team.",
+  "link": "Leggi il framework SPACE"
+ },
+ {
+  "title": "Bilanciare affidabilità e velocità",
+  "text": "Fissa obiettivi chiari sulla salute del servizio e usa i budget di errore per decidere quando rilasciare e quando correggere.",
+  "link": "Leggi di SLO e budget di errore"
+ },
+ {
+  "title": "Capire se l'IA aiuta davvero",
+  "text": "Misura l'effetto degli strumenti di codice con IA su velocità e qualità senza farti ingannare da numeri gonfiati.",
+  "link": "Leggi come misurare l'IA"
+ },
+ {
+  "title": "Introdurre le metriche senza timori",
+  "text": "Avvia la misurazione in modo che i team si fidino, la usino per migliorare e non si sentano mai sorvegliati.",
+  "link": "Leggi come introdurre le metriche"
+ }
+]

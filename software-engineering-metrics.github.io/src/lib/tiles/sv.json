@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Undvik mått som slår tillbaka",
+  "text": "Förstå varför ett mått som blir ett mål slutar fungera och hur du väljer siffror som vägleder i stället för att förvränga.",
+  "link": "Läs om Goodharts lag"
+ },
+ {
+  "title": "Följ hur snabbt och säkert ni levererar",
+  "text": "Fyra beprövade mått visar hur snabbt ändringar når användarna och hur ofta något går fel.",
+  "link": "Läs om DORA-måtten"
+ },
+ {
+  "title": "Mät människor, inte bara kod",
+  "text": "Se nöjdhet, samarbete och fokus vid sidan av resultatet för en mer komplett bild av teamen.",
+  "link": "Läs om SPACE-ramverket"
+ },
+ {
+  "title": "Balansera tillförlitlighet och fart",
+  "text": "Sätt tydliga mål för tjänstens hälsa och använd felbudgetar för att avgöra när ni levererar och när ni lagar.",
+  "link": "Läs om SLO och felbudgetar"
+ },
+ {
+  "title": "Veta om AI verkligen hjälper",
+  "text": "Mät hur AI-kodverktyg påverkar fart och kvalitet utan att luras av uppblåsta siffror.",
+  "link": "Läs om att mäta AI"
+ },
+ {
+  "title": "Inför mått utan rädsla",
+  "text": "Inför mätning så att teamen litar på den, använder den för att förbättras och aldrig känner sig bevakade.",
+  "link": "Läs om att införa mått"
+ }
+]

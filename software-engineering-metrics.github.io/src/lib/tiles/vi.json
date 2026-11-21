@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Tránh các chỉ số phản tác dụng",
+  "text": "Hiểu vì sao một thước đo khi thành mục tiêu thì hết hữu ích, và cách chọn con số dẫn đường thay vì làm méo mó.",
+  "link": "Đọc về định luật Goodhart"
+ },
+ {
+  "title": "Theo dõi tốc độ và độ an toàn khi bàn giao",
+  "text": "Bốn thước đo đã được kiểm chứng cho biết thay đổi đến tay người dùng nhanh đến đâu và lỗi xảy ra thường xuyên ra sao.",
+  "link": "Đọc về chỉ số DORA"
+ },
+ {
+  "title": "Đo con người, không chỉ đo mã",
+  "text": "Xem mức hài lòng, sự cộng tác và sự tập trung bên cạnh kết quả để có bức tranh đầy đủ hơn về các nhóm.",
+  "link": "Đọc về khung SPACE"
+ },
+ {
+  "title": "Cân bằng độ tin cậy và tốc độ",
+  "text": "Đặt mục tiêu rõ ràng cho sức khỏe dịch vụ và dùng ngân sách lỗi để quyết định khi nào phát hành, khi nào sửa.",
+  "link": "Đọc về SLO và ngân sách lỗi"
+ },
+ {
+  "title": "Biết AI có thật sự giúp ích không",
+  "text": "Đo tác động của công cụ viết mã bằng AI lên tốc độ và chất lượng mà không bị đánh lừa bởi số liệu thổi phồng.",
+  "link": "Đọc về cách đo AI"
+ },
+ {
+  "title": "Triển khai chỉ số mà không gây lo sợ",
+  "text": "Triển khai việc đo lường để các nhóm tin tưởng, dùng nó để cải thiện và không bao giờ thấy mình bị giám sát.",
+  "link": "Đọc về cách triển khai chỉ số"
+ }
+]

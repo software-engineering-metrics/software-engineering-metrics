@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Vyhněte se ukazatelům, které se obrátí proti vám",
+  "text": "Pochopte, proč míra, která se stane cílem, přestává fungovat, a jak vybírat čísla, která vedou, místo aby zkreslovala.",
+  "link": "Číst o Goodhartově zákonu"
+ },
+ {
+  "title": "Sledujte, jak rychle a bezpečně dodáváte",
+  "text": "Čtyři osvědčené míry ukazují, jak rychle se změny dostanou k uživatelům a jak často se něco pokazí.",
+  "link": "Číst o metrikách DORA"
+ },
+ {
+  "title": "Měřte lidi, ne jen kód",
+  "text": "Sledujte spokojenost, spolupráci a soustředění vedle výstupu a získáte úplnější obraz o týmech.",
+  "link": "Číst o rámci SPACE"
+ },
+ {
+  "title": "Vyvažte spolehlivost a rychlost",
+  "text": "Stanovte jasné cíle zdraví služby a pomocí rozpočtů chyb rozhodujte, kdy dodávat a kdy opravovat.",
+  "link": "Číst o SLO a rozpočtech chyb"
+ },
+ {
+  "title": "Zjistěte, zda AI opravdu pomáhá",
+  "text": "Měřte vliv nástrojů AI pro programování na rychlost a kvalitu a nenechte se zmást nafouknutými čísly.",
+  "link": "Číst o měření AI"
+ },
+ {
+  "title": "Zaveďte metriky bez strachu",
+  "text": "Zaveďte měření tak, aby mu týmy důvěřovaly, využívaly je ke zlepšování a nikdy se necítily sledované.",
+  "link": "Číst o zavádění metrik"
+ }
+]

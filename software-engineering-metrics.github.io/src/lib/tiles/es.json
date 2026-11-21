@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Evitar métricas que salen mal",
+  "text": "Descubre por qué una medida que se vuelve objetivo deja de servir y cómo elegir cifras que orienten en lugar de distorsionar.",
+  "link": "Leer sobre la ley de Goodhart"
+ },
+ {
+  "title": "Seguir la rapidez y seguridad de tus entregas",
+  "text": "Cuatro medidas probadas de entrega muestran la rapidez con que los cambios llegan a los usuarios y con qué frecuencia fallan.",
+  "link": "Leer sobre las métricas DORA"
+ },
+ {
+  "title": "Medir a las personas, no solo el código",
+  "text": "Observa satisfacción, colaboración y concentración junto al resultado para una imagen más completa de los equipos.",
+  "link": "Leer sobre el marco SPACE"
+ },
+ {
+  "title": "Equilibrar fiabilidad y velocidad",
+  "text": "Fija objetivos claros de salud del servicio y usa presupuestos de error para decidir cuándo entregar y cuándo corregir.",
+  "link": "Leer sobre SLO y presupuestos de error"
+ },
+ {
+  "title": "Saber si la IA realmente ayuda",
+  "text": "Mide el efecto de las herramientas de código con IA en velocidad y calidad sin dejarte engañar por cifras infladas.",
+  "link": "Leer sobre cómo medir la IA"
+ },
+ {
+  "title": "Introducir métricas sin miedo",
+  "text": "Despliega la medición para que los equipos confíen en ella, la usen para mejorar y nunca se sientan vigilados.",
+  "link": "Leer sobre cómo desplegar métricas"
+ }
+]

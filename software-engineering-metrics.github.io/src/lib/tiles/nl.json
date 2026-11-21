@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Meetwaarden vermijden die averechts werken",
+  "text": "Ontdek waarom een maat die een doel wordt niet meer werkt en hoe je getallen kiest die sturen in plaats van vertekenen.",
+  "link": "Lees over de wet van Goodhart"
+ },
+ {
+  "title": "Volg hoe snel en veilig je oplevert",
+  "text": "Vier beproefde maten tonen hoe snel wijzigingen bij gebruikers komen en hoe vaak het misgaat.",
+  "link": "Lees over de DORA-metrics"
+ },
+ {
+  "title": "Meet mensen, niet alleen code",
+  "text": "Zie tevredenheid, samenwerking en focus naast de output voor een vollediger beeld van teams.",
+  "link": "Lees over het SPACE-raamwerk"
+ },
+ {
+  "title": "Betrouwbaarheid en snelheid in balans",
+  "text": "Stel duidelijke doelen voor de gezondheid van de dienst en gebruik foutbudgetten om te bepalen wanneer je oplevert en wanneer je herstelt.",
+  "link": "Lees over SLO's en foutbudgetten"
+ },
+ {
+  "title": "Weten of AI echt helpt",
+  "text": "Meet het effect van AI-codeertools op snelheid en kwaliteit zonder je te laten misleiden door opgeblazen cijfers.",
+  "link": "Lees over het meten van AI"
+ },
+ {
+  "title": "Metrics invoeren zonder angst",
+  "text": "Voer meten zo in dat teams het vertrouwen, het gebruiken om te verbeteren en zich nooit bekeken voelen.",
+  "link": "Lees over het invoeren van metrics"
+ }
+]

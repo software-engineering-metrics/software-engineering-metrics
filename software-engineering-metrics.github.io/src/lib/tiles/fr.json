@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Éviter les indicateurs qui se retournent contre vous",
+  "text": "Comprenez pourquoi une mesure devenue objectif perd son utilité, et comment choisir des chiffres qui guident au lieu de fausser.",
+  "link": "Lire sur la loi de Goodhart"
+ },
+ {
+  "title": "Suivre la vitesse et la sûreté des livraisons",
+  "text": "Quatre mesures éprouvées montrent à quelle vitesse les changements atteignent les utilisateurs et à quelle fréquence ils échouent.",
+  "link": "Lire sur les métriques DORA"
+ },
+ {
+  "title": "Mesurer les personnes, pas seulement le code",
+  "text": "Voyez satisfaction, collaboration et concentration en plus de la production pour une image plus complète des équipes.",
+  "link": "Lire sur le cadre SPACE"
+ },
+ {
+  "title": "Équilibrer fiabilité et rapidité",
+  "text": "Fixez des objectifs clairs de santé du service et utilisez les budgets d'erreur pour décider quand livrer et quand corriger.",
+  "link": "Lire sur les SLO et budgets d'erreur"
+ },
+ {
+  "title": "Savoir si l'IA aide vraiment",
+  "text": "Mesurez l'effet des outils de code IA sur la vitesse et la qualité sans vous laisser abuser par des chiffres gonflés.",
+  "link": "Lire sur la mesure de l'IA"
+ },
+ {
+  "title": "Introduire les métriques sans crainte",
+  "text": "Déployez la mesure pour que les équipes lui fassent confiance, s'en servent pour progresser et ne se sentent jamais surveillées.",
+  "link": "Lire sur le déploiement des métriques"
+ }
+]

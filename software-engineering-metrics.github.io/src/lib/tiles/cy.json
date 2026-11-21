@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Osgoi mesurau sy'n ôl-danio",
+  "text": "Deallwch pam mae mesur sy'n troi'n nod yn peidio â bod yn ddefnyddiol, a sut i ddewis rhifau sy'n arwain yn hytrach na gwyrdroi.",
+  "link": "Darllen am gyfraith Goodhart"
+ },
+ {
+  "title": "Dilyn pa mor gyflym a diogel y cyflwynwch",
+  "text": "Mae pedwar mesur profedig yn dangos pa mor gyflym y daw newidiadau i law defnyddwyr a pha mor aml y mae pethau'n mynd o chwith.",
+  "link": "Darllen am fetrigau DORA"
+ },
+ {
+  "title": "Mesur pobl, nid cod yn unig",
+  "text": "Gwelwch foddhad, cydweithio a ffocws ochr yn ochr â'r allbwn i gael darlun llawnach o'r timau.",
+  "link": "Darllen am fframwaith SPACE"
+ },
+ {
+  "title": "Cydbwyso dibynadwyedd a chyflymder",
+  "text": "Gosodwch nodau clir ar gyfer iechyd y gwasanaeth a defnyddiwch gyllidebau gwallau i benderfynu pryd i gyflwyno a phryd i drwsio.",
+  "link": "Darllen am SLOau a chyllidebau gwallau"
+ },
+ {
+  "title": "Gwybod a yw AI yn helpu go iawn",
+  "text": "Mesurwch effaith offer codio AI ar gyflymder ac ansawdd heb gael eich twyllo gan rifau chwyddedig.",
+  "link": "Darllen am fesur AI"
+ },
+ {
+  "title": "Cyflwyno metrigau heb ofn",
+  "text": "Cyflwynwch fesur fel bod timau'n ymddiried ynddo, yn ei ddefnyddio i wella, ac na fyddant byth yn teimlo eu bod yn cael eu gwylio.",
+  "link": "Darllen am gyflwyno metrigau"
+ }
+]

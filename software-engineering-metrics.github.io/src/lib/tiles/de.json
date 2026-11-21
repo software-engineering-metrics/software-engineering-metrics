@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Kennzahlen vermeiden, die nach hinten losgehen",
+  "text": "Verstehen Sie, warum eine Messgröße als Ziel unbrauchbar wird und wie Sie Zahlen wählen, die leiten statt verzerren.",
+  "link": "Mehr zum Goodhart-Gesetz"
+ },
+ {
+  "title": "Tempo und Sicherheit der Auslieferung verfolgen",
+  "text": "Vier bewährte Lieferkennzahlen zeigen, wie schnell Änderungen bei Nutzern ankommen und wie oft etwas schiefgeht.",
+  "link": "Mehr zu den DORA-Kennzahlen"
+ },
+ {
+  "title": "Menschen messen, nicht nur Code",
+  "text": "Zufriedenheit, Zusammenarbeit und Konzentration neben dem Ergebnis geben ein vollständigeres Bild der Teams.",
+  "link": "Mehr zum SPACE-Rahmenwerk"
+ },
+ {
+  "title": "Zuverlässigkeit und Tempo ausbalancieren",
+  "text": "Setzen Sie klare Ziele für die Dienstgüte und entscheiden Sie mit Fehlerbudgets, wann ausgeliefert und wann repariert wird.",
+  "link": "Mehr zu SLOs und Fehlerbudgets"
+ },
+ {
+  "title": "Wissen, ob KI wirklich hilft",
+  "text": "Messen Sie die Wirkung von KI-Programmierwerkzeugen auf Tempo und Qualität, ohne sich von aufgeblähten Zahlen täuschen zu lassen.",
+  "link": "Mehr zum Messen von KI"
+ },
+ {
+  "title": "Kennzahlen ohne Angst einführen",
+  "text": "Führen Sie das Messen so ein, dass Teams ihm vertrauen, es zum Verbessern nutzen und sich nie überwacht fühlen.",
+  "link": "Mehr zur Einführung von Kennzahlen"
+ }
+]

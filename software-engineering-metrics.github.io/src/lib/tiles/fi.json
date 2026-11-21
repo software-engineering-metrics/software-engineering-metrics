@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Vältä mittarit, jotka kostautuvat",
+  "text": "Ymmärrä, miksi tavoitteeksi muuttuva mittari lakkaa toimimasta ja miten valitset lukuja, jotka ohjaavat eivätkä vääristä.",
+  "link": "Lue Goodhartin laista"
+ },
+ {
+  "title": "Seuraa toimitusten nopeutta ja turvallisuutta",
+  "text": "Neljä koeteltua mittaria näyttävät, kuinka nopeasti muutokset tavoittavat käyttäjät ja kuinka usein jokin menee pieleen.",
+  "link": "Lue DORA-mittareista"
+ },
+ {
+  "title": "Mittaa ihmisiä, ei vain koodia",
+  "text": "Näe tyytyväisyys, yhteistyö ja keskittyminen tuotoksen rinnalla, niin saat täydemmän kuvan tiimeistä.",
+  "link": "Lue SPACE-viitekehyksestä"
+ },
+ {
+  "title": "Tasapainota luotettavuus ja vauhti",
+  "text": "Aseta selkeät tavoitteet palvelun kunnolle ja päätä virhebudjeteilla, milloin toimitat ja milloin korjaat.",
+  "link": "Lue SLO:ista ja virhebudjeteista"
+ },
+ {
+  "title": "Tiedä, auttaako tekoäly oikeasti",
+  "text": "Mittaa tekoälyn koodaustyökalujen vaikutusta nopeuteen ja laatuun antamatta paisuteltujen lukujen johtaa harhaan.",
+  "link": "Lue tekoälyn mittaamisesta"
+ },
+ {
+  "title": "Ota mittarit käyttöön pelkäämättä",
+  "text": "Ota mittaus käyttöön niin, että tiimit luottavat siihen, käyttävät sitä parantamiseen eivätkä tunne olevansa valvottuja.",
+  "link": "Lue mittarien käyttöönotosta"
+ }
+]

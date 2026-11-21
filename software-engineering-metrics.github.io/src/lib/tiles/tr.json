@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Ters tepen ölçütlerden kaçının",
+  "text": "Hedefe dönüşen bir ölçünün neden işe yaramaz hâle geldiğini ve yönlendiren, çarpıtmayan sayıları nasıl seçeceğinizi öğrenin.",
+  "link": "Goodhart yasasını okuyun"
+ },
+ {
+  "title": "Ne kadar hızlı ve güvenli teslim ettiğinizi izleyin",
+  "text": "Dört kanıtlanmış ölçü, değişikliklerin kullanıcılara ne kadar hızlı ulaştığını ve ne sıklıkla sorun çıktığını gösterir.",
+  "link": "DORA ölçütlerini okuyun"
+ },
+ {
+  "title": "Yalnızca kodu değil, insanları da ölçün",
+  "text": "Takımlar hakkında daha eksiksiz bir tablo için çıktının yanında memnuniyeti, iş birliğini ve odaklanmayı görün.",
+  "link": "SPACE çerçevesini okuyun"
+ },
+ {
+  "title": "Güvenilirlik ile hızı dengeleyin",
+  "text": "Hizmet sağlığı için net hedefler koyun ve ne zaman teslim edip ne zaman düzelteceğinize hata bütçeleriyle karar verin.",
+  "link": "SLO ve hata bütçelerini okuyun"
+ },
+ {
+  "title": "Yapay zekânın gerçekten yardım edip etmediğini öğrenin",
+  "text": "Yapay zekâ kodlama araçlarının hıza ve kaliteye etkisini şişirilmiş sayılara kanmadan ölçün.",
+  "link": "Yapay zekâyı ölçmeyi okuyun"
+ },
+ {
+  "title": "Ölçütleri korkusuzca uygulamaya alın",
+  "text": "Ölçümü, takımların güvenmesi, gelişmek için kullanması ve asla izlendiğini hissetmemesi için devreye alın.",
+  "link": "Ölçütleri devreye almayı okuyun"
+ }
+]

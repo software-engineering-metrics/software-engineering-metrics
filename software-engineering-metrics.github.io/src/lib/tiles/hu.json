@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Kerülje a visszaütő mutatókat",
+  "text": "Értse meg, miért veszti hasznát a céllá váló mérőszám, és hogyan válasszon olyan számokat, amelyek irányítanak, nem torzítanak.",
+  "link": "Olvasson Goodhart törvényéről"
+ },
+ {
+  "title": "Kövesse, milyen gyorsan és biztonságosan szállít",
+  "text": "Négy bevált mérőszám mutatja, milyen gyorsan jutnak el a változások a felhasználókhoz, és milyen gyakran romlik el valami.",
+  "link": "Olvasson a DORA-mutatókról"
+ },
+ {
+  "title": "Az embereket mérje, ne csak a kódot",
+  "text": "Lássa az elégedettséget, az együttműködést és a koncentrációt a teljesítmény mellett, hogy teljesebb képet kapjon a csapatokról.",
+  "link": "Olvasson a SPACE keretrendszerről"
+ },
+ {
+  "title": "Egyensúlyozza a megbízhatóságot és a tempót",
+  "text": "Tűzzön ki világos célokat a szolgáltatás egészségére, és hibakeretekkel döntse el, mikor szállítson, és mikor javítson.",
+  "link": "Olvasson az SLO-król és hibakeretekről"
+ },
+ {
+  "title": "Tudja meg, tényleg segít-e a mesterséges intelligencia",
+  "text": "Mérje az MI-kódolóeszközök hatását a tempóra és a minőségre anélkül, hogy felfújt számok megtévesztenék.",
+  "link": "Olvasson az MI mérésről"
+ },
+ {
+  "title": "Vezessen be mutatókat félelem nélkül",
+  "text": "Úgy vezesse be a mérést, hogy a csapatok bízzanak benne, fejlődésre használják, és sose érezzék magukat megfigyeltnek.",
+  "link": "Olvasson a mutatók bevezetéséről"
+ }
+]

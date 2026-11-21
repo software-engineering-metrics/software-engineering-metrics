@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Unikaj mierników, które obracają się przeciw tobie",
+  "text": "Zrozum, dlaczego miara, która staje się celem, przestaje działać, i jak wybierać liczby, które prowadzą zamiast zniekształcać.",
+  "link": "Czytaj o prawie Goodharta"
+ },
+ {
+  "title": "Śledź, jak szybko i bezpiecznie dostarczasz",
+  "text": "Cztery sprawdzone miary pokazują, jak szybko zmiany docierają do użytkowników i jak często coś idzie nie tak.",
+  "link": "Czytaj o metrykach DORA"
+ },
+ {
+  "title": "Mierz ludzi, nie tylko kod",
+  "text": "Zobacz zadowolenie, współpracę i skupienie obok wyników, by uzyskać pełniejszy obraz zespołów.",
+  "link": "Czytaj o modelu SPACE"
+ },
+ {
+  "title": "Zrównoważ niezawodność i tempo",
+  "text": "Ustal jasne cele dla kondycji usługi i używaj budżetów błędów, by decydować, kiedy dostarczać, a kiedy naprawiać.",
+  "link": "Czytaj o SLO i budżetach błędów"
+ },
+ {
+  "title": "Sprawdź, czy AI naprawdę pomaga",
+  "text": "Mierz wpływ narzędzi AI do kodowania na tempo i jakość, nie dając się zwieść zawyżonym liczbom.",
+  "link": "Czytaj o mierzeniu AI"
+ },
+ {
+  "title": "Wprowadzaj metryki bez strachu",
+  "text": "Wprowadź pomiary tak, by zespoły im ufały, używały ich do doskonalenia i nigdy nie czuły się obserwowane.",
+  "link": "Czytaj o wdrażaniu metryk"
+ }
+]

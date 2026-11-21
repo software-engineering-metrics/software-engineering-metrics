@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Hindari metrik yang berbalik merugikan",
+  "text": "Pahami mengapa ukuran yang menjadi target berhenti berguna, dan cara memilih angka yang memandu, bukan memutarbalikkan.",
+  "link": "Baca tentang hukum Goodhart"
+ },
+ {
+  "title": "Pantau seberapa cepat dan aman Anda merilis",
+  "text": "Empat ukuran yang teruji menunjukkan seberapa cepat perubahan sampai ke pengguna dan seberapa sering terjadi masalah.",
+  "link": "Baca tentang metrik DORA"
+ },
+ {
+  "title": "Ukur manusia, bukan hanya kode",
+  "text": "Lihat kepuasan, kolaborasi, dan fokus di samping hasil kerja untuk gambaran tim yang lebih utuh.",
+  "link": "Baca tentang kerangka SPACE"
+ },
+ {
+  "title": "Seimbangkan keandalan dan kecepatan",
+  "text": "Tetapkan target yang jelas untuk kesehatan layanan dan gunakan anggaran galat untuk memutuskan kapan merilis dan kapan memperbaiki.",
+  "link": "Baca tentang SLO dan anggaran galat"
+ },
+ {
+  "title": "Ketahui apakah AI benar-benar membantu",
+  "text": "Ukur dampak alat pemrograman AI pada kecepatan dan kualitas tanpa tertipu angka yang digelembungkan.",
+  "link": "Baca tentang mengukur AI"
+ },
+ {
+  "title": "Perkenalkan metrik tanpa rasa takut",
+  "text": "Terapkan pengukuran agar tim memercayainya, memakainya untuk berbenah, dan tidak pernah merasa diawasi.",
+  "link": "Baca tentang penerapan metrik"
+ }
+]

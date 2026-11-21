@@ -4,11 +4,22 @@
   import { localePrefix, LOCALE_CODES } from '#lib/locales.js';
   import { ui } from '#lib/i18n.js';
   import { HERO, ENDONYMS } from '#lib/hero.js';
+  import { TILE_TOPICS, tilesFor } from '#lib/tiles.js';
 
   let prefix = $derived(localePrefix(page.params.locale));
   let manifest = $derived(getManifest(page.params.locale));
   let t = $derived(ui(page.params.locale));
   let hero = $derived(HERO[/** @type {string} */ (page.params.locale)] ?? HERO['en-001']);
+  let tiles = $derived(tilesFor(page.params.locale));
+  // Each tile links to the chapter in this locale, else to the English chapter.
+  let tileHrefs = $derived(
+    TILE_TOPICS.map((decimal) => {
+      const own = manifest.chapters.find((c) => c.decimal === decimal);
+      if (own) return `${prefix}/chapters/${own.slug}/`;
+      const en = getManifest('en-001').chapters.find((c) => c.decimal === decimal);
+      return en ? `/en-001/chapters/${en.slug}/` : `${prefix}/contents/`;
+    })
+  );
   const translations = LOCALE_CODES.filter((code) => code.endsWith('-001') && code in ENDONYMS).sort();
   // Some locales (genuinely translated, not just a spelling variant) ship
   // only chapters/, with no front-matter/ section yet; fall back to the
@@ -26,7 +37,6 @@
 </svelte:head>
 
 <section class="hero">
-  <p class="hero-eyebrow">{hero.tagline}</p>
   <h1>{hero.headline}</h1>
   <p class="hero-tagline">{hero.intro}</p>
   <div class="button-row">
@@ -40,6 +50,18 @@
         aria-current={code === page.params.locale ? 'page' : undefined}>{ENDONYMS[code]}</a
       >{/each}
   </p>
+</section>
+
+<section class="section" aria-label="Highlights">
+  <ul class="page-tiles">
+    {#each tiles as tile, i (i)}
+      <li class="page-tile">
+        <h2>{tile.title}</h2>
+        <p>{tile.text}</p>
+        <p class="page-tile-link"><a href={tileHrefs[i]}>{tile.link}</a></p>
+      </li>
+    {/each}
+  </ul>
 </section>
 
 <section class="section prose" style="margin: 0 auto;" aria-labelledby="home-contents">

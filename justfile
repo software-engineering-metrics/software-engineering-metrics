@@ -35,3 +35,7 @@ spell:
 # Wikipedia links, reference entries, totals).
 stats:
     @python3 tools/stats.py
+
+# Regenerate sitemap.xml and sitemaps/ (search engine index).
+sitemap:
+    python3 tools/gen_sitemap.py

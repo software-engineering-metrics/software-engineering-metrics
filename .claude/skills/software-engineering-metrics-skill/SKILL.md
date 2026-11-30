@@ -1,5 +1,5 @@
 ---
-name: software-engineering-metrics
+name: software-engineering-metrics-skill
 description: Use when someone wants to apply this book's guidance to their own team or organization -- choosing a metric, naming its gaming vector and guardrail, applying the Flow Framework, SPACE, or DORA, filling in a metrics charter or dashboard spec, or running the maturity self-assessment. Not for editing the book's own topics; use software-engineering-metrics-maintainer-skill for that.
 ---
 
@@ -77,3 +77,11 @@ question:
    `dashboard-spec-example.md`, and point them at the topic 9.5 maturity
    self-assessment to locate where they actually are before recommending
    where to go next.
+
+## Where things are and troubleshooting
+
+- A book, not software: nothing to install. `README.md` is the generated table of contents (63 topic files in 9 parts: Parts 1-8 are the subject, Part 9 holds glossary, formulas, checklists, templates, self-assessment, references, index).
+- Topics are flat files `locales/en-gb-oxendict/topics/PP-CC-slug.md` (for example `01-02-goodharts-law-and-the-psychology-of-metrics.md`); other locales translate the section directory name (`temas/` in `es-es`), so match topics across locales by the sidecar `.locale-peer-id`, not by path.
+- The table above is by part; confirm slugs against `README.md` (generated, so always current) rather than from memory.
+- The book is written in warm, plain, opinionated British English with Oxford spelling; `en-us` and `en-gb` variants are mechanically derived from it.
+- Published site: https://software-engineering-metrics.github.io/. `llms.txt` and `llms.json` there list every topic for agents.

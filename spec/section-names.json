@@ -595,6 +595,20 @@
       "examples": "نمونه‌ها",
       "contributing": "مشارکت",
       "project": "پروژه"
+    },
+    "ga-ie": {
+      "chapters": "ábhair",
+      "front-matter": "réamhábhar",
+      "examples": "samplaí",
+      "contributing": "rannpháirtíocht",
+      "project": "tionscadal"
+    },
+    "ga-001": {
+      "chapters": "ábhair",
+      "front-matter": "réamhábhar",
+      "examples": "samplaí",
+      "contributing": "rannpháirtíocht",
+      "project": "tionscadal"
     }
   }
 }

@@ -23518,6 +23518,650 @@
      "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-07-نمایه/"
     }
    ]
+  },
+  {
+   "code": "ga-ie",
+   "label": "Gaeilge (Éire)",
+   "home": "https://software-engineering-metrics.github.io/ga-ie/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-00-bunsraitheanna-an-tomhais/"
+    },
+    {
+     "number": "1.1",
+     "title": "Cén fáth innealtóireacht bogearraí a thomhas",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas/"
+    },
+    {
+     "number": "1.2",
+     "title": "Dlí Goodhart agus síceolaíocht na méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí/"
+    },
+    {
+     "number": "1.3",
+     "title": "Torthaí thar aschur: cad a thomhas a roghnú",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-03-torthaí-thar-aschur/"
+    },
+    {
+     "number": "1.4",
+     "title": "Rialachas agus úinéireacht méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-04-rialachas-agus-úinéireacht-méadrachtaí/"
+    },
+    {
+     "number": "1.5",
+     "title": "Foinsí sonraí agus ionstraimiú",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-05-foinsí-sonraí-agus-ionstraimiú/"
+    },
+    {
+     "number": "1.6",
+     "title": "Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta/"
+    },
+    {
+     "number": "2.0",
+     "title": "Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa/"
+    },
+    {
+     "number": "2.1",
+     "title": "An Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-01-an-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas/"
+    },
+    {
+     "number": "2.3",
+     "title": "Treoluas sreafa agus dáileadh sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-03-treoluas-sreafa-agus-dáileadh-sreafa/"
+    },
+    {
+     "number": "2.4",
+     "title": "Am sreafa agus ualach sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-04-am-sreafa-agus-ualach-sreafa/"
+    },
+    {
+     "number": "2.5",
+     "title": "Éifeachtúlacht sreafa agus obair idir lámha",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha/"
+    },
+    {
+     "number": "2.6",
+     "title": "Am timthrialla agus a chomhpháirteanna",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-06-am-timthrialla-agus-a-chomhpháirteanna/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teoiric na scuainí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-07-teoiric-na-scuainí/"
+    },
+    {
+     "number": "2.8",
+     "title": "Méadrachtaí sruth luacha Lean",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-08-méadrachtaí-sruth-luacha-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid/"
+    },
+    {
+     "number": "2.10",
+     "title": "Creat méadrachtaí DORA",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/02-10-creat-méadrachtaí-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "An creat SPACE",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-01-an-creat-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Méadrachtaí sástachta agus folláine",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-02-méadrachtaí-sástachta-agus-folláine/"
+    },
+    {
+     "number": "3.3",
+     "title": "Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí/"
+    },
+    {
+     "number": "3.4",
+     "title": "Méadrachtaí gníomhaíochta agus a dteorainneacha",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha/"
+    },
+    {
+     "number": "3.5",
+     "title": "Méadrachtaí cumarsáide agus comhoibrithe",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-05-méadrachtaí-cumarsáide-agus-comhoibrithe/"
+    },
+    {
+     "number": "3.6",
+     "title": "Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach/"
+    },
+    {
+     "number": "3.7",
+     "title": "Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta/"
+    },
+    {
+     "number": "4.1",
+     "title": "Méadrachtaí castachta cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-01-méadrachtaí-castachta-cóid/"
+    },
+    {
+     "number": "4.2",
+     "title": "Clúdach tástála agus éifeachtacht tástála",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-02-clúdach-tástála-agus-éifeachtacht-tástála/"
+    },
+    {
+     "number": "4.3",
+     "title": "Corraíl chóid agus anailís ar phointí teo",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-03-corraíl-chóid-agus-anailís-ar-phointí-teo/"
+    },
+    {
+     "number": "4.4",
+     "title": "Méadrachtaí anailíse staitigh agus boladh cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tomhas an fhiachais theicniúil",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-05-tomhas-an-fhiachais-theicniúil/"
+    },
+    {
+     "number": "4.6",
+     "title": "Méadrachtaí doiciméadachta agus eolais",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/04-06-méadrachtaí-doiciméadachta-agus-eolais/"
+    },
+    {
+     "number": "5.0",
+     "title": "Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta/"
+    },
+    {
+     "number": "5.2",
+     "title": "Méadrachtaí glactha agus úsáide gnéithe",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-02-méadrachtaí-glactha-agus-úsáide-gnéithe/"
+    },
+    {
+     "number": "5.3",
+     "title": "Méadrachtaí torthaí custaiméirí agus gnó",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó/"
+    },
+    {
+     "number": "5.4",
+     "title": "Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta/"
+    },
+    {
+     "number": "5.5",
+     "title": "Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta/"
+    },
+    {
+     "number": "6.0",
+     "title": "Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála/"
+    },
+    {
+     "number": "6.1",
+     "title": "Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide/"
+    },
+    {
+     "number": "6.2",
+     "title": "Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh/"
+    },
+    {
+     "number": "6.3",
+     "title": "Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil/"
+    },
+    {
+     "number": "6.4",
+     "title": "Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí/"
+    },
+    {
+     "number": "7.0",
+     "title": "Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga/"
+    },
+    {
+     "number": "7.1",
+     "title": "An t-athrú paraidíme intleachta saorga giniúnaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí/"
+    },
+    {
+     "number": "7.2",
+     "title": "Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas/"
+    },
+    {
+     "number": "7.3",
+     "title": "Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta/"
+    },
+    {
+     "number": "7.4",
+     "title": "Teiliméadracht toraidh mar an réalta eolais nua",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua/"
+    },
+    {
+     "number": "8.0",
+     "title": "Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil/"
+    },
+    {
+     "number": "8.1",
+     "title": "Deais mhéadrachtaí innealtóireachta a dhearadh",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tírdhreach uirlisithe: tóg nó ceannaigh",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh/"
+    },
+    {
+     "number": "8.3",
+     "title": "Méadrachtaí a rolladh amach gan eagla a phórú",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú/"
+    },
+    {
+     "number": "8.4",
+     "title": "Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta/"
+    },
+    {
+     "number": "8.5",
+     "title": "Treochlár glactha incriminteach",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/08-05-treochlár-glactha-incriminteach/"
+    },
+    {
+     "number": "9.0",
+     "title": "Aguisíní",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-00-aguisíní/"
+    },
+    {
+     "number": "9.1",
+     "title": "Gluais",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-01-gluais/"
+    },
+    {
+     "number": "9.2",
+     "title": "Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí/"
+    },
+    {
+     "number": "9.3",
+     "title": "Seicliostaí",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-03-seicliostaí/"
+    },
+    {
+     "number": "9.4",
+     "title": "Teimpléid",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-04-teimpléid/"
+    },
+    {
+     "number": "9.5",
+     "title": "Féinmheasúnú aibíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-05-féinmheasúnú-aibíochta/"
+    },
+    {
+     "number": "9.6",
+     "title": "Tagairtí agus tuilleadh léitheoireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-06-tagairtí-agus-tuilleadh-léitheoireachta/"
+    },
+    {
+     "number": "9.7",
+     "title": "Innéacs",
+     "url": "https://software-engineering-metrics.github.io/ga-ie/chapters/09-07-innéacs/"
+    }
+   ]
+  },
+  {
+   "code": "ga-001",
+   "label": "Gaeilge",
+   "home": "https://software-engineering-metrics.github.io/ga-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-00-bunsraitheanna-an-tomhais/"
+    },
+    {
+     "number": "1.1",
+     "title": "Cén fáth innealtóireacht bogearraí a thomhas",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas/"
+    },
+    {
+     "number": "1.2",
+     "title": "Dlí Goodhart agus síceolaíocht na méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí/"
+    },
+    {
+     "number": "1.3",
+     "title": "Torthaí thar aschur: cad a thomhas a roghnú",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-03-torthaí-thar-aschur/"
+    },
+    {
+     "number": "1.4",
+     "title": "Rialachas agus úinéireacht méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-04-rialachas-agus-úinéireacht-méadrachtaí/"
+    },
+    {
+     "number": "1.5",
+     "title": "Foinsí sonraí agus ionstraimiú",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-05-foinsí-sonraí-agus-ionstraimiú/"
+    },
+    {
+     "number": "1.6",
+     "title": "Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta/"
+    },
+    {
+     "number": "2.0",
+     "title": "Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa/"
+    },
+    {
+     "number": "2.1",
+     "title": "An Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-01-an-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas/"
+    },
+    {
+     "number": "2.3",
+     "title": "Treoluas sreafa agus dáileadh sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-03-treoluas-sreafa-agus-dáileadh-sreafa/"
+    },
+    {
+     "number": "2.4",
+     "title": "Am sreafa agus ualach sreafa",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-04-am-sreafa-agus-ualach-sreafa/"
+    },
+    {
+     "number": "2.5",
+     "title": "Éifeachtúlacht sreafa agus obair idir lámha",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha/"
+    },
+    {
+     "number": "2.6",
+     "title": "Am timthrialla agus a chomhpháirteanna",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-06-am-timthrialla-agus-a-chomhpháirteanna/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teoiric na scuainí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-07-teoiric-na-scuainí/"
+    },
+    {
+     "number": "2.8",
+     "title": "Méadrachtaí sruth luacha Lean",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-08-méadrachtaí-sruth-luacha-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid/"
+    },
+    {
+     "number": "2.10",
+     "title": "Creat méadrachtaí DORA",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/02-10-creat-méadrachtaí-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "An creat SPACE",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-01-an-creat-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Méadrachtaí sástachta agus folláine",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-02-méadrachtaí-sástachta-agus-folláine/"
+    },
+    {
+     "number": "3.3",
+     "title": "Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí/"
+    },
+    {
+     "number": "3.4",
+     "title": "Méadrachtaí gníomhaíochta agus a dteorainneacha",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha/"
+    },
+    {
+     "number": "3.5",
+     "title": "Méadrachtaí cumarsáide agus comhoibrithe",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-05-méadrachtaí-cumarsáide-agus-comhoibrithe/"
+    },
+    {
+     "number": "3.6",
+     "title": "Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach/"
+    },
+    {
+     "number": "3.7",
+     "title": "Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta/"
+    },
+    {
+     "number": "4.1",
+     "title": "Méadrachtaí castachta cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-01-méadrachtaí-castachta-cóid/"
+    },
+    {
+     "number": "4.2",
+     "title": "Clúdach tástála agus éifeachtacht tástála",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-02-clúdach-tástála-agus-éifeachtacht-tástála/"
+    },
+    {
+     "number": "4.3",
+     "title": "Corraíl chóid agus anailís ar phointí teo",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-03-corraíl-chóid-agus-anailís-ar-phointí-teo/"
+    },
+    {
+     "number": "4.4",
+     "title": "Méadrachtaí anailíse staitigh agus boladh cóid",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tomhas an fhiachais theicniúil",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-05-tomhas-an-fhiachais-theicniúil/"
+    },
+    {
+     "number": "4.6",
+     "title": "Méadrachtaí doiciméadachta agus eolais",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/04-06-méadrachtaí-doiciméadachta-agus-eolais/"
+    },
+    {
+     "number": "5.0",
+     "title": "Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta/"
+    },
+    {
+     "number": "5.2",
+     "title": "Méadrachtaí glactha agus úsáide gnéithe",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-02-méadrachtaí-glactha-agus-úsáide-gnéithe/"
+    },
+    {
+     "number": "5.3",
+     "title": "Méadrachtaí torthaí custaiméirí agus gnó",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó/"
+    },
+    {
+     "number": "5.4",
+     "title": "Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta/"
+    },
+    {
+     "number": "5.5",
+     "title": "Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta/"
+    },
+    {
+     "number": "6.0",
+     "title": "Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála/"
+    },
+    {
+     "number": "6.1",
+     "title": "Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide/"
+    },
+    {
+     "number": "6.2",
+     "title": "Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh/"
+    },
+    {
+     "number": "6.3",
+     "title": "Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil/"
+    },
+    {
+     "number": "6.4",
+     "title": "Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí/"
+    },
+    {
+     "number": "7.0",
+     "title": "Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga/"
+    },
+    {
+     "number": "7.1",
+     "title": "An t-athrú paraidíme intleachta saorga giniúnaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí/"
+    },
+    {
+     "number": "7.2",
+     "title": "Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas/"
+    },
+    {
+     "number": "7.3",
+     "title": "Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta/"
+    },
+    {
+     "number": "7.4",
+     "title": "Teiliméadracht toraidh mar an réalta eolais nua",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua/"
+    },
+    {
+     "number": "8.0",
+     "title": "Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil/"
+    },
+    {
+     "number": "8.1",
+     "title": "Deais mhéadrachtaí innealtóireachta a dhearadh",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tírdhreach uirlisithe: tóg nó ceannaigh",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh/"
+    },
+    {
+     "number": "8.3",
+     "title": "Méadrachtaí a rolladh amach gan eagla a phórú",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú/"
+    },
+    {
+     "number": "8.4",
+     "title": "Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta/"
+    },
+    {
+     "number": "8.5",
+     "title": "Treochlár glactha incriminteach",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/08-05-treochlár-glactha-incriminteach/"
+    },
+    {
+     "number": "9.0",
+     "title": "Aguisíní",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-00-aguisíní/"
+    },
+    {
+     "number": "9.1",
+     "title": "Gluais",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-01-gluais/"
+    },
+    {
+     "number": "9.2",
+     "title": "Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí/"
+    },
+    {
+     "number": "9.3",
+     "title": "Seicliostaí",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-03-seicliostaí/"
+    },
+    {
+     "number": "9.4",
+     "title": "Teimpléid",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-04-teimpléid/"
+    },
+    {
+     "number": "9.5",
+     "title": "Féinmheasúnú aibíochta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-05-féinmheasúnú-aibíochta/"
+    },
+    {
+     "number": "9.6",
+     "title": "Tagairtí agus tuilleadh léitheoireachta",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-06-tagairtí-agus-tuilleadh-léitheoireachta/"
+    },
+    {
+     "number": "9.7",
+     "title": "Innéacs",
+     "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-07-innéacs/"
+    }
+   ]
   }
  ]
 }

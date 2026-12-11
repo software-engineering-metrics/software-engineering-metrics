@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "ga-ie",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-bunsraitheanna-an-tomhais",
+          "title": "Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+          "heading": "1.0 Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+          "file": "chapters/01-00-bunsraitheanna-an-tomhais.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas",
+          "title": "Cén fáth innealtóireacht bogearraí a thomhas",
+          "heading": "1.1 Cén fáth innealtóireacht bogearraí a thomhas",
+          "file": "chapters/01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí",
+          "title": "Dlí Goodhart agus síceolaíocht na méadrachtaí",
+          "heading": "1.2 Dlí Goodhart agus síceolaíocht na méadrachtaí",
+          "file": "chapters/01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-torthaí-thar-aschur",
+          "title": "Torthaí thar aschur: cad a thomhas a roghnú",
+          "heading": "1.3 Torthaí thar aschur: cad a thomhas a roghnú",
+          "file": "chapters/01-03-torthaí-thar-aschur.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-rialachas-agus-úinéireacht-méadrachtaí",
+          "title": "Rialachas agus úinéireacht méadrachtaí",
+          "heading": "1.4 Rialachas agus úinéireacht méadrachtaí",
+          "file": "chapters/01-04-rialachas-agus-úinéireacht-méadrachtaí.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-foinsí-sonraí-agus-ionstraimiú",
+          "title": "Foinsí sonraí agus ionstraimiú",
+          "heading": "1.5 Foinsí sonraí agus ionstraimiú",
+          "file": "chapters/01-05-foinsí-sonraí-agus-ionstraimiú.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta",
+          "title": "Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+          "heading": "1.6 Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+          "file": "chapters/01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa",
+          "title": "Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+          "heading": "2.0 Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+          "file": "chapters/02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-an-flow-framework",
+          "title": "An Flow Framework",
+          "heading": "2.1 An Flow Framework",
+          "file": "chapters/02-01-an-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas",
+          "title": "Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+          "heading": "2.2 Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+          "file": "chapters/02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-treoluas-sreafa-agus-dáileadh-sreafa",
+          "title": "Treoluas sreafa agus dáileadh sreafa",
+          "heading": "2.3 Treoluas sreafa agus dáileadh sreafa",
+          "file": "chapters/02-03-treoluas-sreafa-agus-dáileadh-sreafa.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-am-sreafa-agus-ualach-sreafa",
+          "title": "Am sreafa agus ualach sreafa",
+          "heading": "2.4 Am sreafa agus ualach sreafa",
+          "file": "chapters/02-04-am-sreafa-agus-ualach-sreafa.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha",
+          "title": "Éifeachtúlacht sreafa agus obair idir lámha",
+          "heading": "2.5 Éifeachtúlacht sreafa agus obair idir lámha",
+          "file": "chapters/02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-am-timthrialla-agus-a-chomhpháirteanna",
+          "title": "Am timthrialla agus a chomhpháirteanna",
+          "heading": "2.6 Am timthrialla agus a chomhpháirteanna",
+          "file": "chapters/02-06-am-timthrialla-agus-a-chomhpháirteanna.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-teoiric-na-scuainí",
+          "title": "Teoiric na scuainí",
+          "heading": "2.7 Teoiric na scuainí",
+          "file": "chapters/02-07-teoiric-na-scuainí.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-méadrachtaí-sruth-luacha-lean",
+          "title": "Méadrachtaí sruth luacha Lean",
+          "heading": "2.8 Méadrachtaí sruth luacha Lean",
+          "file": "chapters/02-08-méadrachtaí-sruth-luacha-lean.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid",
+          "title": "Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+          "heading": "2.9 Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+          "file": "chapters/02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-creat-méadrachtaí-dora",
+          "title": "Creat méadrachtaí DORA",
+          "heading": "2.10 Creat méadrachtaí DORA",
+          "file": "chapters/02-10-creat-méadrachtaí-dora.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space",
+          "title": "Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+          "heading": "3.0 Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+          "file": "chapters/03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-an-creat-space",
+          "title": "An creat SPACE",
+          "heading": "3.1 An creat SPACE",
+          "file": "chapters/03-01-an-creat-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-méadrachtaí-sástachta-agus-folláine",
+          "title": "Méadrachtaí sástachta agus folláine",
+          "heading": "3.2 Méadrachtaí sástachta agus folláine",
+          "file": "chapters/03-02-méadrachtaí-sástachta-agus-folláine.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí",
+          "title": "Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+          "heading": "3.3 Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+          "file": "chapters/03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha",
+          "title": "Méadrachtaí gníomhaíochta agus a dteorainneacha",
+          "heading": "3.4 Méadrachtaí gníomhaíochta agus a dteorainneacha",
+          "file": "chapters/03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-méadrachtaí-cumarsáide-agus-comhoibrithe",
+          "title": "Méadrachtaí cumarsáide agus comhoibrithe",
+          "heading": "3.5 Méadrachtaí cumarsáide agus comhoibrithe",
+          "file": "chapters/03-05-méadrachtaí-cumarsáide-agus-comhoibrithe.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach",
+          "title": "Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+          "heading": "3.6 Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+          "file": "chapters/03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex",
+          "title": "Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+          "heading": "3.7 Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+          "file": "chapters/03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta",
+          "title": "Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+          "heading": "4.0 Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+          "file": "chapters/04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-méadrachtaí-castachta-cóid",
+          "title": "Méadrachtaí castachta cóid",
+          "heading": "4.1 Méadrachtaí castachta cóid",
+          "file": "chapters/04-01-méadrachtaí-castachta-cóid.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-clúdach-tástála-agus-éifeachtacht-tástála",
+          "title": "Clúdach tástála agus éifeachtacht tástála",
+          "heading": "4.2 Clúdach tástála agus éifeachtacht tástála",
+          "file": "chapters/04-02-clúdach-tástála-agus-éifeachtacht-tástála.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-corraíl-chóid-agus-anailís-ar-phointí-teo",
+          "title": "Corraíl chóid agus anailís ar phointí teo",
+          "heading": "4.3 Corraíl chóid agus anailís ar phointí teo",
+          "file": "chapters/04-03-corraíl-chóid-agus-anailís-ar-phointí-teo.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid",
+          "title": "Méadrachtaí anailíse staitigh agus boladh cóid",
+          "heading": "4.4 Méadrachtaí anailíse staitigh agus boladh cóid",
+          "file": "chapters/04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-tomhas-an-fhiachais-theicniúil",
+          "title": "Tomhas an fhiachais theicniúil",
+          "heading": "4.5 Tomhas an fhiachais theicniúil",
+          "file": "chapters/04-05-tomhas-an-fhiachais-theicniúil.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-méadrachtaí-doiciméadachta-agus-eolais",
+          "title": "Méadrachtaí doiciméadachta agus eolais",
+          "heading": "4.6 Méadrachtaí doiciméadachta agus eolais",
+          "file": "chapters/04-06-méadrachtaí-doiciméadachta-agus-eolais.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó",
+          "title": "Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+          "heading": "5.0 Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+          "file": "chapters/05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta",
+          "title": "Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+          "heading": "5.1 Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+          "file": "chapters/05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-méadrachtaí-glactha-agus-úsáide-gnéithe",
+          "title": "Méadrachtaí glactha agus úsáide gnéithe",
+          "heading": "5.2 Méadrachtaí glactha agus úsáide gnéithe",
+          "file": "chapters/05-02-méadrachtaí-glactha-agus-úsáide-gnéithe.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó",
+          "title": "Méadrachtaí torthaí custaiméirí agus gnó",
+          "heading": "5.3 Méadrachtaí torthaí custaiméirí agus gnó",
+          "file": "chapters/05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta",
+          "title": "Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+          "heading": "5.4 Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+          "file": "chapters/05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta",
+          "title": "Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+          "heading": "5.5 Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+          "file": "chapters/05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála",
+          "title": "Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+          "heading": "6.0 Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+          "file": "chapters/06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide",
+          "title": "Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+          "heading": "6.1 Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+          "file": "chapters/06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh",
+          "title": "Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+          "heading": "6.2 Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+          "file": "chapters/06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil",
+          "title": "Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+          "heading": "6.3 Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+          "file": "chapters/06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí",
+          "title": "Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+          "heading": "6.4 Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+          "file": "chapters/06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga",
+          "title": "Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+          "heading": "7.0 Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+          "file": "chapters/07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí",
+          "title": "An t-athrú paraidíme intleachta saorga giniúnaí",
+          "heading": "7.1 An t-athrú paraidíme intleachta saorga giniúnaí",
+          "file": "chapters/07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas",
+          "title": "Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+          "heading": "7.2 Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+          "file": "chapters/07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta",
+          "title": "Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+          "heading": "7.3 Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+          "file": "chapters/07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua",
+          "title": "Teiliméadracht toraidh mar an réalta eolais nua",
+          "heading": "7.4 Teiliméadracht toraidh mar an réalta eolais nua",
+          "file": "chapters/07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil",
+          "title": "Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+          "heading": "8.0 Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+          "file": "chapters/08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh",
+          "title": "Deais mhéadrachtaí innealtóireachta a dhearadh",
+          "heading": "8.1 Deais mhéadrachtaí innealtóireachta a dhearadh",
+          "file": "chapters/08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh",
+          "title": "Tírdhreach uirlisithe: tóg nó ceannaigh",
+          "heading": "8.2 Tírdhreach uirlisithe: tóg nó ceannaigh",
+          "file": "chapters/08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú",
+          "title": "Méadrachtaí a rolladh amach gan eagla a phórú",
+          "heading": "8.3 Méadrachtaí a rolladh amach gan eagla a phórú",
+          "file": "chapters/08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta",
+          "title": "Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+          "heading": "8.4 Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+          "file": "chapters/08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-treochlár-glactha-incriminteach",
+          "title": "Treochlár glactha incriminteach",
+          "heading": "8.5 Treochlár glactha incriminteach",
+          "file": "chapters/08-05-treochlár-glactha-incriminteach.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-aguisíní",
+          "title": "Aguisíní",
+          "heading": "9.0 Aguisíní",
+          "file": "chapters/09-00-aguisíní.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-gluais",
+          "title": "Gluais",
+          "heading": "9.1 Gluais",
+          "file": "chapters/09-01-gluais.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí",
+          "title": "Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+          "heading": "9.2 Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+          "file": "chapters/09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-seicliostaí",
+          "title": "Seicliostaí",
+          "heading": "9.3 Seicliostaí",
+          "file": "chapters/09-03-seicliostaí.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-teimpléid",
+          "title": "Teimpléid",
+          "heading": "9.4 Teimpléid",
+          "file": "chapters/09-04-teimpléid.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-féinmheasúnú-aibíochta",
+          "title": "Féinmheasúnú aibíochta",
+          "heading": "9.5 Féinmheasúnú aibíochta",
+          "file": "chapters/09-05-féinmheasúnú-aibíochta.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-tagairtí-agus-tuilleadh-léitheoireachta",
+          "title": "Tagairtí agus tuilleadh léitheoireachta",
+          "heading": "9.6 Tagairtí agus tuilleadh léitheoireachta",
+          "file": "chapters/09-06-tagairtí-agus-tuilleadh-léitheoireachta.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-innéacs",
+          "title": "Innéacs",
+          "heading": "9.7 Innéacs",
+          "file": "chapters/09-07-innéacs.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-bunsraitheanna-an-tomhais",
+      "title": "Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+      "heading": "1.0 Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+      "file": "chapters/01-00-bunsraitheanna-an-tomhais.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas",
+      "title": "Cén fáth innealtóireacht bogearraí a thomhas",
+      "heading": "1.1 Cén fáth innealtóireacht bogearraí a thomhas",
+      "file": "chapters/01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí",
+      "title": "Dlí Goodhart agus síceolaíocht na méadrachtaí",
+      "heading": "1.2 Dlí Goodhart agus síceolaíocht na méadrachtaí",
+      "file": "chapters/01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-torthaí-thar-aschur",
+      "title": "Torthaí thar aschur: cad a thomhas a roghnú",
+      "heading": "1.3 Torthaí thar aschur: cad a thomhas a roghnú",
+      "file": "chapters/01-03-torthaí-thar-aschur.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-rialachas-agus-úinéireacht-méadrachtaí",
+      "title": "Rialachas agus úinéireacht méadrachtaí",
+      "heading": "1.4 Rialachas agus úinéireacht méadrachtaí",
+      "file": "chapters/01-04-rialachas-agus-úinéireacht-méadrachtaí.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-foinsí-sonraí-agus-ionstraimiú",
+      "title": "Foinsí sonraí agus ionstraimiú",
+      "heading": "1.5 Foinsí sonraí agus ionstraimiú",
+      "file": "chapters/01-05-foinsí-sonraí-agus-ionstraimiú.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta",
+      "title": "Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+      "heading": "1.6 Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+      "file": "chapters/01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa",
+      "title": "Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+      "heading": "2.0 Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+      "file": "chapters/02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-an-flow-framework",
+      "title": "An Flow Framework",
+      "heading": "2.1 An Flow Framework",
+      "file": "chapters/02-01-an-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas",
+      "title": "Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+      "heading": "2.2 Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+      "file": "chapters/02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-treoluas-sreafa-agus-dáileadh-sreafa",
+      "title": "Treoluas sreafa agus dáileadh sreafa",
+      "heading": "2.3 Treoluas sreafa agus dáileadh sreafa",
+      "file": "chapters/02-03-treoluas-sreafa-agus-dáileadh-sreafa.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-am-sreafa-agus-ualach-sreafa",
+      "title": "Am sreafa agus ualach sreafa",
+      "heading": "2.4 Am sreafa agus ualach sreafa",
+      "file": "chapters/02-04-am-sreafa-agus-ualach-sreafa.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha",
+      "title": "Éifeachtúlacht sreafa agus obair idir lámha",
+      "heading": "2.5 Éifeachtúlacht sreafa agus obair idir lámha",
+      "file": "chapters/02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-am-timthrialla-agus-a-chomhpháirteanna",
+      "title": "Am timthrialla agus a chomhpháirteanna",
+      "heading": "2.6 Am timthrialla agus a chomhpháirteanna",
+      "file": "chapters/02-06-am-timthrialla-agus-a-chomhpháirteanna.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teoiric-na-scuainí",
+      "title": "Teoiric na scuainí",
+      "heading": "2.7 Teoiric na scuainí",
+      "file": "chapters/02-07-teoiric-na-scuainí.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-méadrachtaí-sruth-luacha-lean",
+      "title": "Méadrachtaí sruth luacha Lean",
+      "heading": "2.8 Méadrachtaí sruth luacha Lean",
+      "file": "chapters/02-08-méadrachtaí-sruth-luacha-lean.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid",
+      "title": "Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+      "heading": "2.9 Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+      "file": "chapters/02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-creat-méadrachtaí-dora",
+      "title": "Creat méadrachtaí DORA",
+      "heading": "2.10 Creat méadrachtaí DORA",
+      "file": "chapters/02-10-creat-méadrachtaí-dora.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space",
+      "title": "Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+      "heading": "3.0 Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+      "file": "chapters/03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-an-creat-space",
+      "title": "An creat SPACE",
+      "heading": "3.1 An creat SPACE",
+      "file": "chapters/03-01-an-creat-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-méadrachtaí-sástachta-agus-folláine",
+      "title": "Méadrachtaí sástachta agus folláine",
+      "heading": "3.2 Méadrachtaí sástachta agus folláine",
+      "file": "chapters/03-02-méadrachtaí-sástachta-agus-folláine.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí",
+      "title": "Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+      "heading": "3.3 Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+      "file": "chapters/03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha",
+      "title": "Méadrachtaí gníomhaíochta agus a dteorainneacha",
+      "heading": "3.4 Méadrachtaí gníomhaíochta agus a dteorainneacha",
+      "file": "chapters/03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-méadrachtaí-cumarsáide-agus-comhoibrithe",
+      "title": "Méadrachtaí cumarsáide agus comhoibrithe",
+      "heading": "3.5 Méadrachtaí cumarsáide agus comhoibrithe",
+      "file": "chapters/03-05-méadrachtaí-cumarsáide-agus-comhoibrithe.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach",
+      "title": "Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+      "heading": "3.6 Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+      "file": "chapters/03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex",
+      "title": "Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+      "heading": "3.7 Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+      "file": "chapters/03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta",
+      "title": "Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+      "heading": "4.0 Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+      "file": "chapters/04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-méadrachtaí-castachta-cóid",
+      "title": "Méadrachtaí castachta cóid",
+      "heading": "4.1 Méadrachtaí castachta cóid",
+      "file": "chapters/04-01-méadrachtaí-castachta-cóid.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-clúdach-tástála-agus-éifeachtacht-tástála",
+      "title": "Clúdach tástála agus éifeachtacht tástála",
+      "heading": "4.2 Clúdach tástála agus éifeachtacht tástála",
+      "file": "chapters/04-02-clúdach-tástála-agus-éifeachtacht-tástála.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-corraíl-chóid-agus-anailís-ar-phointí-teo",
+      "title": "Corraíl chóid agus anailís ar phointí teo",
+      "heading": "4.3 Corraíl chóid agus anailís ar phointí teo",
+      "file": "chapters/04-03-corraíl-chóid-agus-anailís-ar-phointí-teo.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid",
+      "title": "Méadrachtaí anailíse staitigh agus boladh cóid",
+      "heading": "4.4 Méadrachtaí anailíse staitigh agus boladh cóid",
+      "file": "chapters/04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-tomhas-an-fhiachais-theicniúil",
+      "title": "Tomhas an fhiachais theicniúil",
+      "heading": "4.5 Tomhas an fhiachais theicniúil",
+      "file": "chapters/04-05-tomhas-an-fhiachais-theicniúil.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-méadrachtaí-doiciméadachta-agus-eolais",
+      "title": "Méadrachtaí doiciméadachta agus eolais",
+      "heading": "4.6 Méadrachtaí doiciméadachta agus eolais",
+      "file": "chapters/04-06-méadrachtaí-doiciméadachta-agus-eolais.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó",
+      "title": "Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+      "heading": "5.0 Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+      "file": "chapters/05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta",
+      "title": "Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+      "heading": "5.1 Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+      "file": "chapters/05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-méadrachtaí-glactha-agus-úsáide-gnéithe",
+      "title": "Méadrachtaí glactha agus úsáide gnéithe",
+      "heading": "5.2 Méadrachtaí glactha agus úsáide gnéithe",
+      "file": "chapters/05-02-méadrachtaí-glactha-agus-úsáide-gnéithe.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó",
+      "title": "Méadrachtaí torthaí custaiméirí agus gnó",
+      "heading": "5.3 Méadrachtaí torthaí custaiméirí agus gnó",
+      "file": "chapters/05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta",
+      "title": "Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+      "heading": "5.4 Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+      "file": "chapters/05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta",
+      "title": "Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+      "heading": "5.5 Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+      "file": "chapters/05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála",
+      "title": "Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+      "heading": "6.0 Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+      "file": "chapters/06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide",
+      "title": "Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+      "heading": "6.1 Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+      "file": "chapters/06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh",
+      "title": "Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+      "heading": "6.2 Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+      "file": "chapters/06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil",
+      "title": "Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+      "heading": "6.3 Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+      "file": "chapters/06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí",
+      "title": "Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+      "heading": "6.4 Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+      "file": "chapters/06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga",
+      "title": "Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+      "heading": "7.0 Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+      "file": "chapters/07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí",
+      "title": "An t-athrú paraidíme intleachta saorga giniúnaí",
+      "heading": "7.1 An t-athrú paraidíme intleachta saorga giniúnaí",
+      "file": "chapters/07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas",
+      "title": "Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+      "heading": "7.2 Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+      "file": "chapters/07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta",
+      "title": "Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+      "heading": "7.3 Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+      "file": "chapters/07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua",
+      "title": "Teiliméadracht toraidh mar an réalta eolais nua",
+      "heading": "7.4 Teiliméadracht toraidh mar an réalta eolais nua",
+      "file": "chapters/07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil",
+      "title": "Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+      "heading": "8.0 Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+      "file": "chapters/08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh",
+      "title": "Deais mhéadrachtaí innealtóireachta a dhearadh",
+      "heading": "8.1 Deais mhéadrachtaí innealtóireachta a dhearadh",
+      "file": "chapters/08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh",
+      "title": "Tírdhreach uirlisithe: tóg nó ceannaigh",
+      "heading": "8.2 Tírdhreach uirlisithe: tóg nó ceannaigh",
+      "file": "chapters/08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú",
+      "title": "Méadrachtaí a rolladh amach gan eagla a phórú",
+      "heading": "8.3 Méadrachtaí a rolladh amach gan eagla a phórú",
+      "file": "chapters/08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta",
+      "title": "Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+      "heading": "8.4 Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+      "file": "chapters/08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-treochlár-glactha-incriminteach",
+      "title": "Treochlár glactha incriminteach",
+      "heading": "8.5 Treochlár glactha incriminteach",
+      "file": "chapters/08-05-treochlár-glactha-incriminteach.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-aguisíní",
+      "title": "Aguisíní",
+      "heading": "9.0 Aguisíní",
+      "file": "chapters/09-00-aguisíní.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-gluais",
+      "title": "Gluais",
+      "heading": "9.1 Gluais",
+      "file": "chapters/09-01-gluais.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí",
+      "title": "Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+      "heading": "9.2 Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+      "file": "chapters/09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-seicliostaí",
+      "title": "Seicliostaí",
+      "heading": "9.3 Seicliostaí",
+      "file": "chapters/09-03-seicliostaí.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-teimpléid",
+      "title": "Teimpléid",
+      "heading": "9.4 Teimpléid",
+      "file": "chapters/09-04-teimpléid.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-féinmheasúnú-aibíochta",
+      "title": "Féinmheasúnú aibíochta",
+      "heading": "9.5 Féinmheasúnú aibíochta",
+      "file": "chapters/09-05-féinmheasúnú-aibíochta.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-tagairtí-agus-tuilleadh-léitheoireachta",
+      "title": "Tagairtí agus tuilleadh léitheoireachta",
+      "heading": "9.6 Tagairtí agus tuilleadh léitheoireachta",
+      "file": "chapters/09-06-tagairtí-agus-tuilleadh-léitheoireachta.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-innéacs",
+      "title": "Innéacs",
+      "heading": "9.7 Innéacs",
+      "file": "chapters/09-07-innéacs.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-bunsraitheanna-an-tomhais",
+      "title": "Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+      "heading": "1.0 Réamhrá ar Chuid 1: Bunsraitheanna an Tomhais",
+      "file": "chapters/01-00-bunsraitheanna-an-tomhais.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas",
+      "title": "Cén fáth innealtóireacht bogearraí a thomhas",
+      "heading": "1.1 Cén fáth innealtóireacht bogearraí a thomhas",
+      "file": "chapters/01-01-cén-fáth-innealtóireacht-bogearraí-a-thomhas.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí",
+      "title": "Dlí Goodhart agus síceolaíocht na méadrachtaí",
+      "heading": "1.2 Dlí Goodhart agus síceolaíocht na méadrachtaí",
+      "file": "chapters/01-02-dlí-goodhart-agus-síceolaíocht-na-méadrachtaí.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-torthaí-thar-aschur",
+      "title": "Torthaí thar aschur: cad a thomhas a roghnú",
+      "heading": "1.3 Torthaí thar aschur: cad a thomhas a roghnú",
+      "file": "chapters/01-03-torthaí-thar-aschur.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-rialachas-agus-úinéireacht-méadrachtaí",
+      "title": "Rialachas agus úinéireacht méadrachtaí",
+      "heading": "1.4 Rialachas agus úinéireacht méadrachtaí",
+      "file": "chapters/01-04-rialachas-agus-úinéireacht-méadrachtaí.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-foinsí-sonraí-agus-ionstraimiú",
+      "title": "Foinsí sonraí agus ionstraimiú",
+      "heading": "1.5 Foinsí sonraí agus ionstraimiú",
+      "file": "chapters/01-05-foinsí-sonraí-agus-ionstraimiú.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta",
+      "title": "Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+      "heading": "1.6 Litearthacht staidrimh do mhéadrachtaí innealtóireachta",
+      "file": "chapters/01-06-litearthacht-staidrimh-do-mhéadrachtaí-innealtóireachta.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa",
+      "title": "Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+      "heading": "2.0 Réamhrá ar Chuid 2: Méadrachtaí Sreafa",
+      "file": "chapters/02-00-réamhrá-ar-chuid-2-méadrachtaí-sreafa.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-an-flow-framework",
+      "title": "An Flow Framework",
+      "heading": "2.1 An Flow Framework",
+      "file": "chapters/02-01-an-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas",
+      "title": "Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+      "heading": "2.2 Míreanna sreafa: gnéithe, lochtanna, rioscaí, agus fiachas",
+      "file": "chapters/02-02-míreanna-sreafa-gnéithe-lochtanna-rioscaí-agus-fiachas.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-treoluas-sreafa-agus-dáileadh-sreafa",
+      "title": "Treoluas sreafa agus dáileadh sreafa",
+      "heading": "2.3 Treoluas sreafa agus dáileadh sreafa",
+      "file": "chapters/02-03-treoluas-sreafa-agus-dáileadh-sreafa.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-am-sreafa-agus-ualach-sreafa",
+      "title": "Am sreafa agus ualach sreafa",
+      "heading": "2.4 Am sreafa agus ualach sreafa",
+      "file": "chapters/02-04-am-sreafa-agus-ualach-sreafa.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha",
+      "title": "Éifeachtúlacht sreafa agus obair idir lámha",
+      "heading": "2.5 Éifeachtúlacht sreafa agus obair idir lámha",
+      "file": "chapters/02-05-éifeachtúlacht-sreafa-agus-obair-idir-lámha.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-am-timthrialla-agus-a-chomhpháirteanna",
+      "title": "Am timthrialla agus a chomhpháirteanna",
+      "heading": "2.6 Am timthrialla agus a chomhpháirteanna",
+      "file": "chapters/02-06-am-timthrialla-agus-a-chomhpháirteanna.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teoiric-na-scuainí",
+      "title": "Teoiric na scuainí",
+      "heading": "2.7 Teoiric na scuainí",
+      "file": "chapters/02-07-teoiric-na-scuainí.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-méadrachtaí-sruth-luacha-lean",
+      "title": "Méadrachtaí sruth luacha Lean",
+      "heading": "2.8 Méadrachtaí sruth luacha Lean",
+      "file": "chapters/02-08-méadrachtaí-sruth-luacha-lean.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid",
+      "title": "Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+      "heading": "2.9 Méadrachtaí iarratas tarraingthe agus athbhreithnithe cóid",
+      "file": "chapters/02-09-méadrachtaí-iarratas-tarraingthe-agus-athbhreithnithe-cóid.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-creat-méadrachtaí-dora",
+      "title": "Creat méadrachtaí DORA",
+      "heading": "2.10 Creat méadrachtaí DORA",
+      "file": "chapters/02-10-creat-méadrachtaí-dora.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space",
+      "title": "Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+      "heading": "3.0 Réamhrá ar Chuid 3: Eispéireas Forbróirí agus an Creat SPACE",
+      "file": "chapters/03-00-réamhrá-ar-chuid-3-eispéireas-forbróirí-agus-an-creat-space.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-an-creat-space",
+      "title": "An creat SPACE",
+      "heading": "3.1 An creat SPACE",
+      "file": "chapters/03-01-an-creat-space.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-méadrachtaí-sástachta-agus-folláine",
+      "title": "Méadrachtaí sástachta agus folláine",
+      "heading": "3.2 Méadrachtaí sástachta agus folláine",
+      "file": "chapters/03-02-méadrachtaí-sástachta-agus-folláine.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí",
+      "title": "Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+      "heading": "3.3 Méadrachtaí feidhmíochta agus seachfhreagróirí torthaí",
+      "file": "chapters/03-03-méadrachtaí-feidhmíochta-agus-seachfhreagróirí-torthaí.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha",
+      "title": "Méadrachtaí gníomhaíochta agus a dteorainneacha",
+      "heading": "3.4 Méadrachtaí gníomhaíochta agus a dteorainneacha",
+      "file": "chapters/03-04-méadrachtaí-gníomhaíochta-agus-a-dteorainneacha.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-méadrachtaí-cumarsáide-agus-comhoibrithe",
+      "title": "Méadrachtaí cumarsáide agus comhoibrithe",
+      "heading": "3.5 Méadrachtaí cumarsáide agus comhoibrithe",
+      "file": "chapters/03-05-méadrachtaí-cumarsáide-agus-comhoibrithe.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach",
+      "title": "Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+      "heading": "3.6 Éifeachtúlacht agus sreafa: obair dhomhain agus briseadh isteach",
+      "file": "chapters/03-06-éifeachtúlacht-agus-sreafa-obair-dhomhain-agus-briseadh-isteach.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex",
+      "title": "Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+      "heading": "3.7 Suirbhéanna eispéireas forbróirí agus méadrachtaí DevEx",
+      "file": "chapters/03-07-suirbhéanna-eispéireas-forbróirí-agus-méadrachtaí-devex.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta",
+      "title": "Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+      "heading": "4.0 Réamhrá ar Chuid 4: Méadrachtaí cóid agus cáilíochta",
+      "file": "chapters/04-00-réamhrá-ar-chuid-4-méadrachtaí-cóid-agus-cáilíochta.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-méadrachtaí-castachta-cóid",
+      "title": "Méadrachtaí castachta cóid",
+      "heading": "4.1 Méadrachtaí castachta cóid",
+      "file": "chapters/04-01-méadrachtaí-castachta-cóid.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-clúdach-tástála-agus-éifeachtacht-tástála",
+      "title": "Clúdach tástála agus éifeachtacht tástála",
+      "heading": "4.2 Clúdach tástála agus éifeachtacht tástála",
+      "file": "chapters/04-02-clúdach-tástála-agus-éifeachtacht-tástála.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-corraíl-chóid-agus-anailís-ar-phointí-teo",
+      "title": "Corraíl chóid agus anailís ar phointí teo",
+      "heading": "4.3 Corraíl chóid agus anailís ar phointí teo",
+      "file": "chapters/04-03-corraíl-chóid-agus-anailís-ar-phointí-teo.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid",
+      "title": "Méadrachtaí anailíse staitigh agus boladh cóid",
+      "heading": "4.4 Méadrachtaí anailíse staitigh agus boladh cóid",
+      "file": "chapters/04-04-méadrachtaí-anailíse-staitigh-agus-boladh-cóid.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-tomhas-an-fhiachais-theicniúil",
+      "title": "Tomhas an fhiachais theicniúil",
+      "heading": "4.5 Tomhas an fhiachais theicniúil",
+      "file": "chapters/04-05-tomhas-an-fhiachais-theicniúil.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-méadrachtaí-doiciméadachta-agus-eolais",
+      "title": "Méadrachtaí doiciméadachta agus eolais",
+      "heading": "4.6 Méadrachtaí doiciméadachta agus eolais",
+      "file": "chapters/04-06-méadrachtaí-doiciméadachta-agus-eolais.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó",
+      "title": "Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+      "heading": "5.0 Réamhrá ar Chuid 5: Méadrachtaí táirge agus gnó",
+      "file": "chapters/05-00-réamhrá-ar-chuid-5-méadrachtaí-táirge-agus-gnó.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta",
+      "title": "Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+      "heading": "5.1 Ráta lochtanna a d'éalaigh agus éaluithe cáilíochta",
+      "file": "chapters/05-01-ráta-lochtanna-a-déalaigh-agus-éaluithe-cáilíochta.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-méadrachtaí-glactha-agus-úsáide-gnéithe",
+      "title": "Méadrachtaí glactha agus úsáide gnéithe",
+      "heading": "5.2 Méadrachtaí glactha agus úsáide gnéithe",
+      "file": "chapters/05-02-méadrachtaí-glactha-agus-úsáide-gnéithe.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó",
+      "title": "Méadrachtaí torthaí custaiméirí agus gnó",
+      "heading": "5.3 Méadrachtaí torthaí custaiméirí agus gnó",
+      "file": "chapters/05-03-méadrachtaí-torthaí-custaiméirí-agus-gnó.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta",
+      "title": "Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+      "heading": "5.4 Costas agus eacnamaíocht aonaid na hinnealtóireachta",
+      "file": "chapters/05-04-costas-agus-eacnamaíocht-aonaid-na-hinnealtóireachta.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta",
+      "title": "Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+      "heading": "5.5 Toradh ar infheistíocht do thionscnaimh innealtóireachta",
+      "file": "chapters/05-05-toradh-ar-infheistíocht-do-thionscnaimh-innealtóireachta.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála",
+      "title": "Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+      "heading": "6.0 Réamhrá ar Chuid 6: Méadrachtaí iontaofachta, oibríochtaí, agus slándála",
+      "file": "chapters/06-00-réamhrá-ar-chuid-6-méadrachtaí-iontaofachta-oibríochtaí-agus-slándála.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide",
+      "title": "Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+      "heading": "6.1 Táscairí leibhéil seirbhíse, cuspóirí, agus buiséid earráide",
+      "file": "chapters/06-01-táscairí-leibhéil-seirbhíse-cuspóirí-agus-buiséid-earráide.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh",
+      "title": "Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+      "heading": "6.2 Méadrachtaí teagmhais: brath, freagairt, agus téarnamh",
+      "file": "chapters/06-02-méadrachtaí-teagmhais-brath-freagairt-agus-téarnamh.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil",
+      "title": "Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+      "heading": "6.3 Méadrachtaí ar glaoch, acmhainne, agus ualaigh oibríochtúil",
+      "file": "chapters/06-03-méadrachtaí-ar-glaoch-acmhainne-agus-ualaigh-oibríochtúil.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí",
+      "title": "Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+      "heading": "6.4 Méadrachtaí slándála agus bainistíochta leochaileachtaí",
+      "file": "chapters/06-04-méadrachtaí-slándála-agus-bainistíochta-leochaileachtaí.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga",
+      "title": "Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+      "heading": "7.0 Réamhrá ar Chuid 7: Méadrachtaí in aois na hintleachta saorga",
+      "file": "chapters/07-00-réamhrá-ar-chuid-7-méadrachtaí-in-aois-na-hintleachta-saorga.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí",
+      "title": "An t-athrú paraidíme intleachta saorga giniúnaí",
+      "heading": "7.1 An t-athrú paraidíme intleachta saorga giniúnaí",
+      "file": "chapters/07-01-an-t-athrú-paraidíme-intleachta-saorga-giniúnaí.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas",
+      "title": "Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+      "heading": "7.2 Forbairt bogearraí chuidithe ag intleacht shaorga a thomhas",
+      "file": "chapters/07-02-forbairt-bogearraí-chuidithe-ag-intleacht-shaorga-a-thomhas.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta",
+      "title": "Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+      "heading": "7.3 Rioscaí boilscithe méadrachtaí agus caolaithe cáilíochta",
+      "file": "chapters/07-03-rioscaí-boilscithe-méadrachtaí-agus-caolaithe-cáilíochta.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua",
+      "title": "Teiliméadracht toraidh mar an réalta eolais nua",
+      "heading": "7.4 Teiliméadracht toraidh mar an réalta eolais nua",
+      "file": "chapters/07-04-teiliméadracht-toraidh-mar-an-réalta-eolais-nua.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil",
+      "title": "Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+      "heading": "8.0 Réamhrá ar Chuid 8: Clár méadrachtaí a thógáil",
+      "file": "chapters/08-00-réamhrá-ar-chuid-8-clár-méadrachtaí-a-thógáil.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh",
+      "title": "Deais mhéadrachtaí innealtóireachta a dhearadh",
+      "heading": "8.1 Deais mhéadrachtaí innealtóireachta a dhearadh",
+      "file": "chapters/08-01-deais-mhéadrachtaí-innealtóireachta-a-dhearadh.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh",
+      "title": "Tírdhreach uirlisithe: tóg nó ceannaigh",
+      "heading": "8.2 Tírdhreach uirlisithe: tóg nó ceannaigh",
+      "file": "chapters/08-02-tírdhreach-uirlisithe-tóg-nó-ceannaigh.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú",
+      "title": "Méadrachtaí a rolladh amach gan eagla a phórú",
+      "heading": "8.3 Méadrachtaí a rolladh amach gan eagla a phórú",
+      "file": "chapters/08-03-méadrachtaí-a-rolladh-amach-gan-eagla-a-phórú.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta",
+      "title": "Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+      "heading": "8.4 Samhail aibíochta do chláir mhéadrachtaí innealtóireachta",
+      "file": "chapters/08-04-samhail-aibíochta-do-chláir-mhéadrachtaí-innealtóireachta.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-treochlár-glactha-incriminteach",
+      "title": "Treochlár glactha incriminteach",
+      "heading": "8.5 Treochlár glactha incriminteach",
+      "file": "chapters/08-05-treochlár-glactha-incriminteach.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-aguisíní",
+      "title": "Aguisíní",
+      "heading": "9.0 Aguisíní",
+      "file": "chapters/09-00-aguisíní.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-gluais",
+      "title": "Gluais",
+      "heading": "9.1 Gluais",
+      "file": "chapters/09-01-gluais.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí",
+      "title": "Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+      "heading": "9.2 Tagairt do shainmhínithe agus foirmlí méadrachtaí",
+      "file": "chapters/09-02-tagairt-do-shainmhínithe-agus-foirmlí-méadrachtaí.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-seicliostaí",
+      "title": "Seicliostaí",
+      "heading": "9.3 Seicliostaí",
+      "file": "chapters/09-03-seicliostaí.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-teimpléid",
+      "title": "Teimpléid",
+      "heading": "9.4 Teimpléid",
+      "file": "chapters/09-04-teimpléid.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-féinmheasúnú-aibíochta",
+      "title": "Féinmheasúnú aibíochta",
+      "heading": "9.5 Féinmheasúnú aibíochta",
+      "file": "chapters/09-05-féinmheasúnú-aibíochta.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-tagairtí-agus-tuilleadh-léitheoireachta",
+      "title": "Tagairtí agus tuilleadh léitheoireachta",
+      "heading": "9.6 Tagairtí agus tuilleadh léitheoireachta",
+      "file": "chapters/09-06-tagairtí-agus-tuilleadh-léitheoireachta.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-innéacs",
+      "title": "Innéacs",
+      "heading": "9.7 Innéacs",
+      "file": "chapters/09-07-innéacs.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "Réamhrá",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "Clár na nÁbhar",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "Cad iad méadrachtaí innealtóireachta bogearraí?",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "Sampla: sonraíocht deise do dheais mhéadrachtaí seachadta",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "Sampla: cairt mhéadrachtaí d'fhoireann ardáin íocaíochtaí",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "Údarú: ábhair a scríobh agus a chur in eagar",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "Teimpléad ábhair (comhroinnte)",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "Nascleanúint: conas a oibríonn na comhaid ghinte",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "Innéacs na gcodanna (tagairt chomhroinnte)",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "Rialacha stíle (comhroinnte, infheidhmithe)",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "Tástáil: an tsraith bhailíochtaithe",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Loga athruithe",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

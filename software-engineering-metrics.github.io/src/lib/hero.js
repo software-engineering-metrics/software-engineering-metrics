@@ -762,6 +762,24 @@ export const HERO = {
   "examples": "نمونه‌های کارشده",
   "contents": "فهرست مطالب",
   "translations": "ترجمه‌ها: "
+ },
+ "ga-ie": {
+  "headline": "Tomhais innealtóireacht bogearraí go maith.",
+  "tagline": "Saor in aisce · Oscailte · Tiomáinte ag sonraíocht",
+  "intro": "Leabhar do chleachtóirí faoi mhéadrachtaí a roghnú a léiríonn fíorthorthaí seachas gníomhaíocht: an Flow Framework, an creat SPACE, teoiric na scuainí agus méadrachtaí DORA, méadrachtaí cóid agus cáilíochta, torthaí táirge agus gnó, iontaofacht agus slándáil, agus conas atá an intleacht shaorga ghiniúnach ag athrú a gciallaíonn na huimhreacha seo.",
+  "start": "Tosaigh ag léamh",
+  "examples": "Samplaí oibrithe",
+  "contents": "Clár na nÁbhar",
+  "translations": "Aistriúcháin: "
+ },
+ "ga-001": {
+  "headline": "Tomhais innealtóireacht bogearraí go maith.",
+  "tagline": "Saor in aisce · Oscailte · Tiomáinte ag sonraíocht",
+  "intro": "Leabhar do chleachtóirí faoi mhéadrachtaí a roghnú a léiríonn fíorthorthaí seachas gníomhaíocht: an Flow Framework, an creat SPACE, teoiric na scuainí agus méadrachtaí DORA, méadrachtaí cóid agus cáilíochta, torthaí táirge agus gnó, iontaofacht agus slándáil, agus conas atá an intleacht shaorga ghiniúnach ag athrú a gciallaíonn na huimhreacha seo.",
+  "start": "Tosaigh ag léamh",
+  "examples": "Samplaí oibrithe",
+  "contents": "Clár na nÁbhar",
+  "translations": "Aistriúcháin: "
  }
 };
 
@@ -849,5 +867,7 @@ export const ENDONYMS = {
  "et-ee": "Eesti (Eesti)",
  "et-001": "Eesti",
  "fa-ir": "فارسی (ایران)",
- "fa-001": "فارسی"
+ "fa-001": "فارسی",
+ "ga-ie": "Gaeilge (Éire)",
+ "ga-001": "Gaeilge"
 };

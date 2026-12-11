@@ -331,7 +331,7 @@ check("skills/ and .claude/skills/ are identical (copy skills/ over .claude/skil
 # two-letter names ("en") are never directories, and never site routes.
 _bad_locale_dirs = [d for d in sorted(os.listdir(os.path.join(ROOT, "locales")))
                     if os.path.isdir(os.path.join(ROOT, "locales", d))
-                    and not re.fullmatch(r"[a-z]{2}-[a-z0-9]{2,3}(-[a-z]+)?", d)]
+                    and not re.fullmatch(r"[a-z]{2,3}-[a-z0-9]{2,3}(-[a-z]+)?", d)]
 check('locales/ directories are named "<language>-<region>"', not _bad_locale_dirs, f"{_bad_locale_dirs}")
 
 print()

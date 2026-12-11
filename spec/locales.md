@@ -2,7 +2,7 @@
 
 The book is published in four English spelling-variant locales, each a
 complete copy of every topic, front-matter file, example, contributing guide,
-and project file, differing only in spelling, plus 75 hand-translated locales
+and project file, differing only in spelling, plus 77 hand-translated locales
 (see "Translated locales" below). All four keep identical structure, section order, word
 counts, and file names; see [structure.md](structure.md) and
 [conventions.md](conventions.md), which govern all four equally.
@@ -63,7 +63,8 @@ each spelling variant, to keep the derivation auditable.
 ## Locale directory names
 
 Every directory under `locales/` is named `<language>-<region>`, a lowercase
-two-letter language code, a hyphen, and a region (`cy-gb`, `de-de`) or the
+two-letter language code (or a three-letter ISO 639-3 code where a language has
+no two-letter one, such as `bho`), a hyphen, and a region (`cy-gb`, `de-de`) or the
 UN M49 "world" code `001` for an international variant (`en-001`, `fr-001`).
 `en-gb-oxendict` adds one trailing variant subtag. A bare two-letter name
 (`locales/en/`) is never a directory, and is never a site route either (`/en/` is a
@@ -91,7 +92,7 @@ adding a topic, before `just test`.
 
 ## Translated locales
 
-75 hand-translated locales (a different language, with their own
+77 hand-translated locales (a different language, with their own
 slugs) are complete, eight of them new languages (Bulgarian, Czech, Polish,
 Romanian, Ukrainian, Hebrew, Finnish and Hungarian, with country copies `bg-bg`,
 `cs-cz`, `pl-pl`, `ro-ro`, `fi-fi` and `hu-hu`) and `fr-be`, `fr-lu` and `nl-be` copies of `fr-fr` and `nl-nl`. Each has all 63 topics plus the other four sections,
@@ -121,6 +122,7 @@ titles. None is touched by `tools/localize.py`.
 | Swedish | `sv-001`, `sv-se` | identical copies; `sv-se` is the hand translation |
 | Vietnamese | `vi-001`, `vi-vn` | identical copies; `vi-vn` is the hand translation |
 | Swahili | `sw-001`, `sw-tz` | identical copies; `sw-tz` is the hand translation |
+| Bhojpuri | `bho-001`, `bho-in` | identical copies; `bho-in` is the translation |
 | Urdu | `ur-001`, `ur-pk` | identical copies; `ur-001` is the hand translation (right-to-left) |
 | Chinese | `zh-001`, `zh-cn` | identical copies; `zh-cn` is the hand translation |
 | Turkish | `tr-001`, `tr-tr` | identical copies; `tr-tr` is the hand translation |
@@ -145,7 +147,7 @@ from. Welsh terminology follows the Welsh Government's TermCymru list.
 
 Every `-001` locale is wired into the site's `SERVED_LOCALE_CODES`
 (`scripts/locales.mjs`), plus `cy-gb`, `zh-cn`, `ja-jp`, `ko-kr`, `is-is`,
-`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr`, `th-th`, `da-dk` and `ur-pk`. The other country-tagged locales
+`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr`, `th-th`, `da-dk`, `ur-pk` and `bho-in`. The other country-tagged locales
 (`ar-eg`, `ar-dz`, `bn-bd`, `bn-in`, `de-de`, `es-es`, `es-mx`, `fr-fr`, `fr-ca`, `id-my`, `pt-pt`, `pt-br`, `ru-ru`, `ru-by`) exist
 on disk but are not served. A missing
 section degrades gracefully on the site (an empty list, or a fallback to

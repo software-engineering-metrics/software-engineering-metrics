@@ -532,6 +532,20 @@
       "examples": "مثالیں",
       "contributing": "شراکت",
       "project": "منصوبہ"
+    },
+    "bho-in": {
+      "chapters": "विषय",
+      "front-matter": "शुरुआती-सामग्री",
+      "examples": "उदाहरण",
+      "contributing": "योगदान",
+      "project": "परियोजना"
+    },
+    "bho-001": {
+      "chapters": "विषय",
+      "front-matter": "शुरुआती-सामग्री",
+      "examples": "उदाहरण",
+      "contributing": "योगदान",
+      "project": "परियोजना"
     }
   }
 }

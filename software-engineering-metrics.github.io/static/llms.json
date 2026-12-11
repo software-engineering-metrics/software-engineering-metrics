@@ -20620,6 +20620,650 @@
      "url": "https://software-engineering-metrics.github.io/ur-pk/chapters/09-07-اشاریہ/"
     }
    ]
+  },
+  {
+   "code": "bho-in",
+   "label": "bho-in",
+   "home": "https://software-engineering-metrics.github.io/bho-in/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "भाग 1 के परिचय: मापन के नींव",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-00-मापन-के-नींव/"
+    },
+    {
+     "number": "1.1",
+     "title": "सॉफ्टवेयर इंजीनियरिंग के काहे मापल जाव",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-01-सॉफ्टवेयर-इंजीनियरिंग-के-काहे-मापल-जाव/"
+    },
+    {
+     "number": "1.2",
+     "title": "गुडहार्ट के नियम आ मेट्रिक के मनोविज्ञान",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-02-गुडहार्ट-के-नियम-आ-मेट्रिक-के-मनोविज्ञान/"
+    },
+    {
+     "number": "1.3",
+     "title": "आउटपुट से ऊपर परिणाम: का मापल जाव ई चुनल",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-03-आउटपुट-से-ऊपर-परिणाम/"
+    },
+    {
+     "number": "1.4",
+     "title": "मेट्रिक गवर्नेंस आ मालिकाना",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-04-मेट्रिक-गवर्नेंस-आ-मालिकाना/"
+    },
+    {
+     "number": "1.5",
+     "title": "डेटा स्रोत आ इंस्ट्रूमेंटेशन",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-05-डेटा-स्रोत-आ-इंस्ट्रूमेंटेशन/"
+    },
+    {
+     "number": "1.6",
+     "title": "इंजीनियरिंग मेट्रिक खातिर सांख्यिकीय साक्षरता",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/01-06-इंजीनियरिंग-मेट्रिक-खातिर-सांख्यिकीय-साक्षरता/"
+    },
+    {
+     "number": "2.0",
+     "title": "भाग 2 के परिचय: फ्लो मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-00-फ्लो-मेट्रिक/"
+    },
+    {
+     "number": "2.1",
+     "title": "फ्लो फ्रेमवर्क",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-01-फ्लो-फ्रेमवर्क/"
+    },
+    {
+     "number": "2.2",
+     "title": "फ्लो आइटम: सुविधा, दोष, जोखिम आ कर्ज",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-02-फ्लो-आइटम/"
+    },
+    {
+     "number": "2.3",
+     "title": "फ्लो वेलोसिटी आ फ्लो वितरण",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-03-फ्लो-वेलोसिटी-आ-फ्लो-वितरण/"
+    },
+    {
+     "number": "2.4",
+     "title": "फ्लो टाइम आ फ्लो लोड",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-04-फ्लो-टाइम-आ-फ्लो-लोड/"
+    },
+    {
+     "number": "2.5",
+     "title": "फ्लो दक्षता आ प्रगति पर काम",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-05-फ्लो-दक्षता-आ-प्रगति-पर-काम/"
+    },
+    {
+     "number": "2.6",
+     "title": "साइकिल टाइम आ ओकर हिस्सा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-06-साइकिल-टाइम-आ-ओकर-हिस्सा/"
+    },
+    {
+     "number": "2.7",
+     "title": "कतार सिद्धांत",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-07-कतार-सिद्धांत/"
+    },
+    {
+     "number": "2.8",
+     "title": "लीन वैल्यू स्ट्रीम मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-08-लीन-वैल्यू-स्ट्रीम-मेट्रिक/"
+    },
+    {
+     "number": "2.9",
+     "title": "पुल रिक्वेस्ट आ कोड समीक्षा मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-09-पुल-रिक्वेस्ट-आ-कोड-समीक्षा-मेट्रिक/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA मेट्रिक ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/02-10-डोरा-मेट्रिक-ढाँचा/"
+    },
+    {
+     "number": "3.0",
+     "title": "भाग 3 के परिचय: डेवलपर अनुभव आ SPACE ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-00-डेवलपर-अनुभव-आ-स्पेस-ढाँचा/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-01-स्पेस-ढाँचा/"
+    },
+    {
+     "number": "3.2",
+     "title": "संतुष्टि आ भलाई मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-02-संतुष्टि-आ-भलाई-मेट्रिक/"
+    },
+    {
+     "number": "3.3",
+     "title": "प्रदर्शन मेट्रिक आ परिणाम प्रॉक्सी",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-03-प्रदर्शन-मेट्रिक-आ-परिणाम-प्रॉक्सी/"
+    },
+    {
+     "number": "3.4",
+     "title": "गतिविधि मेट्रिक आ ओकर सीमा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-04-गतिविधि-मेट्रिक-आ-ओकर-सीमा/"
+    },
+    {
+     "number": "3.5",
+     "title": "संवाद आ सहयोग मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-05-संवाद-आ-सहयोग-मेट्रिक/"
+    },
+    {
+     "number": "3.6",
+     "title": "दक्षता आ बहाव: गहिर काम आ रुकावट",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-06-दक्षता-आ-बहाव-गहिर-काम-आ-रुकावट/"
+    },
+    {
+     "number": "3.7",
+     "title": "डेवलपर अनुभव सर्वे आ DevEx मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/03-07-डेवलपर-अनुभव-सर्वे-आ-डेवएक्स-मेट्रिक/"
+    },
+    {
+     "number": "4.0",
+     "title": "भाग 4 के परिचय: कोड आ गुणवत्ता मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-00-कोड-आ-गुणवत्ता-मेट्रिक/"
+    },
+    {
+     "number": "4.1",
+     "title": "कोड जटिलता मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-01-कोड-जटिलता-मेट्रिक/"
+    },
+    {
+     "number": "4.2",
+     "title": "टेस्ट कवरेज आ टेस्ट असरदारी",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-02-टेस्ट-कवरेज-आ-टेस्ट-असरदारी/"
+    },
+    {
+     "number": "4.3",
+     "title": "कोड चर्न आ हॉटस्पॉट विश्लेषण",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-03-कोड-चर्न-आ-हॉटस्पॉट-विश्लेषण/"
+    },
+    {
+     "number": "4.4",
+     "title": "स्टैटिक विश्लेषण आ कोड गंध मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-04-स्टैटिक-विश्लेषण-आ-कोड-गंध-मेट्रिक/"
+    },
+    {
+     "number": "4.5",
+     "title": "तकनीकी कर्ज मापन",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-05-तकनीकी-कर्ज-मापन/"
+    },
+    {
+     "number": "4.6",
+     "title": "दस्तावेज आ ज्ञान मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/04-06-दस्तावेज-आ-ज्ञान-मेट्रिक/"
+    },
+    {
+     "number": "5.0",
+     "title": "भाग 5 के परिचय: प्रोडक्ट आ कारोबार मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-00-प्रोडक्ट-आ-कारोबार-मेट्रिक/"
+    },
+    {
+     "number": "5.1",
+     "title": "निकल गइल दोष दर आ गुणवत्ता निकास",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-01-निकल-गइल-दोष-दर-आ-गुणवत्ता-निकास/"
+    },
+    {
+     "number": "5.2",
+     "title": "सुविधा अपनावल आ इस्तेमाल मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-02-सुविधा-अपनावल-आ-इस्तेमाल-मेट्रिक/"
+    },
+    {
+     "number": "5.3",
+     "title": "ग्राहक आ कारोबार परिणाम मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-03-ग्राहक-आ-कारोबार-परिणाम-मेट्रिक/"
+    },
+    {
+     "number": "5.4",
+     "title": "इंजीनियरिंग के लागत आ इकाई अर्थशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-04-इंजीनियरिंग-के-लागत-आ-इकाई-अर्थशास्त्र/"
+    },
+    {
+     "number": "5.5",
+     "title": "इंजीनियरिंग पहल खातिर निवेश पर रिटर्न",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/05-05-इंजीनियरिंग-पहल-खातिर-निवेश-पर-रिटर्न/"
+    },
+    {
+     "number": "6.0",
+     "title": "भाग 6 के परिचय: भरोसेमंदी, संचालन आ सुरक्षा मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/06-00-भरोसेमंदी-संचालन-आ-सुरक्षा-मेट्रिक/"
+    },
+    {
+     "number": "6.1",
+     "title": "सेवा स्तर संकेतक, लक्ष्य आ त्रुटि बजट",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/06-01-सेवा-स्तर-संकेतक-लक्ष्य-आ-त्रुटि-बजट/"
+    },
+    {
+     "number": "6.2",
+     "title": "घटना मेट्रिक: पहचान, जवाब आ बहाली",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/06-02-घटना-मेट्रिक-पहचान-जवाब-आ-बहाली/"
+    },
+    {
+     "number": "6.3",
+     "title": "ऑन-कॉल, क्षमता आ संचालन भार मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/06-03-ऑन-कॉल-क्षमता-आ-संचालन-भार-मेट्रिक/"
+    },
+    {
+     "number": "6.4",
+     "title": "सुरक्षा आ कमजोरी प्रबंधन मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/06-04-सुरक्षा-आ-कमजोरी-प्रबंधन-मेट्रिक/"
+    },
+    {
+     "number": "7.0",
+     "title": "भाग 7 के परिचय: AI के जमाना में मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/07-00-एआई-के-जमाना-में-मेट्रिक/"
+    },
+    {
+     "number": "7.1",
+     "title": "जनरेटिव AI ढाँचा बदलाव",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/07-01-जनरेटिव-एआई-ढाँचा-बदलाव/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI के सहारा वाला सॉफ्टवेयर विकास मापल",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/07-02-एआई-के-सहारा-वाला-सॉफ्टवेयर-विकास-मापल/"
+    },
+    {
+     "number": "7.3",
+     "title": "मेट्रिक फुलाव आ गुणवत्ता पातर होखे के खतरा",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/07-03-मेट्रिक-फुलाव-आ-गुणवत्ता-पातर-होखे-के-खतरा/"
+    },
+    {
+     "number": "7.4",
+     "title": "नया ध्रुव तारा के रूप में परिणाम टेलीमेट्री",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/07-04-नया-ध्रुव-तारा-के-रूप-में-परिणाम-टेलीमेट्री/"
+    },
+    {
+     "number": "8.0",
+     "title": "भाग 8 के परिचय: मेट्रिक कार्यक्रम बनावल",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-00-मेट्रिक-कार्यक्रम-बनावल/"
+    },
+    {
+     "number": "8.1",
+     "title": "इंजीनियरिंग मेट्रिक डैशबोर्ड डिजाइन",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-01-इंजीनियरिंग-मेट्रिक-डैशबोर्ड-डिजाइन/"
+    },
+    {
+     "number": "8.2",
+     "title": "औजार परिदृश्य: बनावे बनाम खरीदे",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-02-औजार-परिदृश्य-बनावे-बनाम-खरीदे/"
+    },
+    {
+     "number": "8.3",
+     "title": "डर पैदा कइले बिना मेट्रिक लागू कइल",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-03-डर-पैदा-कइले-बिना-मेट्रिक-लागू-कइल/"
+    },
+    {
+     "number": "8.4",
+     "title": "इंजीनियरिंग मेट्रिक कार्यक्रम खातिर परिपक्वता मॉडल",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-04-इंजीनियरिंग-मेट्रिक-कार्यक्रम-खातिर-परिपक्वता-मॉडल/"
+    },
+    {
+     "number": "8.5",
+     "title": "धीरे-धीरे अपनावे के रोडमैप",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/08-05-धीरे-धीरे-अपनावे-के-रोडमैप/"
+    },
+    {
+     "number": "9.0",
+     "title": "परिशिष्ट",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-00-परिशिष्ट/"
+    },
+    {
+     "number": "9.1",
+     "title": "शब्दावली",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-01-शब्दावली/"
+    },
+    {
+     "number": "9.2",
+     "title": "मेट्रिक परिभाषा आ सूत्र संदर्भ",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-02-मेट्रिक-परिभाषा-आ-सूत्र-संदर्भ/"
+    },
+    {
+     "number": "9.3",
+     "title": "जाँच-सूची",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-03-जाँच-सूची/"
+    },
+    {
+     "number": "9.4",
+     "title": "खाका",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-04-खाका/"
+    },
+    {
+     "number": "9.5",
+     "title": "परिपक्वता आत्म-आकलन",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-05-परिपक्वता-आत्म-आकलन/"
+    },
+    {
+     "number": "9.6",
+     "title": "संदर्भ आ आगे पढ़े खातिर",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-06-संदर्भ-आ-आगे-पढ़े-खातिर/"
+    },
+    {
+     "number": "9.7",
+     "title": "अनुक्रमणिका",
+     "url": "https://software-engineering-metrics.github.io/bho-in/chapters/09-07-अनुक्रमणिका/"
+    }
+   ]
+  },
+  {
+   "code": "bho-001",
+   "label": "bho-001",
+   "home": "https://software-engineering-metrics.github.io/bho-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "भाग 1 के परिचय: मापन के नींव",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-00-मापन-के-नींव/"
+    },
+    {
+     "number": "1.1",
+     "title": "सॉफ्टवेयर इंजीनियरिंग के काहे मापल जाव",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-01-सॉफ्टवेयर-इंजीनियरिंग-के-काहे-मापल-जाव/"
+    },
+    {
+     "number": "1.2",
+     "title": "गुडहार्ट के नियम आ मेट्रिक के मनोविज्ञान",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-02-गुडहार्ट-के-नियम-आ-मेट्रिक-के-मनोविज्ञान/"
+    },
+    {
+     "number": "1.3",
+     "title": "आउटपुट से ऊपर परिणाम: का मापल जाव ई चुनल",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-03-आउटपुट-से-ऊपर-परिणाम/"
+    },
+    {
+     "number": "1.4",
+     "title": "मेट्रिक गवर्नेंस आ मालिकाना",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-04-मेट्रिक-गवर्नेंस-आ-मालिकाना/"
+    },
+    {
+     "number": "1.5",
+     "title": "डेटा स्रोत आ इंस्ट्रूमेंटेशन",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-05-डेटा-स्रोत-आ-इंस्ट्रूमेंटेशन/"
+    },
+    {
+     "number": "1.6",
+     "title": "इंजीनियरिंग मेट्रिक खातिर सांख्यिकीय साक्षरता",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/01-06-इंजीनियरिंग-मेट्रिक-खातिर-सांख्यिकीय-साक्षरता/"
+    },
+    {
+     "number": "2.0",
+     "title": "भाग 2 के परिचय: फ्लो मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-00-फ्लो-मेट्रिक/"
+    },
+    {
+     "number": "2.1",
+     "title": "फ्लो फ्रेमवर्क",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-01-फ्लो-फ्रेमवर्क/"
+    },
+    {
+     "number": "2.2",
+     "title": "फ्लो आइटम: सुविधा, दोष, जोखिम आ कर्ज",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-02-फ्लो-आइटम/"
+    },
+    {
+     "number": "2.3",
+     "title": "फ्लो वेलोसिटी आ फ्लो वितरण",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-03-फ्लो-वेलोसिटी-आ-फ्लो-वितरण/"
+    },
+    {
+     "number": "2.4",
+     "title": "फ्लो टाइम आ फ्लो लोड",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-04-फ्लो-टाइम-आ-फ्लो-लोड/"
+    },
+    {
+     "number": "2.5",
+     "title": "फ्लो दक्षता आ प्रगति पर काम",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-05-फ्लो-दक्षता-आ-प्रगति-पर-काम/"
+    },
+    {
+     "number": "2.6",
+     "title": "साइकिल टाइम आ ओकर हिस्सा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-06-साइकिल-टाइम-आ-ओकर-हिस्सा/"
+    },
+    {
+     "number": "2.7",
+     "title": "कतार सिद्धांत",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-07-कतार-सिद्धांत/"
+    },
+    {
+     "number": "2.8",
+     "title": "लीन वैल्यू स्ट्रीम मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-08-लीन-वैल्यू-स्ट्रीम-मेट्रिक/"
+    },
+    {
+     "number": "2.9",
+     "title": "पुल रिक्वेस्ट आ कोड समीक्षा मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-09-पुल-रिक्वेस्ट-आ-कोड-समीक्षा-मेट्रिक/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA मेट्रिक ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/02-10-डोरा-मेट्रिक-ढाँचा/"
+    },
+    {
+     "number": "3.0",
+     "title": "भाग 3 के परिचय: डेवलपर अनुभव आ SPACE ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-00-डेवलपर-अनुभव-आ-स्पेस-ढाँचा/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ढाँचा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-01-स्पेस-ढाँचा/"
+    },
+    {
+     "number": "3.2",
+     "title": "संतुष्टि आ भलाई मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-02-संतुष्टि-आ-भलाई-मेट्रिक/"
+    },
+    {
+     "number": "3.3",
+     "title": "प्रदर्शन मेट्रिक आ परिणाम प्रॉक्सी",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-03-प्रदर्शन-मेट्रिक-आ-परिणाम-प्रॉक्सी/"
+    },
+    {
+     "number": "3.4",
+     "title": "गतिविधि मेट्रिक आ ओकर सीमा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-04-गतिविधि-मेट्रिक-आ-ओकर-सीमा/"
+    },
+    {
+     "number": "3.5",
+     "title": "संवाद आ सहयोग मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-05-संवाद-आ-सहयोग-मेट्रिक/"
+    },
+    {
+     "number": "3.6",
+     "title": "दक्षता आ बहाव: गहिर काम आ रुकावट",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-06-दक्षता-आ-बहाव-गहिर-काम-आ-रुकावट/"
+    },
+    {
+     "number": "3.7",
+     "title": "डेवलपर अनुभव सर्वे आ DevEx मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/03-07-डेवलपर-अनुभव-सर्वे-आ-डेवएक्स-मेट्रिक/"
+    },
+    {
+     "number": "4.0",
+     "title": "भाग 4 के परिचय: कोड आ गुणवत्ता मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-00-कोड-आ-गुणवत्ता-मेट्रिक/"
+    },
+    {
+     "number": "4.1",
+     "title": "कोड जटिलता मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-01-कोड-जटिलता-मेट्रिक/"
+    },
+    {
+     "number": "4.2",
+     "title": "टेस्ट कवरेज आ टेस्ट असरदारी",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-02-टेस्ट-कवरेज-आ-टेस्ट-असरदारी/"
+    },
+    {
+     "number": "4.3",
+     "title": "कोड चर्न आ हॉटस्पॉट विश्लेषण",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-03-कोड-चर्न-आ-हॉटस्पॉट-विश्लेषण/"
+    },
+    {
+     "number": "4.4",
+     "title": "स्टैटिक विश्लेषण आ कोड गंध मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-04-स्टैटिक-विश्लेषण-आ-कोड-गंध-मेट्रिक/"
+    },
+    {
+     "number": "4.5",
+     "title": "तकनीकी कर्ज मापन",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-05-तकनीकी-कर्ज-मापन/"
+    },
+    {
+     "number": "4.6",
+     "title": "दस्तावेज आ ज्ञान मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/04-06-दस्तावेज-आ-ज्ञान-मेट्रिक/"
+    },
+    {
+     "number": "5.0",
+     "title": "भाग 5 के परिचय: प्रोडक्ट आ कारोबार मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-00-प्रोडक्ट-आ-कारोबार-मेट्रिक/"
+    },
+    {
+     "number": "5.1",
+     "title": "निकल गइल दोष दर आ गुणवत्ता निकास",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-01-निकल-गइल-दोष-दर-आ-गुणवत्ता-निकास/"
+    },
+    {
+     "number": "5.2",
+     "title": "सुविधा अपनावल आ इस्तेमाल मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-02-सुविधा-अपनावल-आ-इस्तेमाल-मेट्रिक/"
+    },
+    {
+     "number": "5.3",
+     "title": "ग्राहक आ कारोबार परिणाम मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-03-ग्राहक-आ-कारोबार-परिणाम-मेट्रिक/"
+    },
+    {
+     "number": "5.4",
+     "title": "इंजीनियरिंग के लागत आ इकाई अर्थशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-04-इंजीनियरिंग-के-लागत-आ-इकाई-अर्थशास्त्र/"
+    },
+    {
+     "number": "5.5",
+     "title": "इंजीनियरिंग पहल खातिर निवेश पर रिटर्न",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/05-05-इंजीनियरिंग-पहल-खातिर-निवेश-पर-रिटर्न/"
+    },
+    {
+     "number": "6.0",
+     "title": "भाग 6 के परिचय: भरोसेमंदी, संचालन आ सुरक्षा मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/06-00-भरोसेमंदी-संचालन-आ-सुरक्षा-मेट्रिक/"
+    },
+    {
+     "number": "6.1",
+     "title": "सेवा स्तर संकेतक, लक्ष्य आ त्रुटि बजट",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/06-01-सेवा-स्तर-संकेतक-लक्ष्य-आ-त्रुटि-बजट/"
+    },
+    {
+     "number": "6.2",
+     "title": "घटना मेट्रिक: पहचान, जवाब आ बहाली",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/06-02-घटना-मेट्रिक-पहचान-जवाब-आ-बहाली/"
+    },
+    {
+     "number": "6.3",
+     "title": "ऑन-कॉल, क्षमता आ संचालन भार मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/06-03-ऑन-कॉल-क्षमता-आ-संचालन-भार-मेट्रिक/"
+    },
+    {
+     "number": "6.4",
+     "title": "सुरक्षा आ कमजोरी प्रबंधन मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/06-04-सुरक्षा-आ-कमजोरी-प्रबंधन-मेट्रिक/"
+    },
+    {
+     "number": "7.0",
+     "title": "भाग 7 के परिचय: AI के जमाना में मेट्रिक",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/07-00-एआई-के-जमाना-में-मेट्रिक/"
+    },
+    {
+     "number": "7.1",
+     "title": "जनरेटिव AI ढाँचा बदलाव",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/07-01-जनरेटिव-एआई-ढाँचा-बदलाव/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI के सहारा वाला सॉफ्टवेयर विकास मापल",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/07-02-एआई-के-सहारा-वाला-सॉफ्टवेयर-विकास-मापल/"
+    },
+    {
+     "number": "7.3",
+     "title": "मेट्रिक फुलाव आ गुणवत्ता पातर होखे के खतरा",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/07-03-मेट्रिक-फुलाव-आ-गुणवत्ता-पातर-होखे-के-खतरा/"
+    },
+    {
+     "number": "7.4",
+     "title": "नया ध्रुव तारा के रूप में परिणाम टेलीमेट्री",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/07-04-नया-ध्रुव-तारा-के-रूप-में-परिणाम-टेलीमेट्री/"
+    },
+    {
+     "number": "8.0",
+     "title": "भाग 8 के परिचय: मेट्रिक कार्यक्रम बनावल",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-00-मेट्रिक-कार्यक्रम-बनावल/"
+    },
+    {
+     "number": "8.1",
+     "title": "इंजीनियरिंग मेट्रिक डैशबोर्ड डिजाइन",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-01-इंजीनियरिंग-मेट्रिक-डैशबोर्ड-डिजाइन/"
+    },
+    {
+     "number": "8.2",
+     "title": "औजार परिदृश्य: बनावे बनाम खरीदे",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-02-औजार-परिदृश्य-बनावे-बनाम-खरीदे/"
+    },
+    {
+     "number": "8.3",
+     "title": "डर पैदा कइले बिना मेट्रिक लागू कइल",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-03-डर-पैदा-कइले-बिना-मेट्रिक-लागू-कइल/"
+    },
+    {
+     "number": "8.4",
+     "title": "इंजीनियरिंग मेट्रिक कार्यक्रम खातिर परिपक्वता मॉडल",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-04-इंजीनियरिंग-मेट्रिक-कार्यक्रम-खातिर-परिपक्वता-मॉडल/"
+    },
+    {
+     "number": "8.5",
+     "title": "धीरे-धीरे अपनावे के रोडमैप",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/08-05-धीरे-धीरे-अपनावे-के-रोडमैप/"
+    },
+    {
+     "number": "9.0",
+     "title": "परिशिष्ट",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-00-परिशिष्ट/"
+    },
+    {
+     "number": "9.1",
+     "title": "शब्दावली",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-01-शब्दावली/"
+    },
+    {
+     "number": "9.2",
+     "title": "मेट्रिक परिभाषा आ सूत्र संदर्भ",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-02-मेट्रिक-परिभाषा-आ-सूत्र-संदर्भ/"
+    },
+    {
+     "number": "9.3",
+     "title": "जाँच-सूची",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-03-जाँच-सूची/"
+    },
+    {
+     "number": "9.4",
+     "title": "खाका",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-04-खाका/"
+    },
+    {
+     "number": "9.5",
+     "title": "परिपक्वता आत्म-आकलन",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-05-परिपक्वता-आत्म-आकलन/"
+    },
+    {
+     "number": "9.6",
+     "title": "संदर्भ आ आगे पढ़े खातिर",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-06-संदर्भ-आ-आगे-पढ़े-खातिर/"
+    },
+    {
+     "number": "9.7",
+     "title": "अनुक्रमणिका",
+     "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-07-अनुक्रमणिका/"
+    }
+   ]
   }
  ]
 }

@@ -71,7 +71,9 @@ export const LOCALE_LABELS = {
   'hu-001': 'Magyar',
   'hu-hu': 'Magyar (Magyarország)',
   'da-dk': 'Dansk (Danmark)',
-  'ur-pk': 'اردو (پاکستان)'
+  'ur-pk': 'اردو (پاکستان)',
+  'bho-in': 'भोजपुरी (भारत)',
+  'bho-001': 'भोजपुरी'
 };
 
 /** @param {string} code */
@@ -155,7 +157,9 @@ const SERVED_LOCALE_CODES = [
   'hu-001',
   'hu-hu',
   'da-dk',
-  'ur-pk'
+  'ur-pk',
+  'bho-in',
+  'bho-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

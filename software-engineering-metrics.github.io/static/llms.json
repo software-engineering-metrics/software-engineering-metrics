@@ -22230,6 +22230,650 @@
      "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-07-ευρετήριο/"
     }
    ]
+  },
+  {
+   "code": "et-ee",
+   "label": "Eesti (Eesti)",
+   "home": "https://software-engineering-metrics.github.io/et-ee/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Sissejuhatus 1. osasse: mõõtmise alused",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-00-mõõtmise-alused/"
+    },
+    {
+     "number": "1.1",
+     "title": "Miks mõõta tarkvaratehnikat",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-01-miks-mõõta-tarkvaratehnikat/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharti seadus ja mõõdikute psühholoogia",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-02-goodharti-seadus-ja-mõõdikute-psühholoogia/"
+    },
+    {
+     "number": "1.3",
+     "title": "Tulemused väljundi ees: mida mõõta",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-03-tulemused-väljundi-ees/"
+    },
+    {
+     "number": "1.4",
+     "title": "Mõõdikute juhtimine ja omandus",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-04-mõõdikute-juhtimine-ja-omandus/"
+    },
+    {
+     "number": "1.5",
+     "title": "Andmeallikad ja instrumenteerimine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-05-andmeallikad-ja-instrumenteerimine/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistiline kirjaoskus insenerimõõdikute jaoks",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks/"
+    },
+    {
+     "number": "2.0",
+     "title": "Sissejuhatus 2. osasse: voomõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-00-voomõõdikud/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-02-voo-elemendid/"
+    },
+    {
+     "number": "2.3",
+     "title": "Voo kiirus ja voo jaotus",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-03-voo-kiirus-ja-voo-jaotus/"
+    },
+    {
+     "number": "2.4",
+     "title": "Voo aeg ja voo koormus",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-04-voo-aeg-ja-voo-koormus/"
+    },
+    {
+     "number": "2.5",
+     "title": "Voo tõhusus ja pooleli olev töö",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-05-voo-tõhusus-ja-pooleli-olev-töö/"
+    },
+    {
+     "number": "2.6",
+     "title": "Tsükliaeg ja selle komponendid",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-06-tsükliaeg-ja-selle-komponendid/"
+    },
+    {
+     "number": "2.7",
+     "title": "Järjekorrateooria",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-07-järjekorrateooria/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean väärtusvoo mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-08-lean-väärtusvoo-mõõdikud/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull requesti ja koodiülevaatuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA mõõdikute raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/02-10-dora-mõõdikute-raamistik/"
+    },
+    {
+     "number": "3.0",
+     "title": "Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-01-space-raamistik/"
+    },
+    {
+     "number": "3.2",
+     "title": "Rahulolu ja heaolu mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-02-rahulolu-ja-heaolu-mõõdikud/"
+    },
+    {
+     "number": "3.3",
+     "title": "Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad/"
+    },
+    {
+     "number": "3.4",
+     "title": "Tegevusmõõdikud ja nende piirid",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-04-tegevusmõõdikud-ja-nende-piirid/"
+    },
+    {
+     "number": "3.5",
+     "title": "Suhtluse ja koostöö mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-05-suhtluse-ja-koostöö-mõõdikud/"
+    },
+    {
+     "number": "3.6",
+     "title": "Tõhusus ja voog: süvatöö ja katkestused",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-06-tõhusus-ja-voog-süvatöö-ja-katkestused/"
+    },
+    {
+     "number": "3.7",
+     "title": "Arendajakogemuse küsitlused ja DevEx mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud/"
+    },
+    {
+     "number": "4.0",
+     "title": "Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud/"
+    },
+    {
+     "number": "4.1",
+     "title": "Koodi keerukuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-01-koodi-keerukuse-mõõdikud/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testikatvus ja testide tõhusus",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-02-testikatvus-ja-testide-tõhusus/"
+    },
+    {
+     "number": "4.3",
+     "title": "Koodi muutlikkus ja kuumade punktide analüüs",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs/"
+    },
+    {
+     "number": "4.4",
+     "title": "Staatiline analüüs ja koodilõhnade mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tehnilise võla mõõtmine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-05-tehnilise-võla-mõõtmine/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentatsiooni ja teadmiste mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/04-06-dokumentatsiooni-ja-teadmiste-mõõdikud/"
+    },
+    {
+     "number": "5.0",
+     "title": "Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud/"
+    },
+    {
+     "number": "5.1",
+     "title": "Läbilipsanud defektide määr ja kvaliteedilekked",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud/"
+    },
+    {
+     "number": "5.3",
+     "title": "Kliendi- ja äritulemuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-03-kliendi-ja-äritulemuse-mõõdikud/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inseneeria kulu ja ühikuökonoomika",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-04-inseneeria-kulu-ja-ühikuökonoomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Inseneerialgatuste investeeringutasuvus",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/05-05-inseneerialgatuste-investeeringutasuvus/"
+    },
+    {
+     "number": "6.0",
+     "title": "Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud/"
+    },
+    {
+     "number": "6.1",
+     "title": "Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved/"
+    },
+    {
+     "number": "6.2",
+     "title": "Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine/"
+    },
+    {
+     "number": "6.3",
+     "title": "Valve, võimsuse ja tegevuskoormuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud/"
+    },
+    {
+     "number": "6.4",
+     "title": "Turbe- ja haavatavuste halduse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/06-04-turbe-ja-haavatavuste-halduse-mõõdikud/"
+    },
+    {
+     "number": "7.0",
+     "title": "Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul/"
+    },
+    {
+     "number": "7.1",
+     "title": "Generatiivse tehisintellekti paradigmanihe",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/07-01-generatiivse-tehisintellekti-paradigmanihe/"
+    },
+    {
+     "number": "7.2",
+     "title": "Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine/"
+    },
+    {
+     "number": "7.3",
+     "title": "Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid/"
+    },
+    {
+     "number": "7.4",
+     "title": "Tulemustelemeetria kui uus põhjatäht",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/07-04-tulemustelemeetria-kui-uus-põhjatäht/"
+    },
+    {
+     "number": "8.0",
+     "title": "Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inseneeria mõõdikute armatuurlaua kujundamine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tööriistamaastik: ehitada versus osta",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-02-tööriistamaastik-ehitada-versus-osta/"
+    },
+    {
+     "number": "8.3",
+     "title": "Mõõdikute kasutuselevõtt hirmu külvamata",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inseneeria mõõdikuprogrammide küpsusmudel",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-04-inseneeria-mõõdikuprogrammide-küpsusmudel/"
+    },
+    {
+     "number": "8.5",
+     "title": "Järkjärgulise kasutuselevõtu tegevuskava",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/08-05-järkjärgulise-kasutuselevõtu-tegevuskava/"
+    },
+    {
+     "number": "9.0",
+     "title": "Lisad",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-00-lisad/"
+    },
+    {
+     "number": "9.1",
+     "title": "Sõnastik",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-01-sõnastik/"
+    },
+    {
+     "number": "9.2",
+     "title": "Mõõdikute definitsioonide ja valemite teatmik",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-02-mõõdikute-definitsioonide-ja-valemite-teatmik/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontroll-loendid",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-03-kontroll-loendid/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mallid",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-04-mallid/"
+    },
+    {
+     "number": "9.5",
+     "title": "Küpsuse enesehindamine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-05-küpsuse-enesehindamine/"
+    },
+    {
+     "number": "9.6",
+     "title": "Viited ja lisalugemine",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-06-viited-ja-lisalugemine/"
+    },
+    {
+     "number": "9.7",
+     "title": "Register",
+     "url": "https://software-engineering-metrics.github.io/et-ee/chapters/09-07-register/"
+    }
+   ]
+  },
+  {
+   "code": "et-001",
+   "label": "Eesti",
+   "home": "https://software-engineering-metrics.github.io/et-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Sissejuhatus 1. osasse: mõõtmise alused",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-00-mõõtmise-alused/"
+    },
+    {
+     "number": "1.1",
+     "title": "Miks mõõta tarkvaratehnikat",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-01-miks-mõõta-tarkvaratehnikat/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharti seadus ja mõõdikute psühholoogia",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-02-goodharti-seadus-ja-mõõdikute-psühholoogia/"
+    },
+    {
+     "number": "1.3",
+     "title": "Tulemused väljundi ees: mida mõõta",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-03-tulemused-väljundi-ees/"
+    },
+    {
+     "number": "1.4",
+     "title": "Mõõdikute juhtimine ja omandus",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-04-mõõdikute-juhtimine-ja-omandus/"
+    },
+    {
+     "number": "1.5",
+     "title": "Andmeallikad ja instrumenteerimine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-05-andmeallikad-ja-instrumenteerimine/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistiline kirjaoskus insenerimõõdikute jaoks",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks/"
+    },
+    {
+     "number": "2.0",
+     "title": "Sissejuhatus 2. osasse: voomõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-00-voomõõdikud/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-02-voo-elemendid/"
+    },
+    {
+     "number": "2.3",
+     "title": "Voo kiirus ja voo jaotus",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-03-voo-kiirus-ja-voo-jaotus/"
+    },
+    {
+     "number": "2.4",
+     "title": "Voo aeg ja voo koormus",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-04-voo-aeg-ja-voo-koormus/"
+    },
+    {
+     "number": "2.5",
+     "title": "Voo tõhusus ja pooleli olev töö",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-05-voo-tõhusus-ja-pooleli-olev-töö/"
+    },
+    {
+     "number": "2.6",
+     "title": "Tsükliaeg ja selle komponendid",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-06-tsükliaeg-ja-selle-komponendid/"
+    },
+    {
+     "number": "2.7",
+     "title": "Järjekorrateooria",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-07-järjekorrateooria/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean väärtusvoo mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-08-lean-väärtusvoo-mõõdikud/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull requesti ja koodiülevaatuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA mõõdikute raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/02-10-dora-mõõdikute-raamistik/"
+    },
+    {
+     "number": "3.0",
+     "title": "Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE raamistik",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-01-space-raamistik/"
+    },
+    {
+     "number": "3.2",
+     "title": "Rahulolu ja heaolu mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-02-rahulolu-ja-heaolu-mõõdikud/"
+    },
+    {
+     "number": "3.3",
+     "title": "Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad/"
+    },
+    {
+     "number": "3.4",
+     "title": "Tegevusmõõdikud ja nende piirid",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-04-tegevusmõõdikud-ja-nende-piirid/"
+    },
+    {
+     "number": "3.5",
+     "title": "Suhtluse ja koostöö mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-05-suhtluse-ja-koostöö-mõõdikud/"
+    },
+    {
+     "number": "3.6",
+     "title": "Tõhusus ja voog: süvatöö ja katkestused",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-06-tõhusus-ja-voog-süvatöö-ja-katkestused/"
+    },
+    {
+     "number": "3.7",
+     "title": "Arendajakogemuse küsitlused ja DevEx mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud/"
+    },
+    {
+     "number": "4.0",
+     "title": "Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud/"
+    },
+    {
+     "number": "4.1",
+     "title": "Koodi keerukuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-01-koodi-keerukuse-mõõdikud/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testikatvus ja testide tõhusus",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-02-testikatvus-ja-testide-tõhusus/"
+    },
+    {
+     "number": "4.3",
+     "title": "Koodi muutlikkus ja kuumade punktide analüüs",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs/"
+    },
+    {
+     "number": "4.4",
+     "title": "Staatiline analüüs ja koodilõhnade mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tehnilise võla mõõtmine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-05-tehnilise-võla-mõõtmine/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentatsiooni ja teadmiste mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/04-06-dokumentatsiooni-ja-teadmiste-mõõdikud/"
+    },
+    {
+     "number": "5.0",
+     "title": "Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud/"
+    },
+    {
+     "number": "5.1",
+     "title": "Läbilipsanud defektide määr ja kvaliteedilekked",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud/"
+    },
+    {
+     "number": "5.3",
+     "title": "Kliendi- ja äritulemuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-03-kliendi-ja-äritulemuse-mõõdikud/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inseneeria kulu ja ühikuökonoomika",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-04-inseneeria-kulu-ja-ühikuökonoomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Inseneerialgatuste investeeringutasuvus",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/05-05-inseneerialgatuste-investeeringutasuvus/"
+    },
+    {
+     "number": "6.0",
+     "title": "Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud/"
+    },
+    {
+     "number": "6.1",
+     "title": "Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved/"
+    },
+    {
+     "number": "6.2",
+     "title": "Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine/"
+    },
+    {
+     "number": "6.3",
+     "title": "Valve, võimsuse ja tegevuskoormuse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud/"
+    },
+    {
+     "number": "6.4",
+     "title": "Turbe- ja haavatavuste halduse mõõdikud",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/06-04-turbe-ja-haavatavuste-halduse-mõõdikud/"
+    },
+    {
+     "number": "7.0",
+     "title": "Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul/"
+    },
+    {
+     "number": "7.1",
+     "title": "Generatiivse tehisintellekti paradigmanihe",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/07-01-generatiivse-tehisintellekti-paradigmanihe/"
+    },
+    {
+     "number": "7.2",
+     "title": "Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine/"
+    },
+    {
+     "number": "7.3",
+     "title": "Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid/"
+    },
+    {
+     "number": "7.4",
+     "title": "Tulemustelemeetria kui uus põhjatäht",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/07-04-tulemustelemeetria-kui-uus-põhjatäht/"
+    },
+    {
+     "number": "8.0",
+     "title": "Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inseneeria mõõdikute armatuurlaua kujundamine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tööriistamaastik: ehitada versus osta",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-02-tööriistamaastik-ehitada-versus-osta/"
+    },
+    {
+     "number": "8.3",
+     "title": "Mõõdikute kasutuselevõtt hirmu külvamata",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inseneeria mõõdikuprogrammide küpsusmudel",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-04-inseneeria-mõõdikuprogrammide-küpsusmudel/"
+    },
+    {
+     "number": "8.5",
+     "title": "Järkjärgulise kasutuselevõtu tegevuskava",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/08-05-järkjärgulise-kasutuselevõtu-tegevuskava/"
+    },
+    {
+     "number": "9.0",
+     "title": "Lisad",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-00-lisad/"
+    },
+    {
+     "number": "9.1",
+     "title": "Sõnastik",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-01-sõnastik/"
+    },
+    {
+     "number": "9.2",
+     "title": "Mõõdikute definitsioonide ja valemite teatmik",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-02-mõõdikute-definitsioonide-ja-valemite-teatmik/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontroll-loendid",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-03-kontroll-loendid/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mallid",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-04-mallid/"
+    },
+    {
+     "number": "9.5",
+     "title": "Küpsuse enesehindamine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-05-küpsuse-enesehindamine/"
+    },
+    {
+     "number": "9.6",
+     "title": "Viited ja lisalugemine",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-06-viited-ja-lisalugemine/"
+    },
+    {
+     "number": "9.7",
+     "title": "Register",
+     "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-07-register/"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "et-001",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-mõõtmise-alused",
+          "title": "Sissejuhatus 1. osasse: mõõtmise alused",
+          "heading": "1.0 Sissejuhatus 1. osasse: mõõtmise alused",
+          "file": "chapters/01-00-mõõtmise-alused.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-miks-mõõta-tarkvaratehnikat",
+          "title": "Miks mõõta tarkvaratehnikat",
+          "heading": "1.1 Miks mõõta tarkvaratehnikat",
+          "file": "chapters/01-01-miks-mõõta-tarkvaratehnikat.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-goodharti-seadus-ja-mõõdikute-psühholoogia",
+          "title": "Goodharti seadus ja mõõdikute psühholoogia",
+          "heading": "1.2 Goodharti seadus ja mõõdikute psühholoogia",
+          "file": "chapters/01-02-goodharti-seadus-ja-mõõdikute-psühholoogia.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-tulemused-väljundi-ees",
+          "title": "Tulemused väljundi ees: mida mõõta",
+          "heading": "1.3 Tulemused väljundi ees: mida mõõta",
+          "file": "chapters/01-03-tulemused-väljundi-ees.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-mõõdikute-juhtimine-ja-omandus",
+          "title": "Mõõdikute juhtimine ja omandus",
+          "heading": "1.4 Mõõdikute juhtimine ja omandus",
+          "file": "chapters/01-04-mõõdikute-juhtimine-ja-omandus.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-andmeallikad-ja-instrumenteerimine",
+          "title": "Andmeallikad ja instrumenteerimine",
+          "heading": "1.5 Andmeallikad ja instrumenteerimine",
+          "file": "chapters/01-05-andmeallikad-ja-instrumenteerimine.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks",
+          "title": "Statistiline kirjaoskus insenerimõõdikute jaoks",
+          "heading": "1.6 Statistiline kirjaoskus insenerimõõdikute jaoks",
+          "file": "chapters/01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-voomõõdikud",
+          "title": "Sissejuhatus 2. osasse: voomõõdikud",
+          "heading": "2.0 Sissejuhatus 2. osasse: voomõõdikud",
+          "file": "chapters/02-00-voomõõdikud.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-flow-framework",
+          "title": "Flow Framework",
+          "heading": "2.1 Flow Framework",
+          "file": "chapters/02-01-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-voo-elemendid",
+          "title": "Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+          "heading": "2.2 Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+          "file": "chapters/02-02-voo-elemendid.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-voo-kiirus-ja-voo-jaotus",
+          "title": "Voo kiirus ja voo jaotus",
+          "heading": "2.3 Voo kiirus ja voo jaotus",
+          "file": "chapters/02-03-voo-kiirus-ja-voo-jaotus.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-voo-aeg-ja-voo-koormus",
+          "title": "Voo aeg ja voo koormus",
+          "heading": "2.4 Voo aeg ja voo koormus",
+          "file": "chapters/02-04-voo-aeg-ja-voo-koormus.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-voo-tõhusus-ja-pooleli-olev-töö",
+          "title": "Voo tõhusus ja pooleli olev töö",
+          "heading": "2.5 Voo tõhusus ja pooleli olev töö",
+          "file": "chapters/02-05-voo-tõhusus-ja-pooleli-olev-töö.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-tsükliaeg-ja-selle-komponendid",
+          "title": "Tsükliaeg ja selle komponendid",
+          "heading": "2.6 Tsükliaeg ja selle komponendid",
+          "file": "chapters/02-06-tsükliaeg-ja-selle-komponendid.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-järjekorrateooria",
+          "title": "Järjekorrateooria",
+          "heading": "2.7 Järjekorrateooria",
+          "file": "chapters/02-07-järjekorrateooria.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-lean-väärtusvoo-mõõdikud",
+          "title": "Lean väärtusvoo mõõdikud",
+          "heading": "2.8 Lean väärtusvoo mõõdikud",
+          "file": "chapters/02-08-lean-väärtusvoo-mõõdikud.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud",
+          "title": "Pull requesti ja koodiülevaatuse mõõdikud",
+          "heading": "2.9 Pull requesti ja koodiülevaatuse mõõdikud",
+          "file": "chapters/02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-dora-mõõdikute-raamistik",
+          "title": "DORA mõõdikute raamistik",
+          "heading": "2.10 DORA mõõdikute raamistik",
+          "file": "chapters/02-10-dora-mõõdikute-raamistik.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik",
+          "title": "Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+          "heading": "3.0 Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+          "file": "chapters/03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-space-raamistik",
+          "title": "SPACE raamistik",
+          "heading": "3.1 SPACE raamistik",
+          "file": "chapters/03-01-space-raamistik.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-rahulolu-ja-heaolu-mõõdikud",
+          "title": "Rahulolu ja heaolu mõõdikud",
+          "heading": "3.2 Rahulolu ja heaolu mõõdikud",
+          "file": "chapters/03-02-rahulolu-ja-heaolu-mõõdikud.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad",
+          "title": "Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+          "heading": "3.3 Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+          "file": "chapters/03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-tegevusmõõdikud-ja-nende-piirid",
+          "title": "Tegevusmõõdikud ja nende piirid",
+          "heading": "3.4 Tegevusmõõdikud ja nende piirid",
+          "file": "chapters/03-04-tegevusmõõdikud-ja-nende-piirid.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-suhtluse-ja-koostöö-mõõdikud",
+          "title": "Suhtluse ja koostöö mõõdikud",
+          "heading": "3.5 Suhtluse ja koostöö mõõdikud",
+          "file": "chapters/03-05-suhtluse-ja-koostöö-mõõdikud.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-tõhusus-ja-voog-süvatöö-ja-katkestused",
+          "title": "Tõhusus ja voog: süvatöö ja katkestused",
+          "heading": "3.6 Tõhusus ja voog: süvatöö ja katkestused",
+          "file": "chapters/03-06-tõhusus-ja-voog-süvatöö-ja-katkestused.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud",
+          "title": "Arendajakogemuse küsitlused ja DevEx mõõdikud",
+          "heading": "3.7 Arendajakogemuse küsitlused ja DevEx mõõdikud",
+          "file": "chapters/03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud",
+          "title": "Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+          "heading": "4.0 Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+          "file": "chapters/04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-koodi-keerukuse-mõõdikud",
+          "title": "Koodi keerukuse mõõdikud",
+          "heading": "4.1 Koodi keerukuse mõõdikud",
+          "file": "chapters/04-01-koodi-keerukuse-mõõdikud.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-testikatvus-ja-testide-tõhusus",
+          "title": "Testikatvus ja testide tõhusus",
+          "heading": "4.2 Testikatvus ja testide tõhusus",
+          "file": "chapters/04-02-testikatvus-ja-testide-tõhusus.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs",
+          "title": "Koodi muutlikkus ja kuumade punktide analüüs",
+          "heading": "4.3 Koodi muutlikkus ja kuumade punktide analüüs",
+          "file": "chapters/04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud",
+          "title": "Staatiline analüüs ja koodilõhnade mõõdikud",
+          "heading": "4.4 Staatiline analüüs ja koodilõhnade mõõdikud",
+          "file": "chapters/04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-tehnilise-võla-mõõtmine",
+          "title": "Tehnilise võla mõõtmine",
+          "heading": "4.5 Tehnilise võla mõõtmine",
+          "file": "chapters/04-05-tehnilise-võla-mõõtmine.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-dokumentatsiooni-ja-teadmiste-mõõdikud",
+          "title": "Dokumentatsiooni ja teadmiste mõõdikud",
+          "heading": "4.6 Dokumentatsiooni ja teadmiste mõõdikud",
+          "file": "chapters/04-06-dokumentatsiooni-ja-teadmiste-mõõdikud.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud",
+          "title": "Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+          "heading": "5.0 Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+          "file": "chapters/05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked",
+          "title": "Läbilipsanud defektide määr ja kvaliteedilekked",
+          "heading": "5.1 Läbilipsanud defektide määr ja kvaliteedilekked",
+          "file": "chapters/05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud",
+          "title": "Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+          "heading": "5.2 Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+          "file": "chapters/05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-kliendi-ja-äritulemuse-mõõdikud",
+          "title": "Kliendi- ja äritulemuse mõõdikud",
+          "heading": "5.3 Kliendi- ja äritulemuse mõõdikud",
+          "file": "chapters/05-03-kliendi-ja-äritulemuse-mõõdikud.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-inseneeria-kulu-ja-ühikuökonoomika",
+          "title": "Inseneeria kulu ja ühikuökonoomika",
+          "heading": "5.4 Inseneeria kulu ja ühikuökonoomika",
+          "file": "chapters/05-04-inseneeria-kulu-ja-ühikuökonoomika.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-inseneerialgatuste-investeeringutasuvus",
+          "title": "Inseneerialgatuste investeeringutasuvus",
+          "heading": "5.5 Inseneerialgatuste investeeringutasuvus",
+          "file": "chapters/05-05-inseneerialgatuste-investeeringutasuvus.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud",
+          "title": "Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+          "heading": "6.0 Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+          "file": "chapters/06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved",
+          "title": "Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+          "heading": "6.1 Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+          "file": "chapters/06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine",
+          "title": "Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+          "heading": "6.2 Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+          "file": "chapters/06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud",
+          "title": "Valve, võimsuse ja tegevuskoormuse mõõdikud",
+          "heading": "6.3 Valve, võimsuse ja tegevuskoormuse mõõdikud",
+          "file": "chapters/06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-turbe-ja-haavatavuste-halduse-mõõdikud",
+          "title": "Turbe- ja haavatavuste halduse mõõdikud",
+          "heading": "6.4 Turbe- ja haavatavuste halduse mõõdikud",
+          "file": "chapters/06-04-turbe-ja-haavatavuste-halduse-mõõdikud.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul",
+          "title": "Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+          "heading": "7.0 Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+          "file": "chapters/07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-generatiivse-tehisintellekti-paradigmanihe",
+          "title": "Generatiivse tehisintellekti paradigmanihe",
+          "heading": "7.1 Generatiivse tehisintellekti paradigmanihe",
+          "file": "chapters/07-01-generatiivse-tehisintellekti-paradigmanihe.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine",
+          "title": "Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+          "heading": "7.2 Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+          "file": "chapters/07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid",
+          "title": "Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+          "heading": "7.3 Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+          "file": "chapters/07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-tulemustelemeetria-kui-uus-põhjatäht",
+          "title": "Tulemustelemeetria kui uus põhjatäht",
+          "heading": "7.4 Tulemustelemeetria kui uus põhjatäht",
+          "file": "chapters/07-04-tulemustelemeetria-kui-uus-põhjatäht.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine",
+          "title": "Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+          "heading": "8.0 Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+          "file": "chapters/08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine",
+          "title": "Inseneeria mõõdikute armatuurlaua kujundamine",
+          "heading": "8.1 Inseneeria mõõdikute armatuurlaua kujundamine",
+          "file": "chapters/08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-tööriistamaastik-ehitada-versus-osta",
+          "title": "Tööriistamaastik: ehitada versus osta",
+          "heading": "8.2 Tööriistamaastik: ehitada versus osta",
+          "file": "chapters/08-02-tööriistamaastik-ehitada-versus-osta.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata",
+          "title": "Mõõdikute kasutuselevõtt hirmu külvamata",
+          "heading": "8.3 Mõõdikute kasutuselevõtt hirmu külvamata",
+          "file": "chapters/08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-inseneeria-mõõdikuprogrammide-küpsusmudel",
+          "title": "Inseneeria mõõdikuprogrammide küpsusmudel",
+          "heading": "8.4 Inseneeria mõõdikuprogrammide küpsusmudel",
+          "file": "chapters/08-04-inseneeria-mõõdikuprogrammide-küpsusmudel.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-järkjärgulise-kasutuselevõtu-tegevuskava",
+          "title": "Järkjärgulise kasutuselevõtu tegevuskava",
+          "heading": "8.5 Järkjärgulise kasutuselevõtu tegevuskava",
+          "file": "chapters/08-05-järkjärgulise-kasutuselevõtu-tegevuskava.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-lisad",
+          "title": "Lisad",
+          "heading": "9.0 Lisad",
+          "file": "chapters/09-00-lisad.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-sõnastik",
+          "title": "Sõnastik",
+          "heading": "9.1 Sõnastik",
+          "file": "chapters/09-01-sõnastik.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-mõõdikute-definitsioonide-ja-valemite-teatmik",
+          "title": "Mõõdikute definitsioonide ja valemite teatmik",
+          "heading": "9.2 Mõõdikute definitsioonide ja valemite teatmik",
+          "file": "chapters/09-02-mõõdikute-definitsioonide-ja-valemite-teatmik.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-kontroll-loendid",
+          "title": "Kontroll-loendid",
+          "heading": "9.3 Kontroll-loendid",
+          "file": "chapters/09-03-kontroll-loendid.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-mallid",
+          "title": "Mallid",
+          "heading": "9.4 Mallid",
+          "file": "chapters/09-04-mallid.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-küpsuse-enesehindamine",
+          "title": "Küpsuse enesehindamine",
+          "heading": "9.5 Küpsuse enesehindamine",
+          "file": "chapters/09-05-küpsuse-enesehindamine.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-viited-ja-lisalugemine",
+          "title": "Viited ja lisalugemine",
+          "heading": "9.6 Viited ja lisalugemine",
+          "file": "chapters/09-06-viited-ja-lisalugemine.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-register",
+          "title": "Register",
+          "heading": "9.7 Register",
+          "file": "chapters/09-07-register.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-mõõtmise-alused",
+      "title": "Sissejuhatus 1. osasse: mõõtmise alused",
+      "heading": "1.0 Sissejuhatus 1. osasse: mõõtmise alused",
+      "file": "chapters/01-00-mõõtmise-alused.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-miks-mõõta-tarkvaratehnikat",
+      "title": "Miks mõõta tarkvaratehnikat",
+      "heading": "1.1 Miks mõõta tarkvaratehnikat",
+      "file": "chapters/01-01-miks-mõõta-tarkvaratehnikat.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodharti-seadus-ja-mõõdikute-psühholoogia",
+      "title": "Goodharti seadus ja mõõdikute psühholoogia",
+      "heading": "1.2 Goodharti seadus ja mõõdikute psühholoogia",
+      "file": "chapters/01-02-goodharti-seadus-ja-mõõdikute-psühholoogia.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-tulemused-väljundi-ees",
+      "title": "Tulemused väljundi ees: mida mõõta",
+      "heading": "1.3 Tulemused väljundi ees: mida mõõta",
+      "file": "chapters/01-03-tulemused-väljundi-ees.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-mõõdikute-juhtimine-ja-omandus",
+      "title": "Mõõdikute juhtimine ja omandus",
+      "heading": "1.4 Mõõdikute juhtimine ja omandus",
+      "file": "chapters/01-04-mõõdikute-juhtimine-ja-omandus.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-andmeallikad-ja-instrumenteerimine",
+      "title": "Andmeallikad ja instrumenteerimine",
+      "heading": "1.5 Andmeallikad ja instrumenteerimine",
+      "file": "chapters/01-05-andmeallikad-ja-instrumenteerimine.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks",
+      "title": "Statistiline kirjaoskus insenerimõõdikute jaoks",
+      "heading": "1.6 Statistiline kirjaoskus insenerimõõdikute jaoks",
+      "file": "chapters/01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-voomõõdikud",
+      "title": "Sissejuhatus 2. osasse: voomõõdikud",
+      "heading": "2.0 Sissejuhatus 2. osasse: voomõõdikud",
+      "file": "chapters/02-00-voomõõdikud.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-flow-framework",
+      "title": "Flow Framework",
+      "heading": "2.1 Flow Framework",
+      "file": "chapters/02-01-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-voo-elemendid",
+      "title": "Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+      "heading": "2.2 Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+      "file": "chapters/02-02-voo-elemendid.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-voo-kiirus-ja-voo-jaotus",
+      "title": "Voo kiirus ja voo jaotus",
+      "heading": "2.3 Voo kiirus ja voo jaotus",
+      "file": "chapters/02-03-voo-kiirus-ja-voo-jaotus.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-voo-aeg-ja-voo-koormus",
+      "title": "Voo aeg ja voo koormus",
+      "heading": "2.4 Voo aeg ja voo koormus",
+      "file": "chapters/02-04-voo-aeg-ja-voo-koormus.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-voo-tõhusus-ja-pooleli-olev-töö",
+      "title": "Voo tõhusus ja pooleli olev töö",
+      "heading": "2.5 Voo tõhusus ja pooleli olev töö",
+      "file": "chapters/02-05-voo-tõhusus-ja-pooleli-olev-töö.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-tsükliaeg-ja-selle-komponendid",
+      "title": "Tsükliaeg ja selle komponendid",
+      "heading": "2.6 Tsükliaeg ja selle komponendid",
+      "file": "chapters/02-06-tsükliaeg-ja-selle-komponendid.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-järjekorrateooria",
+      "title": "Järjekorrateooria",
+      "heading": "2.7 Järjekorrateooria",
+      "file": "chapters/02-07-järjekorrateooria.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-väärtusvoo-mõõdikud",
+      "title": "Lean väärtusvoo mõõdikud",
+      "heading": "2.8 Lean väärtusvoo mõõdikud",
+      "file": "chapters/02-08-lean-väärtusvoo-mõõdikud.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud",
+      "title": "Pull requesti ja koodiülevaatuse mõõdikud",
+      "heading": "2.9 Pull requesti ja koodiülevaatuse mõõdikud",
+      "file": "chapters/02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-dora-mõõdikute-raamistik",
+      "title": "DORA mõõdikute raamistik",
+      "heading": "2.10 DORA mõõdikute raamistik",
+      "file": "chapters/02-10-dora-mõõdikute-raamistik.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik",
+      "title": "Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+      "heading": "3.0 Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+      "file": "chapters/03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-space-raamistik",
+      "title": "SPACE raamistik",
+      "heading": "3.1 SPACE raamistik",
+      "file": "chapters/03-01-space-raamistik.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-rahulolu-ja-heaolu-mõõdikud",
+      "title": "Rahulolu ja heaolu mõõdikud",
+      "heading": "3.2 Rahulolu ja heaolu mõõdikud",
+      "file": "chapters/03-02-rahulolu-ja-heaolu-mõõdikud.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad",
+      "title": "Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+      "heading": "3.3 Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+      "file": "chapters/03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-tegevusmõõdikud-ja-nende-piirid",
+      "title": "Tegevusmõõdikud ja nende piirid",
+      "heading": "3.4 Tegevusmõõdikud ja nende piirid",
+      "file": "chapters/03-04-tegevusmõõdikud-ja-nende-piirid.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-suhtluse-ja-koostöö-mõõdikud",
+      "title": "Suhtluse ja koostöö mõõdikud",
+      "heading": "3.5 Suhtluse ja koostöö mõõdikud",
+      "file": "chapters/03-05-suhtluse-ja-koostöö-mõõdikud.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-tõhusus-ja-voog-süvatöö-ja-katkestused",
+      "title": "Tõhusus ja voog: süvatöö ja katkestused",
+      "heading": "3.6 Tõhusus ja voog: süvatöö ja katkestused",
+      "file": "chapters/03-06-tõhusus-ja-voog-süvatöö-ja-katkestused.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud",
+      "title": "Arendajakogemuse küsitlused ja DevEx mõõdikud",
+      "heading": "3.7 Arendajakogemuse küsitlused ja DevEx mõõdikud",
+      "file": "chapters/03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud",
+      "title": "Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+      "heading": "4.0 Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+      "file": "chapters/04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-koodi-keerukuse-mõõdikud",
+      "title": "Koodi keerukuse mõõdikud",
+      "heading": "4.1 Koodi keerukuse mõõdikud",
+      "file": "chapters/04-01-koodi-keerukuse-mõõdikud.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-testikatvus-ja-testide-tõhusus",
+      "title": "Testikatvus ja testide tõhusus",
+      "heading": "4.2 Testikatvus ja testide tõhusus",
+      "file": "chapters/04-02-testikatvus-ja-testide-tõhusus.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs",
+      "title": "Koodi muutlikkus ja kuumade punktide analüüs",
+      "heading": "4.3 Koodi muutlikkus ja kuumade punktide analüüs",
+      "file": "chapters/04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud",
+      "title": "Staatiline analüüs ja koodilõhnade mõõdikud",
+      "heading": "4.4 Staatiline analüüs ja koodilõhnade mõõdikud",
+      "file": "chapters/04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-tehnilise-võla-mõõtmine",
+      "title": "Tehnilise võla mõõtmine",
+      "heading": "4.5 Tehnilise võla mõõtmine",
+      "file": "chapters/04-05-tehnilise-võla-mõõtmine.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-dokumentatsiooni-ja-teadmiste-mõõdikud",
+      "title": "Dokumentatsiooni ja teadmiste mõõdikud",
+      "heading": "4.6 Dokumentatsiooni ja teadmiste mõõdikud",
+      "file": "chapters/04-06-dokumentatsiooni-ja-teadmiste-mõõdikud.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud",
+      "title": "Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+      "heading": "5.0 Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+      "file": "chapters/05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked",
+      "title": "Läbilipsanud defektide määr ja kvaliteedilekked",
+      "heading": "5.1 Läbilipsanud defektide määr ja kvaliteedilekked",
+      "file": "chapters/05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud",
+      "title": "Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+      "heading": "5.2 Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+      "file": "chapters/05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-kliendi-ja-äritulemuse-mõõdikud",
+      "title": "Kliendi- ja äritulemuse mõõdikud",
+      "heading": "5.3 Kliendi- ja äritulemuse mõõdikud",
+      "file": "chapters/05-03-kliendi-ja-äritulemuse-mõõdikud.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-inseneeria-kulu-ja-ühikuökonoomika",
+      "title": "Inseneeria kulu ja ühikuökonoomika",
+      "heading": "5.4 Inseneeria kulu ja ühikuökonoomika",
+      "file": "chapters/05-04-inseneeria-kulu-ja-ühikuökonoomika.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-inseneerialgatuste-investeeringutasuvus",
+      "title": "Inseneerialgatuste investeeringutasuvus",
+      "heading": "5.5 Inseneerialgatuste investeeringutasuvus",
+      "file": "chapters/05-05-inseneerialgatuste-investeeringutasuvus.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud",
+      "title": "Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+      "heading": "6.0 Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+      "file": "chapters/06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved",
+      "title": "Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+      "heading": "6.1 Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+      "file": "chapters/06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine",
+      "title": "Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+      "heading": "6.2 Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+      "file": "chapters/06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud",
+      "title": "Valve, võimsuse ja tegevuskoormuse mõõdikud",
+      "heading": "6.3 Valve, võimsuse ja tegevuskoormuse mõõdikud",
+      "file": "chapters/06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-turbe-ja-haavatavuste-halduse-mõõdikud",
+      "title": "Turbe- ja haavatavuste halduse mõõdikud",
+      "heading": "6.4 Turbe- ja haavatavuste halduse mõõdikud",
+      "file": "chapters/06-04-turbe-ja-haavatavuste-halduse-mõõdikud.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul",
+      "title": "Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+      "heading": "7.0 Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+      "file": "chapters/07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-generatiivse-tehisintellekti-paradigmanihe",
+      "title": "Generatiivse tehisintellekti paradigmanihe",
+      "heading": "7.1 Generatiivse tehisintellekti paradigmanihe",
+      "file": "chapters/07-01-generatiivse-tehisintellekti-paradigmanihe.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine",
+      "title": "Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+      "heading": "7.2 Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+      "file": "chapters/07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid",
+      "title": "Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+      "heading": "7.3 Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+      "file": "chapters/07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-tulemustelemeetria-kui-uus-põhjatäht",
+      "title": "Tulemustelemeetria kui uus põhjatäht",
+      "heading": "7.4 Tulemustelemeetria kui uus põhjatäht",
+      "file": "chapters/07-04-tulemustelemeetria-kui-uus-põhjatäht.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine",
+      "title": "Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+      "heading": "8.0 Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+      "file": "chapters/08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine",
+      "title": "Inseneeria mõõdikute armatuurlaua kujundamine",
+      "heading": "8.1 Inseneeria mõõdikute armatuurlaua kujundamine",
+      "file": "chapters/08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tööriistamaastik-ehitada-versus-osta",
+      "title": "Tööriistamaastik: ehitada versus osta",
+      "heading": "8.2 Tööriistamaastik: ehitada versus osta",
+      "file": "chapters/08-02-tööriistamaastik-ehitada-versus-osta.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata",
+      "title": "Mõõdikute kasutuselevõtt hirmu külvamata",
+      "heading": "8.3 Mõõdikute kasutuselevõtt hirmu külvamata",
+      "file": "chapters/08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-inseneeria-mõõdikuprogrammide-küpsusmudel",
+      "title": "Inseneeria mõõdikuprogrammide küpsusmudel",
+      "heading": "8.4 Inseneeria mõõdikuprogrammide küpsusmudel",
+      "file": "chapters/08-04-inseneeria-mõõdikuprogrammide-küpsusmudel.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-järkjärgulise-kasutuselevõtu-tegevuskava",
+      "title": "Järkjärgulise kasutuselevõtu tegevuskava",
+      "heading": "8.5 Järkjärgulise kasutuselevõtu tegevuskava",
+      "file": "chapters/08-05-järkjärgulise-kasutuselevõtu-tegevuskava.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-lisad",
+      "title": "Lisad",
+      "heading": "9.0 Lisad",
+      "file": "chapters/09-00-lisad.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-sõnastik",
+      "title": "Sõnastik",
+      "heading": "9.1 Sõnastik",
+      "file": "chapters/09-01-sõnastik.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-mõõdikute-definitsioonide-ja-valemite-teatmik",
+      "title": "Mõõdikute definitsioonide ja valemite teatmik",
+      "heading": "9.2 Mõõdikute definitsioonide ja valemite teatmik",
+      "file": "chapters/09-02-mõõdikute-definitsioonide-ja-valemite-teatmik.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontroll-loendid",
+      "title": "Kontroll-loendid",
+      "heading": "9.3 Kontroll-loendid",
+      "file": "chapters/09-03-kontroll-loendid.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-mallid",
+      "title": "Mallid",
+      "heading": "9.4 Mallid",
+      "file": "chapters/09-04-mallid.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-küpsuse-enesehindamine",
+      "title": "Küpsuse enesehindamine",
+      "heading": "9.5 Küpsuse enesehindamine",
+      "file": "chapters/09-05-küpsuse-enesehindamine.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-viited-ja-lisalugemine",
+      "title": "Viited ja lisalugemine",
+      "heading": "9.6 Viited ja lisalugemine",
+      "file": "chapters/09-06-viited-ja-lisalugemine.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-register",
+      "title": "Register",
+      "heading": "9.7 Register",
+      "file": "chapters/09-07-register.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-mõõtmise-alused",
+      "title": "Sissejuhatus 1. osasse: mõõtmise alused",
+      "heading": "1.0 Sissejuhatus 1. osasse: mõõtmise alused",
+      "file": "chapters/01-00-mõõtmise-alused.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-miks-mõõta-tarkvaratehnikat",
+      "title": "Miks mõõta tarkvaratehnikat",
+      "heading": "1.1 Miks mõõta tarkvaratehnikat",
+      "file": "chapters/01-01-miks-mõõta-tarkvaratehnikat.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodharti-seadus-ja-mõõdikute-psühholoogia",
+      "title": "Goodharti seadus ja mõõdikute psühholoogia",
+      "heading": "1.2 Goodharti seadus ja mõõdikute psühholoogia",
+      "file": "chapters/01-02-goodharti-seadus-ja-mõõdikute-psühholoogia.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-tulemused-väljundi-ees",
+      "title": "Tulemused väljundi ees: mida mõõta",
+      "heading": "1.3 Tulemused väljundi ees: mida mõõta",
+      "file": "chapters/01-03-tulemused-väljundi-ees.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-mõõdikute-juhtimine-ja-omandus",
+      "title": "Mõõdikute juhtimine ja omandus",
+      "heading": "1.4 Mõõdikute juhtimine ja omandus",
+      "file": "chapters/01-04-mõõdikute-juhtimine-ja-omandus.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-andmeallikad-ja-instrumenteerimine",
+      "title": "Andmeallikad ja instrumenteerimine",
+      "heading": "1.5 Andmeallikad ja instrumenteerimine",
+      "file": "chapters/01-05-andmeallikad-ja-instrumenteerimine.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks",
+      "title": "Statistiline kirjaoskus insenerimõõdikute jaoks",
+      "heading": "1.6 Statistiline kirjaoskus insenerimõõdikute jaoks",
+      "file": "chapters/01-06-statistiline-kirjaoskus-insenerimõõdikute-jaoks.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-voomõõdikud",
+      "title": "Sissejuhatus 2. osasse: voomõõdikud",
+      "heading": "2.0 Sissejuhatus 2. osasse: voomõõdikud",
+      "file": "chapters/02-00-voomõõdikud.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-flow-framework",
+      "title": "Flow Framework",
+      "heading": "2.1 Flow Framework",
+      "file": "chapters/02-01-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-voo-elemendid",
+      "title": "Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+      "heading": "2.2 Voo elemendid: funktsioonid, defektid, riskid ja võlg",
+      "file": "chapters/02-02-voo-elemendid.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-voo-kiirus-ja-voo-jaotus",
+      "title": "Voo kiirus ja voo jaotus",
+      "heading": "2.3 Voo kiirus ja voo jaotus",
+      "file": "chapters/02-03-voo-kiirus-ja-voo-jaotus.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-voo-aeg-ja-voo-koormus",
+      "title": "Voo aeg ja voo koormus",
+      "heading": "2.4 Voo aeg ja voo koormus",
+      "file": "chapters/02-04-voo-aeg-ja-voo-koormus.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-voo-tõhusus-ja-pooleli-olev-töö",
+      "title": "Voo tõhusus ja pooleli olev töö",
+      "heading": "2.5 Voo tõhusus ja pooleli olev töö",
+      "file": "chapters/02-05-voo-tõhusus-ja-pooleli-olev-töö.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-tsükliaeg-ja-selle-komponendid",
+      "title": "Tsükliaeg ja selle komponendid",
+      "heading": "2.6 Tsükliaeg ja selle komponendid",
+      "file": "chapters/02-06-tsükliaeg-ja-selle-komponendid.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-järjekorrateooria",
+      "title": "Järjekorrateooria",
+      "heading": "2.7 Järjekorrateooria",
+      "file": "chapters/02-07-järjekorrateooria.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-väärtusvoo-mõõdikud",
+      "title": "Lean väärtusvoo mõõdikud",
+      "heading": "2.8 Lean väärtusvoo mõõdikud",
+      "file": "chapters/02-08-lean-väärtusvoo-mõõdikud.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud",
+      "title": "Pull requesti ja koodiülevaatuse mõõdikud",
+      "heading": "2.9 Pull requesti ja koodiülevaatuse mõõdikud",
+      "file": "chapters/02-09-pull-requesti-ja-koodiülevaatuse-mõõdikud.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-dora-mõõdikute-raamistik",
+      "title": "DORA mõõdikute raamistik",
+      "heading": "2.10 DORA mõõdikute raamistik",
+      "file": "chapters/02-10-dora-mõõdikute-raamistik.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik",
+      "title": "Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+      "heading": "3.0 Sissejuhatus 3. osasse: arendajakogemus ja SPACE raamistik",
+      "file": "chapters/03-00-sissejuhatus-3-osasse-arendajakogemus-ja-space-raamistik.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-space-raamistik",
+      "title": "SPACE raamistik",
+      "heading": "3.1 SPACE raamistik",
+      "file": "chapters/03-01-space-raamistik.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-rahulolu-ja-heaolu-mõõdikud",
+      "title": "Rahulolu ja heaolu mõõdikud",
+      "heading": "3.2 Rahulolu ja heaolu mõõdikud",
+      "file": "chapters/03-02-rahulolu-ja-heaolu-mõõdikud.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad",
+      "title": "Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+      "heading": "3.3 Tulemuslikkuse mõõdikud ja tulemuse asendajad",
+      "file": "chapters/03-03-tulemuslikkuse-mõõdikud-ja-tulemuse-asendajad.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-tegevusmõõdikud-ja-nende-piirid",
+      "title": "Tegevusmõõdikud ja nende piirid",
+      "heading": "3.4 Tegevusmõõdikud ja nende piirid",
+      "file": "chapters/03-04-tegevusmõõdikud-ja-nende-piirid.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-suhtluse-ja-koostöö-mõõdikud",
+      "title": "Suhtluse ja koostöö mõõdikud",
+      "heading": "3.5 Suhtluse ja koostöö mõõdikud",
+      "file": "chapters/03-05-suhtluse-ja-koostöö-mõõdikud.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-tõhusus-ja-voog-süvatöö-ja-katkestused",
+      "title": "Tõhusus ja voog: süvatöö ja katkestused",
+      "heading": "3.6 Tõhusus ja voog: süvatöö ja katkestused",
+      "file": "chapters/03-06-tõhusus-ja-voog-süvatöö-ja-katkestused.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud",
+      "title": "Arendajakogemuse küsitlused ja DevEx mõõdikud",
+      "heading": "3.7 Arendajakogemuse küsitlused ja DevEx mõõdikud",
+      "file": "chapters/03-07-arendajakogemuse-küsitlused-ja-devex-mõõdikud.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud",
+      "title": "Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+      "heading": "4.0 Sissejuhatus 4. osasse: koodi ja kvaliteedimõõdikud",
+      "file": "chapters/04-00-sissejuhatus-4-osasse-koodi-ja-kvaliteedimõõdikud.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-koodi-keerukuse-mõõdikud",
+      "title": "Koodi keerukuse mõõdikud",
+      "heading": "4.1 Koodi keerukuse mõõdikud",
+      "file": "chapters/04-01-koodi-keerukuse-mõõdikud.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-testikatvus-ja-testide-tõhusus",
+      "title": "Testikatvus ja testide tõhusus",
+      "heading": "4.2 Testikatvus ja testide tõhusus",
+      "file": "chapters/04-02-testikatvus-ja-testide-tõhusus.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs",
+      "title": "Koodi muutlikkus ja kuumade punktide analüüs",
+      "heading": "4.3 Koodi muutlikkus ja kuumade punktide analüüs",
+      "file": "chapters/04-03-koodi-muutlikkus-ja-kuumade-punktide-analüüs.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud",
+      "title": "Staatiline analüüs ja koodilõhnade mõõdikud",
+      "heading": "4.4 Staatiline analüüs ja koodilõhnade mõõdikud",
+      "file": "chapters/04-04-staatiline-analüüs-ja-koodilõhnade-mõõdikud.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-tehnilise-võla-mõõtmine",
+      "title": "Tehnilise võla mõõtmine",
+      "heading": "4.5 Tehnilise võla mõõtmine",
+      "file": "chapters/04-05-tehnilise-võla-mõõtmine.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-dokumentatsiooni-ja-teadmiste-mõõdikud",
+      "title": "Dokumentatsiooni ja teadmiste mõõdikud",
+      "heading": "4.6 Dokumentatsiooni ja teadmiste mõõdikud",
+      "file": "chapters/04-06-dokumentatsiooni-ja-teadmiste-mõõdikud.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud",
+      "title": "Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+      "heading": "5.0 Sissejuhatus 5. osasse: toote- ja ärimõõdikud",
+      "file": "chapters/05-00-sissejuhatus-5-osasse-toote-ja-ärimõõdikud.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked",
+      "title": "Läbilipsanud defektide määr ja kvaliteedilekked",
+      "heading": "5.1 Läbilipsanud defektide määr ja kvaliteedilekked",
+      "file": "chapters/05-01-läbilipsanud-defektide-määr-ja-kvaliteedilekked.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud",
+      "title": "Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+      "heading": "5.2 Funktsiooni omaksvõtu ja kasutuse mõõdikud",
+      "file": "chapters/05-02-funktsiooni-omaksvõtu-ja-kasutuse-mõõdikud.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-kliendi-ja-äritulemuse-mõõdikud",
+      "title": "Kliendi- ja äritulemuse mõõdikud",
+      "heading": "5.3 Kliendi- ja äritulemuse mõõdikud",
+      "file": "chapters/05-03-kliendi-ja-äritulemuse-mõõdikud.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-inseneeria-kulu-ja-ühikuökonoomika",
+      "title": "Inseneeria kulu ja ühikuökonoomika",
+      "heading": "5.4 Inseneeria kulu ja ühikuökonoomika",
+      "file": "chapters/05-04-inseneeria-kulu-ja-ühikuökonoomika.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-inseneerialgatuste-investeeringutasuvus",
+      "title": "Inseneerialgatuste investeeringutasuvus",
+      "heading": "5.5 Inseneerialgatuste investeeringutasuvus",
+      "file": "chapters/05-05-inseneerialgatuste-investeeringutasuvus.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud",
+      "title": "Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+      "heading": "6.0 Sissejuhatus 6. osasse: töökindluse, käitamise ja turbemõõdikud",
+      "file": "chapters/06-00-sissejuhatus-6-osasse-töökindluse-käitamise-ja-turbemõõdikud.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved",
+      "title": "Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+      "heading": "6.1 Teenusetaseme indikaatorid, eesmärgid ja veaeelarved",
+      "file": "chapters/06-01-teenusetaseme-indikaatorid-eesmärgid-ja-veaeelarved.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine",
+      "title": "Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+      "heading": "6.2 Intsidendimõõdikud: tuvastamine, reageerimine ja taastumine",
+      "file": "chapters/06-02-intsidendimõõdikud-tuvastamine-reageerimine-ja-taastumine.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud",
+      "title": "Valve, võimsuse ja tegevuskoormuse mõõdikud",
+      "heading": "6.3 Valve, võimsuse ja tegevuskoormuse mõõdikud",
+      "file": "chapters/06-03-valve-võimsuse-ja-tegevuskoormuse-mõõdikud.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-turbe-ja-haavatavuste-halduse-mõõdikud",
+      "title": "Turbe- ja haavatavuste halduse mõõdikud",
+      "heading": "6.4 Turbe- ja haavatavuste halduse mõõdikud",
+      "file": "chapters/06-04-turbe-ja-haavatavuste-halduse-mõõdikud.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul",
+      "title": "Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+      "heading": "7.0 Sissejuhatus 7. osasse: mõõdikud tehisintellekti ajastul",
+      "file": "chapters/07-00-sissejuhatus-7-osasse-mõõdikud-tehisintellekti-ajastul.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-generatiivse-tehisintellekti-paradigmanihe",
+      "title": "Generatiivse tehisintellekti paradigmanihe",
+      "heading": "7.1 Generatiivse tehisintellekti paradigmanihe",
+      "file": "chapters/07-01-generatiivse-tehisintellekti-paradigmanihe.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine",
+      "title": "Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+      "heading": "7.2 Tehisintellekti abiga tarkvaraarenduse mõõtmine",
+      "file": "chapters/07-02-tehisintellekti-abiga-tarkvaraarenduse-mõõtmine.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid",
+      "title": "Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+      "heading": "7.3 Mõõdikute inflatsiooni ja kvaliteedi lahjenemise riskid",
+      "file": "chapters/07-03-mõõdikute-inflatsiooni-ja-kvaliteedi-lahjenemise-riskid.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-tulemustelemeetria-kui-uus-põhjatäht",
+      "title": "Tulemustelemeetria kui uus põhjatäht",
+      "heading": "7.4 Tulemustelemeetria kui uus põhjatäht",
+      "file": "chapters/07-04-tulemustelemeetria-kui-uus-põhjatäht.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine",
+      "title": "Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+      "heading": "8.0 Sissejuhatus 8. osasse: mõõdikuprogrammi loomine",
+      "file": "chapters/08-00-sissejuhatus-8-osasse-mõõdikuprogrammi-loomine.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine",
+      "title": "Inseneeria mõõdikute armatuurlaua kujundamine",
+      "heading": "8.1 Inseneeria mõõdikute armatuurlaua kujundamine",
+      "file": "chapters/08-01-inseneeria-mõõdikute-armatuurlaua-kujundamine.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tööriistamaastik-ehitada-versus-osta",
+      "title": "Tööriistamaastik: ehitada versus osta",
+      "heading": "8.2 Tööriistamaastik: ehitada versus osta",
+      "file": "chapters/08-02-tööriistamaastik-ehitada-versus-osta.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata",
+      "title": "Mõõdikute kasutuselevõtt hirmu külvamata",
+      "heading": "8.3 Mõõdikute kasutuselevõtt hirmu külvamata",
+      "file": "chapters/08-03-mõõdikute-kasutuselevõtt-hirmu-külvamata.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-inseneeria-mõõdikuprogrammide-küpsusmudel",
+      "title": "Inseneeria mõõdikuprogrammide küpsusmudel",
+      "heading": "8.4 Inseneeria mõõdikuprogrammide küpsusmudel",
+      "file": "chapters/08-04-inseneeria-mõõdikuprogrammide-küpsusmudel.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-järkjärgulise-kasutuselevõtu-tegevuskava",
+      "title": "Järkjärgulise kasutuselevõtu tegevuskava",
+      "heading": "8.5 Järkjärgulise kasutuselevõtu tegevuskava",
+      "file": "chapters/08-05-järkjärgulise-kasutuselevõtu-tegevuskava.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-lisad",
+      "title": "Lisad",
+      "heading": "9.0 Lisad",
+      "file": "chapters/09-00-lisad.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-sõnastik",
+      "title": "Sõnastik",
+      "heading": "9.1 Sõnastik",
+      "file": "chapters/09-01-sõnastik.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-mõõdikute-definitsioonide-ja-valemite-teatmik",
+      "title": "Mõõdikute definitsioonide ja valemite teatmik",
+      "heading": "9.2 Mõõdikute definitsioonide ja valemite teatmik",
+      "file": "chapters/09-02-mõõdikute-definitsioonide-ja-valemite-teatmik.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontroll-loendid",
+      "title": "Kontroll-loendid",
+      "heading": "9.3 Kontroll-loendid",
+      "file": "chapters/09-03-kontroll-loendid.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-mallid",
+      "title": "Mallid",
+      "heading": "9.4 Mallid",
+      "file": "chapters/09-04-mallid.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-küpsuse-enesehindamine",
+      "title": "Küpsuse enesehindamine",
+      "heading": "9.5 Küpsuse enesehindamine",
+      "file": "chapters/09-05-küpsuse-enesehindamine.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-viited-ja-lisalugemine",
+      "title": "Viited ja lisalugemine",
+      "heading": "9.6 Viited ja lisalugemine",
+      "file": "chapters/09-06-viited-ja-lisalugemine.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-register",
+      "title": "Register",
+      "heading": "9.7 Register",
+      "file": "chapters/09-07-register.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "Sissejuhatus",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "Sisukord",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "Mis on tarkvaratehnika mõõdikud?",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "Näide: tarnemõõdikute armatuurlaua spetsifikatsioon",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "Näide: maksete platvormi meeskonna mõõdikute harta",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "Kirjutamine: teemade kirjutamine ja muutmine",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "Teema mall (ühine)",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "Navigeerimine: kuidas genereeritud failid töötavad",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "Osade register (ühine viide)",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "Stiilireeglid (ühised, jõustatavad)",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "Testimine: valideerimiskomplekt",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Muudatuste logi",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

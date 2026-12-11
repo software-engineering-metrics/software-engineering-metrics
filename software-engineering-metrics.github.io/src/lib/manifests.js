@@ -70,6 +70,8 @@ import bho001 from './manifest/bho-001.json';
 import elGr from './manifest/el-gr.json';
 import elCy from './manifest/el-cy.json';
 import el001 from './manifest/el-001.json';
+import etEe from './manifest/et-ee.json';
+import et001 from './manifest/et-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -171,7 +173,9 @@ const MANIFESTS = {
   'bho-001': bho001,
   'el-gr': elGr,
   'el-cy': elCy,
-  'el-001': el001
+  'el-001': el001,
+  'et-ee': etEe,
+  'et-001': et001
 };
 
 /**

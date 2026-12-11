@@ -567,6 +567,20 @@
       "examples": "παραδείγματα",
       "contributing": "συνεισφορά",
       "project": "έργο"
+    },
+    "et-ee": {
+      "chapters": "teemad",
+      "front-matter": "eessõna",
+      "examples": "näited",
+      "contributing": "kaastöö",
+      "project": "projekt"
+    },
+    "et-001": {
+      "chapters": "teemad",
+      "front-matter": "eessõna",
+      "examples": "näited",
+      "contributing": "kaastöö",
+      "project": "projekt"
     }
   }
 }

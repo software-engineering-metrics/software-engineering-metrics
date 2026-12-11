@@ -726,6 +726,24 @@ export const HERO = {
   "examples": "Επεξεργασμένα παραδείγματα",
   "contents": "Περιεχόμενα",
   "translations": "Μεταφράσεις: "
+ },
+ "et-ee": {
+  "headline": "Mõõtke tarkvaratehnikat hästi.",
+  "tagline": "Tasuta · Avatud · Spetsifikatsioonil põhinev",
+  "intro": "Praktiline raamat mõõdikute valimiseks, mis näitavad tegelikke tulemusi, mitte tegevust: Flow Framework, SPACE raamistik, järjekorrateooria ja DORA mõõdikud, koodi ja kvaliteedimõõdikud, toote- ja äritulemused, töökindlus ja turve ning kuidas generatiivne tehisintellekt muudab nende numbrite tähendust.",
+  "start": "Alustage lugemist",
+  "examples": "Läbitöötatud näited",
+  "contents": "Sisukord",
+  "translations": "Tõlked: "
+ },
+ "et-001": {
+  "headline": "Mõõtke tarkvaratehnikat hästi.",
+  "tagline": "Tasuta · Avatud · Spetsifikatsioonil põhinev",
+  "intro": "Praktiline raamat mõõdikute valimiseks, mis näitavad tegelikke tulemusi, mitte tegevust: Flow Framework, SPACE raamistik, järjekorrateooria ja DORA mõõdikud, koodi ja kvaliteedimõõdikud, toote- ja äritulemused, töökindlus ja turve ning kuidas generatiivne tehisintellekt muudab nende numbrite tähendust.",
+  "start": "Alustage lugemist",
+  "examples": "Läbitöötatud näited",
+  "contents": "Sisukord",
+  "translations": "Tõlked: "
  }
 };
 
@@ -809,5 +827,7 @@ export const ENDONYMS = {
  "bho-001": "भोजपुरी",
  "el-gr": "Ελληνικά (Ελλάδα)",
  "el-cy": "Ελληνικά (Κύπρος)",
- "el-001": "Ελληνικά"
+ "el-001": "Ελληνικά",
+ "et-ee": "Eesti (Eesti)",
+ "et-001": "Eesti"
 };

@@ -86,7 +86,9 @@ export const LOCALE_LABELS = {
   'gu-in': 'ગુજરાતી (ભારત)',
   'gu-001': 'ગુજરાતી',
   'ha-ng': 'Hausa (Najeriya)',
-  'ha-001': 'Hausa'
+  'ha-001': 'Hausa',
+  'hr-hr': 'Hrvatski (Hrvatska)',
+  'hr-001': 'Hrvatski'
 };
 
 /** @param {string} code */
@@ -185,7 +187,9 @@ const SERVED_LOCALE_CODES = [
   'gu-in',
   'gu-001',
   'ha-ng',
-  'ha-001'
+  'ha-001',
+  'hr-hr',
+  'hr-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

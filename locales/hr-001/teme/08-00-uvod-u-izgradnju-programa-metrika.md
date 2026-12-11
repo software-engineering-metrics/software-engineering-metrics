@@ -1,0 +1,21 @@
+# 8.0 Uvod u 8. dio: Izgradnja programa metrika
+
+Svaki prethodni dio ove knjige pokrio je obitelj metrika u dubinu: što mjeriti, kako se igra i koja zaštitna ograda hvata to igranje. Ovaj posljednji sadržajni dio okreće se od onoga *što* mjeriti prema tome *kako* izgraditi i voditi organizacijski program koji sve to stavlja u praksu. Organizacija koja je pročitala svaku temu ove knjige ali nikad ne izgradi nadzornu ploču, odluku o alatima, plan uvođenja i plan puta zrelosti koje ovaj dio pokriva ima izvrsno znanje a nikakav radni program metrika. Ovaj dio postoji da zatvori taj jaz.
+
+Pet tema ovdje slijedi prirodan slijed stvarne izgradnje programa metrika iz početka ili popravljanja onog koji je odlutao od načela ove knjige. Tema 8.1 pokriva oblikovanje nadzorne ploče specifično, pretvaranje mnogih metrika iz 1. do 7. dijela u koherentan, iskren, upotrebljiv skup pogleda. Tema 8.2 pokriva odluku izgraditi-ili-kupiti s kojom se svaka organizacija na kraju suoči za svoje alate za metrike. Tema 8.3 je najljudskija tema ove knjige, koja izravno obrađuje strah koji uvođenje metrika može izazvati i kako spriječiti da taj strah pokvari upravo podatke o kojima program ovisi, odjekujući upozorenja teme 1.2 kroz cijelu ovu knjigu. Tema 8.4 objedinjuje petorazinski model zrelosti svake teme u jedinstven, koherentan okvir za organizacijsku samoprocjenu. Tema 8.5 zaključuje sadržajni dio knjige konkretnim, poredanim planom postupnog usvajanja.
+
+Za velike timove ovaj je dio mjesto gdje ideje ove knjige ili postaju trajna organizacijska praksa ili ostaju intelektualno zadovoljavajući dokument koji nitko zapravo ne provodi. Poduzeća i vladine organizacije, sa svojim opsegom i stvarnim rizikom da polovične mjere proizvedu gore ishode od nikakvog programa metrika (središnje upozorenje teme 8.3), ovise o praktičnim smjernicama ovog dijela da prevedu načela ove knjige u uvođenje koje zaista radi, umjesto onog koje izaziva strah, proizvodi igrane podatke i potvrđuje najgoru pretpostavku svakog skeptika o tome što program metrika čini timu.
+
+## Teme u ovom dijelu
+
+- **8.1 Oblikovanje inženjerske nadzorne ploče metrika:** Pretvaranje mnogih metrika ove knjige u koherentan, iskren, djelotvoran skup pogleda za različite publike.
+- **8.2 Pejzaž alata: izgraditi ili kupiti:** Istinski kompromisi pri odabiru ili izgradnji alata za metrike i kako odlučiti.
+- **8.3 Uvođenje metrika bez stvaranja straha:** Najvažnija praktična tema ovog dijela, o sprječavanju da program metrika izazove upravo ono ponašanje igranja na koje ova knjiga upozorava u cijelosti.
+- **8.4 Model zrelosti za programe inženjerskih metrika:** Objedinjen petorazinski okvir zrelosti koji okuplja pojedinačni model svake teme.
+- **8.5 Plan puta postupnog usvajanja:** Konkretan, fazan, poredan put od mjesta na kojem vaša organizacija trenutno stoji do zrelog programa metrika.
+
+## Kako su ove teme povezane
+
+Tema 8.1 je mjesto gdje apstraktne obitelji metrika iz 1. do 7. dijela postaju konkretan artefakt, nadzorna ploča, koju stvarni ljudi zaista gledaju. Tema 8.2 pokriva odluku o alatima o kojoj ta nadzorna ploča ovisi. Tema 8.3 je središnja tema ovog dijela: obrađuje ljudsku i organizacijsku dinamiku koja određuje proizvodi li sve što je ova knjiga preporučila pouzdane podatke ili ih strah tiho pokvari, izravno se vezujući uz upozorenje o Goodhartovu zakonu iz teme 1.2 koje je otvorilo cijelu ovu knjigu. Tema 8.4 objedinjuje okvir procjene koji je svaka prethodna tema već pojedinačno ponudila, a tema 8.5 pretvara tu objedinjenu procjenu u stvaran, poredan plan.
+
+Ovaj dio je i mjesto gdje dodaci ove knjige (9. dio) postaju najizravnije korisni: predlošci (tema 9.4) i kontrolni popisi (tema 9.3) koje ova knjiga pruža izgrađeni su specifično da podupru rad uvođenja koji ovaj dio opisuje, a objedinjena samoprocjena zrelosti (tema 9.5) je izravan pratilac okvira teme 8.4. Čitajte ovaj dio kao odgovor ove knjige na pitanje koje je svaki raniji dio implicitno postavljao: sad kad znate što mjeriti i kako to mjeriti iskreno, kako zaista izgraditi organizaciju koja to radi, održivo, u velikom opsegu, bez da se cijeli napor sruši pod upravo onim pritiskom igranja na koji je tema 1.2 upozorila od prve stranice.

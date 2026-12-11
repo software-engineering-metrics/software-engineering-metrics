@@ -637,6 +637,20 @@
       "examples": "misalai",
       "contributing": "gudunmawa",
       "project": "aiki"
+    },
+    "hr-hr": {
+      "chapters": "teme",
+      "front-matter": "uvod",
+      "examples": "primjeri",
+      "contributing": "doprinos",
+      "project": "projekt"
+    },
+    "hr-001": {
+      "chapters": "teme",
+      "front-matter": "uvod",
+      "examples": "primjeri",
+      "contributing": "doprinos",
+      "project": "projekt"
     }
   }
 }

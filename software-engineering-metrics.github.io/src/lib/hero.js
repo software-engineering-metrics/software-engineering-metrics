@@ -812,6 +812,24 @@ export const HERO = {
   "examples": "Misalai da aka yi aiki a kansu",
   "contents": "Teburin abubuwan da ke ciki",
   "translations": "Fassarori: "
+ },
+ "hr-hr": {
+  "headline": "Dobro mjerite softversko inženjerstvo.",
+  "tagline": "Besplatno · Otvoreno · Vođeno specifikacijom",
+  "intro": "Radna knjiga za praktičare o odabiru metrika koje odražavaju stvarne ishode umjesto aktivnosti: Flow Framework, okvir SPACE, teorija redova čekanja i DORA metrike, metrike koda i kvalitete, ishodi proizvoda i poslovanja, pouzdanost i sigurnost te kako generativna umjetna inteligencija mijenja značenje tih brojeva.",
+  "start": "Počnite čitati",
+  "examples": "Razrađeni primjeri",
+  "contents": "Sadržaj",
+  "translations": "Prijevodi: "
+ },
+ "hr-001": {
+  "headline": "Dobro mjerite softversko inženjerstvo.",
+  "tagline": "Besplatno · Otvoreno · Vođeno specifikacijom",
+  "intro": "Radna knjiga za praktičare o odabiru metrika koje odražavaju stvarne ishode umjesto aktivnosti: Flow Framework, okvir SPACE, teorija redova čekanja i DORA metrike, metrike koda i kvalitete, ishodi proizvoda i poslovanja, pouzdanost i sigurnost te kako generativna umjetna inteligencija mijenja značenje tih brojeva.",
+  "start": "Počnite čitati",
+  "examples": "Razrađeni primjeri",
+  "contents": "Sadržaj",
+  "translations": "Prijevodi: "
  }
 };
 
@@ -905,5 +923,7 @@ export const ENDONYMS = {
  "gu-in": "ગુજરાતી (ભારત)",
  "gu-001": "ગુજરાતી",
  "ha-ng": "Hausa (Najeriya)",
- "ha-001": "Hausa"
+ "ha-001": "Hausa",
+ "hr-hr": "Hrvatski (Hrvatska)",
+ "hr-001": "Hrvatski"
 };

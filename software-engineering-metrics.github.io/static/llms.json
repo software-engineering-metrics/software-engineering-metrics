@@ -25450,6 +25450,650 @@
      "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-07-fihirisa/"
     }
    ]
+  },
+  {
+   "code": "hr-hr",
+   "label": "Hrvatski (Hrvatska)",
+   "home": "https://software-engineering-metrics.github.io/hr-hr/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Uvod u 1. dio: Temelji mjerenja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-00-uvod-u-mjerenje-temelji/"
+    },
+    {
+     "number": "1.1",
+     "title": "Zašto mjeriti softversko inženjerstvo",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-01-zasto-mjeriti-softversko-inzenjerstvo/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhartov zakon i psihologija metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-02-goodhartov-zakon-i-psihologija-metrika/"
+    },
+    {
+     "number": "1.3",
+     "title": "Ishodi ispred izlaza: odabir što mjeriti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-03-ishodi-ispred-izlaza/"
+    },
+    {
+     "number": "1.4",
+     "title": "Upravljanje metrikama i vlasništvo",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-04-upravljanje-metrikama-i-vlasnistvo/"
+    },
+    {
+     "number": "1.5",
+     "title": "Izvori podataka i instrumentacija",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-05-izvori-podataka-i-instrumentacija/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistička pismenost za inženjerske metrike",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/01-06-statisticka-pismenost-za-inzenjerske-metrike/"
+    },
+    {
+     "number": "2.0",
+     "title": "Uvod u 2. dio: Metrike toka",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-00-uvod-u-metrike-toka/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Stavke toka: značajke, greške, rizici i dug",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-02-stavke-toka/"
+    },
+    {
+     "number": "2.3",
+     "title": "Brzina toka i raspodjela toka",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-03-brzina-toka-i-raspodjela-toka/"
+    },
+    {
+     "number": "2.4",
+     "title": "Vrijeme toka i opterećenje toka",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-04-vrijeme-toka-i-opterecenje-toka/"
+    },
+    {
+     "number": "2.5",
+     "title": "Učinkovitost toka i posao u tijeku",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-05-ucinkovitost-toka-i-posao-u-tijeku/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time i njegove komponente",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-06-cycle-time-i-njegove-komponente/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorija redova čekanja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-07-teorija-redova-cekanja/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean metrike toka vrijednosti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-08-lean-metrike-toka-vrijednosti/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metrike pull requesta i pregleda koda",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-09-metrike-pull-requesta-i-pregleda-koda/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA okvir metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/02-10-dora-okvir-metrika/"
+    },
+    {
+     "number": "3.0",
+     "title": "Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-00-uvod-u-metrike-iskustva-programera/"
+    },
+    {
+     "number": "3.1",
+     "title": "Okvir SPACE",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-01-okvir-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metrike zadovoljstva i dobrobiti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-02-metrike-zadovoljstva-i-dobrobiti/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metrike učinka i zamjene za ishod",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-03-metrike-ucinka-i-zamjene-za-ishod/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metrike aktivnosti i njihova ograničenja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-04-metrike-aktivnosti-i-njihova-ogranicenja/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metrike komunikacije i suradnje",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-05-metrike-komunikacije-i-suradnje/"
+    },
+    {
+     "number": "3.6",
+     "title": "Učinkovitost i tok: dubinski rad i prekidi",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi/"
+    },
+    {
+     "number": "3.7",
+     "title": "Ankete o iskustvu programera i DevEx metrike",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/03-07-ankete-o-iskustvu-programera-i-devex-metrike/"
+    },
+    {
+     "number": "4.0",
+     "title": "Uvod u 4. dio: Metrike koda i kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-00-uvod-u-metrike-koda-i-kvalitete/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metrike složenosti koda",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-01-metrike-slozenosti-koda/"
+    },
+    {
+     "number": "4.2",
+     "title": "Pokrivenost testovima i učinkovitost testova",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-02-pokrivenost-testovima-i-ucinkovitost-testova/"
+    },
+    {
+     "number": "4.3",
+     "title": "Promjene koda (churn) i analiza žarišta",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-03-promjene-koda-churn-i-analiza-zarista/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statička analiza i metrike mirisa koda",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-04-staticka-analiza-i-metrike-mirisa-koda/"
+    },
+    {
+     "number": "4.5",
+     "title": "Mjerenje tehničkog duga",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-05-mjerenje-tehnickog-duga/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metrike dokumentacije i znanja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/04-06-metrike-dokumentacije-i-znanja/"
+    },
+    {
+     "number": "5.0",
+     "title": "Uvod u 5. dio: Metrike proizvoda i poslovanja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-00-uvod-u-metrike-proizvoda-i-poslovanja/"
+    },
+    {
+     "number": "5.1",
+     "title": "Stopa pobjeglih grešaka i bijegi kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete/"
+    },
+    {
+     "number": "5.2",
+     "title": "Usvajanje značajki i metrike korištenja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-02-usvajanje-znacajki-i-metrike-koristenja/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metrike ishoda za kupce i poslovanje",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-03-metrike-ishoda-za-kupce-i-poslovanje/"
+    },
+    {
+     "number": "5.4",
+     "title": "Trošak i jedinična ekonomija inženjerstva",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-04-trosak-i-jedinicna-ekonomija-inzenjerstva/"
+    },
+    {
+     "number": "5.5",
+     "title": "Povrat ulaganja za inženjerske inicijative",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/05-05-povrat-ulaganja-za-inzenjerske-inicijative/"
+    },
+    {
+     "number": "6.0",
+     "title": "Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti/"
+    },
+    {
+     "number": "6.1",
+     "title": "Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metrike incidenata: otkrivanje, odgovor i oporavak",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metrike dežurstva, kapaciteta i operativnog opterećenja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metrike upravljanja sigurnošću i ranjivostima",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima/"
+    },
+    {
+     "number": "7.0",
+     "title": "Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/07-00-uvod-u-metrike-u-doba-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.1",
+     "title": "Pomak paradigme generativne umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/07-01-pomak-paradigme-generativne-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.2",
+     "title": "Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.3",
+     "title": "Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetrija ishoda kao nova sjeverna zvijezda",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda/"
+    },
+    {
+     "number": "8.0",
+     "title": "Uvod u 8. dio: Izgradnja programa metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-00-uvod-u-izgradnju-programa-metrika/"
+    },
+    {
+     "number": "8.1",
+     "title": "Oblikovanje inženjerske nadzorne ploče metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika/"
+    },
+    {
+     "number": "8.2",
+     "title": "Pejzaž alata: izgraditi ili kupiti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-02-pejzaz-alata-izgraditi-ili-kupiti/"
+    },
+    {
+     "number": "8.3",
+     "title": "Uvođenje metrika bez stvaranja straha",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-03-uvodenje-metrika-bez-stvaranja-straha/"
+    },
+    {
+     "number": "8.4",
+     "title": "Model zrelosti za programe inženjerskih metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-04-model-zrelosti-za-programe-inzenjerskih-metrika/"
+    },
+    {
+     "number": "8.5",
+     "title": "Plan puta postupnog usvajanja",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/08-05-plan-puta-postupnog-usvajanja/"
+    },
+    {
+     "number": "9.0",
+     "title": "Dodaci",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-00-dodaci/"
+    },
+    {
+     "number": "9.1",
+     "title": "Pojmovnik",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-01-pojmovnik/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenca definicija i formula metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-02-referenca-definicija-i-formula-metrika/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolni popisi",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-03-kontrolni-popisi/"
+    },
+    {
+     "number": "9.4",
+     "title": "Predlošci",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-04-predlosci/"
+    },
+    {
+     "number": "9.5",
+     "title": "Samoprocjena zrelosti",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-05-samoprocjena-zrelosti/"
+    },
+    {
+     "number": "9.6",
+     "title": "Reference i dodatna literatura",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-06-reference-i-dodatna-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Kazalo",
+     "url": "https://software-engineering-metrics.github.io/hr-hr/chapters/09-07-kazalo/"
+    }
+   ]
+  },
+  {
+   "code": "hr-001",
+   "label": "Hrvatski",
+   "home": "https://software-engineering-metrics.github.io/hr-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Uvod u 1. dio: Temelji mjerenja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-00-uvod-u-mjerenje-temelji/"
+    },
+    {
+     "number": "1.1",
+     "title": "Zašto mjeriti softversko inženjerstvo",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-01-zasto-mjeriti-softversko-inzenjerstvo/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhartov zakon i psihologija metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-02-goodhartov-zakon-i-psihologija-metrika/"
+    },
+    {
+     "number": "1.3",
+     "title": "Ishodi ispred izlaza: odabir što mjeriti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-03-ishodi-ispred-izlaza/"
+    },
+    {
+     "number": "1.4",
+     "title": "Upravljanje metrikama i vlasništvo",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-04-upravljanje-metrikama-i-vlasnistvo/"
+    },
+    {
+     "number": "1.5",
+     "title": "Izvori podataka i instrumentacija",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-05-izvori-podataka-i-instrumentacija/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistička pismenost za inženjerske metrike",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/01-06-statisticka-pismenost-za-inzenjerske-metrike/"
+    },
+    {
+     "number": "2.0",
+     "title": "Uvod u 2. dio: Metrike toka",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-00-uvod-u-metrike-toka/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Stavke toka: značajke, greške, rizici i dug",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-02-stavke-toka/"
+    },
+    {
+     "number": "2.3",
+     "title": "Brzina toka i raspodjela toka",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-03-brzina-toka-i-raspodjela-toka/"
+    },
+    {
+     "number": "2.4",
+     "title": "Vrijeme toka i opterećenje toka",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-04-vrijeme-toka-i-opterecenje-toka/"
+    },
+    {
+     "number": "2.5",
+     "title": "Učinkovitost toka i posao u tijeku",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-05-ucinkovitost-toka-i-posao-u-tijeku/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time i njegove komponente",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-06-cycle-time-i-njegove-komponente/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorija redova čekanja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-07-teorija-redova-cekanja/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean metrike toka vrijednosti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-08-lean-metrike-toka-vrijednosti/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metrike pull requesta i pregleda koda",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-09-metrike-pull-requesta-i-pregleda-koda/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA okvir metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/02-10-dora-okvir-metrika/"
+    },
+    {
+     "number": "3.0",
+     "title": "Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-00-uvod-u-metrike-iskustva-programera/"
+    },
+    {
+     "number": "3.1",
+     "title": "Okvir SPACE",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-01-okvir-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metrike zadovoljstva i dobrobiti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-02-metrike-zadovoljstva-i-dobrobiti/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metrike učinka i zamjene za ishod",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-03-metrike-ucinka-i-zamjene-za-ishod/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metrike aktivnosti i njihova ograničenja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-04-metrike-aktivnosti-i-njihova-ogranicenja/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metrike komunikacije i suradnje",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-05-metrike-komunikacije-i-suradnje/"
+    },
+    {
+     "number": "3.6",
+     "title": "Učinkovitost i tok: dubinski rad i prekidi",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi/"
+    },
+    {
+     "number": "3.7",
+     "title": "Ankete o iskustvu programera i DevEx metrike",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/03-07-ankete-o-iskustvu-programera-i-devex-metrike/"
+    },
+    {
+     "number": "4.0",
+     "title": "Uvod u 4. dio: Metrike koda i kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-00-uvod-u-metrike-koda-i-kvalitete/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metrike složenosti koda",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-01-metrike-slozenosti-koda/"
+    },
+    {
+     "number": "4.2",
+     "title": "Pokrivenost testovima i učinkovitost testova",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-02-pokrivenost-testovima-i-ucinkovitost-testova/"
+    },
+    {
+     "number": "4.3",
+     "title": "Promjene koda (churn) i analiza žarišta",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-03-promjene-koda-churn-i-analiza-zarista/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statička analiza i metrike mirisa koda",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-04-staticka-analiza-i-metrike-mirisa-koda/"
+    },
+    {
+     "number": "4.5",
+     "title": "Mjerenje tehničkog duga",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-05-mjerenje-tehnickog-duga/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metrike dokumentacije i znanja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/04-06-metrike-dokumentacije-i-znanja/"
+    },
+    {
+     "number": "5.0",
+     "title": "Uvod u 5. dio: Metrike proizvoda i poslovanja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-00-uvod-u-metrike-proizvoda-i-poslovanja/"
+    },
+    {
+     "number": "5.1",
+     "title": "Stopa pobjeglih grešaka i bijegi kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete/"
+    },
+    {
+     "number": "5.2",
+     "title": "Usvajanje značajki i metrike korištenja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-02-usvajanje-znacajki-i-metrike-koristenja/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metrike ishoda za kupce i poslovanje",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-03-metrike-ishoda-za-kupce-i-poslovanje/"
+    },
+    {
+     "number": "5.4",
+     "title": "Trošak i jedinična ekonomija inženjerstva",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-04-trosak-i-jedinicna-ekonomija-inzenjerstva/"
+    },
+    {
+     "number": "5.5",
+     "title": "Povrat ulaganja za inženjerske inicijative",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/05-05-povrat-ulaganja-za-inzenjerske-inicijative/"
+    },
+    {
+     "number": "6.0",
+     "title": "Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti/"
+    },
+    {
+     "number": "6.1",
+     "title": "Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metrike incidenata: otkrivanje, odgovor i oporavak",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metrike dežurstva, kapaciteta i operativnog opterećenja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metrike upravljanja sigurnošću i ranjivostima",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima/"
+    },
+    {
+     "number": "7.0",
+     "title": "Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/07-00-uvod-u-metrike-u-doba-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.1",
+     "title": "Pomak paradigme generativne umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/07-01-pomak-paradigme-generativne-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.2",
+     "title": "Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije/"
+    },
+    {
+     "number": "7.3",
+     "title": "Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetrija ishoda kao nova sjeverna zvijezda",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda/"
+    },
+    {
+     "number": "8.0",
+     "title": "Uvod u 8. dio: Izgradnja programa metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-00-uvod-u-izgradnju-programa-metrika/"
+    },
+    {
+     "number": "8.1",
+     "title": "Oblikovanje inženjerske nadzorne ploče metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika/"
+    },
+    {
+     "number": "8.2",
+     "title": "Pejzaž alata: izgraditi ili kupiti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-02-pejzaz-alata-izgraditi-ili-kupiti/"
+    },
+    {
+     "number": "8.3",
+     "title": "Uvođenje metrika bez stvaranja straha",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-03-uvodenje-metrika-bez-stvaranja-straha/"
+    },
+    {
+     "number": "8.4",
+     "title": "Model zrelosti za programe inženjerskih metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-04-model-zrelosti-za-programe-inzenjerskih-metrika/"
+    },
+    {
+     "number": "8.5",
+     "title": "Plan puta postupnog usvajanja",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/08-05-plan-puta-postupnog-usvajanja/"
+    },
+    {
+     "number": "9.0",
+     "title": "Dodaci",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-00-dodaci/"
+    },
+    {
+     "number": "9.1",
+     "title": "Pojmovnik",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-01-pojmovnik/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenca definicija i formula metrika",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-02-referenca-definicija-i-formula-metrika/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolni popisi",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-03-kontrolni-popisi/"
+    },
+    {
+     "number": "9.4",
+     "title": "Predlošci",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-04-predlosci/"
+    },
+    {
+     "number": "9.5",
+     "title": "Samoprocjena zrelosti",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-05-samoprocjena-zrelosti/"
+    },
+    {
+     "number": "9.6",
+     "title": "Reference i dodatna literatura",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-06-reference-i-dodatna-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Kazalo",
+     "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-07-kazalo/"
+    }
+   ]
   }
  ]
 }

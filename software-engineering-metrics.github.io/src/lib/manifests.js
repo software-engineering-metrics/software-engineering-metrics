@@ -80,6 +80,8 @@ import guIn from './manifest/gu-in.json';
 import gu001 from './manifest/gu-001.json';
 import haNg from './manifest/ha-ng.json';
 import ha001 from './manifest/ha-001.json';
+import hrHr from './manifest/hr-hr.json';
+import hr001 from './manifest/hr-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -191,7 +193,9 @@ const MANIFESTS = {
   'gu-in': guIn,
   'gu-001': gu001,
   'ha-ng': haNg,
-  'ha-001': ha001
+  'ha-001': ha001,
+  'hr-hr': hrHr,
+  'hr-001': hr001
 };
 
 /**

@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "hr-001",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-uvod-u-mjerenje-temelji",
+          "title": "Uvod u 1. dio: Temelji mjerenja",
+          "heading": "1.0 Uvod u 1. dio: Temelji mjerenja",
+          "file": "chapters/01-00-uvod-u-mjerenje-temelji.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-zasto-mjeriti-softversko-inzenjerstvo",
+          "title": "Zašto mjeriti softversko inženjerstvo",
+          "heading": "1.1 Zašto mjeriti softversko inženjerstvo",
+          "file": "chapters/01-01-zasto-mjeriti-softversko-inzenjerstvo.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-goodhartov-zakon-i-psihologija-metrika",
+          "title": "Goodhartov zakon i psihologija metrika",
+          "heading": "1.2 Goodhartov zakon i psihologija metrika",
+          "file": "chapters/01-02-goodhartov-zakon-i-psihologija-metrika.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-ishodi-ispred-izlaza",
+          "title": "Ishodi ispred izlaza: odabir što mjeriti",
+          "heading": "1.3 Ishodi ispred izlaza: odabir što mjeriti",
+          "file": "chapters/01-03-ishodi-ispred-izlaza.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-upravljanje-metrikama-i-vlasnistvo",
+          "title": "Upravljanje metrikama i vlasništvo",
+          "heading": "1.4 Upravljanje metrikama i vlasništvo",
+          "file": "chapters/01-04-upravljanje-metrikama-i-vlasnistvo.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-izvori-podataka-i-instrumentacija",
+          "title": "Izvori podataka i instrumentacija",
+          "heading": "1.5 Izvori podataka i instrumentacija",
+          "file": "chapters/01-05-izvori-podataka-i-instrumentacija.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-statisticka-pismenost-za-inzenjerske-metrike",
+          "title": "Statistička pismenost za inženjerske metrike",
+          "heading": "1.6 Statistička pismenost za inženjerske metrike",
+          "file": "chapters/01-06-statisticka-pismenost-za-inzenjerske-metrike.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-uvod-u-metrike-toka",
+          "title": "Uvod u 2. dio: Metrike toka",
+          "heading": "2.0 Uvod u 2. dio: Metrike toka",
+          "file": "chapters/02-00-uvod-u-metrike-toka.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-flow-framework",
+          "title": "Flow Framework",
+          "heading": "2.1 Flow Framework",
+          "file": "chapters/02-01-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-stavke-toka",
+          "title": "Stavke toka: značajke, greške, rizici i dug",
+          "heading": "2.2 Stavke toka: značajke, greške, rizici i dug",
+          "file": "chapters/02-02-stavke-toka.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-brzina-toka-i-raspodjela-toka",
+          "title": "Brzina toka i raspodjela toka",
+          "heading": "2.3 Brzina toka i raspodjela toka",
+          "file": "chapters/02-03-brzina-toka-i-raspodjela-toka.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-vrijeme-toka-i-opterecenje-toka",
+          "title": "Vrijeme toka i opterećenje toka",
+          "heading": "2.4 Vrijeme toka i opterećenje toka",
+          "file": "chapters/02-04-vrijeme-toka-i-opterecenje-toka.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-ucinkovitost-toka-i-posao-u-tijeku",
+          "title": "Učinkovitost toka i posao u tijeku",
+          "heading": "2.5 Učinkovitost toka i posao u tijeku",
+          "file": "chapters/02-05-ucinkovitost-toka-i-posao-u-tijeku.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-cycle-time-i-njegove-komponente",
+          "title": "Cycle time i njegove komponente",
+          "heading": "2.6 Cycle time i njegove komponente",
+          "file": "chapters/02-06-cycle-time-i-njegove-komponente.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-teorija-redova-cekanja",
+          "title": "Teorija redova čekanja",
+          "heading": "2.7 Teorija redova čekanja",
+          "file": "chapters/02-07-teorija-redova-cekanja.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-lean-metrike-toka-vrijednosti",
+          "title": "Lean metrike toka vrijednosti",
+          "heading": "2.8 Lean metrike toka vrijednosti",
+          "file": "chapters/02-08-lean-metrike-toka-vrijednosti.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-metrike-pull-requesta-i-pregleda-koda",
+          "title": "Metrike pull requesta i pregleda koda",
+          "heading": "2.9 Metrike pull requesta i pregleda koda",
+          "file": "chapters/02-09-metrike-pull-requesta-i-pregleda-koda.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-dora-okvir-metrika",
+          "title": "DORA okvir metrika",
+          "heading": "2.10 DORA okvir metrika",
+          "file": "chapters/02-10-dora-okvir-metrika.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-uvod-u-metrike-iskustva-programera",
+          "title": "Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+          "heading": "3.0 Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+          "file": "chapters/03-00-uvod-u-metrike-iskustva-programera.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-okvir-space",
+          "title": "Okvir SPACE",
+          "heading": "3.1 Okvir SPACE",
+          "file": "chapters/03-01-okvir-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-metrike-zadovoljstva-i-dobrobiti",
+          "title": "Metrike zadovoljstva i dobrobiti",
+          "heading": "3.2 Metrike zadovoljstva i dobrobiti",
+          "file": "chapters/03-02-metrike-zadovoljstva-i-dobrobiti.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-metrike-ucinka-i-zamjene-za-ishod",
+          "title": "Metrike učinka i zamjene za ishod",
+          "heading": "3.3 Metrike učinka i zamjene za ishod",
+          "file": "chapters/03-03-metrike-ucinka-i-zamjene-za-ishod.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-metrike-aktivnosti-i-njihova-ogranicenja",
+          "title": "Metrike aktivnosti i njihova ograničenja",
+          "heading": "3.4 Metrike aktivnosti i njihova ograničenja",
+          "file": "chapters/03-04-metrike-aktivnosti-i-njihova-ogranicenja.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-metrike-komunikacije-i-suradnje",
+          "title": "Metrike komunikacije i suradnje",
+          "heading": "3.5 Metrike komunikacije i suradnje",
+          "file": "chapters/03-05-metrike-komunikacije-i-suradnje.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi",
+          "title": "Učinkovitost i tok: dubinski rad i prekidi",
+          "heading": "3.6 Učinkovitost i tok: dubinski rad i prekidi",
+          "file": "chapters/03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-ankete-o-iskustvu-programera-i-devex-metrike",
+          "title": "Ankete o iskustvu programera i DevEx metrike",
+          "heading": "3.7 Ankete o iskustvu programera i DevEx metrike",
+          "file": "chapters/03-07-ankete-o-iskustvu-programera-i-devex-metrike.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-uvod-u-metrike-koda-i-kvalitete",
+          "title": "Uvod u 4. dio: Metrike koda i kvalitete",
+          "heading": "4.0 Uvod u 4. dio: Metrike koda i kvalitete",
+          "file": "chapters/04-00-uvod-u-metrike-koda-i-kvalitete.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-metrike-slozenosti-koda",
+          "title": "Metrike složenosti koda",
+          "heading": "4.1 Metrike složenosti koda",
+          "file": "chapters/04-01-metrike-slozenosti-koda.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-pokrivenost-testovima-i-ucinkovitost-testova",
+          "title": "Pokrivenost testovima i učinkovitost testova",
+          "heading": "4.2 Pokrivenost testovima i učinkovitost testova",
+          "file": "chapters/04-02-pokrivenost-testovima-i-ucinkovitost-testova.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-promjene-koda-churn-i-analiza-zarista",
+          "title": "Promjene koda (churn) i analiza žarišta",
+          "heading": "4.3 Promjene koda (churn) i analiza žarišta",
+          "file": "chapters/04-03-promjene-koda-churn-i-analiza-zarista.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-staticka-analiza-i-metrike-mirisa-koda",
+          "title": "Statička analiza i metrike mirisa koda",
+          "heading": "4.4 Statička analiza i metrike mirisa koda",
+          "file": "chapters/04-04-staticka-analiza-i-metrike-mirisa-koda.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-mjerenje-tehnickog-duga",
+          "title": "Mjerenje tehničkog duga",
+          "heading": "4.5 Mjerenje tehničkog duga",
+          "file": "chapters/04-05-mjerenje-tehnickog-duga.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-metrike-dokumentacije-i-znanja",
+          "title": "Metrike dokumentacije i znanja",
+          "heading": "4.6 Metrike dokumentacije i znanja",
+          "file": "chapters/04-06-metrike-dokumentacije-i-znanja.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-uvod-u-metrike-proizvoda-i-poslovanja",
+          "title": "Uvod u 5. dio: Metrike proizvoda i poslovanja",
+          "heading": "5.0 Uvod u 5. dio: Metrike proizvoda i poslovanja",
+          "file": "chapters/05-00-uvod-u-metrike-proizvoda-i-poslovanja.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete",
+          "title": "Stopa pobjeglih grešaka i bijegi kvalitete",
+          "heading": "5.1 Stopa pobjeglih grešaka i bijegi kvalitete",
+          "file": "chapters/05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-usvajanje-znacajki-i-metrike-koristenja",
+          "title": "Usvajanje značajki i metrike korištenja",
+          "heading": "5.2 Usvajanje značajki i metrike korištenja",
+          "file": "chapters/05-02-usvajanje-znacajki-i-metrike-koristenja.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-metrike-ishoda-za-kupce-i-poslovanje",
+          "title": "Metrike ishoda za kupce i poslovanje",
+          "heading": "5.3 Metrike ishoda za kupce i poslovanje",
+          "file": "chapters/05-03-metrike-ishoda-za-kupce-i-poslovanje.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-trosak-i-jedinicna-ekonomija-inzenjerstva",
+          "title": "Trošak i jedinična ekonomija inženjerstva",
+          "heading": "5.4 Trošak i jedinična ekonomija inženjerstva",
+          "file": "chapters/05-04-trosak-i-jedinicna-ekonomija-inzenjerstva.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-povrat-ulaganja-za-inzenjerske-inicijative",
+          "title": "Povrat ulaganja za inženjerske inicijative",
+          "heading": "5.5 Povrat ulaganja za inženjerske inicijative",
+          "file": "chapters/05-05-povrat-ulaganja-za-inzenjerske-inicijative.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti",
+          "title": "Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+          "heading": "6.0 Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+          "file": "chapters/06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka",
+          "title": "Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+          "heading": "6.1 Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+          "file": "chapters/06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak",
+          "title": "Metrike incidenata: otkrivanje, odgovor i oporavak",
+          "heading": "6.2 Metrike incidenata: otkrivanje, odgovor i oporavak",
+          "file": "chapters/06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja",
+          "title": "Metrike dežurstva, kapaciteta i operativnog opterećenja",
+          "heading": "6.3 Metrike dežurstva, kapaciteta i operativnog opterećenja",
+          "file": "chapters/06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima",
+          "title": "Metrike upravljanja sigurnošću i ranjivostima",
+          "heading": "6.4 Metrike upravljanja sigurnošću i ranjivostima",
+          "file": "chapters/06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-uvod-u-metrike-u-doba-umjetne-inteligencije",
+          "title": "Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+          "heading": "7.0 Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+          "file": "chapters/07-00-uvod-u-metrike-u-doba-umjetne-inteligencije.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-pomak-paradigme-generativne-umjetne-inteligencije",
+          "title": "Pomak paradigme generativne umjetne inteligencije",
+          "heading": "7.1 Pomak paradigme generativne umjetne inteligencije",
+          "file": "chapters/07-01-pomak-paradigme-generativne-umjetne-inteligencije.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije",
+          "title": "Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+          "heading": "7.2 Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+          "file": "chapters/07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete",
+          "title": "Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+          "heading": "7.3 Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+          "file": "chapters/07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda",
+          "title": "Telemetrija ishoda kao nova sjeverna zvijezda",
+          "heading": "7.4 Telemetrija ishoda kao nova sjeverna zvijezda",
+          "file": "chapters/07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-uvod-u-izgradnju-programa-metrika",
+          "title": "Uvod u 8. dio: Izgradnja programa metrika",
+          "heading": "8.0 Uvod u 8. dio: Izgradnja programa metrika",
+          "file": "chapters/08-00-uvod-u-izgradnju-programa-metrika.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika",
+          "title": "Oblikovanje inženjerske nadzorne ploče metrika",
+          "heading": "8.1 Oblikovanje inženjerske nadzorne ploče metrika",
+          "file": "chapters/08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-pejzaz-alata-izgraditi-ili-kupiti",
+          "title": "Pejzaž alata: izgraditi ili kupiti",
+          "heading": "8.2 Pejzaž alata: izgraditi ili kupiti",
+          "file": "chapters/08-02-pejzaz-alata-izgraditi-ili-kupiti.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-uvodenje-metrika-bez-stvaranja-straha",
+          "title": "Uvođenje metrika bez stvaranja straha",
+          "heading": "8.3 Uvođenje metrika bez stvaranja straha",
+          "file": "chapters/08-03-uvodenje-metrika-bez-stvaranja-straha.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-model-zrelosti-za-programe-inzenjerskih-metrika",
+          "title": "Model zrelosti za programe inženjerskih metrika",
+          "heading": "8.4 Model zrelosti za programe inženjerskih metrika",
+          "file": "chapters/08-04-model-zrelosti-za-programe-inzenjerskih-metrika.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-plan-puta-postupnog-usvajanja",
+          "title": "Plan puta postupnog usvajanja",
+          "heading": "8.5 Plan puta postupnog usvajanja",
+          "file": "chapters/08-05-plan-puta-postupnog-usvajanja.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-dodaci",
+          "title": "Dodaci",
+          "heading": "9.0 Dodaci",
+          "file": "chapters/09-00-dodaci.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-pojmovnik",
+          "title": "Pojmovnik",
+          "heading": "9.1 Pojmovnik",
+          "file": "chapters/09-01-pojmovnik.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-referenca-definicija-i-formula-metrika",
+          "title": "Referenca definicija i formula metrika",
+          "heading": "9.2 Referenca definicija i formula metrika",
+          "file": "chapters/09-02-referenca-definicija-i-formula-metrika.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-kontrolni-popisi",
+          "title": "Kontrolni popisi",
+          "heading": "9.3 Kontrolni popisi",
+          "file": "chapters/09-03-kontrolni-popisi.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-predlosci",
+          "title": "Predlošci",
+          "heading": "9.4 Predlošci",
+          "file": "chapters/09-04-predlosci.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-samoprocjena-zrelosti",
+          "title": "Samoprocjena zrelosti",
+          "heading": "9.5 Samoprocjena zrelosti",
+          "file": "chapters/09-05-samoprocjena-zrelosti.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-reference-i-dodatna-literatura",
+          "title": "Reference i dodatna literatura",
+          "heading": "9.6 Reference i dodatna literatura",
+          "file": "chapters/09-06-reference-i-dodatna-literatura.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-kazalo",
+          "title": "Kazalo",
+          "heading": "9.7 Kazalo",
+          "file": "chapters/09-07-kazalo.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-uvod-u-mjerenje-temelji",
+      "title": "Uvod u 1. dio: Temelji mjerenja",
+      "heading": "1.0 Uvod u 1. dio: Temelji mjerenja",
+      "file": "chapters/01-00-uvod-u-mjerenje-temelji.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-zasto-mjeriti-softversko-inzenjerstvo",
+      "title": "Zašto mjeriti softversko inženjerstvo",
+      "heading": "1.1 Zašto mjeriti softversko inženjerstvo",
+      "file": "chapters/01-01-zasto-mjeriti-softversko-inzenjerstvo.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodhartov-zakon-i-psihologija-metrika",
+      "title": "Goodhartov zakon i psihologija metrika",
+      "heading": "1.2 Goodhartov zakon i psihologija metrika",
+      "file": "chapters/01-02-goodhartov-zakon-i-psihologija-metrika.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-ishodi-ispred-izlaza",
+      "title": "Ishodi ispred izlaza: odabir što mjeriti",
+      "heading": "1.3 Ishodi ispred izlaza: odabir što mjeriti",
+      "file": "chapters/01-03-ishodi-ispred-izlaza.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-upravljanje-metrikama-i-vlasnistvo",
+      "title": "Upravljanje metrikama i vlasništvo",
+      "heading": "1.4 Upravljanje metrikama i vlasništvo",
+      "file": "chapters/01-04-upravljanje-metrikama-i-vlasnistvo.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-izvori-podataka-i-instrumentacija",
+      "title": "Izvori podataka i instrumentacija",
+      "heading": "1.5 Izvori podataka i instrumentacija",
+      "file": "chapters/01-05-izvori-podataka-i-instrumentacija.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statisticka-pismenost-za-inzenjerske-metrike",
+      "title": "Statistička pismenost za inženjerske metrike",
+      "heading": "1.6 Statistička pismenost za inženjerske metrike",
+      "file": "chapters/01-06-statisticka-pismenost-za-inzenjerske-metrike.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-uvod-u-metrike-toka",
+      "title": "Uvod u 2. dio: Metrike toka",
+      "heading": "2.0 Uvod u 2. dio: Metrike toka",
+      "file": "chapters/02-00-uvod-u-metrike-toka.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-flow-framework",
+      "title": "Flow Framework",
+      "heading": "2.1 Flow Framework",
+      "file": "chapters/02-01-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-stavke-toka",
+      "title": "Stavke toka: značajke, greške, rizici i dug",
+      "heading": "2.2 Stavke toka: značajke, greške, rizici i dug",
+      "file": "chapters/02-02-stavke-toka.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-brzina-toka-i-raspodjela-toka",
+      "title": "Brzina toka i raspodjela toka",
+      "heading": "2.3 Brzina toka i raspodjela toka",
+      "file": "chapters/02-03-brzina-toka-i-raspodjela-toka.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-vrijeme-toka-i-opterecenje-toka",
+      "title": "Vrijeme toka i opterećenje toka",
+      "heading": "2.4 Vrijeme toka i opterećenje toka",
+      "file": "chapters/02-04-vrijeme-toka-i-opterecenje-toka.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-ucinkovitost-toka-i-posao-u-tijeku",
+      "title": "Učinkovitost toka i posao u tijeku",
+      "heading": "2.5 Učinkovitost toka i posao u tijeku",
+      "file": "chapters/02-05-ucinkovitost-toka-i-posao-u-tijeku.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-i-njegove-komponente",
+      "title": "Cycle time i njegove komponente",
+      "heading": "2.6 Cycle time i njegove komponente",
+      "file": "chapters/02-06-cycle-time-i-njegove-komponente.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teorija-redova-cekanja",
+      "title": "Teorija redova čekanja",
+      "heading": "2.7 Teorija redova čekanja",
+      "file": "chapters/02-07-teorija-redova-cekanja.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-metrike-toka-vrijednosti",
+      "title": "Lean metrike toka vrijednosti",
+      "heading": "2.8 Lean metrike toka vrijednosti",
+      "file": "chapters/02-08-lean-metrike-toka-vrijednosti.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-metrike-pull-requesta-i-pregleda-koda",
+      "title": "Metrike pull requesta i pregleda koda",
+      "heading": "2.9 Metrike pull requesta i pregleda koda",
+      "file": "chapters/02-09-metrike-pull-requesta-i-pregleda-koda.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-dora-okvir-metrika",
+      "title": "DORA okvir metrika",
+      "heading": "2.10 DORA okvir metrika",
+      "file": "chapters/02-10-dora-okvir-metrika.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-uvod-u-metrike-iskustva-programera",
+      "title": "Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+      "heading": "3.0 Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+      "file": "chapters/03-00-uvod-u-metrike-iskustva-programera.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-okvir-space",
+      "title": "Okvir SPACE",
+      "heading": "3.1 Okvir SPACE",
+      "file": "chapters/03-01-okvir-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-metrike-zadovoljstva-i-dobrobiti",
+      "title": "Metrike zadovoljstva i dobrobiti",
+      "heading": "3.2 Metrike zadovoljstva i dobrobiti",
+      "file": "chapters/03-02-metrike-zadovoljstva-i-dobrobiti.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-metrike-ucinka-i-zamjene-za-ishod",
+      "title": "Metrike učinka i zamjene za ishod",
+      "heading": "3.3 Metrike učinka i zamjene za ishod",
+      "file": "chapters/03-03-metrike-ucinka-i-zamjene-za-ishod.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-metrike-aktivnosti-i-njihova-ogranicenja",
+      "title": "Metrike aktivnosti i njihova ograničenja",
+      "heading": "3.4 Metrike aktivnosti i njihova ograničenja",
+      "file": "chapters/03-04-metrike-aktivnosti-i-njihova-ogranicenja.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-metrike-komunikacije-i-suradnje",
+      "title": "Metrike komunikacije i suradnje",
+      "heading": "3.5 Metrike komunikacije i suradnje",
+      "file": "chapters/03-05-metrike-komunikacije-i-suradnje.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi",
+      "title": "Učinkovitost i tok: dubinski rad i prekidi",
+      "heading": "3.6 Učinkovitost i tok: dubinski rad i prekidi",
+      "file": "chapters/03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-ankete-o-iskustvu-programera-i-devex-metrike",
+      "title": "Ankete o iskustvu programera i DevEx metrike",
+      "heading": "3.7 Ankete o iskustvu programera i DevEx metrike",
+      "file": "chapters/03-07-ankete-o-iskustvu-programera-i-devex-metrike.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-uvod-u-metrike-koda-i-kvalitete",
+      "title": "Uvod u 4. dio: Metrike koda i kvalitete",
+      "heading": "4.0 Uvod u 4. dio: Metrike koda i kvalitete",
+      "file": "chapters/04-00-uvod-u-metrike-koda-i-kvalitete.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-metrike-slozenosti-koda",
+      "title": "Metrike složenosti koda",
+      "heading": "4.1 Metrike složenosti koda",
+      "file": "chapters/04-01-metrike-slozenosti-koda.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-pokrivenost-testovima-i-ucinkovitost-testova",
+      "title": "Pokrivenost testovima i učinkovitost testova",
+      "heading": "4.2 Pokrivenost testovima i učinkovitost testova",
+      "file": "chapters/04-02-pokrivenost-testovima-i-ucinkovitost-testova.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-promjene-koda-churn-i-analiza-zarista",
+      "title": "Promjene koda (churn) i analiza žarišta",
+      "heading": "4.3 Promjene koda (churn) i analiza žarišta",
+      "file": "chapters/04-03-promjene-koda-churn-i-analiza-zarista.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staticka-analiza-i-metrike-mirisa-koda",
+      "title": "Statička analiza i metrike mirisa koda",
+      "heading": "4.4 Statička analiza i metrike mirisa koda",
+      "file": "chapters/04-04-staticka-analiza-i-metrike-mirisa-koda.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-mjerenje-tehnickog-duga",
+      "title": "Mjerenje tehničkog duga",
+      "heading": "4.5 Mjerenje tehničkog duga",
+      "file": "chapters/04-05-mjerenje-tehnickog-duga.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-metrike-dokumentacije-i-znanja",
+      "title": "Metrike dokumentacije i znanja",
+      "heading": "4.6 Metrike dokumentacije i znanja",
+      "file": "chapters/04-06-metrike-dokumentacije-i-znanja.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-uvod-u-metrike-proizvoda-i-poslovanja",
+      "title": "Uvod u 5. dio: Metrike proizvoda i poslovanja",
+      "heading": "5.0 Uvod u 5. dio: Metrike proizvoda i poslovanja",
+      "file": "chapters/05-00-uvod-u-metrike-proizvoda-i-poslovanja.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete",
+      "title": "Stopa pobjeglih grešaka i bijegi kvalitete",
+      "heading": "5.1 Stopa pobjeglih grešaka i bijegi kvalitete",
+      "file": "chapters/05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-usvajanje-znacajki-i-metrike-koristenja",
+      "title": "Usvajanje značajki i metrike korištenja",
+      "heading": "5.2 Usvajanje značajki i metrike korištenja",
+      "file": "chapters/05-02-usvajanje-znacajki-i-metrike-koristenja.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-metrike-ishoda-za-kupce-i-poslovanje",
+      "title": "Metrike ishoda za kupce i poslovanje",
+      "heading": "5.3 Metrike ishoda za kupce i poslovanje",
+      "file": "chapters/05-03-metrike-ishoda-za-kupce-i-poslovanje.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-trosak-i-jedinicna-ekonomija-inzenjerstva",
+      "title": "Trošak i jedinična ekonomija inženjerstva",
+      "heading": "5.4 Trošak i jedinična ekonomija inženjerstva",
+      "file": "chapters/05-04-trosak-i-jedinicna-ekonomija-inzenjerstva.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-povrat-ulaganja-za-inzenjerske-inicijative",
+      "title": "Povrat ulaganja za inženjerske inicijative",
+      "heading": "5.5 Povrat ulaganja za inženjerske inicijative",
+      "file": "chapters/05-05-povrat-ulaganja-za-inzenjerske-inicijative.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti",
+      "title": "Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+      "heading": "6.0 Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+      "file": "chapters/06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka",
+      "title": "Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+      "heading": "6.1 Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+      "file": "chapters/06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak",
+      "title": "Metrike incidenata: otkrivanje, odgovor i oporavak",
+      "heading": "6.2 Metrike incidenata: otkrivanje, odgovor i oporavak",
+      "file": "chapters/06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja",
+      "title": "Metrike dežurstva, kapaciteta i operativnog opterećenja",
+      "heading": "6.3 Metrike dežurstva, kapaciteta i operativnog opterećenja",
+      "file": "chapters/06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima",
+      "title": "Metrike upravljanja sigurnošću i ranjivostima",
+      "heading": "6.4 Metrike upravljanja sigurnošću i ranjivostima",
+      "file": "chapters/06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-uvod-u-metrike-u-doba-umjetne-inteligencije",
+      "title": "Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+      "heading": "7.0 Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+      "file": "chapters/07-00-uvod-u-metrike-u-doba-umjetne-inteligencije.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-pomak-paradigme-generativne-umjetne-inteligencije",
+      "title": "Pomak paradigme generativne umjetne inteligencije",
+      "heading": "7.1 Pomak paradigme generativne umjetne inteligencije",
+      "file": "chapters/07-01-pomak-paradigme-generativne-umjetne-inteligencije.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije",
+      "title": "Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+      "heading": "7.2 Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+      "file": "chapters/07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete",
+      "title": "Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+      "heading": "7.3 Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+      "file": "chapters/07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda",
+      "title": "Telemetrija ishoda kao nova sjeverna zvijezda",
+      "heading": "7.4 Telemetrija ishoda kao nova sjeverna zvijezda",
+      "file": "chapters/07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-uvod-u-izgradnju-programa-metrika",
+      "title": "Uvod u 8. dio: Izgradnja programa metrika",
+      "heading": "8.0 Uvod u 8. dio: Izgradnja programa metrika",
+      "file": "chapters/08-00-uvod-u-izgradnju-programa-metrika.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika",
+      "title": "Oblikovanje inženjerske nadzorne ploče metrika",
+      "heading": "8.1 Oblikovanje inženjerske nadzorne ploče metrika",
+      "file": "chapters/08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-pejzaz-alata-izgraditi-ili-kupiti",
+      "title": "Pejzaž alata: izgraditi ili kupiti",
+      "heading": "8.2 Pejzaž alata: izgraditi ili kupiti",
+      "file": "chapters/08-02-pejzaz-alata-izgraditi-ili-kupiti.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-uvodenje-metrika-bez-stvaranja-straha",
+      "title": "Uvođenje metrika bez stvaranja straha",
+      "heading": "8.3 Uvođenje metrika bez stvaranja straha",
+      "file": "chapters/08-03-uvodenje-metrika-bez-stvaranja-straha.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-model-zrelosti-za-programe-inzenjerskih-metrika",
+      "title": "Model zrelosti za programe inženjerskih metrika",
+      "heading": "8.4 Model zrelosti za programe inženjerskih metrika",
+      "file": "chapters/08-04-model-zrelosti-za-programe-inzenjerskih-metrika.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-plan-puta-postupnog-usvajanja",
+      "title": "Plan puta postupnog usvajanja",
+      "heading": "8.5 Plan puta postupnog usvajanja",
+      "file": "chapters/08-05-plan-puta-postupnog-usvajanja.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-dodaci",
+      "title": "Dodaci",
+      "heading": "9.0 Dodaci",
+      "file": "chapters/09-00-dodaci.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-pojmovnik",
+      "title": "Pojmovnik",
+      "heading": "9.1 Pojmovnik",
+      "file": "chapters/09-01-pojmovnik.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-referenca-definicija-i-formula-metrika",
+      "title": "Referenca definicija i formula metrika",
+      "heading": "9.2 Referenca definicija i formula metrika",
+      "file": "chapters/09-02-referenca-definicija-i-formula-metrika.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontrolni-popisi",
+      "title": "Kontrolni popisi",
+      "heading": "9.3 Kontrolni popisi",
+      "file": "chapters/09-03-kontrolni-popisi.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-predlosci",
+      "title": "Predlošci",
+      "heading": "9.4 Predlošci",
+      "file": "chapters/09-04-predlosci.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-samoprocjena-zrelosti",
+      "title": "Samoprocjena zrelosti",
+      "heading": "9.5 Samoprocjena zrelosti",
+      "file": "chapters/09-05-samoprocjena-zrelosti.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-reference-i-dodatna-literatura",
+      "title": "Reference i dodatna literatura",
+      "heading": "9.6 Reference i dodatna literatura",
+      "file": "chapters/09-06-reference-i-dodatna-literatura.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-kazalo",
+      "title": "Kazalo",
+      "heading": "9.7 Kazalo",
+      "file": "chapters/09-07-kazalo.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-uvod-u-mjerenje-temelji",
+      "title": "Uvod u 1. dio: Temelji mjerenja",
+      "heading": "1.0 Uvod u 1. dio: Temelji mjerenja",
+      "file": "chapters/01-00-uvod-u-mjerenje-temelji.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-zasto-mjeriti-softversko-inzenjerstvo",
+      "title": "Zašto mjeriti softversko inženjerstvo",
+      "heading": "1.1 Zašto mjeriti softversko inženjerstvo",
+      "file": "chapters/01-01-zasto-mjeriti-softversko-inzenjerstvo.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodhartov-zakon-i-psihologija-metrika",
+      "title": "Goodhartov zakon i psihologija metrika",
+      "heading": "1.2 Goodhartov zakon i psihologija metrika",
+      "file": "chapters/01-02-goodhartov-zakon-i-psihologija-metrika.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-ishodi-ispred-izlaza",
+      "title": "Ishodi ispred izlaza: odabir što mjeriti",
+      "heading": "1.3 Ishodi ispred izlaza: odabir što mjeriti",
+      "file": "chapters/01-03-ishodi-ispred-izlaza.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-upravljanje-metrikama-i-vlasnistvo",
+      "title": "Upravljanje metrikama i vlasništvo",
+      "heading": "1.4 Upravljanje metrikama i vlasništvo",
+      "file": "chapters/01-04-upravljanje-metrikama-i-vlasnistvo.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-izvori-podataka-i-instrumentacija",
+      "title": "Izvori podataka i instrumentacija",
+      "heading": "1.5 Izvori podataka i instrumentacija",
+      "file": "chapters/01-05-izvori-podataka-i-instrumentacija.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statisticka-pismenost-za-inzenjerske-metrike",
+      "title": "Statistička pismenost za inženjerske metrike",
+      "heading": "1.6 Statistička pismenost za inženjerske metrike",
+      "file": "chapters/01-06-statisticka-pismenost-za-inzenjerske-metrike.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-uvod-u-metrike-toka",
+      "title": "Uvod u 2. dio: Metrike toka",
+      "heading": "2.0 Uvod u 2. dio: Metrike toka",
+      "file": "chapters/02-00-uvod-u-metrike-toka.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-flow-framework",
+      "title": "Flow Framework",
+      "heading": "2.1 Flow Framework",
+      "file": "chapters/02-01-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-stavke-toka",
+      "title": "Stavke toka: značajke, greške, rizici i dug",
+      "heading": "2.2 Stavke toka: značajke, greške, rizici i dug",
+      "file": "chapters/02-02-stavke-toka.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-brzina-toka-i-raspodjela-toka",
+      "title": "Brzina toka i raspodjela toka",
+      "heading": "2.3 Brzina toka i raspodjela toka",
+      "file": "chapters/02-03-brzina-toka-i-raspodjela-toka.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-vrijeme-toka-i-opterecenje-toka",
+      "title": "Vrijeme toka i opterećenje toka",
+      "heading": "2.4 Vrijeme toka i opterećenje toka",
+      "file": "chapters/02-04-vrijeme-toka-i-opterecenje-toka.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-ucinkovitost-toka-i-posao-u-tijeku",
+      "title": "Učinkovitost toka i posao u tijeku",
+      "heading": "2.5 Učinkovitost toka i posao u tijeku",
+      "file": "chapters/02-05-ucinkovitost-toka-i-posao-u-tijeku.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-i-njegove-komponente",
+      "title": "Cycle time i njegove komponente",
+      "heading": "2.6 Cycle time i njegove komponente",
+      "file": "chapters/02-06-cycle-time-i-njegove-komponente.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teorija-redova-cekanja",
+      "title": "Teorija redova čekanja",
+      "heading": "2.7 Teorija redova čekanja",
+      "file": "chapters/02-07-teorija-redova-cekanja.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-metrike-toka-vrijednosti",
+      "title": "Lean metrike toka vrijednosti",
+      "heading": "2.8 Lean metrike toka vrijednosti",
+      "file": "chapters/02-08-lean-metrike-toka-vrijednosti.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-metrike-pull-requesta-i-pregleda-koda",
+      "title": "Metrike pull requesta i pregleda koda",
+      "heading": "2.9 Metrike pull requesta i pregleda koda",
+      "file": "chapters/02-09-metrike-pull-requesta-i-pregleda-koda.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-dora-okvir-metrika",
+      "title": "DORA okvir metrika",
+      "heading": "2.10 DORA okvir metrika",
+      "file": "chapters/02-10-dora-okvir-metrika.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-uvod-u-metrike-iskustva-programera",
+      "title": "Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+      "heading": "3.0 Uvod u 3. dio: Iskustvo programera i okvir SPACE",
+      "file": "chapters/03-00-uvod-u-metrike-iskustva-programera.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-okvir-space",
+      "title": "Okvir SPACE",
+      "heading": "3.1 Okvir SPACE",
+      "file": "chapters/03-01-okvir-space.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-metrike-zadovoljstva-i-dobrobiti",
+      "title": "Metrike zadovoljstva i dobrobiti",
+      "heading": "3.2 Metrike zadovoljstva i dobrobiti",
+      "file": "chapters/03-02-metrike-zadovoljstva-i-dobrobiti.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-metrike-ucinka-i-zamjene-za-ishod",
+      "title": "Metrike učinka i zamjene za ishod",
+      "heading": "3.3 Metrike učinka i zamjene za ishod",
+      "file": "chapters/03-03-metrike-ucinka-i-zamjene-za-ishod.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-metrike-aktivnosti-i-njihova-ogranicenja",
+      "title": "Metrike aktivnosti i njihova ograničenja",
+      "heading": "3.4 Metrike aktivnosti i njihova ograničenja",
+      "file": "chapters/03-04-metrike-aktivnosti-i-njihova-ogranicenja.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-metrike-komunikacije-i-suradnje",
+      "title": "Metrike komunikacije i suradnje",
+      "heading": "3.5 Metrike komunikacije i suradnje",
+      "file": "chapters/03-05-metrike-komunikacije-i-suradnje.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi",
+      "title": "Učinkovitost i tok: dubinski rad i prekidi",
+      "heading": "3.6 Učinkovitost i tok: dubinski rad i prekidi",
+      "file": "chapters/03-06-ucinkovitost-i-tok-dubinski-rad-i-prekidi.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-ankete-o-iskustvu-programera-i-devex-metrike",
+      "title": "Ankete o iskustvu programera i DevEx metrike",
+      "heading": "3.7 Ankete o iskustvu programera i DevEx metrike",
+      "file": "chapters/03-07-ankete-o-iskustvu-programera-i-devex-metrike.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-uvod-u-metrike-koda-i-kvalitete",
+      "title": "Uvod u 4. dio: Metrike koda i kvalitete",
+      "heading": "4.0 Uvod u 4. dio: Metrike koda i kvalitete",
+      "file": "chapters/04-00-uvod-u-metrike-koda-i-kvalitete.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-metrike-slozenosti-koda",
+      "title": "Metrike složenosti koda",
+      "heading": "4.1 Metrike složenosti koda",
+      "file": "chapters/04-01-metrike-slozenosti-koda.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-pokrivenost-testovima-i-ucinkovitost-testova",
+      "title": "Pokrivenost testovima i učinkovitost testova",
+      "heading": "4.2 Pokrivenost testovima i učinkovitost testova",
+      "file": "chapters/04-02-pokrivenost-testovima-i-ucinkovitost-testova.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-promjene-koda-churn-i-analiza-zarista",
+      "title": "Promjene koda (churn) i analiza žarišta",
+      "heading": "4.3 Promjene koda (churn) i analiza žarišta",
+      "file": "chapters/04-03-promjene-koda-churn-i-analiza-zarista.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staticka-analiza-i-metrike-mirisa-koda",
+      "title": "Statička analiza i metrike mirisa koda",
+      "heading": "4.4 Statička analiza i metrike mirisa koda",
+      "file": "chapters/04-04-staticka-analiza-i-metrike-mirisa-koda.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-mjerenje-tehnickog-duga",
+      "title": "Mjerenje tehničkog duga",
+      "heading": "4.5 Mjerenje tehničkog duga",
+      "file": "chapters/04-05-mjerenje-tehnickog-duga.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-metrike-dokumentacije-i-znanja",
+      "title": "Metrike dokumentacije i znanja",
+      "heading": "4.6 Metrike dokumentacije i znanja",
+      "file": "chapters/04-06-metrike-dokumentacije-i-znanja.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-uvod-u-metrike-proizvoda-i-poslovanja",
+      "title": "Uvod u 5. dio: Metrike proizvoda i poslovanja",
+      "heading": "5.0 Uvod u 5. dio: Metrike proizvoda i poslovanja",
+      "file": "chapters/05-00-uvod-u-metrike-proizvoda-i-poslovanja.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete",
+      "title": "Stopa pobjeglih grešaka i bijegi kvalitete",
+      "heading": "5.1 Stopa pobjeglih grešaka i bijegi kvalitete",
+      "file": "chapters/05-01-stopa-pobjeglih-gresaka-i-bijegi-kvalitete.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-usvajanje-znacajki-i-metrike-koristenja",
+      "title": "Usvajanje značajki i metrike korištenja",
+      "heading": "5.2 Usvajanje značajki i metrike korištenja",
+      "file": "chapters/05-02-usvajanje-znacajki-i-metrike-koristenja.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-metrike-ishoda-za-kupce-i-poslovanje",
+      "title": "Metrike ishoda za kupce i poslovanje",
+      "heading": "5.3 Metrike ishoda za kupce i poslovanje",
+      "file": "chapters/05-03-metrike-ishoda-za-kupce-i-poslovanje.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-trosak-i-jedinicna-ekonomija-inzenjerstva",
+      "title": "Trošak i jedinična ekonomija inženjerstva",
+      "heading": "5.4 Trošak i jedinična ekonomija inženjerstva",
+      "file": "chapters/05-04-trosak-i-jedinicna-ekonomija-inzenjerstva.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-povrat-ulaganja-za-inzenjerske-inicijative",
+      "title": "Povrat ulaganja za inženjerske inicijative",
+      "heading": "5.5 Povrat ulaganja za inženjerske inicijative",
+      "file": "chapters/05-05-povrat-ulaganja-za-inzenjerske-inicijative.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti",
+      "title": "Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+      "heading": "6.0 Uvod u 6. dio: Metrike pouzdanosti, operacija i sigurnosti",
+      "file": "chapters/06-00-uvod-u-metrike-pouzdanosti-operacija-i-sigurnosti.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka",
+      "title": "Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+      "heading": "6.1 Pokazatelji razine usluge, ciljevi i proračuni pogrešaka",
+      "file": "chapters/06-01-pokazatelji-razine-usluge-ciljevi-i-proracuni-pogresaka.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak",
+      "title": "Metrike incidenata: otkrivanje, odgovor i oporavak",
+      "heading": "6.2 Metrike incidenata: otkrivanje, odgovor i oporavak",
+      "file": "chapters/06-02-metrike-incidenata-otkrivanje-odgovor-i-oporavak.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja",
+      "title": "Metrike dežurstva, kapaciteta i operativnog opterećenja",
+      "heading": "6.3 Metrike dežurstva, kapaciteta i operativnog opterećenja",
+      "file": "chapters/06-03-metrike-dezurstva-kapaciteta-i-operativnog-opterecenja.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima",
+      "title": "Metrike upravljanja sigurnošću i ranjivostima",
+      "heading": "6.4 Metrike upravljanja sigurnošću i ranjivostima",
+      "file": "chapters/06-04-metrike-upravljanja-sigurnoscu-i-ranjivostima.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-uvod-u-metrike-u-doba-umjetne-inteligencije",
+      "title": "Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+      "heading": "7.0 Uvod u 7. dio: Metrike u doba umjetne inteligencije",
+      "file": "chapters/07-00-uvod-u-metrike-u-doba-umjetne-inteligencije.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-pomak-paradigme-generativne-umjetne-inteligencije",
+      "title": "Pomak paradigme generativne umjetne inteligencije",
+      "heading": "7.1 Pomak paradigme generativne umjetne inteligencije",
+      "file": "chapters/07-01-pomak-paradigme-generativne-umjetne-inteligencije.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije",
+      "title": "Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+      "heading": "7.2 Mjerenje razvoja softvera uz pomoć umjetne inteligencije",
+      "file": "chapters/07-02-mjerenje-razvoja-softvera-uz-pomoc-umjetne-inteligencije.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete",
+      "title": "Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+      "heading": "7.3 Rizici napuhivanja metrika i razvodnjavanja kvalitete",
+      "file": "chapters/07-03-rizici-napuhivanja-metrika-i-razvodnjavanja-kvalitete.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda",
+      "title": "Telemetrija ishoda kao nova sjeverna zvijezda",
+      "heading": "7.4 Telemetrija ishoda kao nova sjeverna zvijezda",
+      "file": "chapters/07-04-telemetrija-ishoda-kao-nova-sjeverna-zvijezda.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-uvod-u-izgradnju-programa-metrika",
+      "title": "Uvod u 8. dio: Izgradnja programa metrika",
+      "heading": "8.0 Uvod u 8. dio: Izgradnja programa metrika",
+      "file": "chapters/08-00-uvod-u-izgradnju-programa-metrika.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika",
+      "title": "Oblikovanje inženjerske nadzorne ploče metrika",
+      "heading": "8.1 Oblikovanje inženjerske nadzorne ploče metrika",
+      "file": "chapters/08-01-oblikovanje-inzenjerske-nadzorne-ploce-metrika.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-pejzaz-alata-izgraditi-ili-kupiti",
+      "title": "Pejzaž alata: izgraditi ili kupiti",
+      "heading": "8.2 Pejzaž alata: izgraditi ili kupiti",
+      "file": "chapters/08-02-pejzaz-alata-izgraditi-ili-kupiti.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-uvodenje-metrika-bez-stvaranja-straha",
+      "title": "Uvođenje metrika bez stvaranja straha",
+      "heading": "8.3 Uvođenje metrika bez stvaranja straha",
+      "file": "chapters/08-03-uvodenje-metrika-bez-stvaranja-straha.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-model-zrelosti-za-programe-inzenjerskih-metrika",
+      "title": "Model zrelosti za programe inženjerskih metrika",
+      "heading": "8.4 Model zrelosti za programe inženjerskih metrika",
+      "file": "chapters/08-04-model-zrelosti-za-programe-inzenjerskih-metrika.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-plan-puta-postupnog-usvajanja",
+      "title": "Plan puta postupnog usvajanja",
+      "heading": "8.5 Plan puta postupnog usvajanja",
+      "file": "chapters/08-05-plan-puta-postupnog-usvajanja.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-dodaci",
+      "title": "Dodaci",
+      "heading": "9.0 Dodaci",
+      "file": "chapters/09-00-dodaci.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-pojmovnik",
+      "title": "Pojmovnik",
+      "heading": "9.1 Pojmovnik",
+      "file": "chapters/09-01-pojmovnik.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-referenca-definicija-i-formula-metrika",
+      "title": "Referenca definicija i formula metrika",
+      "heading": "9.2 Referenca definicija i formula metrika",
+      "file": "chapters/09-02-referenca-definicija-i-formula-metrika.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontrolni-popisi",
+      "title": "Kontrolni popisi",
+      "heading": "9.3 Kontrolni popisi",
+      "file": "chapters/09-03-kontrolni-popisi.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-predlosci",
+      "title": "Predlošci",
+      "heading": "9.4 Predlošci",
+      "file": "chapters/09-04-predlosci.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-samoprocjena-zrelosti",
+      "title": "Samoprocjena zrelosti",
+      "heading": "9.5 Samoprocjena zrelosti",
+      "file": "chapters/09-05-samoprocjena-zrelosti.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-reference-i-dodatna-literatura",
+      "title": "Reference i dodatna literatura",
+      "heading": "9.6 Reference i dodatna literatura",
+      "file": "chapters/09-06-reference-i-dodatna-literatura.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-kazalo",
+      "title": "Kazalo",
+      "heading": "9.7 Kazalo",
+      "file": "chapters/09-07-kazalo.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "Uvod",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "Sadržaj",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "Što su metrike softverskog inženjerstva?",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "Primjer: specifikacija nadzorne ploče za nadzornu ploču metrika isporuke",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "Primjer: povelja o metrikama za tim platforme plaćanja",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "Autorstvo: pisanje i uređivanje tema",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "Predložak teme (zajednički)",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "Navigacija: kako rade generirane datoteke",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "Indeks dijelova (zajednička referenca)",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "Pravila stila (zajednička, provediva)",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "Testiranje: paket za provjeru",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Popis promjena",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

@@ -518,6 +518,13 @@
       "examples": "peldak",
       "contributing": "hozzajarulas",
       "project": "projekt"
+    },
+    "da-dk": {
+      "chapters": "emner",
+      "front-matter": "forord",
+      "examples": "eksempler",
+      "contributing": "bidrag",
+      "project": "projekt"
     }
   }
 }

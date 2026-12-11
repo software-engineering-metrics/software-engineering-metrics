@@ -663,6 +663,15 @@ export const HERO = {
   "examples": "Kidolgozott példák",
   "contents": "Tartalom",
   "translations": "Fordítások: "
+ },
+ "da-dk": {
+  "headline": "Mål softwareudvikling godt.",
+  "tagline": "Gratis · åben · specifikationsdrevet",
+  "intro": "En arbejdsbog om at vælge metrikker, der afspejler reelle resultater frem for aktivitet: Flow Framework, SPACE-frameworket, køteori og DORA-metrikker, kode- og kvalitetsmetrikker, produkt- og forretningsresultater, pålidelighed og sikkerhed, samt hvordan generativ AI ændrer, hvad disse tal betyder.",
+  "start": "Begynd at læse",
+  "examples": "Gennemarbejdede eksempler",
+  "contents": "Indhold",
+  "translations": "Oversættelser: "
  }
 };
 
@@ -739,5 +748,6 @@ export const ENDONYMS = {
  "fi-001": "Suomi",
  "fi-fi": "Suomi (Suomi)",
  "hu-001": "Magyar",
- "hu-hu": "Magyar (Magyarország)"
+ "hu-hu": "Magyar (Magyarország)",
+ "da-dk": "Dansk (Danmark)"
 };

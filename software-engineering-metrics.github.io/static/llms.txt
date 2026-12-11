@@ -164,6 +164,7 @@ The book is published in several locales. The English locale below is the defaul
 - [Suomi (Suomi) (fi-fi)](https://software-engineering-metrics.github.io/fi-fi/)
 - [Magyar (hu-001)](https://software-engineering-metrics.github.io/hu-001/)
 - [Magyar (Magyarország) (hu-hu)](https://software-engineering-metrics.github.io/hu-hu/)
+- [Dansk (Danmark) (da-dk)](https://software-engineering-metrics.github.io/da-dk/)
 
 ## For contributors and agents
 

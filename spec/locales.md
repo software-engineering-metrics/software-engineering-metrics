@@ -2,7 +2,7 @@
 
 The book is published in four English spelling-variant locales, each a
 complete copy of every topic, front-matter file, example, contributing guide,
-and project file, differing only in spelling, plus 52 hand-translated locales
+and project file, differing only in spelling, plus 74 hand-translated locales
 (see "Translated locales" below). All four keep identical structure, section order, word
 counts, and file names; see [structure.md](structure.md) and
 [conventions.md](conventions.md), which govern all four equally.
@@ -91,7 +91,7 @@ adding a topic, before `just test`.
 
 ## Translated locales
 
-Sixty-nine hand-translated locales (a different language, with their own
+74 hand-translated locales (a different language, with their own
 slugs) are complete, eight of them new languages (Bulgarian, Czech, Polish,
 Romanian, Ukrainian, Hebrew, Finnish and Hungarian, with country copies `bg-bg`,
 `cs-cz`, `pl-pl`, `ro-ro`, `fi-fi` and `hu-hu`) and `fr-be`, `fr-lu` and `nl-be` copies of `fr-fr` and `nl-nl`. Each has all 63 topics plus the other four sections,
@@ -105,7 +105,7 @@ titles. None is touched by `tools/localize.py`.
 | Arabic | `ar-001`, `ar-eg`, `ar-dz` | identical copies; `ar-eg` is the hand translation; `ar-dz` is a regional locale |
 | Bengali | `bn-001`, `bn-bd`, `bn-in` | identical copies; `bn-bd` is the hand translation; `bn-in` is a regional locale |
 | Welsh | `cy-001`, `cy-gb` | identical copies; `cy-001` is the hand translation |
-| Danish | `da-001` | single locale, hand translation |
+| Danish | `da-001`, `da-dk` | identical copies; `da-001` is the hand translation |
 | German | `de-001`, `de-de` | identical copies; `de-de` is the hand translation |
 | Spanish | `es-001`, `es-es`, `es-mx` | `es-es` started as a copy of `es-001` plus a terminology pass (below); `es-mx` is a regional locale |
 | French | `fr-001`, `fr-fr`, `fr-ca` | identical copies; `fr-fr` is the hand translation; `fr-ca` is a regional locale |
@@ -145,7 +145,7 @@ from. Welsh terminology follows the Welsh Government's TermCymru list.
 
 Every `-001` locale is wired into the site's `SERVED_LOCALE_CODES`
 (`scripts/locales.mjs`), plus `cy-gb`, `zh-cn`, `ja-jp`, `ko-kr`, `is-is`,
-`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr` and `th-th`. The other country-tagged locales
+`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr`, `th-th` and `da-dk`. The other country-tagged locales
 (`ar-eg`, `ar-dz`, `bn-bd`, `bn-in`, `de-de`, `es-es`, `es-mx`, `fr-fr`, `fr-ca`, `id-my`, `pt-pt`, `pt-br`, `ru-ru`, `ru-by`) exist
 on disk but are not served. A missing
 section degrades gracefully on the site (an empty list, or a fallback to

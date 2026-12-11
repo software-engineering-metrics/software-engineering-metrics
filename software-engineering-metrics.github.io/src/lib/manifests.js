@@ -63,6 +63,7 @@ import fi001 from './manifest/fi-001.json';
 import fiFi from './manifest/fi-fi.json';
 import hu001 from './manifest/hu-001.json';
 import huHu from './manifest/hu-hu.json';
+import daDk from './manifest/da-dk.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -157,7 +158,8 @@ const MANIFESTS = {
   'fi-001': fi001,
   'fi-fi': fiFi,
   'hu-001': hu001,
-  'hu-hu': huHu
+  'hu-hu': huHu,
+  'da-dk': daDk
 };
 
 /**

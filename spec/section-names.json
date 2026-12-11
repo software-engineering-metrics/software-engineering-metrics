@@ -525,6 +525,13 @@
       "examples": "eksempler",
       "contributing": "bidrag",
       "project": "projekt"
+    },
+    "ur-pk": {
+      "chapters": "موضوعات",
+      "front-matter": "ابتدائی-مواد",
+      "examples": "مثالیں",
+      "contributing": "شراکت",
+      "project": "منصوبہ"
     }
   }
 }

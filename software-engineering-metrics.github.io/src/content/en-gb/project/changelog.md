@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added `ur-pk` (Urdu, Pakistan) as an identical copy of `ur-001`, wired into the site and served at `/ur-pk/`.
 - Added `da-dk` (Danish, Denmark) as an identical copy of `da-001`, wired into the site and served at `/da-dk/`.
 - Added Bulgarian (`bg-001`, `bg-bg`), Czech (`cs-001`, `cs-cz`), Polish (`pl-001`, `pl-pl`), Romanian (`ro-001`, `ro-ro`), Ukrainian (`uk-001`) and Hebrew (`he-001`) as complete translated locales: all 63 topics and every other section, with matching `.locale-peer-id` sidecars; each `-xx` country locale is an identical copy of its `-001`. Also added `fr-be` and `fr-lu` (copies of `fr-fr`) and `nl-be` (a copy of `nl-nl`). All thirteen are wired into the site. These are AI-generated drafts that have not been reviewed by fluent speakers. Finnish (`fi-001`, `fi-fi`) and Hungarian (`hu-001`, `hu-hu`) were completed afterwards and are wired in the same way.
 - Added Turkish (`tr-tr`) and Thai (`th-th`) as complete translated locales, each with an identical copy (`tr-001`, `th-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. All four are wired into the site and served at `/tr-tr/`, `/tr-001/`, `/th-th/` and `/th-001/`. `it-it` and `it-001` already existed. These are AI-generated drafts that have not been reviewed by fluent Turkish or Thai speakers.

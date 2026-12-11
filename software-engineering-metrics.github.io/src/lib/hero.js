@@ -672,6 +672,15 @@ export const HERO = {
   "examples": "Gennemarbejdede eksempler",
   "contents": "Indhold",
   "translations": "Oversættelser: "
+ },
+ "ur-pk": {
+  "headline": "سافٹ ویئر انجینئرنگ کو اچھی طرح ناپیں۔",
+  "tagline": "مفت · کھلا · تفصیلات پر مبنی",
+  "intro": "ایسے میٹرکس کے انتخاب پر ایک عملی کتاب جو سرگرمی کے بجائے حقیقی نتائج کی عکاسی کریں: فلو فریم ورک، SPACE فریم ورک، قطار کا نظریہ اور DORA میٹرکس، کوڈ اور معیار کے میٹرکس، مصنوعات اور کاروباری نتائج، قابلِ اعتماد اور سلامتی، اور یہ کہ جنریٹو اے آئی ان اعداد کے معنی کو کیسے بدل رہا ہے۔",
+  "start": "پڑھنا شروع کریں",
+  "examples": "حل شدہ مثالیں",
+  "contents": "فہرست",
+  "translations": "تراجم: "
  }
 };
 
@@ -749,5 +758,6 @@ export const ENDONYMS = {
  "fi-fi": "Suomi (Suomi)",
  "hu-001": "Magyar",
  "hu-hu": "Magyar (Magyarország)",
- "da-dk": "Dansk (Danmark)"
+ "da-dk": "Dansk (Danmark)",
+ "ur-pk": "اردو (پاکستان)"
 };

@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Fixed the site deploy, which had been failing on a mis-nested Finnish home-page entry and a type error, so newer locales such as Estonian were not being published. Fixed the `et-001` and `fa-001` change logs, which listed their own web address twice.
 - Added Irish (`ga-ie`) as a complete translated locale, with an identical copy (`ga-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/ga-ie/` and `/ga-001/`. This is an AI-generated draft that has not been reviewed by a fluent Irish speaker.
 - Added Persian (`fa-ir`) as a complete translated locale, with an identical copy (`fa-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/fa-ir/` and `/fa-001/`. This is an AI-generated draft that has not been reviewed by a fluent Persian speaker.
 - Added Estonian (`et-ee`) as a complete translated locale, with an identical copy (`et-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/et-ee/` and `/et-001/`. This is an AI-generated draft that has not been reviewed by a fluent Estonian speaker.

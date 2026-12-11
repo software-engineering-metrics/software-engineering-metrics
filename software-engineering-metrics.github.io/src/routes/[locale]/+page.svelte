@@ -10,7 +10,7 @@
   let manifest = $derived(getManifest(page.params.locale));
   let t = $derived(ui(page.params.locale));
   let hero = $derived(HERO[/** @type {string} */ (page.params.locale)] ?? HERO['en-001']);
-  let tiles = $derived(tilesFor(page.params.locale));
+  let tiles = $derived(tilesFor(/** @type {string} */ (page.params.locale)));
   // Each tile links to the chapter in this locale, else to the English chapter.
   let tileHrefs = $derived(
     TILE_TOPICS.map((decimal) => {

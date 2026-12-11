@@ -623,28 +623,24 @@ export const HERO = {
   "translations": "Vertalingen: "
  },
  "fi-001": {
-  "fi-001": {
-   "headline": "Mittaa ohjelmistotuotantoa oikein.",
-   "tagline": "Ilmainen · avoin · määrittelylähtöinen",
-   "intro": "Käytännönläheinen kirja sellaisten mittarien valinnasta, jotka kertovat todellisista tuloksista eivätkä pelkästä aktiivisuudesta: Flow Framework, SPACE-viitekehys, jonoteoria ja DORA-mittarit, koodin ja laadun mittarit, tuote- ja liiketoimintatulokset, luotettavuus ja tietoturva sekä se, miten generatiivinen tekoäly muuttaa näiden lukujen merkitystä.",
-   "start": "Aloita lukeminen",
-   "examples": "Läpikäydyt esimerkit",
-   "contents": "Sisältö",
-   "translations": "Käännökset: ",
-   "label": "Suomi"
-  }
+  "headline": "Mittaa ohjelmistotuotantoa oikein.",
+  "tagline": "Ilmainen · avoin · määrittelylähtöinen",
+  "intro": "Käytännönläheinen kirja sellaisten mittarien valinnasta, jotka kertovat todellisista tuloksista eivätkä pelkästä aktiivisuudesta: Flow Framework, SPACE-viitekehys, jonoteoria ja DORA-mittarit, koodin ja laadun mittarit, tuote- ja liiketoimintatulokset, luotettavuus ja tietoturva sekä se, miten generatiivinen tekoäly muuttaa näiden lukujen merkitystä.",
+  "start": "Aloita lukeminen",
+  "examples": "Läpikäydyt esimerkit",
+  "contents": "Sisältö",
+  "translations": "Käännökset: ",
+  "label": "Suomi"
  },
  "fi-fi": {
-  "fi-001": {
-   "headline": "Mittaa ohjelmistotuotantoa oikein.",
-   "tagline": "Ilmainen · avoin · määrittelylähtöinen",
-   "intro": "Käytännönläheinen kirja sellaisten mittarien valinnasta, jotka kertovat todellisista tuloksista eivätkä pelkästä aktiivisuudesta: Flow Framework, SPACE-viitekehys, jonoteoria ja DORA-mittarit, koodin ja laadun mittarit, tuote- ja liiketoimintatulokset, luotettavuus ja tietoturva sekä se, miten generatiivinen tekoäly muuttaa näiden lukujen merkitystä.",
-   "start": "Aloita lukeminen",
-   "examples": "Läpikäydyt esimerkit",
-   "contents": "Sisältö",
-   "translations": "Käännökset: ",
-   "label": "Suomi"
-  }
+  "headline": "Mittaa ohjelmistotuotantoa oikein.",
+  "tagline": "Ilmainen · avoin · määrittelylähtöinen",
+  "intro": "Käytännönläheinen kirja sellaisten mittarien valinnasta, jotka kertovat todellisista tuloksista eivätkä pelkästä aktiivisuudesta: Flow Framework, SPACE-viitekehys, jonoteoria ja DORA-mittarit, koodin ja laadun mittarit, tuote- ja liiketoimintatulokset, luotettavuus ja tietoturva sekä se, miten generatiivinen tekoäly muuttaa näiden lukujen merkitystä.",
+  "start": "Aloita lukeminen",
+  "examples": "Läpikäydyt esimerkit",
+  "contents": "Sisältö",
+  "translations": "Käännökset: ",
+  "label": "Suomi"
  },
  "hu-001": {
   "headline": "A szoftverfejlesztés mérése jól.",

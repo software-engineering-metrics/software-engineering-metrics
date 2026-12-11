@@ -623,6 +623,20 @@
       "examples": "ઉદાહરણો",
       "contributing": "યોગદાન",
       "project": "પ્રોજેક્ટ"
+    },
+    "ha-ng": {
+      "chapters": "batutuwa",
+      "front-matter": "gabatarwa",
+      "examples": "misalai",
+      "contributing": "gudunmawa",
+      "project": "aiki"
+    },
+    "ha-001": {
+      "chapters": "batutuwa",
+      "front-matter": "gabatarwa",
+      "examples": "misalai",
+      "contributing": "gudunmawa",
+      "project": "aiki"
     }
   }
 }

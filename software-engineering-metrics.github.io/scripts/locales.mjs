@@ -84,7 +84,9 @@ export const LOCALE_LABELS = {
   'ga-ie': 'Gaeilge (Éire)',
   'ga-001': 'Gaeilge',
   'gu-in': 'ગુજરાતી (ભારત)',
-  'gu-001': 'ગુજરાતી'
+  'gu-001': 'ગુજરાતી',
+  'ha-ng': 'Hausa (Najeriya)',
+  'ha-001': 'Hausa'
 };
 
 /** @param {string} code */
@@ -181,7 +183,9 @@ const SERVED_LOCALE_CODES = [
   'ga-ie',
   'ga-001',
   'gu-in',
-  'gu-001'
+  'gu-001',
+  'ha-ng',
+  'ha-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

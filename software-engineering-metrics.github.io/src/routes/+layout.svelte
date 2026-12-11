@@ -3,6 +3,9 @@
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
   import PickerBar from '@lilydesignsystem/svelte-picker-bar';
+  // The picker menus' option lists are left empty while prerendering: written
+  // into every page they bloat the build past GitHub Pages' 1 GB limit.
+  import { browser } from '$app/env';
   import Sidebar from '#lib/Sidebar.svelte';
   import { LOCALE_CODES, LOCALE_LABELS, DEFAULT_LOCALE, localePrefix } from '#lib/locales.js';
   import { ui } from '#lib/i18n.js';
@@ -101,9 +104,9 @@
       linkProps={{ navigate: goto }}
       searchProps={{ navigate: goto }}
       themesUrl="/assets/themes/"
-      themes={['light', 'dark']}
+      themes={browser ? ['light', 'dark'] : []}
       themeProps={{ storageKey: 'lily-theme', detectFromSystem: true }}
-      locales={LOCALE_CODES}
+      locales={browser ? LOCALE_CODES : []}
       localeProps={{ value: pickerLocale, onChange: onLocaleChange, localeLabels: LOCALE_LABELS }}
       textSizeProps={{ storageKey: 'lily-text-size', defaultValue: 'normal' }}
       shareTargets={[

@@ -78,6 +78,8 @@ import gaIe from './manifest/ga-ie.json';
 import ga001 from './manifest/ga-001.json';
 import guIn from './manifest/gu-in.json';
 import gu001 from './manifest/gu-001.json';
+import haNg from './manifest/ha-ng.json';
+import ha001 from './manifest/ha-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -187,7 +189,9 @@ const MANIFESTS = {
   'ga-ie': gaIe,
   'ga-001': ga001,
   'gu-in': guIn,
-  'gu-001': gu001
+  'gu-001': gu001,
+  'ha-ng': haNg,
+  'ha-001': ha001
 };
 
 /**

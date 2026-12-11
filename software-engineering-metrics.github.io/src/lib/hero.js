@@ -794,6 +794,24 @@ export const HERO = {
   "examples": "કામ કરેલાં ઉદાહરણો",
   "contents": "વિષયસૂચિ",
   "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "headline": "Auna injiniyan software da kyau.",
+  "tagline": "Kyauta · Buɗaɗɗe · Ƙayyadaddun ne ke jagorantarsa",
+  "intro": "Littafi ga ƙwararru game da zaɓar ma'auni da suke nuna ainihin sakamako maimakon ayyuka: Flow Framework, tsarin SPACE, ka'idar layi da ma'aunan DORA, ma'aunan lamba da inganci, sakamakon samfuri da kasuwanci, dogaro da tsaro, da yadda AI mai ƙirƙira take canza ma'anar waɗannan lambobi.",
+  "start": "Fara karatu",
+  "examples": "Misalai da aka yi aiki a kansu",
+  "contents": "Teburin abubuwan da ke ciki",
+  "translations": "Fassarori: "
+ },
+ "ha-001": {
+  "headline": "Auna injiniyan software da kyau.",
+  "tagline": "Kyauta · Buɗaɗɗe · Ƙayyadaddun ne ke jagorantarsa",
+  "intro": "Littafi ga ƙwararru game da zaɓar ma'auni da suke nuna ainihin sakamako maimakon ayyuka: Flow Framework, tsarin SPACE, ka'idar layi da ma'aunan DORA, ma'aunan lamba da inganci, sakamakon samfuri da kasuwanci, dogaro da tsaro, da yadda AI mai ƙirƙira take canza ma'anar waɗannan lambobi.",
+  "start": "Fara karatu",
+  "examples": "Misalai da aka yi aiki a kansu",
+  "contents": "Teburin abubuwan da ke ciki",
+  "translations": "Fassarori: "
  }
 };
 
@@ -885,5 +903,7 @@ export const ENDONYMS = {
  "ga-ie": "Gaeilge (Éire)",
  "ga-001": "Gaeilge",
  "gu-in": "ગુજરાતી (ભારત)",
- "gu-001": "ગુજરાતી"
+ "gu-001": "ગુજરાતી",
+ "ha-ng": "Hausa (Najeriya)",
+ "ha-001": "Hausa"
 };

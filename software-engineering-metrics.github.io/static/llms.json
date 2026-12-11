@@ -24806,6 +24806,650 @@
      "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-07-અનુક્રમણિકા/"
     }
    ]
+  },
+  {
+   "code": "ha-ng",
+   "label": "Hausa (Najeriya)",
+   "home": "https://software-engineering-metrics.github.io/ha-ng/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Gabatarwa ga Sashe na 1: Tushen Aunawa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-00-tushen-aunawa/"
+    },
+    {
+     "number": "1.1",
+     "title": "Me ya sa za a auna injiniyancin manhaja",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-01-me-ya-sa-za-a-auna-injiniyancin-manhaja/"
+    },
+    {
+     "number": "1.2",
+     "title": "Dokar Goodhart da ilimin halayyar ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-02-dokar-goodhart-da-ilimin-halayyar-maauni/"
+    },
+    {
+     "number": "1.3",
+     "title": "Sakamako a kan fitarwa: zaɓar abin da za a auna",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-03-sakamako-a-kan-fitarwa/"
+    },
+    {
+     "number": "1.4",
+     "title": "Gudanarwa da mallakar ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-04-gudanarwa-da-mallakar-maauni/"
+    },
+    {
+     "number": "1.5",
+     "title": "Majiyoyin bayanai da na'urorin aunawa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-05-majiyoyin-bayanai-da-naurorin-aunawa/"
+    },
+    {
+     "number": "1.6",
+     "title": "Ilimin ƙididdiga don ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/01-06-ilimin-kididdiga-don-maaunan-injiniya/"
+    },
+    {
+     "number": "2.0",
+     "title": "Gabatarwa ga Sashe na 2: Ma'aunan Gudana",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-00-gabatarwa-ga-maaunan-gudana/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow items: fasalulluka, lahani, haɗari, da bashi",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-02-flow-items-fasalulluka-lahani-haddari-da-bashi/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow velocity da flow distribution",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-03-flow-velocity-da-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow time da flow load",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-04-flow-time-da-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Ingancin gudana (flow efficiency) da aiki a cikin tsari",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-05-ingancin-gudana-da-aiki-a-cikin-tsari/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time da sassansa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-06-cycle-time-da-sassansa/"
+    },
+    {
+     "number": "2.7",
+     "title": "Ka'idar layi (queueing theory)",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-07-ka-idar-layi/"
+    },
+    {
+     "number": "2.8",
+     "title": "Ma'aunan Lean value stream",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-08-maaunan-lean-value-stream/"
+    },
+    {
+     "number": "2.9",
+     "title": "Ma'aunan pull request da bitar lamba",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-09-ma-aunan-pull-request-da-bitar-lamba/"
+    },
+    {
+     "number": "2.10",
+     "title": "Tsarin ma'aunan DORA",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/02-10-tsarin-dora-metrics/"
+    },
+    {
+     "number": "3.0",
+     "title": "Gabatarwa ga Sashe na 3: Ƙwarewar Mai Haɓakawa da Tsarin SPACE",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-00-gabatarwa-ga-kwarewar-mai-hadakawa/"
+    },
+    {
+     "number": "3.1",
+     "title": "Tsarin SPACE",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-01-tsarin-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Ma'aunan gamsuwa da jin daɗi",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-02-maaunan-gamsuwa-da-jin-dadi/"
+    },
+    {
+     "number": "3.3",
+     "title": "Ma'aunan aiki da wakilan sakamako",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-03-maaunan-aiki-da-wakilan-sakamako/"
+    },
+    {
+     "number": "3.4",
+     "title": "Ma'aunan ayyuka da iyakokinsu",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-04-maaunan-ayyuka-da-iyakokinsu/"
+    },
+    {
+     "number": "3.5",
+     "title": "Ma'aunan sadarwa da haɗin kai",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-05-maaunan-sadarwa-da-hadin-kai/"
+    },
+    {
+     "number": "3.6",
+     "title": "Inganci da gudana: aiki mai zurfi da katsewa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-06-inganci-da-gudana-aiki-mai-zurfi-da-katsewa/"
+    },
+    {
+     "number": "3.7",
+     "title": "Binciken ƙwarewar mai haɓakawa da ma'aunan DevEx",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/03-07-binciken-kwarewar-mai-hadakawa-da-maaunan-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Gabatarwa ga Sashe na 4: Ma'aunan Lamba da Inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-00-gabatarwa-ga-maaunan-lamba-da-inganci/"
+    },
+    {
+     "number": "4.1",
+     "title": "Ma'aunan sarƙaƙiyar lamba",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-01-maaunan-sarkakiyar-lamba/"
+    },
+    {
+     "number": "4.2",
+     "title": "Gwajin lamba (test coverage) da ingancin gwaji",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-02-gwajin-lamba-test-coverage-da-ingancin-gwaji/"
+    },
+    {
+     "number": "4.3",
+     "title": "Churn na lamba da nazarin hotspot",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-03-churn-na-lamba-da-nazarin-hotspot/"
+    },
+    {
+     "number": "4.4",
+     "title": "Nazarin tsaye da ma'aunan code smell",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-04-nazarin-tsaye-da-maaunan-code-smell/"
+    },
+    {
+     "number": "4.5",
+     "title": "Auna bashin fasaha",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-05-auna-bashin-fasaha/"
+    },
+    {
+     "number": "4.6",
+     "title": "Ma'aunan takardu da ilimi",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/04-06-maaunan-takardu-da-ilimi/"
+    },
+    {
+     "number": "5.0",
+     "title": "Gabatarwa ga Sashe na 5: Ma'aunan Samfuri da Kasuwanci",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-00-gabatarwa-ga-maaunan-samfuri-da-kasuwanci/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ƙimar lahani da suka tsere da tserewar inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-01-kimar-lahani-da-suka-tsere-da-tserewar-inganci/"
+    },
+    {
+     "number": "5.2",
+     "title": "Ɗaukar fasali da ma'aunan amfani",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-02-daukar-fasali-da-maaunan-amfani/"
+    },
+    {
+     "number": "5.3",
+     "title": "Ma'aunan sakamakon abokin ciniki da kasuwanci",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-03-maaunan-sakamakon-abokin-ciniki-da-kasuwanci/"
+    },
+    {
+     "number": "5.4",
+     "title": "Farashi da tattalin arzikin naúra na injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-04-farashi-da-tattalin-arzikin-naura-na-injiniya/"
+    },
+    {
+     "number": "5.5",
+     "title": "Dawowar jari ga shirye-shiryen injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/05-05-dawowar-jari-ga-shirye-shiryen-injiniya/"
+    },
+    {
+     "number": "6.0",
+     "title": "Gabatarwa ga Sashe na 6: Ma'aunan Dogaro, Ayyuka da Tsaro",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/06-00-gabatarwa-ga-maaunan-dogaro-ayyuka-da-tsaro/"
+    },
+    {
+     "number": "6.1",
+     "title": "Alamomin matakin hidima, maƙasudai, da kasafin kuskure",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/06-01-alamomin-matakin-hidima-maqasudai-da-kasafin-kuskure/"
+    },
+    {
+     "number": "6.2",
+     "title": "Ma'aunan matsala: ganowa, amsawa, da murmurewa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/06-02-maaunan-matsala-ganowa-amsawa-da-murmurewa/"
+    },
+    {
+     "number": "6.3",
+     "title": "Ma'aunan aikin kira, ƙarfin tsari, da nauyin ayyuka",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/06-03-maaunan-aikin-kira-qarfin-tsari-da-nauyin-ayyuka/"
+    },
+    {
+     "number": "6.4",
+     "title": "Ma'aunan tsaro da sarrafa rauni",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/06-04-maaunan-tsaro-da-sarrafa-rauni/"
+    },
+    {
+     "number": "7.0",
+     "title": "Gabatarwa ga Sashe na 7: Ma'auni a Zamanin AI",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/07-00-gabatarwa-ga-maaunan-zamanin-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Sauyin tsarin AI na samarwa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/07-01-sauyin-tsarin-ai-na-samarwa/"
+    },
+    {
+     "number": "7.2",
+     "title": "Auna ci gaban software da AI ke taimakawa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/07-02-auna-ci-gaban-software-da-ai-ke-taimakawa/"
+    },
+    {
+     "number": "7.3",
+     "title": "Haɗarin ƙara ma'auni da raunin inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/07-03-haddarin-qara-maaunai-da-raunin-inganci/"
+    },
+    {
+     "number": "7.4",
+     "title": "Bayanan sakamako a matsayin sabon tauraron jagora",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/07-04-bayanan-sakamako-a-matsayin-sabon-tauraron-jagora/"
+    },
+    {
+     "number": "8.0",
+     "title": "Gabatarwa ga Sashe na 8: Gina Shirin Ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-00-gabatarwa-ga-gina-shirin-maaunai/"
+    },
+    {
+     "number": "8.1",
+     "title": "Ƙirar allon bayanan ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-01-tsarin-allon-bayanan-maaunan-injiniya/"
+    },
+    {
+     "number": "8.2",
+     "title": "Yanayin kayan aiki: gina ko saya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-02-yanayin-kayan-aiki-gina-ko-saya/"
+    },
+    {
+     "number": "8.3",
+     "title": "Fitar da ma'auni ba tare da haifar da tsoro ba",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-03-fitar-da-maaunai-ba-tare-da-haifar-da-tsoro-ba/"
+    },
+    {
+     "number": "8.4",
+     "title": "Samfurin balaga don shirye-shiryen ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-04-samfurin-balaga-don-shirye-shiryen-maaunan-injiniya/"
+    },
+    {
+     "number": "8.5",
+     "title": "Taswirar ɗaukar mataki-mataki",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/08-05-taswirar-daukar-mataki-mataki/"
+    },
+    {
+     "number": "9.0",
+     "title": "Ƙarin Bayanai",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-00-qarin-bayanai/"
+    },
+    {
+     "number": "9.1",
+     "title": "Ƙamus",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-01-qamus/"
+    },
+    {
+     "number": "9.2",
+     "title": "Ma'anonin ma'auni da tarin dabaru",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-02-maanonin-maaunai-da-tarin-dabaru/"
+    },
+    {
+     "number": "9.3",
+     "title": "Jerin dubawa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-03-jerin-dubawa/"
+    },
+    {
+     "number": "9.4",
+     "title": "Samfura",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-04-samfura/"
+    },
+    {
+     "number": "9.5",
+     "title": "Tantance kai na balaga",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-05-tantance-kai-na-balaga/"
+    },
+    {
+     "number": "9.6",
+     "title": "Majiyoyi da ƙarin karatu",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-06-majiyoyi-da-qarin-karatu/"
+    },
+    {
+     "number": "9.7",
+     "title": "Fihirisa",
+     "url": "https://software-engineering-metrics.github.io/ha-ng/chapters/09-07-fihirisa/"
+    }
+   ]
+  },
+  {
+   "code": "ha-001",
+   "label": "Hausa",
+   "home": "https://software-engineering-metrics.github.io/ha-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Gabatarwa ga Sashe na 1: Tushen Aunawa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-00-tushen-aunawa/"
+    },
+    {
+     "number": "1.1",
+     "title": "Me ya sa za a auna injiniyancin manhaja",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-01-me-ya-sa-za-a-auna-injiniyancin-manhaja/"
+    },
+    {
+     "number": "1.2",
+     "title": "Dokar Goodhart da ilimin halayyar ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-02-dokar-goodhart-da-ilimin-halayyar-maauni/"
+    },
+    {
+     "number": "1.3",
+     "title": "Sakamako a kan fitarwa: zaɓar abin da za a auna",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-03-sakamako-a-kan-fitarwa/"
+    },
+    {
+     "number": "1.4",
+     "title": "Gudanarwa da mallakar ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-04-gudanarwa-da-mallakar-maauni/"
+    },
+    {
+     "number": "1.5",
+     "title": "Majiyoyin bayanai da na'urorin aunawa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-05-majiyoyin-bayanai-da-naurorin-aunawa/"
+    },
+    {
+     "number": "1.6",
+     "title": "Ilimin ƙididdiga don ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/01-06-ilimin-kididdiga-don-maaunan-injiniya/"
+    },
+    {
+     "number": "2.0",
+     "title": "Gabatarwa ga Sashe na 2: Ma'aunan Gudana",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-00-gabatarwa-ga-maaunan-gudana/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow items: fasalulluka, lahani, haɗari, da bashi",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-02-flow-items-fasalulluka-lahani-haddari-da-bashi/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow velocity da flow distribution",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-03-flow-velocity-da-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow time da flow load",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-04-flow-time-da-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Ingancin gudana (flow efficiency) da aiki a cikin tsari",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-05-ingancin-gudana-da-aiki-a-cikin-tsari/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time da sassansa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-06-cycle-time-da-sassansa/"
+    },
+    {
+     "number": "2.7",
+     "title": "Ka'idar layi (queueing theory)",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-07-ka-idar-layi/"
+    },
+    {
+     "number": "2.8",
+     "title": "Ma'aunan Lean value stream",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-08-maaunan-lean-value-stream/"
+    },
+    {
+     "number": "2.9",
+     "title": "Ma'aunan pull request da bitar lamba",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-09-ma-aunan-pull-request-da-bitar-lamba/"
+    },
+    {
+     "number": "2.10",
+     "title": "Tsarin ma'aunan DORA",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/02-10-tsarin-dora-metrics/"
+    },
+    {
+     "number": "3.0",
+     "title": "Gabatarwa ga Sashe na 3: Ƙwarewar Mai Haɓakawa da Tsarin SPACE",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-00-gabatarwa-ga-kwarewar-mai-hadakawa/"
+    },
+    {
+     "number": "3.1",
+     "title": "Tsarin SPACE",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-01-tsarin-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Ma'aunan gamsuwa da jin daɗi",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-02-maaunan-gamsuwa-da-jin-dadi/"
+    },
+    {
+     "number": "3.3",
+     "title": "Ma'aunan aiki da wakilan sakamako",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-03-maaunan-aiki-da-wakilan-sakamako/"
+    },
+    {
+     "number": "3.4",
+     "title": "Ma'aunan ayyuka da iyakokinsu",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-04-maaunan-ayyuka-da-iyakokinsu/"
+    },
+    {
+     "number": "3.5",
+     "title": "Ma'aunan sadarwa da haɗin kai",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-05-maaunan-sadarwa-da-hadin-kai/"
+    },
+    {
+     "number": "3.6",
+     "title": "Inganci da gudana: aiki mai zurfi da katsewa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-06-inganci-da-gudana-aiki-mai-zurfi-da-katsewa/"
+    },
+    {
+     "number": "3.7",
+     "title": "Binciken ƙwarewar mai haɓakawa da ma'aunan DevEx",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/03-07-binciken-kwarewar-mai-hadakawa-da-maaunan-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Gabatarwa ga Sashe na 4: Ma'aunan Lamba da Inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-00-gabatarwa-ga-maaunan-lamba-da-inganci/"
+    },
+    {
+     "number": "4.1",
+     "title": "Ma'aunan sarƙaƙiyar lamba",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-01-maaunan-sarkakiyar-lamba/"
+    },
+    {
+     "number": "4.2",
+     "title": "Gwajin lamba (test coverage) da ingancin gwaji",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-02-gwajin-lamba-test-coverage-da-ingancin-gwaji/"
+    },
+    {
+     "number": "4.3",
+     "title": "Churn na lamba da nazarin hotspot",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-03-churn-na-lamba-da-nazarin-hotspot/"
+    },
+    {
+     "number": "4.4",
+     "title": "Nazarin tsaye da ma'aunan code smell",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-04-nazarin-tsaye-da-maaunan-code-smell/"
+    },
+    {
+     "number": "4.5",
+     "title": "Auna bashin fasaha",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-05-auna-bashin-fasaha/"
+    },
+    {
+     "number": "4.6",
+     "title": "Ma'aunan takardu da ilimi",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/04-06-maaunan-takardu-da-ilimi/"
+    },
+    {
+     "number": "5.0",
+     "title": "Gabatarwa ga Sashe na 5: Ma'aunan Samfuri da Kasuwanci",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-00-gabatarwa-ga-maaunan-samfuri-da-kasuwanci/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ƙimar lahani da suka tsere da tserewar inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-01-kimar-lahani-da-suka-tsere-da-tserewar-inganci/"
+    },
+    {
+     "number": "5.2",
+     "title": "Ɗaukar fasali da ma'aunan amfani",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-02-daukar-fasali-da-maaunan-amfani/"
+    },
+    {
+     "number": "5.3",
+     "title": "Ma'aunan sakamakon abokin ciniki da kasuwanci",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-03-maaunan-sakamakon-abokin-ciniki-da-kasuwanci/"
+    },
+    {
+     "number": "5.4",
+     "title": "Farashi da tattalin arzikin naúra na injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-04-farashi-da-tattalin-arzikin-naura-na-injiniya/"
+    },
+    {
+     "number": "5.5",
+     "title": "Dawowar jari ga shirye-shiryen injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/05-05-dawowar-jari-ga-shirye-shiryen-injiniya/"
+    },
+    {
+     "number": "6.0",
+     "title": "Gabatarwa ga Sashe na 6: Ma'aunan Dogaro, Ayyuka da Tsaro",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/06-00-gabatarwa-ga-maaunan-dogaro-ayyuka-da-tsaro/"
+    },
+    {
+     "number": "6.1",
+     "title": "Alamomin matakin hidima, maƙasudai, da kasafin kuskure",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/06-01-alamomin-matakin-hidima-maqasudai-da-kasafin-kuskure/"
+    },
+    {
+     "number": "6.2",
+     "title": "Ma'aunan matsala: ganowa, amsawa, da murmurewa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/06-02-maaunan-matsala-ganowa-amsawa-da-murmurewa/"
+    },
+    {
+     "number": "6.3",
+     "title": "Ma'aunan aikin kira, ƙarfin tsari, da nauyin ayyuka",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/06-03-maaunan-aikin-kira-qarfin-tsari-da-nauyin-ayyuka/"
+    },
+    {
+     "number": "6.4",
+     "title": "Ma'aunan tsaro da sarrafa rauni",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/06-04-maaunan-tsaro-da-sarrafa-rauni/"
+    },
+    {
+     "number": "7.0",
+     "title": "Gabatarwa ga Sashe na 7: Ma'auni a Zamanin AI",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/07-00-gabatarwa-ga-maaunan-zamanin-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Sauyin tsarin AI na samarwa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/07-01-sauyin-tsarin-ai-na-samarwa/"
+    },
+    {
+     "number": "7.2",
+     "title": "Auna ci gaban software da AI ke taimakawa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/07-02-auna-ci-gaban-software-da-ai-ke-taimakawa/"
+    },
+    {
+     "number": "7.3",
+     "title": "Haɗarin ƙara ma'auni da raunin inganci",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/07-03-haddarin-qara-maaunai-da-raunin-inganci/"
+    },
+    {
+     "number": "7.4",
+     "title": "Bayanan sakamako a matsayin sabon tauraron jagora",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/07-04-bayanan-sakamako-a-matsayin-sabon-tauraron-jagora/"
+    },
+    {
+     "number": "8.0",
+     "title": "Gabatarwa ga Sashe na 8: Gina Shirin Ma'auni",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-00-gabatarwa-ga-gina-shirin-maaunai/"
+    },
+    {
+     "number": "8.1",
+     "title": "Ƙirar allon bayanan ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-01-tsarin-allon-bayanan-maaunan-injiniya/"
+    },
+    {
+     "number": "8.2",
+     "title": "Yanayin kayan aiki: gina ko saya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-02-yanayin-kayan-aiki-gina-ko-saya/"
+    },
+    {
+     "number": "8.3",
+     "title": "Fitar da ma'auni ba tare da haifar da tsoro ba",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-03-fitar-da-maaunai-ba-tare-da-haifar-da-tsoro-ba/"
+    },
+    {
+     "number": "8.4",
+     "title": "Samfurin balaga don shirye-shiryen ma'aunan injiniya",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-04-samfurin-balaga-don-shirye-shiryen-maaunan-injiniya/"
+    },
+    {
+     "number": "8.5",
+     "title": "Taswirar ɗaukar mataki-mataki",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/08-05-taswirar-daukar-mataki-mataki/"
+    },
+    {
+     "number": "9.0",
+     "title": "Ƙarin Bayanai",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-00-qarin-bayanai/"
+    },
+    {
+     "number": "9.1",
+     "title": "Ƙamus",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-01-qamus/"
+    },
+    {
+     "number": "9.2",
+     "title": "Ma'anonin ma'auni da tarin dabaru",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-02-maanonin-maaunai-da-tarin-dabaru/"
+    },
+    {
+     "number": "9.3",
+     "title": "Jerin dubawa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-03-jerin-dubawa/"
+    },
+    {
+     "number": "9.4",
+     "title": "Samfura",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-04-samfura/"
+    },
+    {
+     "number": "9.5",
+     "title": "Tantance kai na balaga",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-05-tantance-kai-na-balaga/"
+    },
+    {
+     "number": "9.6",
+     "title": "Majiyoyi da ƙarin karatu",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-06-majiyoyi-da-qarin-karatu/"
+    },
+    {
+     "number": "9.7",
+     "title": "Fihirisa",
+     "url": "https://software-engineering-metrics.github.io/ha-001/chapters/09-07-fihirisa/"
+    }
+   ]
   }
  ]
 }

@@ -78,7 +78,9 @@ export const LOCALE_LABELS = {
   'el-cy': 'Ελληνικά (Κύπρος)',
   'el-001': 'Ελληνικά',
   'et-ee': 'Eesti (Eesti)',
-  'et-001': 'Eesti'
+  'et-001': 'Eesti',
+  'fa-ir': 'فارسی (ایران)',
+  'fa-001': 'فارسی'
 };
 
 /** @param {string} code */
@@ -169,7 +171,9 @@ const SERVED_LOCALE_CODES = [
   'el-cy',
   'el-001',
   'et-ee',
-  'et-001'
+  'et-001',
+  'fa-ir',
+  'fa-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

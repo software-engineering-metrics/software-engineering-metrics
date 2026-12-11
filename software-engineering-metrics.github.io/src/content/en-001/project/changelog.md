@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added Persian (`fa-ir`) as a complete translated locale, with an identical copy (`fa-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/fa-ir/` and `/fa-001/`. This is an AI-generated draft that has not been reviewed by a fluent Persian speaker.
 - Added Estonian (`et-ee`) as a complete translated locale, with an identical copy (`et-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/et-ee/` and `/et-001/`. This is an AI-generated draft that has not been reviewed by a fluent Estonian speaker.
 - Added Greek (`el-gr`) as a complete translated locale, with identical copies (`el-cy`, `el-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. All three are wired into the site and served at `/el-gr/`, `/el-cy/` and `/el-001/`. This is an AI-generated draft that has not been reviewed by a fluent Greek speaker.
 - Added Bhojpuri (`bho-in`) as a complete translated locale, with an identical copy (`bho-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/bho-in/` and `/bho-001/`. This is an AI-generated draft that has not been reviewed by a fluent Bhojpuri speaker.

@@ -22874,6 +22874,650 @@
      "url": "https://software-engineering-metrics.github.io/et-001/chapters/09-07-register/"
     }
    ]
+  },
+  {
+   "code": "fa-ir",
+   "label": "فارسی (ایران)",
+   "home": "https://software-engineering-metrics.github.io/fa-ir/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "مقدمه‌ی بخش 1: مبانی اندازه‌گیری",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-00-مبانی-اندازه‌گیری/"
+    },
+    {
+     "number": "1.1",
+     "title": "چرا مهندسی نرم‌افزار را اندازه بگیریم",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-01-چرا-مهندسی-نرم‌افزار-را-اندازه-بگیریم/"
+    },
+    {
+     "number": "1.2",
+     "title": "قانون Goodhart و روان‌شناسی سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-02-قانون-گودهارت-و-روان‌شناسی-سنجه‌ها/"
+    },
+    {
+     "number": "1.3",
+     "title": "نتایج بر خروجی: انتخاب آنچه باید اندازه گرفت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-03-نتایج-بر-خروجی/"
+    },
+    {
+     "number": "1.4",
+     "title": "حاکمیت و مالکیت سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-04-حاکمیت-و-مالکیت-سنجه‌ها/"
+    },
+    {
+     "number": "1.5",
+     "title": "منابع داده و ابزارگذاری",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-05-منابع-داده-و-ابزارگذاری/"
+    },
+    {
+     "number": "1.6",
+     "title": "سواد آماری برای سنجه‌های مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/01-06-سواد-آماری-برای-سنجه‌های-مهندسی/"
+    },
+    {
+     "number": "2.0",
+     "title": "مقدمه‌ی بخش 2: سنجه‌های جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-00-سنجه‌های-جریان/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "عناصر جریان: ویژگی‌ها، نقص‌ها، ریسک‌ها و بدهی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-02-عناصر-جریان/"
+    },
+    {
+     "number": "2.3",
+     "title": "سرعت جریان و توزیع جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-03-سرعت-و-توزیع-جریان/"
+    },
+    {
+     "number": "2.4",
+     "title": "زمان جریان و بار جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-04-زمان-و-بار-جریان/"
+    },
+    {
+     "number": "2.5",
+     "title": "بازده جریان و کار در جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-05-بازده-جریان-و-کار-در-جریان/"
+    },
+    {
+     "number": "2.6",
+     "title": "زمان چرخه و اجزایش",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-06-زمان-چرخه-و-اجزایش/"
+    },
+    {
+     "number": "2.7",
+     "title": "نظریه‌ی صف",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-07-نظریه‌ی-صف/"
+    },
+    {
+     "number": "2.8",
+     "title": "سنجه‌های جریان ارزش Lean",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-08-سنجه‌های-جریان-ارزش-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "سنجه‌های pull request و بازبینی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-09-سنجه‌های-pull-request-و-بازبینی-کد/"
+    },
+    {
+     "number": "2.10",
+     "title": "چارچوب سنجه‌های DORA",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/02-10-چارچوب-سنجه‌های-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "مقدمه‌ی بخش 3: تجربه‌ی توسعه‌دهنده و چارچوب SPACE",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-00-تجربه-توسعه‌دهنده-و-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "چارچوب SPACE",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-01-چارچوب-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "سنجه‌های رضایت و بهزیستی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-02-سنجه‌های-رضایت-و-بهزیستی/"
+    },
+    {
+     "number": "3.3",
+     "title": "سنجه‌های عملکرد و نیابت‌های نتیجه",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-03-سنجه‌های-عملکرد-و-نیابت-نتیجه/"
+    },
+    {
+     "number": "3.4",
+     "title": "سنجه‌های فعالیت و حدودشان",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-04-سنجه‌های-فعالیت-و-حدودشان/"
+    },
+    {
+     "number": "3.5",
+     "title": "سنجه‌های ارتباط و همکاری",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-05-سنجه‌های-ارتباط-و-همکاری/"
+    },
+    {
+     "number": "3.6",
+     "title": "بازده و جریان: کار عمیق و وقفه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-06-بازده-و-جریان-کار-عمیق-و-وقفه/"
+    },
+    {
+     "number": "3.7",
+     "title": "نظرسنجی‌های تجربه‌ی توسعه‌دهنده و سنجه‌های DevEx",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/03-07-نظرسنجی-تجربه-توسعه‌دهنده-و-سنجه‌های-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "مقدمه‌ی بخش 4: سنجه‌های کد و کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-00-سنجه‌های-کد-و-کیفیت/"
+    },
+    {
+     "number": "4.1",
+     "title": "سنجه‌های پیچیدگی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-01-سنجه‌های-پیچیدگی-کد/"
+    },
+    {
+     "number": "4.2",
+     "title": "پوشش آزمون و اثربخشی آزمون",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-02-پوشش-آزمون-و-اثربخشی-آزمون/"
+    },
+    {
+     "number": "4.3",
+     "title": "churn کد و تحلیل نقاط داغ",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-03-churn-کد-و-تحلیل-نقاط-داغ/"
+    },
+    {
+     "number": "4.4",
+     "title": "تحلیل ایستا و سنجه‌های بوی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-04-تحلیل-ایستا-و-سنجه‌های-بوی-کد/"
+    },
+    {
+     "number": "4.5",
+     "title": "اندازه‌گیری بدهی فنی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-05-اندازه‌گیری-بدهی-فنی/"
+    },
+    {
+     "number": "4.6",
+     "title": "سنجه‌های مستندات و دانش",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/04-06-سنجه‌های-مستندات-و-دانش/"
+    },
+    {
+     "number": "5.0",
+     "title": "مقدمه‌ی بخش 5: سنجه‌های محصول و کسب‌وکار",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-00-سنجه‌های-محصول-و-کسب‌وکار/"
+    },
+    {
+     "number": "5.1",
+     "title": "نرخ نقص گریخته و فرار کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-01-نرخ-نقص-گریخته-و-فرار-کیفیت/"
+    },
+    {
+     "number": "5.2",
+     "title": "سنجه‌های پذیرش و استفاده از ویژگی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-02-سنجه‌های-پذیرش-و-استفاده-از-ویژگی/"
+    },
+    {
+     "number": "5.3",
+     "title": "سنجه‌های نتیجه‌ی مشتری و کسب‌وکار",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-03-سنجه‌های-نتیجه‌ی-مشتری-و-کسب‌وکار/"
+    },
+    {
+     "number": "5.4",
+     "title": "هزینه و اقتصاد واحد مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-04-هزینه-و-اقتصاد-واحد-مهندسی/"
+    },
+    {
+     "number": "5.5",
+     "title": "بازده سرمایه‌گذاری ابتکارهای مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/05-05-بازده-سرمایه‌گذاری-ابتکارهای-مهندسی/"
+    },
+    {
+     "number": "6.0",
+     "title": "مقدمه‌ی بخش 6: سنجه‌های قابلیت اطمینان، عملیات و امنیت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/06-00-سنجه‌های-قابلیت-اطمینان-عملیات-و-امنیت/"
+    },
+    {
+     "number": "6.1",
+     "title": "شاخص‌ها، هدف‌ها و بودجه‌ی خطای سطح خدمت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/06-01-شاخص‌ها-هدف‌ها-و-بودجه‌ی-خطای-سطح-خدمت/"
+    },
+    {
+     "number": "6.2",
+     "title": "سنجه‌های رخداد: تشخیص، پاسخ و بازیابی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/06-02-سنجه‌های-رخداد-تشخیص-پاسخ-و-بازیابی/"
+    },
+    {
+     "number": "6.3",
+     "title": "سنجه‌های on-call، ظرفیت و بار عملیاتی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/06-03-سنجه‌های-on-call-ظرفیت-و-بار-عملیاتی/"
+    },
+    {
+     "number": "6.4",
+     "title": "سنجه‌های مدیریت امنیت و آسیب‌پذیری",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/06-04-سنجه‌های-مدیریت-امنیت-و-آسیب‌پذیری/"
+    },
+    {
+     "number": "7.0",
+     "title": "مقدمه‌ی بخش 7: سنجه‌ها در عصر هوش مصنوعی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/07-00-سنجه‌ها-در-عصر-هوش-مصنوعی/"
+    },
+    {
+     "number": "7.1",
+     "title": "دگرگونی پارادایمی هوش مصنوعی مولد",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/07-01-دگرگونی-پارادایمی-هوش-مصنوعی-مولد/"
+    },
+    {
+     "number": "7.2",
+     "title": "سنجیدن توسعه‌ی نرم‌افزار به‌کمک هوش مصنوعی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/07-02-سنجیدن-توسعه‌ی-نرم‌افزار-به-کمک-هوش-مصنوعی/"
+    },
+    {
+     "number": "7.3",
+     "title": "خطرهای تورم سنجه و رقیق شدن کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/07-03-خطرهای-تورم-سنجه-و-رقیق-شدن-کیفیت/"
+    },
+    {
+     "number": "7.4",
+     "title": "دورسنجی نتیجه چون ستاره‌ی قطبی تازه",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/07-04-دورسنجی-نتیجه-چون-ستاره‌ی-قطبی-تازه/"
+    },
+    {
+     "number": "8.0",
+     "title": "مقدمه‌ی بخش 8: ساختن برنامه‌ی سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-00-ساختن-برنامه‌ی-سنجه‌ها/"
+    },
+    {
+     "number": "8.1",
+     "title": "طراحی داشبورد سنجه‌های مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-01-طراحی-داشبورد-سنجه‌های-مهندسی/"
+    },
+    {
+     "number": "8.2",
+     "title": "چشم‌انداز ابزار: ساختن در برابر خرید",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-02-چشم‌انداز-ابزار-ساختن-در-برابر-خرید/"
+    },
+    {
+     "number": "8.3",
+     "title": "عرضه‌ی سنجه‌ها بی‌پرورش ترس",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-03-عرضه‌ی-سنجه‌ها-بی‌پرورش-ترس/"
+    },
+    {
+     "number": "8.4",
+     "title": "مدل بلوغ برنامه‌های سنجه‌ی مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-04-مدل-بلوغ-برنامه‌های-سنجه‌ی-مهندسی/"
+    },
+    {
+     "number": "8.5",
+     "title": "نقشه‌ی راه پذیرش افزایشی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/08-05-نقشه‌ی-راه-پذیرش-افزایشی/"
+    },
+    {
+     "number": "9.0",
+     "title": "پیوست‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-00-پیوست‌ها/"
+    },
+    {
+     "number": "9.1",
+     "title": "واژه‌نامه",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-01-واژه‌نامه/"
+    },
+    {
+     "number": "9.2",
+     "title": "مرجع تعریف‌ها و فرمول‌های سنجه",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-02-مرجع-تعریف‌ها-و-فرمول‌های-سنجه/"
+    },
+    {
+     "number": "9.3",
+     "title": "فهرست‌های بررسی",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-03-فهرست‌های-بررسی/"
+    },
+    {
+     "number": "9.4",
+     "title": "الگوها",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-04-الگوها/"
+    },
+    {
+     "number": "9.5",
+     "title": "خودارزیابی بلوغ",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-05-خودارزیابی-بلوغ/"
+    },
+    {
+     "number": "9.6",
+     "title": "منابع و مطالعه‌ی بیشتر",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-06-منابع-و-مطالعه‌ی-بیشتر/"
+    },
+    {
+     "number": "9.7",
+     "title": "نمایه",
+     "url": "https://software-engineering-metrics.github.io/fa-ir/chapters/09-07-نمایه/"
+    }
+   ]
+  },
+  {
+   "code": "fa-001",
+   "label": "فارسی",
+   "home": "https://software-engineering-metrics.github.io/fa-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "مقدمه‌ی بخش 1: مبانی اندازه‌گیری",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-00-مبانی-اندازه‌گیری/"
+    },
+    {
+     "number": "1.1",
+     "title": "چرا مهندسی نرم‌افزار را اندازه بگیریم",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-01-چرا-مهندسی-نرم‌افزار-را-اندازه-بگیریم/"
+    },
+    {
+     "number": "1.2",
+     "title": "قانون Goodhart و روان‌شناسی سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-02-قانون-گودهارت-و-روان‌شناسی-سنجه‌ها/"
+    },
+    {
+     "number": "1.3",
+     "title": "نتایج بر خروجی: انتخاب آنچه باید اندازه گرفت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-03-نتایج-بر-خروجی/"
+    },
+    {
+     "number": "1.4",
+     "title": "حاکمیت و مالکیت سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-04-حاکمیت-و-مالکیت-سنجه‌ها/"
+    },
+    {
+     "number": "1.5",
+     "title": "منابع داده و ابزارگذاری",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-05-منابع-داده-و-ابزارگذاری/"
+    },
+    {
+     "number": "1.6",
+     "title": "سواد آماری برای سنجه‌های مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/01-06-سواد-آماری-برای-سنجه‌های-مهندسی/"
+    },
+    {
+     "number": "2.0",
+     "title": "مقدمه‌ی بخش 2: سنجه‌های جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-00-سنجه‌های-جریان/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "عناصر جریان: ویژگی‌ها، نقص‌ها، ریسک‌ها و بدهی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-02-عناصر-جریان/"
+    },
+    {
+     "number": "2.3",
+     "title": "سرعت جریان و توزیع جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-03-سرعت-و-توزیع-جریان/"
+    },
+    {
+     "number": "2.4",
+     "title": "زمان جریان و بار جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-04-زمان-و-بار-جریان/"
+    },
+    {
+     "number": "2.5",
+     "title": "بازده جریان و کار در جریان",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-05-بازده-جریان-و-کار-در-جریان/"
+    },
+    {
+     "number": "2.6",
+     "title": "زمان چرخه و اجزایش",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-06-زمان-چرخه-و-اجزایش/"
+    },
+    {
+     "number": "2.7",
+     "title": "نظریه‌ی صف",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-07-نظریه‌ی-صف/"
+    },
+    {
+     "number": "2.8",
+     "title": "سنجه‌های جریان ارزش Lean",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-08-سنجه‌های-جریان-ارزش-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "سنجه‌های pull request و بازبینی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-09-سنجه‌های-pull-request-و-بازبینی-کد/"
+    },
+    {
+     "number": "2.10",
+     "title": "چارچوب سنجه‌های DORA",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/02-10-چارچوب-سنجه‌های-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "مقدمه‌ی بخش 3: تجربه‌ی توسعه‌دهنده و چارچوب SPACE",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-00-تجربه-توسعه‌دهنده-و-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "چارچوب SPACE",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-01-چارچوب-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "سنجه‌های رضایت و بهزیستی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-02-سنجه‌های-رضایت-و-بهزیستی/"
+    },
+    {
+     "number": "3.3",
+     "title": "سنجه‌های عملکرد و نیابت‌های نتیجه",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-03-سنجه‌های-عملکرد-و-نیابت-نتیجه/"
+    },
+    {
+     "number": "3.4",
+     "title": "سنجه‌های فعالیت و حدودشان",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-04-سنجه‌های-فعالیت-و-حدودشان/"
+    },
+    {
+     "number": "3.5",
+     "title": "سنجه‌های ارتباط و همکاری",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-05-سنجه‌های-ارتباط-و-همکاری/"
+    },
+    {
+     "number": "3.6",
+     "title": "بازده و جریان: کار عمیق و وقفه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-06-بازده-و-جریان-کار-عمیق-و-وقفه/"
+    },
+    {
+     "number": "3.7",
+     "title": "نظرسنجی‌های تجربه‌ی توسعه‌دهنده و سنجه‌های DevEx",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/03-07-نظرسنجی-تجربه-توسعه‌دهنده-و-سنجه‌های-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "مقدمه‌ی بخش 4: سنجه‌های کد و کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-00-سنجه‌های-کد-و-کیفیت/"
+    },
+    {
+     "number": "4.1",
+     "title": "سنجه‌های پیچیدگی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-01-سنجه‌های-پیچیدگی-کد/"
+    },
+    {
+     "number": "4.2",
+     "title": "پوشش آزمون و اثربخشی آزمون",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-02-پوشش-آزمون-و-اثربخشی-آزمون/"
+    },
+    {
+     "number": "4.3",
+     "title": "churn کد و تحلیل نقاط داغ",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-03-churn-کد-و-تحلیل-نقاط-داغ/"
+    },
+    {
+     "number": "4.4",
+     "title": "تحلیل ایستا و سنجه‌های بوی کد",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-04-تحلیل-ایستا-و-سنجه‌های-بوی-کد/"
+    },
+    {
+     "number": "4.5",
+     "title": "اندازه‌گیری بدهی فنی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-05-اندازه‌گیری-بدهی-فنی/"
+    },
+    {
+     "number": "4.6",
+     "title": "سنجه‌های مستندات و دانش",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/04-06-سنجه‌های-مستندات-و-دانش/"
+    },
+    {
+     "number": "5.0",
+     "title": "مقدمه‌ی بخش 5: سنجه‌های محصول و کسب‌وکار",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-00-سنجه‌های-محصول-و-کسب‌وکار/"
+    },
+    {
+     "number": "5.1",
+     "title": "نرخ نقص گریخته و فرار کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-01-نرخ-نقص-گریخته-و-فرار-کیفیت/"
+    },
+    {
+     "number": "5.2",
+     "title": "سنجه‌های پذیرش و استفاده از ویژگی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-02-سنجه‌های-پذیرش-و-استفاده-از-ویژگی/"
+    },
+    {
+     "number": "5.3",
+     "title": "سنجه‌های نتیجه‌ی مشتری و کسب‌وکار",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-03-سنجه‌های-نتیجه‌ی-مشتری-و-کسب‌وکار/"
+    },
+    {
+     "number": "5.4",
+     "title": "هزینه و اقتصاد واحد مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-04-هزینه-و-اقتصاد-واحد-مهندسی/"
+    },
+    {
+     "number": "5.5",
+     "title": "بازده سرمایه‌گذاری ابتکارهای مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/05-05-بازده-سرمایه‌گذاری-ابتکارهای-مهندسی/"
+    },
+    {
+     "number": "6.0",
+     "title": "مقدمه‌ی بخش 6: سنجه‌های قابلیت اطمینان، عملیات و امنیت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/06-00-سنجه‌های-قابلیت-اطمینان-عملیات-و-امنیت/"
+    },
+    {
+     "number": "6.1",
+     "title": "شاخص‌ها، هدف‌ها و بودجه‌ی خطای سطح خدمت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/06-01-شاخص‌ها-هدف‌ها-و-بودجه‌ی-خطای-سطح-خدمت/"
+    },
+    {
+     "number": "6.2",
+     "title": "سنجه‌های رخداد: تشخیص، پاسخ و بازیابی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/06-02-سنجه‌های-رخداد-تشخیص-پاسخ-و-بازیابی/"
+    },
+    {
+     "number": "6.3",
+     "title": "سنجه‌های on-call، ظرفیت و بار عملیاتی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/06-03-سنجه‌های-on-call-ظرفیت-و-بار-عملیاتی/"
+    },
+    {
+     "number": "6.4",
+     "title": "سنجه‌های مدیریت امنیت و آسیب‌پذیری",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/06-04-سنجه‌های-مدیریت-امنیت-و-آسیب‌پذیری/"
+    },
+    {
+     "number": "7.0",
+     "title": "مقدمه‌ی بخش 7: سنجه‌ها در عصر هوش مصنوعی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/07-00-سنجه‌ها-در-عصر-هوش-مصنوعی/"
+    },
+    {
+     "number": "7.1",
+     "title": "دگرگونی پارادایمی هوش مصنوعی مولد",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/07-01-دگرگونی-پارادایمی-هوش-مصنوعی-مولد/"
+    },
+    {
+     "number": "7.2",
+     "title": "سنجیدن توسعه‌ی نرم‌افزار به‌کمک هوش مصنوعی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/07-02-سنجیدن-توسعه‌ی-نرم‌افزار-به-کمک-هوش-مصنوعی/"
+    },
+    {
+     "number": "7.3",
+     "title": "خطرهای تورم سنجه و رقیق شدن کیفیت",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/07-03-خطرهای-تورم-سنجه-و-رقیق-شدن-کیفیت/"
+    },
+    {
+     "number": "7.4",
+     "title": "دورسنجی نتیجه چون ستاره‌ی قطبی تازه",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/07-04-دورسنجی-نتیجه-چون-ستاره‌ی-قطبی-تازه/"
+    },
+    {
+     "number": "8.0",
+     "title": "مقدمه‌ی بخش 8: ساختن برنامه‌ی سنجه‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-00-ساختن-برنامه‌ی-سنجه‌ها/"
+    },
+    {
+     "number": "8.1",
+     "title": "طراحی داشبورد سنجه‌های مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-01-طراحی-داشبورد-سنجه‌های-مهندسی/"
+    },
+    {
+     "number": "8.2",
+     "title": "چشم‌انداز ابزار: ساختن در برابر خرید",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-02-چشم‌انداز-ابزار-ساختن-در-برابر-خرید/"
+    },
+    {
+     "number": "8.3",
+     "title": "عرضه‌ی سنجه‌ها بی‌پرورش ترس",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-03-عرضه‌ی-سنجه‌ها-بی‌پرورش-ترس/"
+    },
+    {
+     "number": "8.4",
+     "title": "مدل بلوغ برنامه‌های سنجه‌ی مهندسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-04-مدل-بلوغ-برنامه‌های-سنجه‌ی-مهندسی/"
+    },
+    {
+     "number": "8.5",
+     "title": "نقشه‌ی راه پذیرش افزایشی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/08-05-نقشه‌ی-راه-پذیرش-افزایشی/"
+    },
+    {
+     "number": "9.0",
+     "title": "پیوست‌ها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-00-پیوست‌ها/"
+    },
+    {
+     "number": "9.1",
+     "title": "واژه‌نامه",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-01-واژه‌نامه/"
+    },
+    {
+     "number": "9.2",
+     "title": "مرجع تعریف‌ها و فرمول‌های سنجه",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-02-مرجع-تعریف‌ها-و-فرمول‌های-سنجه/"
+    },
+    {
+     "number": "9.3",
+     "title": "فهرست‌های بررسی",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-03-فهرست‌های-بررسی/"
+    },
+    {
+     "number": "9.4",
+     "title": "الگوها",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-04-الگوها/"
+    },
+    {
+     "number": "9.5",
+     "title": "خودارزیابی بلوغ",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-05-خودارزیابی-بلوغ/"
+    },
+    {
+     "number": "9.6",
+     "title": "منابع و مطالعه‌ی بیشتر",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-06-منابع-و-مطالعه‌ی-بیشتر/"
+    },
+    {
+     "number": "9.7",
+     "title": "نمایه",
+     "url": "https://software-engineering-metrics.github.io/fa-001/chapters/09-07-نمایه/"
+    }
+   ]
   }
  ]
 }

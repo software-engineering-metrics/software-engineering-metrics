@@ -581,6 +581,20 @@
       "examples": "näited",
       "contributing": "kaastöö",
       "project": "projekt"
+    },
+    "fa-ir": {
+      "chapters": "موضوعات",
+      "front-matter": "پیشگفتار",
+      "examples": "نمونه‌ها",
+      "contributing": "مشارکت",
+      "project": "پروژه"
+    },
+    "fa-001": {
+      "chapters": "موضوعات",
+      "front-matter": "پیشگفتار",
+      "examples": "نمونه‌ها",
+      "contributing": "مشارکت",
+      "project": "پروژه"
     }
   }
 }

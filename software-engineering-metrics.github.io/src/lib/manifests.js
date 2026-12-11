@@ -72,6 +72,8 @@ import elCy from './manifest/el-cy.json';
 import el001 from './manifest/el-001.json';
 import etEe from './manifest/et-ee.json';
 import et001 from './manifest/et-001.json';
+import faIr from './manifest/fa-ir.json';
+import fa001 from './manifest/fa-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -175,7 +177,9 @@ const MANIFESTS = {
   'el-cy': elCy,
   'el-001': el001,
   'et-ee': etEe,
-  'et-001': et001
+  'et-001': et001,
+  'fa-ir': faIr,
+  'fa-001': fa001
 };
 
 /**

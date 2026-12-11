@@ -546,6 +546,27 @@
       "examples": "उदाहरण",
       "contributing": "योगदान",
       "project": "परियोजना"
+    },
+    "el-gr": {
+      "chapters": "θέματα",
+      "front-matter": "εισαγωγικά",
+      "examples": "παραδείγματα",
+      "contributing": "συνεισφορά",
+      "project": "έργο"
+    },
+    "el-cy": {
+      "chapters": "θέματα",
+      "front-matter": "εισαγωγικά",
+      "examples": "παραδείγματα",
+      "contributing": "συνεισφορά",
+      "project": "έργο"
+    },
+    "el-001": {
+      "chapters": "θέματα",
+      "front-matter": "εισαγωγικά",
+      "examples": "παραδείγματα",
+      "contributing": "συνεισφορά",
+      "project": "έργο"
     }
   }
 }

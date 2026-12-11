@@ -67,6 +67,9 @@ import daDk from './manifest/da-dk.json';
 import urPk from './manifest/ur-pk.json';
 import bhoIn from './manifest/bho-in.json';
 import bho001 from './manifest/bho-001.json';
+import elGr from './manifest/el-gr.json';
+import elCy from './manifest/el-cy.json';
+import el001 from './manifest/el-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -165,7 +168,10 @@ const MANIFESTS = {
   'da-dk': daDk,
   'ur-pk': urPk,
   'bho-in': bhoIn,
-  'bho-001': bho001
+  'bho-001': bho001,
+  'el-gr': elGr,
+  'el-cy': elCy,
+  'el-001': el001
 };
 
 /**

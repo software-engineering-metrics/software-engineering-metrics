@@ -21264,6 +21264,972 @@
      "url": "https://software-engineering-metrics.github.io/bho-001/chapters/09-07-अनुक्रमणिका/"
     }
    ]
+  },
+  {
+   "code": "el-gr",
+   "label": "Ελληνικά (Ελλάδα)",
+   "home": "https://software-engineering-metrics.github.io/el-gr/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Εισαγωγή στο Μέρος 1: Τα θεμέλια της μέτρησης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-00-θεμέλια-της-μέτρησης/"
+    },
+    {
+     "number": "1.1",
+     "title": "Γιατί να μετράμε τη μηχανική λογισμικού",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-01-γιατί-να-μετράμε-τη-μηχανική-λογισμικού/"
+    },
+    {
+     "number": "1.2",
+     "title": "Ο νόμος του Goodhart και η ψυχολογία των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-02-ο-νόμος-του-goodhart-και-η-ψυχολογία-των-μετρικών/"
+    },
+    {
+     "number": "1.3",
+     "title": "Αποτελέσματα πάνω από την παραγωγή: επιλέγοντας τι να μετρήσετε",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-03-αποτελέσματα-πάνω-από-την-παραγωγή/"
+    },
+    {
+     "number": "1.4",
+     "title": "Διακυβέρνηση και κυριότητα των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-04-διακυβέρνηση-και-κυριότητα-των-μετρικών/"
+    },
+    {
+     "number": "1.5",
+     "title": "Πηγές δεδομένων και ενοργάνωση",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-05-πηγές-δεδομένων-και-ενοργάνωση/"
+    },
+    {
+     "number": "1.6",
+     "title": "Στατιστικός γραμματισμός για μετρικές μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/01-06-στατιστικός-γραμματισμός-για-μετρικές-μηχανικής/"
+    },
+    {
+     "number": "2.0",
+     "title": "Εισαγωγή στο Μέρος 2: Μετρικές ροής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-00-μετρικές-ροής/"
+    },
+    {
+     "number": "2.1",
+     "title": "Το Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-01-το-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Στοιχεία ροής: χαρακτηριστικά, ελαττώματα, κίνδυνοι και χρέος",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-02-στοιχεία-ροής/"
+    },
+    {
+     "number": "2.3",
+     "title": "Ταχύτητα ροής και κατανομή ροής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-03-ταχύτητα-και-κατανομή-ροής/"
+    },
+    {
+     "number": "2.4",
+     "title": "Χρόνος ροής και φορτίο ροής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-04-χρόνος-και-φορτίο-ροής/"
+    },
+    {
+     "number": "2.5",
+     "title": "Αποδοτικότητα ροής και εργασία σε εξέλιξη",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-05-αποδοτικότητα-ροής-και-εργασία-σε-εξέλιξη/"
+    },
+    {
+     "number": "2.6",
+     "title": "Χρόνος κύκλου και τα συστατικά του",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-06-χρόνος-κύκλου-και-τα-συστατικά-του/"
+    },
+    {
+     "number": "2.7",
+     "title": "Θεωρία ουρών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-07-θεωρία-ουρών/"
+    },
+    {
+     "number": "2.8",
+     "title": "Μετρικές ροής αξίας Lean",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-08-μετρικές-ροής-αξίας-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Μετρικές pull request και ανασκόπησης κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-09-μετρικές-pull-request-και-ανασκόπησης-κώδικα/"
+    },
+    {
+     "number": "2.10",
+     "title": "Το πλαίσιο μετρικών DORA",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/02-10-το-πλαίσιο-μετρικών-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Εισαγωγή στο Μέρος 3: Εμπειρία προγραμματιστή και το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-00-εμπειρία-προγραμματιστή-και-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-01-το-πλαίσιο-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Μετρικές ικανοποίησης και ευημερίας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-02-μετρικές-ικανοποίησης-και-ευημερίας/"
+    },
+    {
+     "number": "3.3",
+     "title": "Μετρικές επίδοσης και υποκατάστατα αποτελεσμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-03-μετρικές-επίδοσης-και-υποκατάστατα-αποτελεσμάτων/"
+    },
+    {
+     "number": "3.4",
+     "title": "Μετρικές δραστηριότητας και τα όριά τους",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-04-μετρικές-δραστηριότητας-και-τα-όριά-τους/"
+    },
+    {
+     "number": "3.5",
+     "title": "Μετρικές επικοινωνίας και συνεργασίας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-05-μετρικές-επικοινωνίας-και-συνεργασίας/"
+    },
+    {
+     "number": "3.6",
+     "title": "Αποδοτικότητα και ροή: βαθιά εργασία και διακοπές",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-06-αποδοτικότητα-και-ροή-βαθιά-εργασία-και-διακοπές/"
+    },
+    {
+     "number": "3.7",
+     "title": "Έρευνες εμπειρίας προγραμματιστή και μετρικές DevEx",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/03-07-έρευνες-εμπειρίας-προγραμματιστή-και-μετρικές-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Εισαγωγή στο Μέρος 4: μετρικές κώδικα και ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-00-μετρικές-κώδικα-και-ποιότητας/"
+    },
+    {
+     "number": "4.1",
+     "title": "Μετρικές πολυπλοκότητας κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-01-μετρικές-πολυπλοκότητας-κώδικα/"
+    },
+    {
+     "number": "4.2",
+     "title": "Κάλυψη δοκιμών και αποτελεσματικότητα δοκιμών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-02-κάλυψη-δοκιμών-και-αποτελεσματικότητα-δοκιμών/"
+    },
+    {
+     "number": "4.3",
+     "title": "Μεταβλητότητα κώδικα και ανάλυση θερμών σημείων",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-03-μεταβλητότητα-κώδικα-και-ανάλυση-θερμών-σημείων/"
+    },
+    {
+     "number": "4.4",
+     "title": "Στατική ανάλυση και μετρικές οσμών κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-04-στατική-ανάλυση-και-μετρικές-οσμών-κώδικα/"
+    },
+    {
+     "number": "4.5",
+     "title": "Μέτρηση τεχνικού χρέους",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-05-μέτρηση-τεχνικού-χρέους/"
+    },
+    {
+     "number": "4.6",
+     "title": "Μετρικές τεκμηρίωσης και γνώσης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/04-06-μετρικές-τεκμηρίωσης-και-γνώσης/"
+    },
+    {
+     "number": "5.0",
+     "title": "Εισαγωγή στο Μέρος 5: μετρικές προϊόντος και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-00-μετρικές-προϊόντος-και-επιχείρησης/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ποσοστό ελαττωμάτων που διαφεύγουν και διαρροές ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-01-ποσοστό-ελαττωμάτων-που-διαφεύγουν-και-διαρροές-ποιότητας/"
+    },
+    {
+     "number": "5.2",
+     "title": "Μετρικές υιοθέτησης και χρήσης χαρακτηριστικών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-02-μετρικές-υιοθέτησης-και-χρήσης-χαρακτηριστικών/"
+    },
+    {
+     "number": "5.3",
+     "title": "Μετρικές αποτελεσμάτων πελατών και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-03-μετρικές-αποτελεσμάτων-πελατών-και-επιχείρησης/"
+    },
+    {
+     "number": "5.4",
+     "title": "Κόστος και οικονομικά μονάδας της μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-04-κόστος-και-οικονομικά-μονάδας-της-μηχανικής/"
+    },
+    {
+     "number": "5.5",
+     "title": "Απόδοση επένδυσης για πρωτοβουλίες μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/05-05-απόδοση-επένδυσης-για-πρωτοβουλίες-μηχανικής/"
+    },
+    {
+     "number": "6.0",
+     "title": "Εισαγωγή στο Μέρος 6: μετρικές αξιοπιστίας, λειτουργίας και ασφάλειας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/06-00-μετρικές-αξιοπιστίας-λειτουργίας-και-ασφάλειας/"
+    },
+    {
+     "number": "6.1",
+     "title": "Δείκτες και στόχοι επιπέδου υπηρεσίας και προϋπολογισμοί σφαλμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/06-01-δείκτες-στόχοι-επιπέδου-υπηρεσίας-και-προϋπολογισμοί-σφαλμάτων/"
+    },
+    {
+     "number": "6.2",
+     "title": "Μετρικές περιστατικών: ανίχνευση, απόκριση και ανάκαμψη",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/06-02-μετρικές-περιστατικών-ανίχνευση-απόκριση-και-ανάκαμψη/"
+    },
+    {
+     "number": "6.3",
+     "title": "Μετρικές εφημερίας, δυναμικότητας και λειτουργικού φορτίου",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/06-03-μετρικές-εφημερίας-δυναμικότητας-και-λειτουργικού-φορτίου/"
+    },
+    {
+     "number": "6.4",
+     "title": "Μετρικές διαχείρισης ασφάλειας και ευπαθειών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/06-04-μετρικές-διαχείρισης-ασφάλειας-και-ευπαθειών/"
+    },
+    {
+     "number": "7.0",
+     "title": "Εισαγωγή στο Μέρος 7: Μετρικές στην εποχή της τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/07-00-μετρικές-στην-εποχή-της-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.1",
+     "title": "Η αλλαγή παραδείγματος της παραγωγικής τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/07-01-η-αλλαγή-παραδείγματος-της-παραγωγικής-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.2",
+     "title": "Μέτρηση της ανάπτυξης λογισμικού με υποστήριξη τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/07-02-μέτρηση-ανάπτυξης-λογισμικού-με-τεχνητή-νοημοσύνη/"
+    },
+    {
+     "number": "7.3",
+     "title": "Κίνδυνοι πληθωρισμού μετρικών και αραίωσης ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/07-03-κίνδυνοι-πληθωρισμού-μετρικών-και-αραίωσης-ποιότητας/"
+    },
+    {
+     "number": "7.4",
+     "title": "Η τηλεμετρία αποτελεσμάτων ως νέο σημείο αναφοράς",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/07-04-τηλεμετρία-αποτελεσμάτων-ως-νέο-σημείο-αναφοράς/"
+    },
+    {
+     "number": "8.0",
+     "title": "Εισαγωγή στο Μέρος 8: Χτίζοντας ένα πρόγραμμα μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-00-χτίζοντας-ένα-πρόγραμμα-μετρικών/"
+    },
+    {
+     "number": "8.1",
+     "title": "Σχεδιασμός πίνακα ελέγχου μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-01-σχεδιασμός-πίνακα-ελέγχου-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.2",
+     "title": "Το τοπίο των εργαλείων: κατασκευή ή αγορά",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-02-τοπίο-εργαλείων-κατασκευή-ή-αγορά/"
+    },
+    {
+     "number": "8.3",
+     "title": "Διάθεση μετρικών χωρίς να γεννηθεί φόβος",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-03-διάθεση-μετρικών-χωρίς-να-γεννηθεί-φόβος/"
+    },
+    {
+     "number": "8.4",
+     "title": "Μοντέλο ωριμότητας προγραμμάτων μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-04-μοντέλο-ωριμότητας-προγραμμάτων-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.5",
+     "title": "Οδικός χάρτης σταδιακής υιοθέτησης",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/08-05-οδικός-χάρτης-σταδιακής-υιοθέτησης/"
+    },
+    {
+     "number": "9.0",
+     "title": "Παραρτήματα",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-00-παραρτήματα/"
+    },
+    {
+     "number": "9.1",
+     "title": "Γλωσσάρι",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-01-γλωσσάρι/"
+    },
+    {
+     "number": "9.2",
+     "title": "Αναφορά ορισμών και τύπων μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-02-ορισμοί-και-τύποι-μετρικών/"
+    },
+    {
+     "number": "9.3",
+     "title": "Λίστες ελέγχου",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-03-λίστες-ελέγχου/"
+    },
+    {
+     "number": "9.4",
+     "title": "Πρότυπα",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-04-πρότυπα/"
+    },
+    {
+     "number": "9.5",
+     "title": "Αυτοαξιολόγηση ωριμότητας",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-05-αυτοαξιολόγηση-ωριμότητας/"
+    },
+    {
+     "number": "9.6",
+     "title": "Αναφορές και περαιτέρω ανάγνωση",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-06-αναφορές-και-περαιτέρω-ανάγνωση/"
+    },
+    {
+     "number": "9.7",
+     "title": "Ευρετήριο",
+     "url": "https://software-engineering-metrics.github.io/el-gr/chapters/09-07-ευρετήριο/"
+    }
+   ]
+  },
+  {
+   "code": "el-cy",
+   "label": "Ελληνικά (Κύπρος)",
+   "home": "https://software-engineering-metrics.github.io/el-cy/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Εισαγωγή στο Μέρος 1: Τα θεμέλια της μέτρησης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-00-θεμέλια-της-μέτρησης/"
+    },
+    {
+     "number": "1.1",
+     "title": "Γιατί να μετράμε τη μηχανική λογισμικού",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-01-γιατί-να-μετράμε-τη-μηχανική-λογισμικού/"
+    },
+    {
+     "number": "1.2",
+     "title": "Ο νόμος του Goodhart και η ψυχολογία των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-02-ο-νόμος-του-goodhart-και-η-ψυχολογία-των-μετρικών/"
+    },
+    {
+     "number": "1.3",
+     "title": "Αποτελέσματα πάνω από την παραγωγή: επιλέγοντας τι να μετρήσετε",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-03-αποτελέσματα-πάνω-από-την-παραγωγή/"
+    },
+    {
+     "number": "1.4",
+     "title": "Διακυβέρνηση και κυριότητα των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-04-διακυβέρνηση-και-κυριότητα-των-μετρικών/"
+    },
+    {
+     "number": "1.5",
+     "title": "Πηγές δεδομένων και ενοργάνωση",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-05-πηγές-δεδομένων-και-ενοργάνωση/"
+    },
+    {
+     "number": "1.6",
+     "title": "Στατιστικός γραμματισμός για μετρικές μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/01-06-στατιστικός-γραμματισμός-για-μετρικές-μηχανικής/"
+    },
+    {
+     "number": "2.0",
+     "title": "Εισαγωγή στο Μέρος 2: Μετρικές ροής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-00-μετρικές-ροής/"
+    },
+    {
+     "number": "2.1",
+     "title": "Το Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-01-το-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Στοιχεία ροής: χαρακτηριστικά, ελαττώματα, κίνδυνοι και χρέος",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-02-στοιχεία-ροής/"
+    },
+    {
+     "number": "2.3",
+     "title": "Ταχύτητα ροής και κατανομή ροής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-03-ταχύτητα-και-κατανομή-ροής/"
+    },
+    {
+     "number": "2.4",
+     "title": "Χρόνος ροής και φορτίο ροής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-04-χρόνος-και-φορτίο-ροής/"
+    },
+    {
+     "number": "2.5",
+     "title": "Αποδοτικότητα ροής και εργασία σε εξέλιξη",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-05-αποδοτικότητα-ροής-και-εργασία-σε-εξέλιξη/"
+    },
+    {
+     "number": "2.6",
+     "title": "Χρόνος κύκλου και τα συστατικά του",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-06-χρόνος-κύκλου-και-τα-συστατικά-του/"
+    },
+    {
+     "number": "2.7",
+     "title": "Θεωρία ουρών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-07-θεωρία-ουρών/"
+    },
+    {
+     "number": "2.8",
+     "title": "Μετρικές ροής αξίας Lean",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-08-μετρικές-ροής-αξίας-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Μετρικές pull request και ανασκόπησης κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-09-μετρικές-pull-request-και-ανασκόπησης-κώδικα/"
+    },
+    {
+     "number": "2.10",
+     "title": "Το πλαίσιο μετρικών DORA",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/02-10-το-πλαίσιο-μετρικών-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Εισαγωγή στο Μέρος 3: Εμπειρία προγραμματιστή και το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-00-εμπειρία-προγραμματιστή-και-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-01-το-πλαίσιο-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Μετρικές ικανοποίησης και ευημερίας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-02-μετρικές-ικανοποίησης-και-ευημερίας/"
+    },
+    {
+     "number": "3.3",
+     "title": "Μετρικές επίδοσης και υποκατάστατα αποτελεσμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-03-μετρικές-επίδοσης-και-υποκατάστατα-αποτελεσμάτων/"
+    },
+    {
+     "number": "3.4",
+     "title": "Μετρικές δραστηριότητας και τα όριά τους",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-04-μετρικές-δραστηριότητας-και-τα-όριά-τους/"
+    },
+    {
+     "number": "3.5",
+     "title": "Μετρικές επικοινωνίας και συνεργασίας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-05-μετρικές-επικοινωνίας-και-συνεργασίας/"
+    },
+    {
+     "number": "3.6",
+     "title": "Αποδοτικότητα και ροή: βαθιά εργασία και διακοπές",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-06-αποδοτικότητα-και-ροή-βαθιά-εργασία-και-διακοπές/"
+    },
+    {
+     "number": "3.7",
+     "title": "Έρευνες εμπειρίας προγραμματιστή και μετρικές DevEx",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/03-07-έρευνες-εμπειρίας-προγραμματιστή-και-μετρικές-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Εισαγωγή στο Μέρος 4: μετρικές κώδικα και ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-00-μετρικές-κώδικα-και-ποιότητας/"
+    },
+    {
+     "number": "4.1",
+     "title": "Μετρικές πολυπλοκότητας κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-01-μετρικές-πολυπλοκότητας-κώδικα/"
+    },
+    {
+     "number": "4.2",
+     "title": "Κάλυψη δοκιμών και αποτελεσματικότητα δοκιμών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-02-κάλυψη-δοκιμών-και-αποτελεσματικότητα-δοκιμών/"
+    },
+    {
+     "number": "4.3",
+     "title": "Μεταβλητότητα κώδικα και ανάλυση θερμών σημείων",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-03-μεταβλητότητα-κώδικα-και-ανάλυση-θερμών-σημείων/"
+    },
+    {
+     "number": "4.4",
+     "title": "Στατική ανάλυση και μετρικές οσμών κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-04-στατική-ανάλυση-και-μετρικές-οσμών-κώδικα/"
+    },
+    {
+     "number": "4.5",
+     "title": "Μέτρηση τεχνικού χρέους",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-05-μέτρηση-τεχνικού-χρέους/"
+    },
+    {
+     "number": "4.6",
+     "title": "Μετρικές τεκμηρίωσης και γνώσης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/04-06-μετρικές-τεκμηρίωσης-και-γνώσης/"
+    },
+    {
+     "number": "5.0",
+     "title": "Εισαγωγή στο Μέρος 5: μετρικές προϊόντος και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-00-μετρικές-προϊόντος-και-επιχείρησης/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ποσοστό ελαττωμάτων που διαφεύγουν και διαρροές ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-01-ποσοστό-ελαττωμάτων-που-διαφεύγουν-και-διαρροές-ποιότητας/"
+    },
+    {
+     "number": "5.2",
+     "title": "Μετρικές υιοθέτησης και χρήσης χαρακτηριστικών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-02-μετρικές-υιοθέτησης-και-χρήσης-χαρακτηριστικών/"
+    },
+    {
+     "number": "5.3",
+     "title": "Μετρικές αποτελεσμάτων πελατών και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-03-μετρικές-αποτελεσμάτων-πελατών-και-επιχείρησης/"
+    },
+    {
+     "number": "5.4",
+     "title": "Κόστος και οικονομικά μονάδας της μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-04-κόστος-και-οικονομικά-μονάδας-της-μηχανικής/"
+    },
+    {
+     "number": "5.5",
+     "title": "Απόδοση επένδυσης για πρωτοβουλίες μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/05-05-απόδοση-επένδυσης-για-πρωτοβουλίες-μηχανικής/"
+    },
+    {
+     "number": "6.0",
+     "title": "Εισαγωγή στο Μέρος 6: μετρικές αξιοπιστίας, λειτουργίας και ασφάλειας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/06-00-μετρικές-αξιοπιστίας-λειτουργίας-και-ασφάλειας/"
+    },
+    {
+     "number": "6.1",
+     "title": "Δείκτες και στόχοι επιπέδου υπηρεσίας και προϋπολογισμοί σφαλμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/06-01-δείκτες-στόχοι-επιπέδου-υπηρεσίας-και-προϋπολογισμοί-σφαλμάτων/"
+    },
+    {
+     "number": "6.2",
+     "title": "Μετρικές περιστατικών: ανίχνευση, απόκριση και ανάκαμψη",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/06-02-μετρικές-περιστατικών-ανίχνευση-απόκριση-και-ανάκαμψη/"
+    },
+    {
+     "number": "6.3",
+     "title": "Μετρικές εφημερίας, δυναμικότητας και λειτουργικού φορτίου",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/06-03-μετρικές-εφημερίας-δυναμικότητας-και-λειτουργικού-φορτίου/"
+    },
+    {
+     "number": "6.4",
+     "title": "Μετρικές διαχείρισης ασφάλειας και ευπαθειών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/06-04-μετρικές-διαχείρισης-ασφάλειας-και-ευπαθειών/"
+    },
+    {
+     "number": "7.0",
+     "title": "Εισαγωγή στο Μέρος 7: Μετρικές στην εποχή της τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/07-00-μετρικές-στην-εποχή-της-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.1",
+     "title": "Η αλλαγή παραδείγματος της παραγωγικής τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/07-01-η-αλλαγή-παραδείγματος-της-παραγωγικής-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.2",
+     "title": "Μέτρηση της ανάπτυξης λογισμικού με υποστήριξη τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/07-02-μέτρηση-ανάπτυξης-λογισμικού-με-τεχνητή-νοημοσύνη/"
+    },
+    {
+     "number": "7.3",
+     "title": "Κίνδυνοι πληθωρισμού μετρικών και αραίωσης ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/07-03-κίνδυνοι-πληθωρισμού-μετρικών-και-αραίωσης-ποιότητας/"
+    },
+    {
+     "number": "7.4",
+     "title": "Η τηλεμετρία αποτελεσμάτων ως νέο σημείο αναφοράς",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/07-04-τηλεμετρία-αποτελεσμάτων-ως-νέο-σημείο-αναφοράς/"
+    },
+    {
+     "number": "8.0",
+     "title": "Εισαγωγή στο Μέρος 8: Χτίζοντας ένα πρόγραμμα μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-00-χτίζοντας-ένα-πρόγραμμα-μετρικών/"
+    },
+    {
+     "number": "8.1",
+     "title": "Σχεδιασμός πίνακα ελέγχου μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-01-σχεδιασμός-πίνακα-ελέγχου-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.2",
+     "title": "Το τοπίο των εργαλείων: κατασκευή ή αγορά",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-02-τοπίο-εργαλείων-κατασκευή-ή-αγορά/"
+    },
+    {
+     "number": "8.3",
+     "title": "Διάθεση μετρικών χωρίς να γεννηθεί φόβος",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-03-διάθεση-μετρικών-χωρίς-να-γεννηθεί-φόβος/"
+    },
+    {
+     "number": "8.4",
+     "title": "Μοντέλο ωριμότητας προγραμμάτων μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-04-μοντέλο-ωριμότητας-προγραμμάτων-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.5",
+     "title": "Οδικός χάρτης σταδιακής υιοθέτησης",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/08-05-οδικός-χάρτης-σταδιακής-υιοθέτησης/"
+    },
+    {
+     "number": "9.0",
+     "title": "Παραρτήματα",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-00-παραρτήματα/"
+    },
+    {
+     "number": "9.1",
+     "title": "Γλωσσάρι",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-01-γλωσσάρι/"
+    },
+    {
+     "number": "9.2",
+     "title": "Αναφορά ορισμών και τύπων μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-02-ορισμοί-και-τύποι-μετρικών/"
+    },
+    {
+     "number": "9.3",
+     "title": "Λίστες ελέγχου",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-03-λίστες-ελέγχου/"
+    },
+    {
+     "number": "9.4",
+     "title": "Πρότυπα",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-04-πρότυπα/"
+    },
+    {
+     "number": "9.5",
+     "title": "Αυτοαξιολόγηση ωριμότητας",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-05-αυτοαξιολόγηση-ωριμότητας/"
+    },
+    {
+     "number": "9.6",
+     "title": "Αναφορές και περαιτέρω ανάγνωση",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-06-αναφορές-και-περαιτέρω-ανάγνωση/"
+    },
+    {
+     "number": "9.7",
+     "title": "Ευρετήριο",
+     "url": "https://software-engineering-metrics.github.io/el-cy/chapters/09-07-ευρετήριο/"
+    }
+   ]
+  },
+  {
+   "code": "el-001",
+   "label": "Ελληνικά",
+   "home": "https://software-engineering-metrics.github.io/el-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Εισαγωγή στο Μέρος 1: Τα θεμέλια της μέτρησης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-00-θεμέλια-της-μέτρησης/"
+    },
+    {
+     "number": "1.1",
+     "title": "Γιατί να μετράμε τη μηχανική λογισμικού",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-01-γιατί-να-μετράμε-τη-μηχανική-λογισμικού/"
+    },
+    {
+     "number": "1.2",
+     "title": "Ο νόμος του Goodhart και η ψυχολογία των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-02-ο-νόμος-του-goodhart-και-η-ψυχολογία-των-μετρικών/"
+    },
+    {
+     "number": "1.3",
+     "title": "Αποτελέσματα πάνω από την παραγωγή: επιλέγοντας τι να μετρήσετε",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-03-αποτελέσματα-πάνω-από-την-παραγωγή/"
+    },
+    {
+     "number": "1.4",
+     "title": "Διακυβέρνηση και κυριότητα των μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-04-διακυβέρνηση-και-κυριότητα-των-μετρικών/"
+    },
+    {
+     "number": "1.5",
+     "title": "Πηγές δεδομένων και ενοργάνωση",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-05-πηγές-δεδομένων-και-ενοργάνωση/"
+    },
+    {
+     "number": "1.6",
+     "title": "Στατιστικός γραμματισμός για μετρικές μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/01-06-στατιστικός-γραμματισμός-για-μετρικές-μηχανικής/"
+    },
+    {
+     "number": "2.0",
+     "title": "Εισαγωγή στο Μέρος 2: Μετρικές ροής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-00-μετρικές-ροής/"
+    },
+    {
+     "number": "2.1",
+     "title": "Το Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-01-το-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Στοιχεία ροής: χαρακτηριστικά, ελαττώματα, κίνδυνοι και χρέος",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-02-στοιχεία-ροής/"
+    },
+    {
+     "number": "2.3",
+     "title": "Ταχύτητα ροής και κατανομή ροής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-03-ταχύτητα-και-κατανομή-ροής/"
+    },
+    {
+     "number": "2.4",
+     "title": "Χρόνος ροής και φορτίο ροής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-04-χρόνος-και-φορτίο-ροής/"
+    },
+    {
+     "number": "2.5",
+     "title": "Αποδοτικότητα ροής και εργασία σε εξέλιξη",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-05-αποδοτικότητα-ροής-και-εργασία-σε-εξέλιξη/"
+    },
+    {
+     "number": "2.6",
+     "title": "Χρόνος κύκλου και τα συστατικά του",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-06-χρόνος-κύκλου-και-τα-συστατικά-του/"
+    },
+    {
+     "number": "2.7",
+     "title": "Θεωρία ουρών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-07-θεωρία-ουρών/"
+    },
+    {
+     "number": "2.8",
+     "title": "Μετρικές ροής αξίας Lean",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-08-μετρικές-ροής-αξίας-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Μετρικές pull request και ανασκόπησης κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-09-μετρικές-pull-request-και-ανασκόπησης-κώδικα/"
+    },
+    {
+     "number": "2.10",
+     "title": "Το πλαίσιο μετρικών DORA",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/02-10-το-πλαίσιο-μετρικών-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Εισαγωγή στο Μέρος 3: Εμπειρία προγραμματιστή και το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-00-εμπειρία-προγραμματιστή-και-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Το πλαίσιο SPACE",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-01-το-πλαίσιο-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Μετρικές ικανοποίησης και ευημερίας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-02-μετρικές-ικανοποίησης-και-ευημερίας/"
+    },
+    {
+     "number": "3.3",
+     "title": "Μετρικές επίδοσης και υποκατάστατα αποτελεσμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-03-μετρικές-επίδοσης-και-υποκατάστατα-αποτελεσμάτων/"
+    },
+    {
+     "number": "3.4",
+     "title": "Μετρικές δραστηριότητας και τα όριά τους",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-04-μετρικές-δραστηριότητας-και-τα-όριά-τους/"
+    },
+    {
+     "number": "3.5",
+     "title": "Μετρικές επικοινωνίας και συνεργασίας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-05-μετρικές-επικοινωνίας-και-συνεργασίας/"
+    },
+    {
+     "number": "3.6",
+     "title": "Αποδοτικότητα και ροή: βαθιά εργασία και διακοπές",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-06-αποδοτικότητα-και-ροή-βαθιά-εργασία-και-διακοπές/"
+    },
+    {
+     "number": "3.7",
+     "title": "Έρευνες εμπειρίας προγραμματιστή και μετρικές DevEx",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/03-07-έρευνες-εμπειρίας-προγραμματιστή-και-μετρικές-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Εισαγωγή στο Μέρος 4: μετρικές κώδικα και ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-00-μετρικές-κώδικα-και-ποιότητας/"
+    },
+    {
+     "number": "4.1",
+     "title": "Μετρικές πολυπλοκότητας κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-01-μετρικές-πολυπλοκότητας-κώδικα/"
+    },
+    {
+     "number": "4.2",
+     "title": "Κάλυψη δοκιμών και αποτελεσματικότητα δοκιμών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-02-κάλυψη-δοκιμών-και-αποτελεσματικότητα-δοκιμών/"
+    },
+    {
+     "number": "4.3",
+     "title": "Μεταβλητότητα κώδικα και ανάλυση θερμών σημείων",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-03-μεταβλητότητα-κώδικα-και-ανάλυση-θερμών-σημείων/"
+    },
+    {
+     "number": "4.4",
+     "title": "Στατική ανάλυση και μετρικές οσμών κώδικα",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-04-στατική-ανάλυση-και-μετρικές-οσμών-κώδικα/"
+    },
+    {
+     "number": "4.5",
+     "title": "Μέτρηση τεχνικού χρέους",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-05-μέτρηση-τεχνικού-χρέους/"
+    },
+    {
+     "number": "4.6",
+     "title": "Μετρικές τεκμηρίωσης και γνώσης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/04-06-μετρικές-τεκμηρίωσης-και-γνώσης/"
+    },
+    {
+     "number": "5.0",
+     "title": "Εισαγωγή στο Μέρος 5: μετρικές προϊόντος και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-00-μετρικές-προϊόντος-και-επιχείρησης/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ποσοστό ελαττωμάτων που διαφεύγουν και διαρροές ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-01-ποσοστό-ελαττωμάτων-που-διαφεύγουν-και-διαρροές-ποιότητας/"
+    },
+    {
+     "number": "5.2",
+     "title": "Μετρικές υιοθέτησης και χρήσης χαρακτηριστικών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-02-μετρικές-υιοθέτησης-και-χρήσης-χαρακτηριστικών/"
+    },
+    {
+     "number": "5.3",
+     "title": "Μετρικές αποτελεσμάτων πελατών και επιχείρησης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-03-μετρικές-αποτελεσμάτων-πελατών-και-επιχείρησης/"
+    },
+    {
+     "number": "5.4",
+     "title": "Κόστος και οικονομικά μονάδας της μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-04-κόστος-και-οικονομικά-μονάδας-της-μηχανικής/"
+    },
+    {
+     "number": "5.5",
+     "title": "Απόδοση επένδυσης για πρωτοβουλίες μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/05-05-απόδοση-επένδυσης-για-πρωτοβουλίες-μηχανικής/"
+    },
+    {
+     "number": "6.0",
+     "title": "Εισαγωγή στο Μέρος 6: μετρικές αξιοπιστίας, λειτουργίας και ασφάλειας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/06-00-μετρικές-αξιοπιστίας-λειτουργίας-και-ασφάλειας/"
+    },
+    {
+     "number": "6.1",
+     "title": "Δείκτες και στόχοι επιπέδου υπηρεσίας και προϋπολογισμοί σφαλμάτων",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/06-01-δείκτες-στόχοι-επιπέδου-υπηρεσίας-και-προϋπολογισμοί-σφαλμάτων/"
+    },
+    {
+     "number": "6.2",
+     "title": "Μετρικές περιστατικών: ανίχνευση, απόκριση και ανάκαμψη",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/06-02-μετρικές-περιστατικών-ανίχνευση-απόκριση-και-ανάκαμψη/"
+    },
+    {
+     "number": "6.3",
+     "title": "Μετρικές εφημερίας, δυναμικότητας και λειτουργικού φορτίου",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/06-03-μετρικές-εφημερίας-δυναμικότητας-και-λειτουργικού-φορτίου/"
+    },
+    {
+     "number": "6.4",
+     "title": "Μετρικές διαχείρισης ασφάλειας και ευπαθειών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/06-04-μετρικές-διαχείρισης-ασφάλειας-και-ευπαθειών/"
+    },
+    {
+     "number": "7.0",
+     "title": "Εισαγωγή στο Μέρος 7: Μετρικές στην εποχή της τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/07-00-μετρικές-στην-εποχή-της-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.1",
+     "title": "Η αλλαγή παραδείγματος της παραγωγικής τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/07-01-η-αλλαγή-παραδείγματος-της-παραγωγικής-τεχνητής-νοημοσύνης/"
+    },
+    {
+     "number": "7.2",
+     "title": "Μέτρηση της ανάπτυξης λογισμικού με υποστήριξη τεχνητής νοημοσύνης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/07-02-μέτρηση-ανάπτυξης-λογισμικού-με-τεχνητή-νοημοσύνη/"
+    },
+    {
+     "number": "7.3",
+     "title": "Κίνδυνοι πληθωρισμού μετρικών και αραίωσης ποιότητας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/07-03-κίνδυνοι-πληθωρισμού-μετρικών-και-αραίωσης-ποιότητας/"
+    },
+    {
+     "number": "7.4",
+     "title": "Η τηλεμετρία αποτελεσμάτων ως νέο σημείο αναφοράς",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/07-04-τηλεμετρία-αποτελεσμάτων-ως-νέο-σημείο-αναφοράς/"
+    },
+    {
+     "number": "8.0",
+     "title": "Εισαγωγή στο Μέρος 8: Χτίζοντας ένα πρόγραμμα μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-00-χτίζοντας-ένα-πρόγραμμα-μετρικών/"
+    },
+    {
+     "number": "8.1",
+     "title": "Σχεδιασμός πίνακα ελέγχου μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-01-σχεδιασμός-πίνακα-ελέγχου-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.2",
+     "title": "Το τοπίο των εργαλείων: κατασκευή ή αγορά",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-02-τοπίο-εργαλείων-κατασκευή-ή-αγορά/"
+    },
+    {
+     "number": "8.3",
+     "title": "Διάθεση μετρικών χωρίς να γεννηθεί φόβος",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-03-διάθεση-μετρικών-χωρίς-να-γεννηθεί-φόβος/"
+    },
+    {
+     "number": "8.4",
+     "title": "Μοντέλο ωριμότητας προγραμμάτων μετρικών μηχανικής",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-04-μοντέλο-ωριμότητας-προγραμμάτων-μετρικών-μηχανικής/"
+    },
+    {
+     "number": "8.5",
+     "title": "Οδικός χάρτης σταδιακής υιοθέτησης",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/08-05-οδικός-χάρτης-σταδιακής-υιοθέτησης/"
+    },
+    {
+     "number": "9.0",
+     "title": "Παραρτήματα",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-00-παραρτήματα/"
+    },
+    {
+     "number": "9.1",
+     "title": "Γλωσσάρι",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-01-γλωσσάρι/"
+    },
+    {
+     "number": "9.2",
+     "title": "Αναφορά ορισμών και τύπων μετρικών",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-02-ορισμοί-και-τύποι-μετρικών/"
+    },
+    {
+     "number": "9.3",
+     "title": "Λίστες ελέγχου",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-03-λίστες-ελέγχου/"
+    },
+    {
+     "number": "9.4",
+     "title": "Πρότυπα",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-04-πρότυπα/"
+    },
+    {
+     "number": "9.5",
+     "title": "Αυτοαξιολόγηση ωριμότητας",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-05-αυτοαξιολόγηση-ωριμότητας/"
+    },
+    {
+     "number": "9.6",
+     "title": "Αναφορές και περαιτέρω ανάγνωση",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-06-αναφορές-και-περαιτέρω-ανάγνωση/"
+    },
+    {
+     "number": "9.7",
+     "title": "Ευρετήριο",
+     "url": "https://software-engineering-metrics.github.io/el-001/chapters/09-07-ευρετήριο/"
+    }
+   ]
   }
  ]
 }

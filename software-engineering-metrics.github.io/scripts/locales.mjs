@@ -73,7 +73,10 @@ export const LOCALE_LABELS = {
   'da-dk': 'Dansk (Danmark)',
   'ur-pk': 'اردو (پاکستان)',
   'bho-in': 'भोजपुरी (भारत)',
-  'bho-001': 'भोजपुरी'
+  'bho-001': 'भोजपुरी',
+  'el-gr': 'Ελληνικά (Ελλάδα)',
+  'el-cy': 'Ελληνικά (Κύπρος)',
+  'el-001': 'Ελληνικά'
 };
 
 /** @param {string} code */
@@ -159,7 +162,10 @@ const SERVED_LOCALE_CODES = [
   'da-dk',
   'ur-pk',
   'bho-in',
-  'bho-001'
+  'bho-001',
+  'el-gr',
+  'el-cy',
+  'el-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

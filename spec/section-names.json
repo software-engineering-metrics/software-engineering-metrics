@@ -609,6 +609,20 @@
       "examples": "samplaí",
       "contributing": "rannpháirtíocht",
       "project": "tionscadal"
+    },
+    "gu-in": {
+      "chapters": "વિષયો",
+      "front-matter": "પ્રસ્તાવના",
+      "examples": "ઉદાહરણો",
+      "contributing": "યોગદાન",
+      "project": "પ્રોજેક્ટ"
+    },
+    "gu-001": {
+      "chapters": "વિષયો",
+      "front-matter": "પ્રસ્તાવના",
+      "examples": "ઉદાહરણો",
+      "contributing": "યોગદાન",
+      "project": "પ્રોજેક્ટ"
     }
   }
 }

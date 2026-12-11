@@ -177,6 +177,8 @@ The book is published in several locales. The English locale below is the defaul
 - [فارسی (fa-001)](https://software-engineering-metrics.github.io/fa-001/)
 - [Gaeilge (Éire) (ga-ie)](https://software-engineering-metrics.github.io/ga-ie/)
 - [Gaeilge (ga-001)](https://software-engineering-metrics.github.io/ga-001/)
+- [ગુજરાતી (ભારત) (gu-in)](https://software-engineering-metrics.github.io/gu-in/)
+- [ગુજરાતી (gu-001)](https://software-engineering-metrics.github.io/gu-001/)
 
 ## For contributors and agents
 

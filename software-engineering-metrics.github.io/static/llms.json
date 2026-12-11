@@ -24162,6 +24162,650 @@
      "url": "https://software-engineering-metrics.github.io/ga-001/chapters/09-07-innéacs/"
     }
    ]
+  },
+  {
+   "code": "gu-in",
+   "label": "ગુજરાતી (ભારત)",
+   "home": "https://software-engineering-metrics.github.io/gu-in/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "ભાગ 1 નો પરિચય: માપનના પાયા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-00-માપનના-પાયા/"
+    },
+    {
+     "number": "1.1",
+     "title": "સોફ્ટવેર એન્જિનિયરિંગ શા માટે માપવું",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-01-સોફ્ટવેર-એન્જિનિયરિંગ-શા-માટે-માપવું/"
+    },
+    {
+     "number": "1.2",
+     "title": "ગુડહાર્ટનો નિયમ અને મેટ્રિક્સનું મનોવિજ્ઞાન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-02-ગુડહાર્ટનો-નિયમ-અને-મેટ્રિક્સનું-મનોવિજ્ઞાન/"
+    },
+    {
+     "number": "1.3",
+     "title": "આઉટપુટ કરતાં પરિણામો: શું માપવું તે પસંદ કરવું",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-03-આઉટપુટ-કરતાં-પરિણામો/"
+    },
+    {
+     "number": "1.4",
+     "title": "મેટ્રિક્સ ગવર્નન્સ અને માલિકી",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-04-મેટ્રિક્સ-ગવર્નન્સ-અને-માલિકી/"
+    },
+    {
+     "number": "1.5",
+     "title": "ડેટા સ્રોતો અને ઇન્સ્ટ્રુમેન્ટેશન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-05-ડેટા-સ્રોતો-અને-ઇન્સ્ટ્રુમેન્ટેશન/"
+    },
+    {
+     "number": "1.6",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ માટે આંકડાકીય સાક્ષરતા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/01-06-આંકડાકીય-સાક્ષરતા/"
+    },
+    {
+     "number": "2.0",
+     "title": "ભાગ 2 નો પરિચય: ફ્લો મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-00-ફ્લો-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "ફ્લો આઇટમ્સ: સુવિધાઓ, ખામીઓ, જોખમો અને દેવું",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-02-ફ્લો-આઇટમ્સ/"
+    },
+    {
+     "number": "2.3",
+     "title": "ફ્લો વેલોસિટી અને ફ્લો ડિસ્ટ્રિબ્યુશન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-03-ફ્લો-વેલોસિટી-અને-ફ્લો-ડિસ્ટ્રિબ્યુશન/"
+    },
+    {
+     "number": "2.4",
+     "title": "ફ્લો ટાઇમ અને ફ્લો લોડ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-04-ફ્લો-ટાઇમ-અને-ફ્લો-લોડ/"
+    },
+    {
+     "number": "2.5",
+     "title": "ફ્લો એફિશિયન્સી અને ચાલુ કામ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-05-ફ્લો-એફિશિયન્સી-અને-ચાલુ-કામ/"
+    },
+    {
+     "number": "2.6",
+     "title": "સાયકલ ટાઇમ અને તેના ઘટકો",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-06-સાયકલ-ટાઇમ-અને-તેના-ઘટકો/"
+    },
+    {
+     "number": "2.7",
+     "title": "કતાર સિદ્ધાંત",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-07-કતાર-સિદ્ધાંત/"
+    },
+    {
+     "number": "2.8",
+     "title": "લીન વેલ્યુ સ્ટ્રીમ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-08-લીન-વેલ્યુ-સ્ટ્રીમ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.9",
+     "title": "પુલ રિક્વેસ્ટ અને કોડ સમીક્ષા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-09-પુલ-રિક્વેસ્ટ-અને-કોડ-સમીક્ષા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA મેટ્રિક્સ ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/02-10-dora-મેટ્રિક્સ-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.0",
+     "title": "ભાગ 3 નો પરિચય: ડેવલપર અનુભવ અને SPACE ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-00-ડેવલપર-અનુભવ-અને-space-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-01-space-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.2",
+     "title": "સંતોષ અને સુખાકારી મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-02-સંતોષ-અને-સુખાકારી-મેટ્રિક્સ/"
+    },
+    {
+     "number": "3.3",
+     "title": "કામગીરી મેટ્રિક્સ અને પરિણામ પ્રોક્સી",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-03-કામગીરી-મેટ્રિક્સ-અને-પરિણામ-પ્રોક્સી/"
+    },
+    {
+     "number": "3.4",
+     "title": "પ્રવૃત્તિ મેટ્રિક્સ અને તેમની મર્યાદા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-04-પ્રવૃત્તિ-મેટ્રિક્સ-અને-તેમની-મર્યાદા/"
+    },
+    {
+     "number": "3.5",
+     "title": "સંચાર અને સહયોગ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-05-સંચાર-અને-સહયોગ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "3.6",
+     "title": "કાર્યક્ષમતા અને ફ્લો: ઊંડું કામ અને વિક્ષેપ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-06-કાર્યક્ષમતા-અને-ફ્લો-ઊંડું-કામ-અને-વિક્ષેપ/"
+    },
+    {
+     "number": "3.7",
+     "title": "ડેવલપર અનુભવ સર્વે અને DevEx મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/03-07-ડેવલપર-અનુભવ-સર્વે-અને-devex-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.0",
+     "title": "ભાગ 4 નો પરિચય: કોડ અને ગુણવત્તા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-00-કોડ-અને-ગુણવત્તા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.1",
+     "title": "કોડ કમ્પ્લેક્સિટી મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-01-કોડ-કમ્પ્લેક્સિટી-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.2",
+     "title": "ટેસ્ટ કવરેજ અને ટેસ્ટ અસરકારકતા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-02-ટેસ્ટ-કવરેજ-અને-ટેસ્ટ-અસરકારકતા/"
+    },
+    {
+     "number": "4.3",
+     "title": "કોડ ચર્ન અને હોટસ્પોટ વિશ્લેષણ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-03-કોડ-ચર્ન-અને-હોટસ્પોટ-વિશ્લેષણ/"
+    },
+    {
+     "number": "4.4",
+     "title": "સ્ટેટિક એનાલિસિસ અને કોડ સ્મેલ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-04-સ્ટેટિક-એનાલિસિસ-અને-કોડ-સ્મેલ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.5",
+     "title": "ટેકનિકલ દેવાનું માપન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-05-ટેકનિકલ-દેવાનું-માપન/"
+    },
+    {
+     "number": "4.6",
+     "title": "દસ્તાવેજ અને જ્ઞાન મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/04-06-દસ્તાવેજ-અને-જ્ઞાન-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.0",
+     "title": "ભાગ 5 નો પરિચય: પ્રોડક્ટ અને બિઝનેસ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-00-પ્રોડક્ટ-અને-બિઝનેસ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.1",
+     "title": "છટકેલી ખામી દર અને ગુણવત્તા છટકબારી",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-01-છટકેલી-ખામી-દર-અને-ગુણવત્તા-છટકબારી/"
+    },
+    {
+     "number": "5.2",
+     "title": "સુવિધા સ્વીકાર અને ઉપયોગ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-02-સુવિધા-સ્વીકાર-અને-ઉપયોગ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.3",
+     "title": "ગ્રાહક અને વ્યવસાય પરિણામ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-03-ગ્રાહક-અને-વ્યવસાય-પરિણામ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.4",
+     "title": "એન્જિનિયરિંગનો ખર્ચ અને યુનિટ ઇકોનોમિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-04-એન્જિનિયરિંગનો-ખર્ચ-અને-યુનિટ-ઇકોનોમિક્સ/"
+    },
+    {
+     "number": "5.5",
+     "title": "એન્જિનિયરિંગ પહેલો માટે રોકાણ પર વળતર",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/05-05-એન્જિનિયરિંગ-પહેલો-માટે-રોકાણ-પર-વળતર/"
+    },
+    {
+     "number": "6.0",
+     "title": "ભાગ 6 નો પરિચય: વિશ્વસનીયતા, ઓપરેશન્સ અને સુરક્ષા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/06-00-વિશ્વસનીયતા-ઓપરેશન્સ-અને-સુરક્ષા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "6.1",
+     "title": "સર્વિસ લેવલ ઇન્ડિકેટર, ઑબ્જેક્ટિવ અને એરર બજેટ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/06-01-સર્વિસ-લેવલ-ઇન્ડિકેટર-ઑબ્જેક્ટિવ-અને-એરર-બજેટ/"
+    },
+    {
+     "number": "6.2",
+     "title": "ઘટના મેટ્રિક્સ: શોધ, પ્રતિભાવ અને પુનઃપ્રાપ્તિ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/06-02-ઘટના-મેટ્રિક્સ-શોધ-પ્રતિભાવ-અને-પુનઃપ્રાપ્તિ/"
+    },
+    {
+     "number": "6.3",
+     "title": "ઑન-કૉલ, ક્ષમતા અને કામગીરી ભાર મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/06-03-ઑન-કૉલ-ક્ષમતા-અને-કામગીરી-ભાર-મેટ્રિક્સ/"
+    },
+    {
+     "number": "6.4",
+     "title": "સુરક્ષા અને નબળાઈ સંચાલન મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/06-04-સુરક્ષા-અને-નબળાઈ-સંચાલન-મેટ્રિક્સ/"
+    },
+    {
+     "number": "7.0",
+     "title": "ભાગ 7 નો પરિચય: AI યુગમાં મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/07-00-AI-યુગમાં-મેટ્રિક્સનો-પરિચય/"
+    },
+    {
+     "number": "7.1",
+     "title": "જનરેટિવ AI દૃષ્ટાંત ફેરફાર",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/07-01-જનરેટિવ-AI-દૃષ્ટાંત-ફેરફાર/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-સહાયિત સોફ્ટવેર ડેવલપમેન્ટનું માપન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/07-02-AI-સહાયિત-સોફ્ટવેર-ડેવલપમેન્ટનું-માપન/"
+    },
+    {
+     "number": "7.3",
+     "title": "મેટ્રિક ફુગાવો અને ગુણવત્તા મંદનનાં જોખમ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/07-03-મેટ્રિક-ફુગાવો-અને-ગુણવત્તા-મંદનનાં-જોખમ/"
+    },
+    {
+     "number": "7.4",
+     "title": "નવા ધ્રુવ તારા તરીકે પરિણામ ટેલિમેટ્રી",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/07-04-નવા-ધ્રુવ-તારા-તરીકે-પરિણામ-ટેલિમેટ્રી/"
+    },
+    {
+     "number": "8.0",
+     "title": "ભાગ 8 નો પરિચય: મેટ્રિક્સ કાર્યક્રમ બનાવવો",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-00-મેટ્રિક્સ-કાર્યક્રમ-બાંધવાનો-પરિચય/"
+    },
+    {
+     "number": "8.1",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ ડેશબોર્ડ ડિઝાઇન કરવું",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-01-એન્જિનિયરિંગ-મેટ્રિક્સ-ડેશબોર્ડ-ડિઝાઇન-કરવું/"
+    },
+    {
+     "number": "8.2",
+     "title": "ટૂલિંગ પરિદૃશ્ય: બાંધવું કે ખરીદવું",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-02-ટૂલિંગ-પરિદૃશ્ય-બાંધવું-કે-ખરીદવું/"
+    },
+    {
+     "number": "8.3",
+     "title": "ડર પેદા કર્યા વિના મેટ્રિક્સ રોલઆઉટ કરવા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-03-ડર-પેદા-કર્યા-વિના-મેટ્રિક્સ-રોલઆઉટ-કરવા/"
+    },
+    {
+     "number": "8.4",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ કાર્યક્રમો માટે પરિપક્વતા મોડેલ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-04-એન્જિનિયરિંગ-મેટ્રિક્સ-કાર્યક્રમો-માટે-પરિપક્વતા-મોડેલ/"
+    },
+    {
+     "number": "8.5",
+     "title": "ક્રમિક સ્વીકાર રોડમેપ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/08-05-ક્રમિક-સ્વીકાર-રોડમેપ/"
+    },
+    {
+     "number": "9.0",
+     "title": "પરિશિષ્ટો",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-00-પરિશિષ્ટો/"
+    },
+    {
+     "number": "9.1",
+     "title": "શબ્દાવલિ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-01-શબ્દાવલિ/"
+    },
+    {
+     "number": "9.2",
+     "title": "મેટ્રિક વ્યાખ્યાઓ અને સૂત્રોનો સંદર્ભ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-02-મેટ્રિક-વ્યાખ્યાઓ-અને-સૂત્રોનો-સંદર્ભ/"
+    },
+    {
+     "number": "9.3",
+     "title": "ચેકલિસ્ટ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-03-ચેકલિસ્ટ/"
+    },
+    {
+     "number": "9.4",
+     "title": "ટેમ્પ્લેટ",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-04-ટેમ્પ્લેટ/"
+    },
+    {
+     "number": "9.5",
+     "title": "પરિપક્વતા સ્વ-મૂલ્યાંકન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-05-પરિપક્વતા-સ્વ-મૂલ્યાંકન/"
+    },
+    {
+     "number": "9.6",
+     "title": "સંદર્ભો અને વધુ વાંચન",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-06-સંદર્ભો-અને-વધુ-વાંચન/"
+    },
+    {
+     "number": "9.7",
+     "title": "અનુક્રમણિકા",
+     "url": "https://software-engineering-metrics.github.io/gu-in/chapters/09-07-અનુક્રમણિકા/"
+    }
+   ]
+  },
+  {
+   "code": "gu-001",
+   "label": "ગુજરાતી",
+   "home": "https://software-engineering-metrics.github.io/gu-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "ભાગ 1 નો પરિચય: માપનના પાયા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-00-માપનના-પાયા/"
+    },
+    {
+     "number": "1.1",
+     "title": "સોફ્ટવેર એન્જિનિયરિંગ શા માટે માપવું",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-01-સોફ્ટવેર-એન્જિનિયરિંગ-શા-માટે-માપવું/"
+    },
+    {
+     "number": "1.2",
+     "title": "ગુડહાર્ટનો નિયમ અને મેટ્રિક્સનું મનોવિજ્ઞાન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-02-ગુડહાર્ટનો-નિયમ-અને-મેટ્રિક્સનું-મનોવિજ્ઞાન/"
+    },
+    {
+     "number": "1.3",
+     "title": "આઉટપુટ કરતાં પરિણામો: શું માપવું તે પસંદ કરવું",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-03-આઉટપુટ-કરતાં-પરિણામો/"
+    },
+    {
+     "number": "1.4",
+     "title": "મેટ્રિક્સ ગવર્નન્સ અને માલિકી",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-04-મેટ્રિક્સ-ગવર્નન્સ-અને-માલિકી/"
+    },
+    {
+     "number": "1.5",
+     "title": "ડેટા સ્રોતો અને ઇન્સ્ટ્રુમેન્ટેશન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-05-ડેટા-સ્રોતો-અને-ઇન્સ્ટ્રુમેન્ટેશન/"
+    },
+    {
+     "number": "1.6",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ માટે આંકડાકીય સાક્ષરતા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/01-06-આંકડાકીય-સાક્ષરતા/"
+    },
+    {
+     "number": "2.0",
+     "title": "ભાગ 2 નો પરિચય: ફ્લો મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-00-ફ્લો-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "ફ્લો આઇટમ્સ: સુવિધાઓ, ખામીઓ, જોખમો અને દેવું",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-02-ફ્લો-આઇટમ્સ/"
+    },
+    {
+     "number": "2.3",
+     "title": "ફ્લો વેલોસિટી અને ફ્લો ડિસ્ટ્રિબ્યુશન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-03-ફ્લો-વેલોસિટી-અને-ફ્લો-ડિસ્ટ્રિબ્યુશન/"
+    },
+    {
+     "number": "2.4",
+     "title": "ફ્લો ટાઇમ અને ફ્લો લોડ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-04-ફ્લો-ટાઇમ-અને-ફ્લો-લોડ/"
+    },
+    {
+     "number": "2.5",
+     "title": "ફ્લો એફિશિયન્સી અને ચાલુ કામ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-05-ફ્લો-એફિશિયન્સી-અને-ચાલુ-કામ/"
+    },
+    {
+     "number": "2.6",
+     "title": "સાયકલ ટાઇમ અને તેના ઘટકો",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-06-સાયકલ-ટાઇમ-અને-તેના-ઘટકો/"
+    },
+    {
+     "number": "2.7",
+     "title": "કતાર સિદ્ધાંત",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-07-કતાર-સિદ્ધાંત/"
+    },
+    {
+     "number": "2.8",
+     "title": "લીન વેલ્યુ સ્ટ્રીમ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-08-લીન-વેલ્યુ-સ્ટ્રીમ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.9",
+     "title": "પુલ રિક્વેસ્ટ અને કોડ સમીક્ષા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-09-પુલ-રિક્વેસ્ટ-અને-કોડ-સમીક્ષા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA મેટ્રિક્સ ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/02-10-dora-મેટ્રિક્સ-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.0",
+     "title": "ભાગ 3 નો પરિચય: ડેવલપર અનુભવ અને SPACE ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-00-ડેવલપર-અનુભવ-અને-space-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ફ્રેમવર્ક",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-01-space-ફ્રેમવર્ક/"
+    },
+    {
+     "number": "3.2",
+     "title": "સંતોષ અને સુખાકારી મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-02-સંતોષ-અને-સુખાકારી-મેટ્રિક્સ/"
+    },
+    {
+     "number": "3.3",
+     "title": "કામગીરી મેટ્રિક્સ અને પરિણામ પ્રોક્સી",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-03-કામગીરી-મેટ્રિક્સ-અને-પરિણામ-પ્રોક્સી/"
+    },
+    {
+     "number": "3.4",
+     "title": "પ્રવૃત્તિ મેટ્રિક્સ અને તેમની મર્યાદા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-04-પ્રવૃત્તિ-મેટ્રિક્સ-અને-તેમની-મર્યાદા/"
+    },
+    {
+     "number": "3.5",
+     "title": "સંચાર અને સહયોગ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-05-સંચાર-અને-સહયોગ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "3.6",
+     "title": "કાર્યક્ષમતા અને ફ્લો: ઊંડું કામ અને વિક્ષેપ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-06-કાર્યક્ષમતા-અને-ફ્લો-ઊંડું-કામ-અને-વિક્ષેપ/"
+    },
+    {
+     "number": "3.7",
+     "title": "ડેવલપર અનુભવ સર્વે અને DevEx મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/03-07-ડેવલપર-અનુભવ-સર્વે-અને-devex-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.0",
+     "title": "ભાગ 4 નો પરિચય: કોડ અને ગુણવત્તા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-00-કોડ-અને-ગુણવત્તા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.1",
+     "title": "કોડ કમ્પ્લેક્સિટી મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-01-કોડ-કમ્પ્લેક્સિટી-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.2",
+     "title": "ટેસ્ટ કવરેજ અને ટેસ્ટ અસરકારકતા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-02-ટેસ્ટ-કવરેજ-અને-ટેસ્ટ-અસરકારકતા/"
+    },
+    {
+     "number": "4.3",
+     "title": "કોડ ચર્ન અને હોટસ્પોટ વિશ્લેષણ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-03-કોડ-ચર્ન-અને-હોટસ્પોટ-વિશ્લેષણ/"
+    },
+    {
+     "number": "4.4",
+     "title": "સ્ટેટિક એનાલિસિસ અને કોડ સ્મેલ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-04-સ્ટેટિક-એનાલિસિસ-અને-કોડ-સ્મેલ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "4.5",
+     "title": "ટેકનિકલ દેવાનું માપન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-05-ટેકનિકલ-દેવાનું-માપન/"
+    },
+    {
+     "number": "4.6",
+     "title": "દસ્તાવેજ અને જ્ઞાન મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/04-06-દસ્તાવેજ-અને-જ્ઞાન-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.0",
+     "title": "ભાગ 5 નો પરિચય: પ્રોડક્ટ અને બિઝનેસ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-00-પ્રોડક્ટ-અને-બિઝનેસ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.1",
+     "title": "છટકેલી ખામી દર અને ગુણવત્તા છટકબારી",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-01-છટકેલી-ખામી-દર-અને-ગુણવત્તા-છટકબારી/"
+    },
+    {
+     "number": "5.2",
+     "title": "સુવિધા સ્વીકાર અને ઉપયોગ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-02-સુવિધા-સ્વીકાર-અને-ઉપયોગ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.3",
+     "title": "ગ્રાહક અને વ્યવસાય પરિણામ મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-03-ગ્રાહક-અને-વ્યવસાય-પરિણામ-મેટ્રિક્સ/"
+    },
+    {
+     "number": "5.4",
+     "title": "એન્જિનિયરિંગનો ખર્ચ અને યુનિટ ઇકોનોમિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-04-એન્જિનિયરિંગનો-ખર્ચ-અને-યુનિટ-ઇકોનોમિક્સ/"
+    },
+    {
+     "number": "5.5",
+     "title": "એન્જિનિયરિંગ પહેલો માટે રોકાણ પર વળતર",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/05-05-એન્જિનિયરિંગ-પહેલો-માટે-રોકાણ-પર-વળતર/"
+    },
+    {
+     "number": "6.0",
+     "title": "ભાગ 6 નો પરિચય: વિશ્વસનીયતા, ઓપરેશન્સ અને સુરક્ષા મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/06-00-વિશ્વસનીયતા-ઓપરેશન્સ-અને-સુરક્ષા-મેટ્રિક્સ/"
+    },
+    {
+     "number": "6.1",
+     "title": "સર્વિસ લેવલ ઇન્ડિકેટર, ઑબ્જેક્ટિવ અને એરર બજેટ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/06-01-સર્વિસ-લેવલ-ઇન્ડિકેટર-ઑબ્જેક્ટિવ-અને-એરર-બજેટ/"
+    },
+    {
+     "number": "6.2",
+     "title": "ઘટના મેટ્રિક્સ: શોધ, પ્રતિભાવ અને પુનઃપ્રાપ્તિ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/06-02-ઘટના-મેટ્રિક્સ-શોધ-પ્રતિભાવ-અને-પુનઃપ્રાપ્તિ/"
+    },
+    {
+     "number": "6.3",
+     "title": "ઑન-કૉલ, ક્ષમતા અને કામગીરી ભાર મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/06-03-ઑન-કૉલ-ક્ષમતા-અને-કામગીરી-ભાર-મેટ્રિક્સ/"
+    },
+    {
+     "number": "6.4",
+     "title": "સુરક્ષા અને નબળાઈ સંચાલન મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/06-04-સુરક્ષા-અને-નબળાઈ-સંચાલન-મેટ્રિક્સ/"
+    },
+    {
+     "number": "7.0",
+     "title": "ભાગ 7 નો પરિચય: AI યુગમાં મેટ્રિક્સ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/07-00-AI-યુગમાં-મેટ્રિક્સનો-પરિચય/"
+    },
+    {
+     "number": "7.1",
+     "title": "જનરેટિવ AI દૃષ્ટાંત ફેરફાર",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/07-01-જનરેટિવ-AI-દૃષ્ટાંત-ફેરફાર/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-સહાયિત સોફ્ટવેર ડેવલપમેન્ટનું માપન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/07-02-AI-સહાયિત-સોફ્ટવેર-ડેવલપમેન્ટનું-માપન/"
+    },
+    {
+     "number": "7.3",
+     "title": "મેટ્રિક ફુગાવો અને ગુણવત્તા મંદનનાં જોખમ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/07-03-મેટ્રિક-ફુગાવો-અને-ગુણવત્તા-મંદનનાં-જોખમ/"
+    },
+    {
+     "number": "7.4",
+     "title": "નવા ધ્રુવ તારા તરીકે પરિણામ ટેલિમેટ્રી",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/07-04-નવા-ધ્રુવ-તારા-તરીકે-પરિણામ-ટેલિમેટ્રી/"
+    },
+    {
+     "number": "8.0",
+     "title": "ભાગ 8 નો પરિચય: મેટ્રિક્સ કાર્યક્રમ બનાવવો",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-00-મેટ્રિક્સ-કાર્યક્રમ-બાંધવાનો-પરિચય/"
+    },
+    {
+     "number": "8.1",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ ડેશબોર્ડ ડિઝાઇન કરવું",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-01-એન્જિનિયરિંગ-મેટ્રિક્સ-ડેશબોર્ડ-ડિઝાઇન-કરવું/"
+    },
+    {
+     "number": "8.2",
+     "title": "ટૂલિંગ પરિદૃશ્ય: બાંધવું કે ખરીદવું",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-02-ટૂલિંગ-પરિદૃશ્ય-બાંધવું-કે-ખરીદવું/"
+    },
+    {
+     "number": "8.3",
+     "title": "ડર પેદા કર્યા વિના મેટ્રિક્સ રોલઆઉટ કરવા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-03-ડર-પેદા-કર્યા-વિના-મેટ્રિક્સ-રોલઆઉટ-કરવા/"
+    },
+    {
+     "number": "8.4",
+     "title": "એન્જિનિયરિંગ મેટ્રિક્સ કાર્યક્રમો માટે પરિપક્વતા મોડેલ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-04-એન્જિનિયરિંગ-મેટ્રિક્સ-કાર્યક્રમો-માટે-પરિપક્વતા-મોડેલ/"
+    },
+    {
+     "number": "8.5",
+     "title": "ક્રમિક સ્વીકાર રોડમેપ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/08-05-ક્રમિક-સ્વીકાર-રોડમેપ/"
+    },
+    {
+     "number": "9.0",
+     "title": "પરિશિષ્ટો",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-00-પરિશિષ્ટો/"
+    },
+    {
+     "number": "9.1",
+     "title": "શબ્દાવલિ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-01-શબ્દાવલિ/"
+    },
+    {
+     "number": "9.2",
+     "title": "મેટ્રિક વ્યાખ્યાઓ અને સૂત્રોનો સંદર્ભ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-02-મેટ્રિક-વ્યાખ્યાઓ-અને-સૂત્રોનો-સંદર્ભ/"
+    },
+    {
+     "number": "9.3",
+     "title": "ચેકલિસ્ટ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-03-ચેકલિસ્ટ/"
+    },
+    {
+     "number": "9.4",
+     "title": "ટેમ્પ્લેટ",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-04-ટેમ્પ્લેટ/"
+    },
+    {
+     "number": "9.5",
+     "title": "પરિપક્વતા સ્વ-મૂલ્યાંકન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-05-પરિપક્વતા-સ્વ-મૂલ્યાંકન/"
+    },
+    {
+     "number": "9.6",
+     "title": "સંદર્ભો અને વધુ વાંચન",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-06-સંદર્ભો-અને-વધુ-વાંચન/"
+    },
+    {
+     "number": "9.7",
+     "title": "અનુક્રમણિકા",
+     "url": "https://software-engineering-metrics.github.io/gu-001/chapters/09-07-અનુક્રમણિકા/"
+    }
+   ]
   }
  ]
 }

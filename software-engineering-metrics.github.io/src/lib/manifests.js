@@ -76,6 +76,8 @@ import faIr from './manifest/fa-ir.json';
 import fa001 from './manifest/fa-001.json';
 import gaIe from './manifest/ga-ie.json';
 import ga001 from './manifest/ga-001.json';
+import guIn from './manifest/gu-in.json';
+import gu001 from './manifest/gu-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -183,7 +185,9 @@ const MANIFESTS = {
   'fa-ir': faIr,
   'fa-001': fa001,
   'ga-ie': gaIe,
-  'ga-001': ga001
+  'ga-001': ga001,
+  'gu-in': guIn,
+  'gu-001': gu001
 };
 
 /**

@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added Lithuanian (`lt-lt`) as a complete translated locale, with an identical copy (`lt-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/lt-lt/` and `/lt-001/`. This is an AI-generated draft that has not been reviewed by a fluent Lithuanian speaker.
 - Added Luxembourgish (`lb-lu`) as a complete translated locale, with an identical copy (`lb-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/lb-lu/` and `/lb-001/`. This is an AI-generated draft that has not been reviewed by a fluent Luxembourgish speaker.
 - Added Kannada (`kn-in`) as a complete translated locale, with an identical copy (`kn-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/kn-in/` and `/kn-001/`. This is an AI-generated draft that has not been reviewed by a fluent Kannada speaker.
 - Added Javanese (`jv-001`) as a complete translated locale: all 63 topics and every other section, with matching `.locale-peer-id` sidecars. It is wired into the site and served at `/jv-001/`. This is an AI-generated draft that has not been reviewed by a fluent Javanese speaker.

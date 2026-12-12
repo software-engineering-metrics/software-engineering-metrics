@@ -686,6 +686,20 @@
       "examples": "beispiller",
       "contributing": "matwierken",
       "project": "projet"
+    },
+    "lt-lt": {
+      "chapters": "temos",
+      "front-matter": "pratarme",
+      "examples": "pavyzdziai",
+      "contributing": "prisidejimas",
+      "project": "projektas"
+    },
+    "lt-001": {
+      "chapters": "temos",
+      "front-matter": "pratarme",
+      "examples": "pavyzdziai",
+      "contributing": "prisidejimas",
+      "project": "projektas"
     }
   }
 }

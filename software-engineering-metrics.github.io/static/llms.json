@@ -27704,6 +27704,650 @@
      "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-07-index/"
     }
    ]
+  },
+  {
+   "code": "lt-lt",
+   "label": "Lietuvių (Lietuva)",
+   "home": "https://software-engineering-metrics.github.io/lt-lt/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "1 dalies įvadas: matavimo pagrindai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-00-pagrindai-matavimo/"
+    },
+    {
+     "number": "1.1",
+     "title": "Kodėl matuoti programinės įrangos inžineriją",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-01-kodel-matuoti-programines-irangos-inzinerija/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharto dėsnis ir metrikų psichologija",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-02-goodharto-desnis-ir-metriku-psichologija/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rezultatai svarbiau už išvestį: ką rinktis matuoti",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-03-rezultatai-svarbiau-uz-israda/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metrikų valdymas ir atsakomybė",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-04-metriku-valdymas-ir-atsakomybe/"
+    },
+    {
+     "number": "1.5",
+     "title": "Duomenų šaltiniai ir instrumentavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-05-duomenu-saltiniai-ir-instrumentavimas/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistinis raštingumas inžinerinėms metrikoms",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/01-06-statistinis-rastingumas-inzinerinems-metrikoms/"
+    },
+    {
+     "number": "2.0",
+     "title": "2 dalies įvadas: srauto metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-00-srauto-metrikos/"
+    },
+    {
+     "number": "2.1",
+     "title": "Srauto sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-01-srauto-sistema/"
+    },
+    {
+     "number": "2.2",
+     "title": "Srauto elementai: funkcijos, defektai, rizikos ir skola",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-02-srauto-elementai/"
+    },
+    {
+     "number": "2.3",
+     "title": "Srauto greitis ir srauto pasiskirstymas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-03-srauto-greitis-ir-srauto-pasiskirstymas/"
+    },
+    {
+     "number": "2.4",
+     "title": "Srauto laikas ir srauto apkrova",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-04-srauto-laikas-ir-srauto-apkrova/"
+    },
+    {
+     "number": "2.5",
+     "title": "Srauto efektyvumas ir nebaigtas darbas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-05-srauto-efektyvumas-ir-nebaigtas-darbas/"
+    },
+    {
+     "number": "2.6",
+     "title": "Ciklo laikas ir jo komponentai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-06-ciklo-laikas-ir-jo-komponentai/"
+    },
+    {
+     "number": "2.7",
+     "title": "Eilių teorija",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-07-eiliu-teorija/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean vertės srauto metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-08-lean-vertes-srauto-metrikos/"
+    },
+    {
+     "number": "2.9",
+     "title": "Užklausų sujungimo ir kodo peržiūros metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-09-uzklausu-sujungimo-ir-kodo-perziuros-metrikos/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA metrikų sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/02-10-dora-metriku-sistema/"
+    },
+    {
+     "number": "3.0",
+     "title": "Įvadas į 3 dalį: Kūrėjų patirtis ir SPACE sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-00-kureju-patirtis-ir-space-sistema/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-01-space-sistema/"
+    },
+    {
+     "number": "3.2",
+     "title": "Pasitenkinimo ir gerovės metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-02-pasitenkinimo-ir-geroves-metrikos/"
+    },
+    {
+     "number": "3.3",
+     "title": "Veiklos rezultatų metrikos ir rezultatų tarpininkai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-03-veiklos-rezultatu-metrikos-ir-rezultatu-tarpininkai/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktyvumo metrikos ir jų ribos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-04-aktyvumo-metrikos-ir-ju-ribos/"
+    },
+    {
+     "number": "3.5",
+     "title": "Komunikacijos ir bendradarbiavimo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-05-komunikacijos-ir-bendradarbiavimo-metrikos/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektyvumas ir srautas: gilus darbas ir pertraukimai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-06-efektyvumas-ir-srautas-gilus-darbas-ir-pertraukimai/"
+    },
+    {
+     "number": "3.7",
+     "title": "Kūrėjų patirties apklausos ir DevEx metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/03-07-kureju-patirties-apklausos-ir-devex-metrikos/"
+    },
+    {
+     "number": "4.0",
+     "title": "Įvadas į 4 dalį: Kodo ir kokybės metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-00-kodo-ir-kokybes-metrikos/"
+    },
+    {
+     "number": "4.1",
+     "title": "Kodo sudėtingumo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-01-kodo-sudetingumo-metrikos/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testų padengimas ir testų veiksmingumas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-02-testu-padengimas-ir-testu-veiksmingumas/"
+    },
+    {
+     "number": "4.3",
+     "title": "Kodo kaita ir karštųjų taškų analizė",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-03-kodo-kaita-ir-karstuju-tasku-analize/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statinė analizė ir kodo kvapų metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-04-statine-analize-ir-kodo-kvapu-metrikos/"
+    },
+    {
+     "number": "4.5",
+     "title": "Techninės skolos matavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-05-technines-skolos-matavimas/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentacijos ir žinių metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/04-06-dokumentacijos-ir-ziniu-metrikos/"
+    },
+    {
+     "number": "5.0",
+     "title": "Įvadas į 5 dalį: Produkto ir verslo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-00-produkto-ir-verslo-metrikos/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ištrūkusių defektų dažnis ir kokybės ištrūkimai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-01-istrukusiu-defektu-dazniai-ir-kokybes-istrukimai/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funkcijų priėmimo ir naudojimo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-02-funkciju-priemimo-ir-naudojimo-metrikos/"
+    },
+    {
+     "number": "5.3",
+     "title": "Klientų ir verslo rezultatų metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-03-klientu-ir-verslo-rezultatu-metrikos/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inžinerijos kaina ir vieneto ekonomika",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-04-inzinerijos-kaina-ir-vieneto-ekonomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Investicijų grąža inžinerijos iniciatyvoms",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/05-05-investiciju-grazos-inzinerijos-iniciatyvoms/"
+    },
+    {
+     "number": "6.0",
+     "title": "Įvadas į 6 dalį: Patikimumo, operacijų ir saugumo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/06-00-patikimumo-operaciju-ir-saugumo-metrikos/"
+    },
+    {
+     "number": "6.1",
+     "title": "Paslaugos lygio rodikliai, tikslai ir klaidų biudžetai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/06-01-paslaugos-lygio-rodikliai-tikslai-ir-klaidu-biudzetai/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incidentų metrikos: aptikimas, reagavimas ir atkūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/06-02-incidentu-metrikos-aptikimas-reagavimas-ir-atkurimas/"
+    },
+    {
+     "number": "6.3",
+     "title": "Budėjimo, pajėgumų ir operacinės apkrovos metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/06-03-budejimo-pajegumu-ir-operacines-apkrovos-metrikos/"
+    },
+    {
+     "number": "6.4",
+     "title": "Saugumo ir pažeidžiamumų valdymo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/06-04-saugumo-ir-pazeidziamumu-valdymo-metrikos/"
+    },
+    {
+     "number": "7.0",
+     "title": "Įvadas į 7 dalį: Metrikos dirbtinio intelekto eroje",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/07-00-metrikos-dirbtinio-intelekto-eroje/"
+    },
+    {
+     "number": "7.1",
+     "title": "Generatyvaus dirbtinio intelekto paradigmos poslinkis",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/07-01-generatyvaus-dirbtinio-intelekto-paradigmos-poslinkis/"
+    },
+    {
+     "number": "7.2",
+     "title": "Dirbtinio intelekto padedamo programinės įrangos kūrimo matavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/07-02-dirbtinio-intelekto-padedamo-programines-irangos-kurimo-matavimas/"
+    },
+    {
+     "number": "7.3",
+     "title": "Metrikų pūtimo ir kokybės skiedimo rizikos",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/07-03-metriku-pucimo-ir-kokybes-skiedimo-rizikos/"
+    },
+    {
+     "number": "7.4",
+     "title": "Rezultatų telemetrija kaip naujoji šiaurinė žvaigždė",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/07-04-rezultatu-telemetrija-kaip-naujoji-siaurine-zvaigzde/"
+    },
+    {
+     "number": "8.0",
+     "title": "Įvadas į 8 dalį: Metrikų programos kūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-00-metriku-programos-kurimas/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inžinerijos metrikų skydelio kūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-01-inzinerijos-metriku-skydelio-kurimas/"
+    },
+    {
+     "number": "8.2",
+     "title": "Įrankių peizažas: kurti ar pirkti",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-02-irankiu-peizazas-kurti-ar-pirkti/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metrikų diegimas nekeliant baimės",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-03-metriku-diegimas-nekeliant-baimes/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inžinerijos metrikų programų brandos modelis",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-04-inzinerijos-metriku-programu-brandos-modelis/"
+    },
+    {
+     "number": "8.5",
+     "title": "Laipsniško įdiegimo kelio žemėlapis",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/08-05-laipsnisko-idiegimo-kelio-zemelapis/"
+    },
+    {
+     "number": "9.0",
+     "title": "Priedai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-00-priedai/"
+    },
+    {
+     "number": "9.1",
+     "title": "Žodynėlis",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-01-zodynelis/"
+    },
+    {
+     "number": "9.2",
+     "title": "Metrikų apibrėžimų ir formulių žinynas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-02-metriku-apibrezimu-ir-formuliu-zinynas/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontroliniai sąrašai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-03-kontroliniai-sarasai/"
+    },
+    {
+     "number": "9.4",
+     "title": "Šablonai",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-04-sablonai/"
+    },
+    {
+     "number": "9.5",
+     "title": "Brandos savęs vertinimas",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-05-brandos-saves-vertinimas/"
+    },
+    {
+     "number": "9.6",
+     "title": "Šaltiniai ir papildoma literatūra",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-06-saltiniai-ir-papildoma-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Rodyklė",
+     "url": "https://software-engineering-metrics.github.io/lt-lt/chapters/09-07-rodykle/"
+    }
+   ]
+  },
+  {
+   "code": "lt-001",
+   "label": "Lietuvių",
+   "home": "https://software-engineering-metrics.github.io/lt-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "1 dalies įvadas: matavimo pagrindai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-00-pagrindai-matavimo/"
+    },
+    {
+     "number": "1.1",
+     "title": "Kodėl matuoti programinės įrangos inžineriją",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-01-kodel-matuoti-programines-irangos-inzinerija/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharto dėsnis ir metrikų psichologija",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-02-goodharto-desnis-ir-metriku-psichologija/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rezultatai svarbiau už išvestį: ką rinktis matuoti",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-03-rezultatai-svarbiau-uz-israda/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metrikų valdymas ir atsakomybė",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-04-metriku-valdymas-ir-atsakomybe/"
+    },
+    {
+     "number": "1.5",
+     "title": "Duomenų šaltiniai ir instrumentavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-05-duomenu-saltiniai-ir-instrumentavimas/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistinis raštingumas inžinerinėms metrikoms",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/01-06-statistinis-rastingumas-inzinerinems-metrikoms/"
+    },
+    {
+     "number": "2.0",
+     "title": "2 dalies įvadas: srauto metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-00-srauto-metrikos/"
+    },
+    {
+     "number": "2.1",
+     "title": "Srauto sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-01-srauto-sistema/"
+    },
+    {
+     "number": "2.2",
+     "title": "Srauto elementai: funkcijos, defektai, rizikos ir skola",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-02-srauto-elementai/"
+    },
+    {
+     "number": "2.3",
+     "title": "Srauto greitis ir srauto pasiskirstymas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-03-srauto-greitis-ir-srauto-pasiskirstymas/"
+    },
+    {
+     "number": "2.4",
+     "title": "Srauto laikas ir srauto apkrova",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-04-srauto-laikas-ir-srauto-apkrova/"
+    },
+    {
+     "number": "2.5",
+     "title": "Srauto efektyvumas ir nebaigtas darbas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-05-srauto-efektyvumas-ir-nebaigtas-darbas/"
+    },
+    {
+     "number": "2.6",
+     "title": "Ciklo laikas ir jo komponentai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-06-ciklo-laikas-ir-jo-komponentai/"
+    },
+    {
+     "number": "2.7",
+     "title": "Eilių teorija",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-07-eiliu-teorija/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean vertės srauto metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-08-lean-vertes-srauto-metrikos/"
+    },
+    {
+     "number": "2.9",
+     "title": "Užklausų sujungimo ir kodo peržiūros metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-09-uzklausu-sujungimo-ir-kodo-perziuros-metrikos/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA metrikų sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/02-10-dora-metriku-sistema/"
+    },
+    {
+     "number": "3.0",
+     "title": "Įvadas į 3 dalį: Kūrėjų patirtis ir SPACE sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-00-kureju-patirtis-ir-space-sistema/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE sistema",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-01-space-sistema/"
+    },
+    {
+     "number": "3.2",
+     "title": "Pasitenkinimo ir gerovės metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-02-pasitenkinimo-ir-geroves-metrikos/"
+    },
+    {
+     "number": "3.3",
+     "title": "Veiklos rezultatų metrikos ir rezultatų tarpininkai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-03-veiklos-rezultatu-metrikos-ir-rezultatu-tarpininkai/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktyvumo metrikos ir jų ribos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-04-aktyvumo-metrikos-ir-ju-ribos/"
+    },
+    {
+     "number": "3.5",
+     "title": "Komunikacijos ir bendradarbiavimo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-05-komunikacijos-ir-bendradarbiavimo-metrikos/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektyvumas ir srautas: gilus darbas ir pertraukimai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-06-efektyvumas-ir-srautas-gilus-darbas-ir-pertraukimai/"
+    },
+    {
+     "number": "3.7",
+     "title": "Kūrėjų patirties apklausos ir DevEx metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/03-07-kureju-patirties-apklausos-ir-devex-metrikos/"
+    },
+    {
+     "number": "4.0",
+     "title": "Įvadas į 4 dalį: Kodo ir kokybės metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-00-kodo-ir-kokybes-metrikos/"
+    },
+    {
+     "number": "4.1",
+     "title": "Kodo sudėtingumo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-01-kodo-sudetingumo-metrikos/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testų padengimas ir testų veiksmingumas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-02-testu-padengimas-ir-testu-veiksmingumas/"
+    },
+    {
+     "number": "4.3",
+     "title": "Kodo kaita ir karštųjų taškų analizė",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-03-kodo-kaita-ir-karstuju-tasku-analize/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statinė analizė ir kodo kvapų metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-04-statine-analize-ir-kodo-kvapu-metrikos/"
+    },
+    {
+     "number": "4.5",
+     "title": "Techninės skolos matavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-05-technines-skolos-matavimas/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentacijos ir žinių metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/04-06-dokumentacijos-ir-ziniu-metrikos/"
+    },
+    {
+     "number": "5.0",
+     "title": "Įvadas į 5 dalį: Produkto ir verslo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-00-produkto-ir-verslo-metrikos/"
+    },
+    {
+     "number": "5.1",
+     "title": "Ištrūkusių defektų dažnis ir kokybės ištrūkimai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-01-istrukusiu-defektu-dazniai-ir-kokybes-istrukimai/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funkcijų priėmimo ir naudojimo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-02-funkciju-priemimo-ir-naudojimo-metrikos/"
+    },
+    {
+     "number": "5.3",
+     "title": "Klientų ir verslo rezultatų metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-03-klientu-ir-verslo-rezultatu-metrikos/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inžinerijos kaina ir vieneto ekonomika",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-04-inzinerijos-kaina-ir-vieneto-ekonomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Investicijų grąža inžinerijos iniciatyvoms",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/05-05-investiciju-grazos-inzinerijos-iniciatyvoms/"
+    },
+    {
+     "number": "6.0",
+     "title": "Įvadas į 6 dalį: Patikimumo, operacijų ir saugumo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/06-00-patikimumo-operaciju-ir-saugumo-metrikos/"
+    },
+    {
+     "number": "6.1",
+     "title": "Paslaugos lygio rodikliai, tikslai ir klaidų biudžetai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/06-01-paslaugos-lygio-rodikliai-tikslai-ir-klaidu-biudzetai/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incidentų metrikos: aptikimas, reagavimas ir atkūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/06-02-incidentu-metrikos-aptikimas-reagavimas-ir-atkurimas/"
+    },
+    {
+     "number": "6.3",
+     "title": "Budėjimo, pajėgumų ir operacinės apkrovos metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/06-03-budejimo-pajegumu-ir-operacines-apkrovos-metrikos/"
+    },
+    {
+     "number": "6.4",
+     "title": "Saugumo ir pažeidžiamumų valdymo metrikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/06-04-saugumo-ir-pazeidziamumu-valdymo-metrikos/"
+    },
+    {
+     "number": "7.0",
+     "title": "Įvadas į 7 dalį: Metrikos dirbtinio intelekto eroje",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/07-00-metrikos-dirbtinio-intelekto-eroje/"
+    },
+    {
+     "number": "7.1",
+     "title": "Generatyvaus dirbtinio intelekto paradigmos poslinkis",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/07-01-generatyvaus-dirbtinio-intelekto-paradigmos-poslinkis/"
+    },
+    {
+     "number": "7.2",
+     "title": "Dirbtinio intelekto padedamo programinės įrangos kūrimo matavimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/07-02-dirbtinio-intelekto-padedamo-programines-irangos-kurimo-matavimas/"
+    },
+    {
+     "number": "7.3",
+     "title": "Metrikų pūtimo ir kokybės skiedimo rizikos",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/07-03-metriku-pucimo-ir-kokybes-skiedimo-rizikos/"
+    },
+    {
+     "number": "7.4",
+     "title": "Rezultatų telemetrija kaip naujoji šiaurinė žvaigždė",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/07-04-rezultatu-telemetrija-kaip-naujoji-siaurine-zvaigzde/"
+    },
+    {
+     "number": "8.0",
+     "title": "Įvadas į 8 dalį: Metrikų programos kūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-00-metriku-programos-kurimas/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inžinerijos metrikų skydelio kūrimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-01-inzinerijos-metriku-skydelio-kurimas/"
+    },
+    {
+     "number": "8.2",
+     "title": "Įrankių peizažas: kurti ar pirkti",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-02-irankiu-peizazas-kurti-ar-pirkti/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metrikų diegimas nekeliant baimės",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-03-metriku-diegimas-nekeliant-baimes/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inžinerijos metrikų programų brandos modelis",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-04-inzinerijos-metriku-programu-brandos-modelis/"
+    },
+    {
+     "number": "8.5",
+     "title": "Laipsniško įdiegimo kelio žemėlapis",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/08-05-laipsnisko-idiegimo-kelio-zemelapis/"
+    },
+    {
+     "number": "9.0",
+     "title": "Priedai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-00-priedai/"
+    },
+    {
+     "number": "9.1",
+     "title": "Žodynėlis",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-01-zodynelis/"
+    },
+    {
+     "number": "9.2",
+     "title": "Metrikų apibrėžimų ir formulių žinynas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-02-metriku-apibrezimu-ir-formuliu-zinynas/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontroliniai sąrašai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-03-kontroliniai-sarasai/"
+    },
+    {
+     "number": "9.4",
+     "title": "Šablonai",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-04-sablonai/"
+    },
+    {
+     "number": "9.5",
+     "title": "Brandos savęs vertinimas",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-05-brandos-saves-vertinimas/"
+    },
+    {
+     "number": "9.6",
+     "title": "Šaltiniai ir papildoma literatūra",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-06-saltiniai-ir-papildoma-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Rodyklė",
+     "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-07-rodykle/"
+    }
+   ]
   }
  ]
 }

@@ -875,6 +875,24 @@ export const HERO = {
   "examples": "Ausgeschafft Beispiller",
   "contents": "Inhaltsverzeechnes",
   "translations": "Iwwersetzungen: "
+ },
+ "lt-lt": {
+  "headline": "Programinės įrangos inžineriją matuoti gerai.",
+  "tagline": "Nemokama · Atvira · Grįsta specifikacija",
+  "intro": "Darbo knyga praktikams apie tai, kaip rinktis metrikas, atspindinčias tikrus rezultatus, o ne aktyvumą: Flow Framework, SPACE sistema, eilių teorija ir DORA metrikos, kodo ir kokybės metrikos, produkto ir verslo rezultatai, patikimumas ir saugumas bei tai, kaip generatyvusis dirbtinis intelektas keičia šių skaičių prasmę.",
+  "start": "Pradėti skaityti",
+  "examples": "Išplėtoti pavyzdžiai",
+  "contents": "Turinys",
+  "translations": "Vertimai: "
+ },
+ "lt-001": {
+  "headline": "Programinės įrangos inžineriją matuoti gerai.",
+  "tagline": "Nemokama · Atvira · Grįsta specifikacija",
+  "intro": "Darbo knyga praktikams apie tai, kaip rinktis metrikas, atspindinčias tikrus rezultatus, o ne aktyvumą: Flow Framework, SPACE sistema, eilių teorija ir DORA metrikos, kodo ir kokybės metrikos, produkto ir verslo rezultatai, patikimumas ir saugumas bei tai, kaip generatyvusis dirbtinis intelektas keičia šių skaičių prasmę.",
+  "start": "Pradėti skaityti",
+  "examples": "Išplėtoti pavyzdžiai",
+  "contents": "Turinys",
+  "translations": "Vertimai: "
  }
 };
 
@@ -975,5 +993,7 @@ export const ENDONYMS = {
  "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
  "kn-001": "ಕನ್ನಡ",
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
- "lb-001": "Lëtzebuergesch"
+ "lb-001": "Lëtzebuergesch",
+ "lt-lt": "Lietuvių (Lietuva)",
+ "lt-001": "Lietuvių"
 };

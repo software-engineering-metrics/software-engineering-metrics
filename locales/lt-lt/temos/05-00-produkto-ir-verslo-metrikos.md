@@ -1,0 +1,21 @@
+# 5.0 Įvadas į 5 dalį: Produkto ir verslo metrikos
+
+Pirmosios keturios šios knygos dalys matuoja vidinį inžinerijos pasaulį: pristatymą, kūrėjų patirtį ir kodo kokybę. Ši dalis išeina už tos ribos ir klausia klausimo, kuriam galiausiai tarnauja kiekviena inžinerijos metrika, tiesiogiai ar per kelis žingsnius: ar šis darbas iš tikrųjų padėjo verslui ir žmonėms, kurie naudojasi tuo, ką jis kuria. 1.3 tema šios knygos pradžioje nustatė „rezultatai svarbiau už išvadą“ kaip vadovaujantį principą; ši dalis yra ta vieta, kur tas principas susiduria su aštriausiu išbandymu, nes produkto ir verslo rezultatai yra labiausiai nutolę nuo bet kurio vieno inžinieriaus tiesioginės kontrolės ir sunkiausiai švariai priskiriami inžinerijos pastangoms.
+
+Ta sunkumas yra būtent priežastis, kodėl ši dalis svarbi. Organizacija, niekada nesusiejanti savo pristatymo ir kokybės metrikų su produkto ir verslo rezultatais, rizikuoja gražiai optimizuoti netinkamą dalyką: greitai pristatyti, su puikiu testų padengimu, funkciją, kurios niekas nenaudoja, arba išlaikyti nepriekaištingą kodo kokybę sistemoje, kurios pagrindinė vertės pasiūla tyliai nustojo rūpėti klientams. Šios dalies penkios temos, ištrūkę defektai, funkcijų priėmimas, klientų ir verslo rezultatai, vieneto ekonomika ir investicijų grąža, suteikia inžinerijos vadovybei žodyną tam ryšiui ir suteikia verslo vadovybei būdą vertinti inžinerijos investicijas terminais, kurie iš tikrųjų jiems svarbūs.
+
+Didelėms komandoms ši dalis dažnai yra ta vieta, kur visos metrikų programos patikimumas laimimas ar pralaimimas su vykdomaisiais suinteresuotaisiais asmenimis. Įmonių vadovybė, tvirtinanti kelių milijonų vertės platformos investicijas, ir valdžios priežiūros institucijos, tvirtinančios viešuosius technologijų biudžetus, abi reikalauja atsakymų, suformuluotų verslo ar piliečių rezultatų terminais, o ne diegimų dažnio ar testų padengimo, kad ir kaip gerai tos vidinės metrikos būtų valdomos. Ši dalis yra ta vieta, kur likusios knygos kruopščios, apsauginėmis tvoromis saugomos metrikos galiausiai susijungia su tuo išoriniu, į rezultatus nukreiptu pokalbiu.
+
+## Šios dalies temos
+
+- **5.1 Ištrūkusių defektų dažnis ir kokybės ištrūkimai:** Kokybės metrika, tiesiausiai atspindinti tai, ką klientai iš tikrųjų patiria, skirtingai nuo vidinių kokybės metrikų 4 dalyje.
+- **5.2 Funkcijų priėmimo ir naudojimo metrikos:** Ar tai, ką sukūrė inžinerija, iš tikrųjų naudojama, ir konkretūs būdai, kuriais priėmimo duomenys klaidingai interpretuojami.
+- **5.3 Klientų ir verslo rezultatų metrikos:** Inžinerijos darbo susiejimas su rezultatais, kurie iš tikrųjų rūpi verslui ar viešajai misijai.
+- **5.4 Inžinerijos kaina ir vieneto ekonomika:** Inžinerijos kainos išreiškimas terminais, kuriuos finansų suinteresuotasis asmuo gali naudoti tiesiogiai.
+- **5.5 Investicijų grąža inžinerijos iniciatyvoms:** Ginamo, sąžiningo ROI atvejo kūrimas didelei inžinerijos investicijai ir lygiai tokio paties sąžiningumo, kai atvejis neišlaiko patikrinimo.
+
+## Kaip šios temos susijusios
+
+5.1 tema prasideda arčiausiai namų, kokybe, kaip ją tiesiogiai patiria klientai, ir yra natūralus tiltas nuo 4 dalies vidinių kokybės metrikų. 5.2 tema užduoda kitą klausimą, kai kokybė jau įskaičiuota: ar kas nors iš tikrųjų naudoja tai, kas sukurta. 5.3 tema dar labiau plečia lęšį iki visos klientų ir verslo rezultatų aprėpties, kuriuos organizacija vertina ir kurių naudojimas yra tik vienas signalas tarp kelių. 5.4 ir 5.5 temos tada paverčia visą dalį finansine: išreiškia inžinerijos kainą ir grąžą terminais, tiesiogiai susijusiais su biudžeto ir investicijų sprendimais, uždarydamos ratą, kurį ši dalis atvėrė klausdama, ar inžinerijos pastangos iš tikrųjų padėjo.
+
+Šios dalies temos ypač stipriai remiasi 1.6 temos statistiniu raštingumu, nes verslo ir produkto rezultatai dažnai triukšmingi, painiojami rinkos sąlygų ir lėtai patvirtinami, būtent sąlygomis, kuriomis klaidos, nuo kurių įspėja 1.6 tema, labiausiai tikėtinai duos užtikrintą, klaidingą išvadą. Skaitykite šią dalį kartu su 7 dalimi, kur perėjimas prie generatyvaus dirbtinio intelekto kelia statymus teisingam rezultatų matavimui būtent todėl, kad išvesties kiekis, kaip šios dalies temos tvirtina visur, niekada nebuvo tinkamas dalykas optimizuoti.

@@ -87,6 +87,8 @@ import knIn from './manifest/kn-in.json';
 import kn001 from './manifest/kn-001.json';
 import lbLu from './manifest/lb-lu.json';
 import lb001 from './manifest/lb-001.json';
+import ltLt from './manifest/lt-lt.json';
+import lt001 from './manifest/lt-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -205,7 +207,9 @@ const MANIFESTS = {
   'kn-in': knIn,
   'kn-001': kn001,
   'lb-lu': lbLu,
-  'lb-001': lb001
+  'lb-001': lb001,
+  'lt-lt': ltLt,
+  'lt-001': lt001
 };
 
 /**

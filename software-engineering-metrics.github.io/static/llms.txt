@@ -188,6 +188,8 @@ The book is published in several locales. The English locale below is the defaul
 - [ಕನ್ನಡ (kn-001)](https://software-engineering-metrics.github.io/kn-001/)
 - [Lëtzebuergesch (Lëtzebuerg) (lb-lu)](https://software-engineering-metrics.github.io/lb-lu/)
 - [Lëtzebuergesch (lb-001)](https://software-engineering-metrics.github.io/lb-001/)
+- [Lietuvių (Lietuva) (lt-lt)](https://software-engineering-metrics.github.io/lt-lt/)
+- [Lietuvių (lt-001)](https://software-engineering-metrics.github.io/lt-001/)
 
 ## For contributors and agents
 

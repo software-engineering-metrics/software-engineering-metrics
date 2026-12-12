@@ -32534,6 +32534,650 @@
      "url": "https://software-engineering-metrics.github.io/sl-001/chapters/09-07-stvarno-kazalo/"
     }
    ]
+  },
+  {
+   "code": "ta-in",
+   "label": "தமிழ் (இந்தியா)",
+   "home": "https://software-engineering-metrics.github.io/ta-in/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "பகுதி 1 அறிமுகம்: அளவீட்டின் அடித்தளங்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-00-அளவீட்டின்-அடித்தளங்கள்/"
+    },
+    {
+     "number": "1.1",
+     "title": "மென்பொருள் பொறியியலை ஏன் அளவிட வேண்டும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-01-மென்பொருள்-பொறியியலை-ஏன்-அளவிட-வேண்டும்/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhart விதியும் அளவீடுகளின் உளவியலும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-02-goodhart-விதியும்-அளவீடுகளின்-உளவியலும்/"
+    },
+    {
+     "number": "1.3",
+     "title": "வெளிப்பாட்டைவிட விளைவுகள்: எதை அளவிடுவது என்று தேர்ந்தெடுத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-03-வெளிப்பாட்டைவிட-விளைவுகள்/"
+    },
+    {
+     "number": "1.4",
+     "title": "அளவீட்டு ஆளுகையும் உரிமையும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-04-அளவீட்டு-ஆளுகையும்-உரிமையும்/"
+    },
+    {
+     "number": "1.5",
+     "title": "தரவு மூலங்களும் கருவியமைப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-05-தரவு-மூலங்களும்-கருவியமைப்பும்/"
+    },
+    {
+     "number": "1.6",
+     "title": "பொறியியல் அளவீடுகளுக்கான புள்ளியியல் அறிவு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/01-06-பொறியியல்-அளவீடுகளுக்கான-புள்ளியியல்-அறிவு/"
+    },
+    {
+     "number": "2.0",
+     "title": "பகுதி 2 அறிமுகம்: ஓட்ட அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-00-ஓட்ட-அளவீடுகள்/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-01-flow-framework-ஓட்டக்-கட்டமைப்பு/"
+    },
+    {
+     "number": "2.2",
+     "title": "ஓட்ட உருப்படிகள்: அம்சங்கள், குறைபாடுகள், ஆபத்துகள், கடன்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-02-ஓட்ட-உருப்படிகள்-அம்சங்கள்-குறைபாடுகள்-ஆபத்துகள்-கடன்/"
+    },
+    {
+     "number": "2.3",
+     "title": "ஓட்ட வேகமும் ஓட்டப் பங்கீடும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-03-ஓட்ட-வேகமும்-ஓட்டப்-பங்கீடும்/"
+    },
+    {
+     "number": "2.4",
+     "title": "ஓட்ட நேரமும் ஓட்டச் சுமையும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-04-ஓட்ட-நேரமும்-ஓட்டச்-சுமையும்/"
+    },
+    {
+     "number": "2.5",
+     "title": "ஓட்டத் திறனும் நடப்பிலுள்ள பணியும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-05-ஓட்டத்-திறனும்-நடப்பிலுள்ள-பணியும்/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time உம் அதன் கூறுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-06-cycle-time-உம்-அதன்-கூறுகளும்/"
+    },
+    {
+     "number": "2.7",
+     "title": "வரிசைக் கோட்பாடு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-07-வரிசைக்-கோட்பாடு/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean மதிப்பு ஓட்ட அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-08-lean-மதிப்பு-ஓட்ட-அளவீடுகள்/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull request, குறியீட்டு ஆய்வு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-09-pull-request-மற்றும்-குறியீட்டு-ஆய்வு-அளவீடுகள்/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA அளவீட்டுக் கட்டமைப்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/02-10-dora-அளவீட்டுக்-கட்டமைப்பு/"
+    },
+    {
+     "number": "3.0",
+     "title": "பகுதி 3 அறிமுகம்: உருவாக்குநர் அனுபவமும் SPACE கட்டமைப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-00-உருவாக்குநர்-அனுபவமும்-space-கட்டமைப்பும்/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE கட்டமைப்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-01-space-கட்டமைப்பு/"
+    },
+    {
+     "number": "3.2",
+     "title": "திருப்தி, நல்வாழ்வு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-02-திருப்தி-மற்றும்-நல்வாழ்வு-அளவீடுகள்/"
+    },
+    {
+     "number": "3.3",
+     "title": "செயல்திறன் அளவீடுகளும் விளைவுப் பதிலிகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-03-செயல்திறன்-அளவீடுகளும்-விளைவுப்-பதிலிகளும்/"
+    },
+    {
+     "number": "3.4",
+     "title": "செயல்பாட்டு அளவீடுகளும் அவற்றின் வரம்புகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-04-செயல்பாட்டு-அளவீடுகளும்-அவற்றின்-வரம்புகளும்/"
+    },
+    {
+     "number": "3.5",
+     "title": "தகவல்தொடர்பு, ஒத்துழைப்பு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-05-தகவல்தொடர்பு-மற்றும்-ஒத்துழைப்பு-அளவீடுகள்/"
+    },
+    {
+     "number": "3.6",
+     "title": "திறனும் ஓட்டமும்: ஆழ்பணியும் குறுக்கீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-06-திறனும்-ஓட்டமும்-ஆழ்பணியும்-குறுக்கீடுகளும்/"
+    },
+    {
+     "number": "3.7",
+     "title": "உருவாக்குநர் அனுபவக் கணிப்புகளும் DevEx அளவீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/03-07-உருவாக்குநர்-அனுபவக்-கணிப்புகளும்-devex-அளவீடுகளும்/"
+    },
+    {
+     "number": "4.0",
+     "title": "பகுதி 4 அறிமுகம்: குறியீடு, தர அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-00-குறியீடு-மற்றும்-தர-அளவீடுகள்/"
+    },
+    {
+     "number": "4.1",
+     "title": "குறியீட்டுச் சிக்கல் அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-01-குறியீட்டுச்-சிக்கல்-அளவீடுகள்/"
+    },
+    {
+     "number": "4.2",
+     "title": "சோதனை உள்ளடக்கமும் சோதனைத் திறனும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-02-சோதனை-உள்ளடக்கமும்-சோதனைத்-திறனும்/"
+    },
+    {
+     "number": "4.3",
+     "title": "குறியீட்டு churn, hotspot பகுப்பாய்வு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-03-குறியீட்டு-churn-மற்றும்-hotspot-பகுப்பாய்வு/"
+    },
+    {
+     "number": "4.4",
+     "title": "நிலைப் பகுப்பாய்வும் code smell அளவீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-04-நிலைப்-பகுப்பாய்வு-மற்றும்-code-smell-அளவீடுகள்/"
+    },
+    {
+     "number": "4.5",
+     "title": "தொழில்நுட்பக் கடன் அளவீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-05-தொழில்நுட்பக்-கடன்-அளவீடு/"
+    },
+    {
+     "number": "4.6",
+     "title": "ஆவணப்படுத்தல், அறிவு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/04-06-ஆவணப்படுத்தல்-மற்றும்-அறிவு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.0",
+     "title": "பகுதி 5 அறிமுகம்: தயாரிப்பு, வணிக அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-00-தயாரிப்பு-மற்றும்-வணிக-அளவீடுகள்/"
+    },
+    {
+     "number": "5.1",
+     "title": "தப்பிய குறைபாட்டு விகிதமும் தரக் கசிவுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-01-தப்பிய-குறைபாட்டு-விகிதமும்-தரக்-கசிவுகளும்/"
+    },
+    {
+     "number": "5.2",
+     "title": "அம்ச ஏற்பு, பயன்பாட்டு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-02-அம்ச-ஏற்பு-மற்றும்-பயன்பாட்டு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.3",
+     "title": "வாடிக்கையாளர், வணிக விளைவு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-03-வாடிக்கையாளர்-மற்றும்-வணிக-விளைவு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.4",
+     "title": "பொறியியலின் செலவும் அலகுப் பொருளாதாரமும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-04-பொறியியலின்-செலவும்-அலகுப்-பொருளாதாரமும்/"
+    },
+    {
+     "number": "5.5",
+     "title": "பொறியியல் முயற்சிகளுக்கான முதலீட்டுப் பலன்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/05-05-பொறியியல்-முயற்சிகளுக்கான-முதலீட்டுப்-பலன்/"
+    },
+    {
+     "number": "6.0",
+     "title": "பகுதி 6 அறிமுகம்: நம்பகத்தன்மை, செயல்பாடுகள், பாதுகாப்பு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/06-00-நம்பகத்தன்மை-செயல்பாடுகள்-பாதுகாப்பு-அளவீடுகள்/"
+    },
+    {
+     "number": "6.1",
+     "title": "சேவை நிலைக் குறிகாட்டிகள், நோக்கங்கள், error budgetகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/06-01-சேவை-நிலைக்-குறிகாட்டிகளும்-error-budgetகளும்/"
+    },
+    {
+     "number": "6.2",
+     "title": "நிகழ்வு அளவீடுகள்: கண்டறிதல், பதில், மீட்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/06-02-நிகழ்வு-அளவீடுகள்-கண்டறிதல்-பதில்-மீட்பு/"
+    },
+    {
+     "number": "6.3",
+     "title": "On-call, திறன், செயல்பாட்டுச் சுமை அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/06-03-on-call-திறன்-செயல்பாட்டுச்-சுமை-அளவீடுகள்/"
+    },
+    {
+     "number": "6.4",
+     "title": "பாதுகாப்பு, பாதிப்பு மேலாண்மை அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/06-04-பாதுகாப்பு-மற்றும்-பாதிப்பு-மேலாண்மை-அளவீடுகள்/"
+    },
+    {
+     "number": "7.0",
+     "title": "பகுதி 7 அறிமுகம்: AI காலத்தில் அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/07-00-AI-காலத்தில்-அளவீடுகள்/"
+    },
+    {
+     "number": "7.1",
+     "title": "ஆக்கபூர்வ AIஇன் கட்டளைச்சட்ட மாற்றம்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/07-01-ஆக்கபூர்வ-AIஇன்-கட்டளைச்சட்ட-மாற்றம்/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI உதவியுடனான மென்பொருள் மேம்பாட்டை அளத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/07-02-AI-உதவியுடனான-மென்பொருள்-மேம்பாட்டை-அளத்தல்/"
+    },
+    {
+     "number": "7.3",
+     "title": "அளவீட்டுப் பெருக்கமும் தர நீர்ப்பு ஆபத்துகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/07-03-அளவீட்டுப்-பெருக்கமும்-தர-நீர்ப்பு-ஆபத்துகளும்/"
+    },
+    {
+     "number": "7.4",
+     "title": "புதிய north starஆக விளைவுத் தொலையளவீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/07-04-விளைவுத்-தொலையளவீடு-புதிய-north-star/"
+    },
+    {
+     "number": "8.0",
+     "title": "பகுதி 8 அறிமுகம்: அளவீட்டுத் திட்டத்தைக் கட்டுதல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-00-அளவீட்டுத்-திட்டத்தைக்-கட்டுதல்/"
+    },
+    {
+     "number": "8.1",
+     "title": "பொறியியல் அளவீட்டு நாற்பலகையை வடிவமைத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-01-பொறியியல்-அளவீட்டு-நாற்பலகையை-வடிவமைத்தல்/"
+    },
+    {
+     "number": "8.2",
+     "title": "கருவிகள் நிலப்பரப்பு: கட்டுவதா வாங்குவதா",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-02-கருவிகள்-நிலப்பரப்பு-கட்டுவதா-வாங்குவதா/"
+    },
+    {
+     "number": "8.3",
+     "title": "அச்சம் வளர்க்காமல் அளவீடுகளை வெளியிடுதல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-03-அச்சம்-வளர்க்காமல்-அளவீடுகளை-வெளியிடுதல்/"
+    },
+    {
+     "number": "8.4",
+     "title": "பொறியியல் அளவீட்டுத் திட்டங்களுக்கான முதிர்ச்சி மாதிரி",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-04-பொறியியல்-அளவீட்டுத்-திட்ட-முதிர்ச்சி-மாதிரி/"
+    },
+    {
+     "number": "8.5",
+     "title": "படிப்படியான ஏற்பு வழித்தடம்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/08-05-படிப்படியான-ஏற்பு-வழித்தடம்/"
+    },
+    {
+     "number": "9.0",
+     "title": "பின்னிணைப்புகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-00-பின்னிணைப்புகள்/"
+    },
+    {
+     "number": "9.1",
+     "title": "சொற்களஞ்சியம்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-01-சொற்களஞ்சியம்/"
+    },
+    {
+     "number": "9.2",
+     "title": "அளவீட்டு வரையறைகளும் சூத்திரங்களும் பார்வைப் பட்டியல்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-02-அளவீட்டு-வரையறைகளும்-சூத்திரங்களும்/"
+    },
+    {
+     "number": "9.3",
+     "title": "சரிபார்ப்புப் பட்டியல்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-03-சரிபார்ப்புப்-பட்டியல்கள்/"
+    },
+    {
+     "number": "9.4",
+     "title": "வார்ப்புருக்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-04-வார்ப்புருக்கள்/"
+    },
+    {
+     "number": "9.5",
+     "title": "முதிர்ச்சிச் சுயமதிப்பீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-05-முதிர்ச்சிச்-சுயமதிப்பீடு/"
+    },
+    {
+     "number": "9.6",
+     "title": "மேற்கோள்களும் மேலும் வாசிப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-06-மேற்கோள்களும்-மேலும்-வாசிப்பும்/"
+    },
+    {
+     "number": "9.7",
+     "title": "சுட்டு",
+     "url": "https://software-engineering-metrics.github.io/ta-in/chapters/09-07-சுட்டு/"
+    }
+   ]
+  },
+  {
+   "code": "ta-001",
+   "label": "தமிழ்",
+   "home": "https://software-engineering-metrics.github.io/ta-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "பகுதி 1 அறிமுகம்: அளவீட்டின் அடித்தளங்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-00-அளவீட்டின்-அடித்தளங்கள்/"
+    },
+    {
+     "number": "1.1",
+     "title": "மென்பொருள் பொறியியலை ஏன் அளவிட வேண்டும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-01-மென்பொருள்-பொறியியலை-ஏன்-அளவிட-வேண்டும்/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhart விதியும் அளவீடுகளின் உளவியலும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-02-goodhart-விதியும்-அளவீடுகளின்-உளவியலும்/"
+    },
+    {
+     "number": "1.3",
+     "title": "வெளிப்பாட்டைவிட விளைவுகள்: எதை அளவிடுவது என்று தேர்ந்தெடுத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-03-வெளிப்பாட்டைவிட-விளைவுகள்/"
+    },
+    {
+     "number": "1.4",
+     "title": "அளவீட்டு ஆளுகையும் உரிமையும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-04-அளவீட்டு-ஆளுகையும்-உரிமையும்/"
+    },
+    {
+     "number": "1.5",
+     "title": "தரவு மூலங்களும் கருவியமைப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-05-தரவு-மூலங்களும்-கருவியமைப்பும்/"
+    },
+    {
+     "number": "1.6",
+     "title": "பொறியியல் அளவீடுகளுக்கான புள்ளியியல் அறிவு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/01-06-பொறியியல்-அளவீடுகளுக்கான-புள்ளியியல்-அறிவு/"
+    },
+    {
+     "number": "2.0",
+     "title": "பகுதி 2 அறிமுகம்: ஓட்ட அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-00-ஓட்ட-அளவீடுகள்/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-01-flow-framework-ஓட்டக்-கட்டமைப்பு/"
+    },
+    {
+     "number": "2.2",
+     "title": "ஓட்ட உருப்படிகள்: அம்சங்கள், குறைபாடுகள், ஆபத்துகள், கடன்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-02-ஓட்ட-உருப்படிகள்-அம்சங்கள்-குறைபாடுகள்-ஆபத்துகள்-கடன்/"
+    },
+    {
+     "number": "2.3",
+     "title": "ஓட்ட வேகமும் ஓட்டப் பங்கீடும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-03-ஓட்ட-வேகமும்-ஓட்டப்-பங்கீடும்/"
+    },
+    {
+     "number": "2.4",
+     "title": "ஓட்ட நேரமும் ஓட்டச் சுமையும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-04-ஓட்ட-நேரமும்-ஓட்டச்-சுமையும்/"
+    },
+    {
+     "number": "2.5",
+     "title": "ஓட்டத் திறனும் நடப்பிலுள்ள பணியும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-05-ஓட்டத்-திறனும்-நடப்பிலுள்ள-பணியும்/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time உம் அதன் கூறுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-06-cycle-time-உம்-அதன்-கூறுகளும்/"
+    },
+    {
+     "number": "2.7",
+     "title": "வரிசைக் கோட்பாடு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-07-வரிசைக்-கோட்பாடு/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean மதிப்பு ஓட்ட அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-08-lean-மதிப்பு-ஓட்ட-அளவீடுகள்/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull request, குறியீட்டு ஆய்வு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-09-pull-request-மற்றும்-குறியீட்டு-ஆய்வு-அளவீடுகள்/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA அளவீட்டுக் கட்டமைப்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/02-10-dora-அளவீட்டுக்-கட்டமைப்பு/"
+    },
+    {
+     "number": "3.0",
+     "title": "பகுதி 3 அறிமுகம்: உருவாக்குநர் அனுபவமும் SPACE கட்டமைப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-00-உருவாக்குநர்-அனுபவமும்-space-கட்டமைப்பும்/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE கட்டமைப்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-01-space-கட்டமைப்பு/"
+    },
+    {
+     "number": "3.2",
+     "title": "திருப்தி, நல்வாழ்வு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-02-திருப்தி-மற்றும்-நல்வாழ்வு-அளவீடுகள்/"
+    },
+    {
+     "number": "3.3",
+     "title": "செயல்திறன் அளவீடுகளும் விளைவுப் பதிலிகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-03-செயல்திறன்-அளவீடுகளும்-விளைவுப்-பதிலிகளும்/"
+    },
+    {
+     "number": "3.4",
+     "title": "செயல்பாட்டு அளவீடுகளும் அவற்றின் வரம்புகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-04-செயல்பாட்டு-அளவீடுகளும்-அவற்றின்-வரம்புகளும்/"
+    },
+    {
+     "number": "3.5",
+     "title": "தகவல்தொடர்பு, ஒத்துழைப்பு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-05-தகவல்தொடர்பு-மற்றும்-ஒத்துழைப்பு-அளவீடுகள்/"
+    },
+    {
+     "number": "3.6",
+     "title": "திறனும் ஓட்டமும்: ஆழ்பணியும் குறுக்கீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-06-திறனும்-ஓட்டமும்-ஆழ்பணியும்-குறுக்கீடுகளும்/"
+    },
+    {
+     "number": "3.7",
+     "title": "உருவாக்குநர் அனுபவக் கணிப்புகளும் DevEx அளவீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/03-07-உருவாக்குநர்-அனுபவக்-கணிப்புகளும்-devex-அளவீடுகளும்/"
+    },
+    {
+     "number": "4.0",
+     "title": "பகுதி 4 அறிமுகம்: குறியீடு, தர அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-00-குறியீடு-மற்றும்-தர-அளவீடுகள்/"
+    },
+    {
+     "number": "4.1",
+     "title": "குறியீட்டுச் சிக்கல் அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-01-குறியீட்டுச்-சிக்கல்-அளவீடுகள்/"
+    },
+    {
+     "number": "4.2",
+     "title": "சோதனை உள்ளடக்கமும் சோதனைத் திறனும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-02-சோதனை-உள்ளடக்கமும்-சோதனைத்-திறனும்/"
+    },
+    {
+     "number": "4.3",
+     "title": "குறியீட்டு churn, hotspot பகுப்பாய்வு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-03-குறியீட்டு-churn-மற்றும்-hotspot-பகுப்பாய்வு/"
+    },
+    {
+     "number": "4.4",
+     "title": "நிலைப் பகுப்பாய்வும் code smell அளவீடுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-04-நிலைப்-பகுப்பாய்வு-மற்றும்-code-smell-அளவீடுகள்/"
+    },
+    {
+     "number": "4.5",
+     "title": "தொழில்நுட்பக் கடன் அளவீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-05-தொழில்நுட்பக்-கடன்-அளவீடு/"
+    },
+    {
+     "number": "4.6",
+     "title": "ஆவணப்படுத்தல், அறிவு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/04-06-ஆவணப்படுத்தல்-மற்றும்-அறிவு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.0",
+     "title": "பகுதி 5 அறிமுகம்: தயாரிப்பு, வணிக அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-00-தயாரிப்பு-மற்றும்-வணிக-அளவீடுகள்/"
+    },
+    {
+     "number": "5.1",
+     "title": "தப்பிய குறைபாட்டு விகிதமும் தரக் கசிவுகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-01-தப்பிய-குறைபாட்டு-விகிதமும்-தரக்-கசிவுகளும்/"
+    },
+    {
+     "number": "5.2",
+     "title": "அம்ச ஏற்பு, பயன்பாட்டு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-02-அம்ச-ஏற்பு-மற்றும்-பயன்பாட்டு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.3",
+     "title": "வாடிக்கையாளர், வணிக விளைவு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-03-வாடிக்கையாளர்-மற்றும்-வணிக-விளைவு-அளவீடுகள்/"
+    },
+    {
+     "number": "5.4",
+     "title": "பொறியியலின் செலவும் அலகுப் பொருளாதாரமும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-04-பொறியியலின்-செலவும்-அலகுப்-பொருளாதாரமும்/"
+    },
+    {
+     "number": "5.5",
+     "title": "பொறியியல் முயற்சிகளுக்கான முதலீட்டுப் பலன்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/05-05-பொறியியல்-முயற்சிகளுக்கான-முதலீட்டுப்-பலன்/"
+    },
+    {
+     "number": "6.0",
+     "title": "பகுதி 6 அறிமுகம்: நம்பகத்தன்மை, செயல்பாடுகள், பாதுகாப்பு அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/06-00-நம்பகத்தன்மை-செயல்பாடுகள்-பாதுகாப்பு-அளவீடுகள்/"
+    },
+    {
+     "number": "6.1",
+     "title": "சேவை நிலைக் குறிகாட்டிகள், நோக்கங்கள், error budgetகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/06-01-சேவை-நிலைக்-குறிகாட்டிகளும்-error-budgetகளும்/"
+    },
+    {
+     "number": "6.2",
+     "title": "நிகழ்வு அளவீடுகள்: கண்டறிதல், பதில், மீட்பு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/06-02-நிகழ்வு-அளவீடுகள்-கண்டறிதல்-பதில்-மீட்பு/"
+    },
+    {
+     "number": "6.3",
+     "title": "On-call, திறன், செயல்பாட்டுச் சுமை அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/06-03-on-call-திறன்-செயல்பாட்டுச்-சுமை-அளவீடுகள்/"
+    },
+    {
+     "number": "6.4",
+     "title": "பாதுகாப்பு, பாதிப்பு மேலாண்மை அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/06-04-பாதுகாப்பு-மற்றும்-பாதிப்பு-மேலாண்மை-அளவீடுகள்/"
+    },
+    {
+     "number": "7.0",
+     "title": "பகுதி 7 அறிமுகம்: AI காலத்தில் அளவீடுகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/07-00-AI-காலத்தில்-அளவீடுகள்/"
+    },
+    {
+     "number": "7.1",
+     "title": "ஆக்கபூர்வ AIஇன் கட்டளைச்சட்ட மாற்றம்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/07-01-ஆக்கபூர்வ-AIஇன்-கட்டளைச்சட்ட-மாற்றம்/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI உதவியுடனான மென்பொருள் மேம்பாட்டை அளத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/07-02-AI-உதவியுடனான-மென்பொருள்-மேம்பாட்டை-அளத்தல்/"
+    },
+    {
+     "number": "7.3",
+     "title": "அளவீட்டுப் பெருக்கமும் தர நீர்ப்பு ஆபத்துகளும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/07-03-அளவீட்டுப்-பெருக்கமும்-தர-நீர்ப்பு-ஆபத்துகளும்/"
+    },
+    {
+     "number": "7.4",
+     "title": "புதிய north starஆக விளைவுத் தொலையளவீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/07-04-விளைவுத்-தொலையளவீடு-புதிய-north-star/"
+    },
+    {
+     "number": "8.0",
+     "title": "பகுதி 8 அறிமுகம்: அளவீட்டுத் திட்டத்தைக் கட்டுதல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-00-அளவீட்டுத்-திட்டத்தைக்-கட்டுதல்/"
+    },
+    {
+     "number": "8.1",
+     "title": "பொறியியல் அளவீட்டு நாற்பலகையை வடிவமைத்தல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-01-பொறியியல்-அளவீட்டு-நாற்பலகையை-வடிவமைத்தல்/"
+    },
+    {
+     "number": "8.2",
+     "title": "கருவிகள் நிலப்பரப்பு: கட்டுவதா வாங்குவதா",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-02-கருவிகள்-நிலப்பரப்பு-கட்டுவதா-வாங்குவதா/"
+    },
+    {
+     "number": "8.3",
+     "title": "அச்சம் வளர்க்காமல் அளவீடுகளை வெளியிடுதல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-03-அச்சம்-வளர்க்காமல்-அளவீடுகளை-வெளியிடுதல்/"
+    },
+    {
+     "number": "8.4",
+     "title": "பொறியியல் அளவீட்டுத் திட்டங்களுக்கான முதிர்ச்சி மாதிரி",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-04-பொறியியல்-அளவீட்டுத்-திட்ட-முதிர்ச்சி-மாதிரி/"
+    },
+    {
+     "number": "8.5",
+     "title": "படிப்படியான ஏற்பு வழித்தடம்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/08-05-படிப்படியான-ஏற்பு-வழித்தடம்/"
+    },
+    {
+     "number": "9.0",
+     "title": "பின்னிணைப்புகள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-00-பின்னிணைப்புகள்/"
+    },
+    {
+     "number": "9.1",
+     "title": "சொற்களஞ்சியம்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-01-சொற்களஞ்சியம்/"
+    },
+    {
+     "number": "9.2",
+     "title": "அளவீட்டு வரையறைகளும் சூத்திரங்களும் பார்வைப் பட்டியல்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-02-அளவீட்டு-வரையறைகளும்-சூத்திரங்களும்/"
+    },
+    {
+     "number": "9.3",
+     "title": "சரிபார்ப்புப் பட்டியல்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-03-சரிபார்ப்புப்-பட்டியல்கள்/"
+    },
+    {
+     "number": "9.4",
+     "title": "வார்ப்புருக்கள்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-04-வார்ப்புருக்கள்/"
+    },
+    {
+     "number": "9.5",
+     "title": "முதிர்ச்சிச் சுயமதிப்பீடு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-05-முதிர்ச்சிச்-சுயமதிப்பீடு/"
+    },
+    {
+     "number": "9.6",
+     "title": "மேற்கோள்களும் மேலும் வாசிப்பும்",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-06-மேற்கோள்களும்-மேலும்-வாசிப்பும்/"
+    },
+    {
+     "number": "9.7",
+     "title": "சுட்டு",
+     "url": "https://software-engineering-metrics.github.io/ta-001/chapters/09-07-சுட்டு/"
+    }
+   ]
   }
  ]
 }

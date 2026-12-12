@@ -203,6 +203,8 @@ The book is published in several locales. The English locale below is the defaul
 - [Slovenčina (sk-001)](https://software-engineering-metrics.github.io/sk-001/)
 - [Slovenščina (Slovenija) (sl-si)](https://software-engineering-metrics.github.io/sl-si/)
 - [Slovenščina (sl-001)](https://software-engineering-metrics.github.io/sl-001/)
+- [தமிழ் (இந்தியா) (ta-in)](https://software-engineering-metrics.github.io/ta-in/)
+- [தமிழ் (ta-001)](https://software-engineering-metrics.github.io/ta-001/)
 
 ## For contributors and agents
 

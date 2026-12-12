@@ -102,6 +102,8 @@ import skSk from './manifest/sk-sk.json';
 import sk001 from './manifest/sk-001.json';
 import slSi from './manifest/sl-si.json';
 import sl001 from './manifest/sl-001.json';
+import taIn from './manifest/ta-in.json';
+import ta001 from './manifest/ta-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -235,7 +237,9 @@ const MANIFESTS = {
   'sk-sk': skSk,
   'sk-001': sk001,
   'sl-si': slSi,
-  'sl-001': sl001
+  'sl-001': sl001,
+  'ta-in': taIn,
+  'ta-001': ta001
 };
 
 /**

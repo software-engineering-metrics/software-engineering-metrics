@@ -2,7 +2,7 @@
 
 The book is published in four English spelling-variant locales, each a
 complete copy of every topic, front-matter file, example, contributing guide,
-and project file, differing only in spelling, plus 110 hand-translated locales
+and project file, differing only in spelling, plus 112 hand-translated locales
 (see "Translated locales" below). All four keep identical structure, section order, word
 counts, and file names; see [structure.md](structure.md) and
 [conventions.md](conventions.md), which govern all four equally.
@@ -92,7 +92,7 @@ adding a topic, before `just test`.
 
 ## Translated locales
 
-110 hand-translated locales (a different language, with their own
+112 hand-translated locales (a different language, with their own
 slugs) are complete, eight of them new languages (Bulgarian, Czech, Polish,
 Romanian, Ukrainian, Hebrew, Finnish and Hungarian, with country copies `bg-bg`,
 `cs-cz`, `pl-pl`, `ro-ro`, `fi-fi` and `hu-hu`) and `fr-be`, `fr-lu` and `nl-be` copies of `fr-fr` and `nl-nl`. Each has all 63 topics plus the other four sections,

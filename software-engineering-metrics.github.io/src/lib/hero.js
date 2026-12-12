@@ -1028,6 +1028,24 @@ export const HERO = {
   "examples": "Príklady z praxe",
   "contents": "Obsah",
   "translations": "Preklady: "
+ },
+ "sl-si": {
+  "headline": "Dobro merite programsko inženirstvo.",
+  "tagline": "Brezplačno · Odprto · Vodeno s specifikacijo",
+  "intro": "Delovna knjiga za ljudi, ki opravljajo pravo delo: kako izbirati metrike, ki odražajo prave izide namesto dejavnosti, o okviru Flow, okviru SPACE, teoriji čakalnih vrst in metrikah DORA, metrikah kode in kakovosti, produktnih in poslovnih izidih, zanesljivosti in varnosti ter o tem, kako generativna UI spreminja pomen teh številk.",
+  "start": "Začnite brati",
+  "examples": "Praktični primeri",
+  "contents": "Kazalo",
+  "translations": "Prevodi: "
+ },
+ "sl-001": {
+  "headline": "Dobro merite programsko inženirstvo.",
+  "tagline": "Brezplačno · Odprto · Vodeno s specifikacijo",
+  "intro": "Delovna knjiga za ljudi, ki opravljajo pravo delo: kako izbirati metrike, ki odražajo prave izide namesto dejavnosti, o okviru Flow, okviru SPACE, teoriji čakalnih vrst in metrikah DORA, metrikah kode in kakovosti, produktnih in poslovnih izidih, zanesljivosti in varnosti ter o tem, kako generativna UI spreminja pomen teh številk.",
+  "start": "Začnite brati",
+  "examples": "Praktični primeri",
+  "contents": "Kazalo",
+  "translations": "Prevodi: "
  }
 };
 
@@ -1145,5 +1163,7 @@ export const ENDONYMS = {
  "pcm-ng": "Naijá (Nigeria)",
  "pcm-001": "Naijá",
  "sk-sk": "Slovenčina (Slovensko)",
- "sk-001": "Slovenčina"
+ "sk-001": "Slovenčina",
+ "sl-si": "Slovenščina (Slovenija)",
+ "sl-001": "Slovenščina"
 };

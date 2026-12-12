@@ -201,6 +201,8 @@ The book is published in several locales. The English locale below is the defaul
 - [pcm-001 (pcm-001)](https://software-engineering-metrics.github.io/pcm-001/)
 - [Slovenčina (Slovensko) (sk-sk)](https://software-engineering-metrics.github.io/sk-sk/)
 - [Slovenčina (sk-001)](https://software-engineering-metrics.github.io/sk-001/)
+- [Slovenščina (Slovenija) (sl-si)](https://software-engineering-metrics.github.io/sl-si/)
+- [Slovenščina (sl-001)](https://software-engineering-metrics.github.io/sl-001/)
 
 ## For contributors and agents
 

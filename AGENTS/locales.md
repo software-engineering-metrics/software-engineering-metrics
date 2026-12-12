@@ -1,6 +1,6 @@
 # Locales
 
-The book exists in 114 locales under `locales/`. The policy lives in
+The book exists in 116 locales under `locales/`. The policy lives in
 [`../spec/locales.md`](../spec/locales.md); this file is the short version.
 
 ## Two kinds of locale
@@ -8,7 +8,7 @@ The book exists in 114 locales under `locales/`. The policy lives in
 - **Four English spelling variants**: `en-gb-oxendict` (Oxford spelling, the
   authoring source), `en-001`, `en-gb`, and `en-us`. Only `en-gb-oxendict` is
   hand-edited. Run `python3 tools/localize.py` to re-derive the other three.
-- **110 hand-translated locales**: `ar-001`, `ar-eg`, `bho-001`, `bho-in`, `bn-001`, `bn-bd`,
+- **112 hand-translated locales**: `ar-001`, `ar-eg`, `bho-001`, `bho-in`, `bn-001`, `bn-bd`,
   `cy-001`, `cy-gb`, `da-001`, `da-dk`, `de-001`, `de-de`, `el-001`, `el-cy`, `el-gr`, `es-001`, `es-es`, `et-001`, `et-ee`, `fa-001`, `fa-ir`, `lt-lt`, `lt-001`, `lv-lv`, `lv-001`, `mr-in`, `mr-001`, `mt-mt`, `mt-001`, `pa-001`, `pcm-ng`, `pcm-001`, `sk-sk`, `sk-001`, `lb-lu`, `lb-001`, `kn-in`, `kn-001`, `jv-001`, `hr-001`, `hr-hr`, `ha-001`, `ha-ng`, `gu-001`, `gu-in`, `ga-001`, `ga-ie`, `fr-001`, `fr-fr`, `hi-001`,
   `hi-id`, `id-001`, `is-is`, `is-001`, `it-001`, `th-001`, `th-th`, `tr-001`, `tr-tr`, `ja-001`, `ja-jp`, `ko-001`, `ko-kr`, `nl-001`, `nl-nl`, `pt-001`, `pt-pt`, `ru-001`, `ru-ru`,
   `sv-001`, `sv-se`, `sw-001`, `sw-tz`, `ur-001`, `ur-pk`, `vi-001`, `vi-vn`, `zh-001`, `zh-cn`, and the regional adaptations `ar-dz`, `es-mx`, `fr-ca`, `ru-by`, `bn-in`, `id-my` and `pt-br` (own vocabulary and directory names, same peer ids; adapted from their `-001` sibling with a vocabulary map; `ru-by` has no differences yet). None of them is touched by `localize.py`.
@@ -21,7 +21,7 @@ No locale is planned but not started.
 
 ## Served on the site
 
-The site serves 99 locales: the four English variants plus `ar-001`,
+The site serves 101 locales: the four English variants plus `ar-001`,
 `bn-001`, `cy-001`, `cy-gb`, `da-001`, `de-001`, `es-001`, `fr-001`, `hi-001`, `id-001`,
 `is-001`, `is-is`, `it-001`, `ja-001`, `ko-001`, `nl-001`, `nl-nl`, `pt-001`, `ru-001`, `sv-001`, `sv-se`, `sw-001`, `sw-tz`, `ur-001`, `vi-001`, `vi-vn`, `zh-001`, `zh-cn`, `tr-001`, `tr-tr`, `th-001`, `th-th`, `da-dk`, `ur-pk`, `bho-001`, `bho-in`, `el-001`, `el-cy`, `el-gr`, `et-001`, `et-ee`, `fa-001`, `fa-ir`, `ga-001`, `ga-ie`, `gu-001`, `gu-in`, `ha-001`, `ha-ng`, `hr-001`, `hr-hr`, `jv-001`, `kn-in`, `kn-001`, `lb-lu`, `lb-001`, `lt-lt`, `lt-001`, `lv-lv`, `lv-001`, `mr-in`, `mr-001`, `mt-mt`, `mt-001`, `pa-001`, `pcm-ng`, `pcm-001`, `sk-sk` and `sk-001`. The list is `SERVED_LOCALE_CODES` in
 `software-engineering-metrics.github.io/scripts/locales.mjs`. A locale is served

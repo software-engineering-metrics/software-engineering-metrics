@@ -777,6 +777,20 @@
       "examples": "priklady",
       "contributing": "prispievanie",
       "project": "projekt"
+    },
+    "sl-si": {
+      "chapters": "teme",
+      "front-matter": "uvodni-deli",
+      "examples": "primeri",
+      "contributing": "prispevanje",
+      "project": "projekt"
+    },
+    "sl-001": {
+      "chapters": "teme",
+      "front-matter": "uvodni-deli",
+      "examples": "primeri",
+      "contributing": "prispevanje",
+      "project": "projekt"
     }
   }
 }

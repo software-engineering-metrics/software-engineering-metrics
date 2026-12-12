@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added the Nigerian Pidgin locales `pcm-ng` and `pcm-001` (all five sections, home page and table of contents).
 - Added the Punjabi (Gurmukhi) locale `pa-001`: 63 topics, locale peer IDs, front matter, examples, contributing and project sections, served at `/pa-001/`. An AI-generated draft, not yet reviewed by a human.
 - Added Maltese (`mt-mt`) and an identical copy (`mt-001`) as complete translated locales, both wired into the site and served.
 - Added Marathi (`mr-in`) as a complete translated locale, with an identical copy (`mr-001`), wired into the site.

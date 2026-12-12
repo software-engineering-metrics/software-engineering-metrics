@@ -749,6 +749,20 @@
       "examples": "ਉਦਾਹਰਨਾਂ",
       "contributing": "ਯੋਗਦਾਨ",
       "project": "ਪ੍ਰੋਜੈਕਟ"
+    },
+    "pcm-ng": {
+      "chapters": "topik-dem",
+      "front-matter": "front-matta",
+      "examples": "eksampol-dem",
+      "contributing": "helep-out",
+      "project": "projekt"
+    },
+    "pcm-001": {
+      "chapters": "topik-dem",
+      "front-matter": "front-matta",
+      "examples": "eksampol-dem",
+      "contributing": "helep-out",
+      "project": "projekt"
     }
   }
 }

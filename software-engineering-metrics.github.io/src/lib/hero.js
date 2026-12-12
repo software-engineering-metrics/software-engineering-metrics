@@ -992,6 +992,24 @@ export const HERO = {
   "examples": "ਚੱਲਦੀਆਂ ਮਿਸਾਲਾਂ",
   "contents": "ਵਿਸ਼ਾ-ਸੂਚੀ",
   "translations": "ਅਨੁਵਾਦ: "
+ },
+ "pcm-ng": {
+  "headline": "Measure software engineering well.",
+  "tagline": "Free · Open · Specification-driven",
+  "intro": "Book wey dey work for pipol wey dey do di work: how to choose metric wey show real outcome instead of activity: di Flow Framework, di SPACE framework, queueing theory and DORA metrics, code and quality metrics, product and business outcomes, reliability and security, and how generative AI dey change wetin dis number mean.",
+  "start": "Start to read",
+  "examples": "Eksampol wey dey work",
+  "contents": "Table of contents",
+  "translations": "Translation dem: "
+ },
+ "pcm-001": {
+  "headline": "Measure software engineering well.",
+  "tagline": "Free · Open · Specification-driven",
+  "intro": "Book wey dey work for pipol wey dey do di work: how to choose metric wey show real outcome instead of activity: di Flow Framework, di SPACE framework, queueing theory and DORA metrics, code and quality metrics, product and business outcomes, reliability and security, and how generative AI dey change wetin dis number mean.",
+  "start": "Start to read",
+  "examples": "Eksampol wey dey work",
+  "contents": "Table of contents",
+  "translations": "Translation dem: "
  }
 };
 
@@ -1105,5 +1123,7 @@ export const ENDONYMS = {
  "mr-001": "मराठी",
  "mt-mt": "Malti (Malta)",
  "mt-001": "Malti",
- "pa-001": "ਪੰਜਾਬੀ"
+ "pa-001": "ਪੰਜਾਬੀ",
+ "pcm-ng": "Naijá (Nigeria)",
+ "pcm-001": "Naijá"
 };

@@ -211,6 +211,8 @@ The book is published in several locales. The English locale below is the defaul
 - [Tagalog (tl-001)](https://software-engineering-metrics.github.io/tl-001/)
 - [wuu-cn (wuu-cn)](https://software-engineering-metrics.github.io/wuu-cn/)
 - [wuu-001 (wuu-001)](https://software-engineering-metrics.github.io/wuu-001/)
+- [yue-hk (yue-hk)](https://software-engineering-metrics.github.io/yue-hk/)
+- [yue-001 (yue-001)](https://software-engineering-metrics.github.io/yue-001/)
 
 ## For contributors and agents
 

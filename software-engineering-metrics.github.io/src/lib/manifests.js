@@ -110,6 +110,8 @@ import tlPh from './manifest/tl-ph.json';
 import tl001 from './manifest/tl-001.json';
 import wuuCn from './manifest/wuu-cn.json';
 import wuu001 from './manifest/wuu-001.json';
+import yueHk from './manifest/yue-hk.json';
+import yue001 from './manifest/yue-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -251,7 +253,9 @@ const MANIFESTS = {
   'tl-ph': tlPh,
   'tl-001': tl001,
   'wuu-cn': wuuCn,
-  'wuu-001': wuu001
+  'wuu-001': wuu001,
+  'yue-hk': yueHk,
+  'yue-001': yue001
 };
 
 /**

@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added the Cantonese locales `yue-hk` (Hong Kong) and `yue-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Wu Chinese locales `wuu-cn` (China) and `wuu-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Tagalog locales `tl-ph` (Philippines) and `tl-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Telugu locales `te-in` (India) and `te-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.

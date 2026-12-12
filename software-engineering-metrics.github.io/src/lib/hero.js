@@ -1118,6 +1118,24 @@ export const HERO = {
   "examples": "实用例子",
   "contents": "目录",
   "translations": "翻译："
+ },
+ "yue-hk": {
+  "headline": "做好軟件工程嘅量度。",
+  "tagline": "免費 · 開放 · 規格驅動",
+  "intro": "一本畀做實事嘅人嘅實作書：點揀反映真結果而唔係活動嘅指標、流動框架、SPACE 框架、排隊理論、DORA 指標、代碼同質素指標、產品業務結果、可靠性、安全，同生成式 AI 點改變呢啲數嘅意思。",
+  "start": "開始讀",
+  "examples": "實用例子",
+  "contents": "目錄",
+  "translations": "翻譯："
+ },
+ "yue-001": {
+  "headline": "做好軟件工程嘅量度。",
+  "tagline": "免費 · 開放 · 規格驅動",
+  "intro": "一本畀做實事嘅人嘅實作書：點揀反映真結果而唔係活動嘅指標、流動框架、SPACE 框架、排隊理論、DORA 指標、代碼同質素指標、產品業務結果、可靠性、安全，同生成式 AI 點改變呢啲數嘅意思。",
+  "start": "開始讀",
+  "examples": "實用例子",
+  "contents": "目錄",
+  "translations": "翻譯："
  }
 };
 
@@ -1245,5 +1263,7 @@ export const ENDONYMS = {
  "tl-ph": "Tagalog (Pilipinas)",
  "tl-001": "Tagalog",
  "wuu-cn": "吴语（中国）",
- "wuu-001": "吴语"
+ "wuu-001": "吴语",
+ "yue-hk": "粵語（香港）",
+ "yue-001": "粵語"
 };

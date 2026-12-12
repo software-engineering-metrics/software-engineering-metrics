@@ -35110,6 +35110,650 @@
      "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-07-索引/"
     }
    ]
+  },
+  {
+   "code": "yue-hk",
+   "label": "yue-hk",
+   "home": "https://software-engineering-metrics.github.io/yue-hk/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "第 1 部分介紹：量度嘅基礎",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-00-foundations-of-measurement/"
+    },
+    {
+     "number": "1.1",
+     "title": "點解要量度軟件工程",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-01-why-measure-software-engineering/"
+    },
+    {
+     "number": "1.2",
+     "title": "古德哈特定律同指標嘅心理學",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-02-goodharts-law-and-the-psychology-of-metrics/"
+    },
+    {
+     "number": "1.3",
+     "title": "結果重過產出：揀乜嘢嚟量",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-03-outcomes-over-output/"
+    },
+    {
+     "number": "1.4",
+     "title": "指標管治同擁有權",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-04-metrics-governance-and-ownership/"
+    },
+    {
+     "number": "1.5",
+     "title": "數據來源同埋點",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-05-data-sources-and-instrumentation/"
+    },
+    {
+     "number": "1.6",
+     "title": "工程指標嘅統計素養",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/01-06-statistical-literacy-for-engineering-metrics/"
+    },
+    {
+     "number": "2.0",
+     "title": "第 2 部分介紹：流動指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-00-flow-metrics/"
+    },
+    {
+     "number": "2.1",
+     "title": "流動框架",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-01-the-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "流動項目：功能、缺陷、風險同債務",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-02-flow-items/"
+    },
+    {
+     "number": "2.3",
+     "title": "流動速度同流動分佈",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-03-flow-velocity-and-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "流動時間同流動負載",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-04-flow-time-and-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "流動效率同在製品",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-05-flow-efficiency-and-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "週期時間同佢嘅組成",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-06-cycle-time-and-its-components/"
+    },
+    {
+     "number": "2.7",
+     "title": "排隊理論",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-07-queueing-theory/"
+    },
+    {
+     "number": "2.8",
+     "title": "精益價值流指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-08-lean-value-stream-metrics/"
+    },
+    {
+     "number": "2.9",
+     "title": "拉取請求同代碼審查指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-09-pull-request-and-code-review-metrics/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA 指標框架",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/02-10-the-dora-metrics-framework/"
+    },
+    {
+     "number": "3.0",
+     "title": "第 3 部分介紹：開發者體驗同 SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-00-developer-experience-and-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-01-the-space-framework/"
+    },
+    {
+     "number": "3.2",
+     "title": "滿意度同幸福感指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-02-satisfaction-and-well-being-metrics/"
+    },
+    {
+     "number": "3.3",
+     "title": "績效指標同結果代理",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-03-performance-metrics-and-outcome-proxies/"
+    },
+    {
+     "number": "3.4",
+     "title": "活動指標同佢哋嘅局限",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-04-activity-metrics-and-their-limits/"
+    },
+    {
+     "number": "3.5",
+     "title": "溝通同協作指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-05-communication-and-collaboration-metrics/"
+    },
+    {
+     "number": "3.6",
+     "title": "效率同流動：深度工作同打擾",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-06-efficiency-and-flow/"
+    },
+    {
+     "number": "3.7",
+     "title": "開發者體驗調查同 DevEx 指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/03-07-developer-experience-surveys-and-devex-metrics/"
+    },
+    {
+     "number": "4.0",
+     "title": "第 4 部分介紹：代碼同質素指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-00-code-and-quality-metrics/"
+    },
+    {
+     "number": "4.1",
+     "title": "代碼複雜度指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-01-code-complexity-metrics/"
+    },
+    {
+     "number": "4.2",
+     "title": "測試覆蓋率同測試有效性",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-02-test-coverage-and-test-effectiveness/"
+    },
+    {
+     "number": "4.3",
+     "title": "代碼流失同熱點分析",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-03-code-churn-and-hotspot-analysis/"
+    },
+    {
+     "number": "4.4",
+     "title": "靜態分析同代碼異味指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-04-static-analysis-and-code-smell-metrics/"
+    },
+    {
+     "number": "4.5",
+     "title": "技術債量度",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-05-technical-debt-measurement/"
+    },
+    {
+     "number": "4.6",
+     "title": "文件同知識指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/04-06-documentation-and-knowledge-metrics/"
+    },
+    {
+     "number": "5.0",
+     "title": "第 5 部分介紹：產品同業務指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-00-product-and-business-metrics/"
+    },
+    {
+     "number": "5.1",
+     "title": "缺陷逃逸率同質素逃逸",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-01-escaped-defect-rate-and-quality-escapes/"
+    },
+    {
+     "number": "5.2",
+     "title": "功能採用同使用指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-02-feature-adoption-and-usage-metrics/"
+    },
+    {
+     "number": "5.3",
+     "title": "客戶同業務結果指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-03-customer-and-business-outcome-metrics/"
+    },
+    {
+     "number": "5.4",
+     "title": "工程成本同單位經濟",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-04-cost-and-unit-economics-of-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "工程計劃投資回報",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/05-05-return-on-investment-for-engineering-initiatives/"
+    },
+    {
+     "number": "6.0",
+     "title": "第 6 部分介紹：可靠性、營運同安全指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/06-00-reliability-operations-and-security-metrics/"
+    },
+    {
+     "number": "6.1",
+     "title": "服務水平指標、目標同錯誤預算",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/06-01-slis-slos-and-error-budgets/"
+    },
+    {
+     "number": "6.2",
+     "title": "事故指標：偵測、回應同恢復",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/06-02-incident-metrics/"
+    },
+    {
+     "number": "6.3",
+     "title": "值班、容量同營運負載指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/06-03-on-call-capacity-and-operational-load-metrics/"
+    },
+    {
+     "number": "6.4",
+     "title": "安全同漏洞管理指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/06-04-security-and-vulnerability-management-metrics/"
+    },
+    {
+     "number": "7.0",
+     "title": "第 7 部分介紹：AI 時代嘅指標",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/07-00-metrics-in-the-age-of-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "生成式 AI 範式轉移",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/07-01-the-generative-ai-paradigm-shift/"
+    },
+    {
+     "number": "7.2",
+     "title": "量度 AI 輔助軟件開發",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/07-02-measuring-ai-assisted-software-development/"
+    },
+    {
+     "number": "7.3",
+     "title": "指標通脹同質素稀釋風險",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/07-03-metric-inflation-and-quality-dilution-risks/"
+    },
+    {
+     "number": "7.4",
+     "title": "結果遙測做新北極星",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/07-04-outcome-telemetry-as-the-new-north-star/"
+    },
+    {
+     "number": "8.0",
+     "title": "第 8 部分介紹：建立指標計劃",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-00-building-a-metrics-program/"
+    },
+    {
+     "number": "8.1",
+     "title": "設計工程指標儀表板",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-01-designing-an-engineering-metrics-dashboard/"
+    },
+    {
+     "number": "8.2",
+     "title": "工具格局：自建對購買",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-02-tooling-landscape-build-versus-buy/"
+    },
+    {
+     "number": "8.3",
+     "title": "推出指標而唔滋生恐懼",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-03-rolling-out-metrics-without-breeding-fear/"
+    },
+    {
+     "number": "8.4",
+     "title": "工程指標計劃成熟度模型",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-04-maturity-model-for-engineering-metrics-programs/"
+    },
+    {
+     "number": "8.5",
+     "title": "漸進採用路線圖",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/08-05-an-incremental-adoption-roadmap/"
+    },
+    {
+     "number": "9.0",
+     "title": "附錄",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-00-appendices/"
+    },
+    {
+     "number": "9.1",
+     "title": "詞彙表",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-01-glossary/"
+    },
+    {
+     "number": "9.2",
+     "title": "指標定義同公式參考",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-02-metric-definitions-and-formulas-reference/"
+    },
+    {
+     "number": "9.3",
+     "title": "檢查清單",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-03-checklists/"
+    },
+    {
+     "number": "9.4",
+     "title": "範本",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-04-templates/"
+    },
+    {
+     "number": "9.5",
+     "title": "成熟度自我評估",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-05-maturity-self-assessment/"
+    },
+    {
+     "number": "9.6",
+     "title": "參考資料同延伸閱讀",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-06-references-and-further-reading/"
+    },
+    {
+     "number": "9.7",
+     "title": "索引",
+     "url": "https://software-engineering-metrics.github.io/yue-hk/chapters/09-07-index/"
+    }
+   ]
+  },
+  {
+   "code": "yue-001",
+   "label": "yue-001",
+   "home": "https://software-engineering-metrics.github.io/yue-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "第 1 部分介紹：量度嘅基礎",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-00-foundations-of-measurement/"
+    },
+    {
+     "number": "1.1",
+     "title": "點解要量度軟件工程",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-01-why-measure-software-engineering/"
+    },
+    {
+     "number": "1.2",
+     "title": "古德哈特定律同指標嘅心理學",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-02-goodharts-law-and-the-psychology-of-metrics/"
+    },
+    {
+     "number": "1.3",
+     "title": "結果重過產出：揀乜嘢嚟量",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-03-outcomes-over-output/"
+    },
+    {
+     "number": "1.4",
+     "title": "指標管治同擁有權",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-04-metrics-governance-and-ownership/"
+    },
+    {
+     "number": "1.5",
+     "title": "數據來源同埋點",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-05-data-sources-and-instrumentation/"
+    },
+    {
+     "number": "1.6",
+     "title": "工程指標嘅統計素養",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/01-06-statistical-literacy-for-engineering-metrics/"
+    },
+    {
+     "number": "2.0",
+     "title": "第 2 部分介紹：流動指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-00-flow-metrics/"
+    },
+    {
+     "number": "2.1",
+     "title": "流動框架",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-01-the-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "流動項目：功能、缺陷、風險同債務",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-02-flow-items/"
+    },
+    {
+     "number": "2.3",
+     "title": "流動速度同流動分佈",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-03-flow-velocity-and-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "流動時間同流動負載",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-04-flow-time-and-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "流動效率同在製品",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-05-flow-efficiency-and-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "週期時間同佢嘅組成",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-06-cycle-time-and-its-components/"
+    },
+    {
+     "number": "2.7",
+     "title": "排隊理論",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-07-queueing-theory/"
+    },
+    {
+     "number": "2.8",
+     "title": "精益價值流指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-08-lean-value-stream-metrics/"
+    },
+    {
+     "number": "2.9",
+     "title": "拉取請求同代碼審查指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-09-pull-request-and-code-review-metrics/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA 指標框架",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/02-10-the-dora-metrics-framework/"
+    },
+    {
+     "number": "3.0",
+     "title": "第 3 部分介紹：開發者體驗同 SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-00-developer-experience-and-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-01-the-space-framework/"
+    },
+    {
+     "number": "3.2",
+     "title": "滿意度同幸福感指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-02-satisfaction-and-well-being-metrics/"
+    },
+    {
+     "number": "3.3",
+     "title": "績效指標同結果代理",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-03-performance-metrics-and-outcome-proxies/"
+    },
+    {
+     "number": "3.4",
+     "title": "活動指標同佢哋嘅局限",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-04-activity-metrics-and-their-limits/"
+    },
+    {
+     "number": "3.5",
+     "title": "溝通同協作指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-05-communication-and-collaboration-metrics/"
+    },
+    {
+     "number": "3.6",
+     "title": "效率同流動：深度工作同打擾",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-06-efficiency-and-flow/"
+    },
+    {
+     "number": "3.7",
+     "title": "開發者體驗調查同 DevEx 指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/03-07-developer-experience-surveys-and-devex-metrics/"
+    },
+    {
+     "number": "4.0",
+     "title": "第 4 部分介紹：代碼同質素指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-00-code-and-quality-metrics/"
+    },
+    {
+     "number": "4.1",
+     "title": "代碼複雜度指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-01-code-complexity-metrics/"
+    },
+    {
+     "number": "4.2",
+     "title": "測試覆蓋率同測試有效性",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-02-test-coverage-and-test-effectiveness/"
+    },
+    {
+     "number": "4.3",
+     "title": "代碼流失同熱點分析",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-03-code-churn-and-hotspot-analysis/"
+    },
+    {
+     "number": "4.4",
+     "title": "靜態分析同代碼異味指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-04-static-analysis-and-code-smell-metrics/"
+    },
+    {
+     "number": "4.5",
+     "title": "技術債量度",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-05-technical-debt-measurement/"
+    },
+    {
+     "number": "4.6",
+     "title": "文件同知識指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/04-06-documentation-and-knowledge-metrics/"
+    },
+    {
+     "number": "5.0",
+     "title": "第 5 部分介紹：產品同業務指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-00-product-and-business-metrics/"
+    },
+    {
+     "number": "5.1",
+     "title": "缺陷逃逸率同質素逃逸",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-01-escaped-defect-rate-and-quality-escapes/"
+    },
+    {
+     "number": "5.2",
+     "title": "功能採用同使用指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-02-feature-adoption-and-usage-metrics/"
+    },
+    {
+     "number": "5.3",
+     "title": "客戶同業務結果指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-03-customer-and-business-outcome-metrics/"
+    },
+    {
+     "number": "5.4",
+     "title": "工程成本同單位經濟",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-04-cost-and-unit-economics-of-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "工程計劃投資回報",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/05-05-return-on-investment-for-engineering-initiatives/"
+    },
+    {
+     "number": "6.0",
+     "title": "第 6 部分介紹：可靠性、營運同安全指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/06-00-reliability-operations-and-security-metrics/"
+    },
+    {
+     "number": "6.1",
+     "title": "服務水平指標、目標同錯誤預算",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/06-01-slis-slos-and-error-budgets/"
+    },
+    {
+     "number": "6.2",
+     "title": "事故指標：偵測、回應同恢復",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/06-02-incident-metrics/"
+    },
+    {
+     "number": "6.3",
+     "title": "值班、容量同營運負載指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/06-03-on-call-capacity-and-operational-load-metrics/"
+    },
+    {
+     "number": "6.4",
+     "title": "安全同漏洞管理指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/06-04-security-and-vulnerability-management-metrics/"
+    },
+    {
+     "number": "7.0",
+     "title": "第 7 部分介紹：AI 時代嘅指標",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/07-00-metrics-in-the-age-of-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "生成式 AI 範式轉移",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/07-01-the-generative-ai-paradigm-shift/"
+    },
+    {
+     "number": "7.2",
+     "title": "量度 AI 輔助軟件開發",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/07-02-measuring-ai-assisted-software-development/"
+    },
+    {
+     "number": "7.3",
+     "title": "指標通脹同質素稀釋風險",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/07-03-metric-inflation-and-quality-dilution-risks/"
+    },
+    {
+     "number": "7.4",
+     "title": "結果遙測做新北極星",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/07-04-outcome-telemetry-as-the-new-north-star/"
+    },
+    {
+     "number": "8.0",
+     "title": "第 8 部分介紹：建立指標計劃",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-00-building-a-metrics-program/"
+    },
+    {
+     "number": "8.1",
+     "title": "設計工程指標儀表板",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-01-designing-an-engineering-metrics-dashboard/"
+    },
+    {
+     "number": "8.2",
+     "title": "工具格局：自建對購買",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-02-tooling-landscape-build-versus-buy/"
+    },
+    {
+     "number": "8.3",
+     "title": "推出指標而唔滋生恐懼",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-03-rolling-out-metrics-without-breeding-fear/"
+    },
+    {
+     "number": "8.4",
+     "title": "工程指標計劃成熟度模型",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-04-maturity-model-for-engineering-metrics-programs/"
+    },
+    {
+     "number": "8.5",
+     "title": "漸進採用路線圖",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/08-05-an-incremental-adoption-roadmap/"
+    },
+    {
+     "number": "9.0",
+     "title": "附錄",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-00-appendices/"
+    },
+    {
+     "number": "9.1",
+     "title": "詞彙表",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-01-glossary/"
+    },
+    {
+     "number": "9.2",
+     "title": "指標定義同公式參考",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-02-metric-definitions-and-formulas-reference/"
+    },
+    {
+     "number": "9.3",
+     "title": "檢查清單",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-03-checklists/"
+    },
+    {
+     "number": "9.4",
+     "title": "範本",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-04-templates/"
+    },
+    {
+     "number": "9.5",
+     "title": "成熟度自我評估",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-05-maturity-self-assessment/"
+    },
+    {
+     "number": "9.6",
+     "title": "參考資料同延伸閱讀",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-06-references-and-further-reading/"
+    },
+    {
+     "number": "9.7",
+     "title": "索引",
+     "url": "https://software-engineering-metrics.github.io/yue-001/chapters/09-07-index/"
+    }
+   ]
   }
  ]
 }

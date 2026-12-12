@@ -116,7 +116,9 @@ export const LOCALE_LABELS = {
   'tl-ph': 'Tagalog (Pilipinas)',
   'tl-001': 'Tagalog',
   'wuu-cn': '吴语（中国）',
-  'wuu-001': '吴语'
+  'wuu-001': '吴语',
+  'yue-hk': '粵語（香港）',
+  'yue-001': '粵語'
 };
 
 /** @param {string} code */
@@ -245,7 +247,9 @@ const SERVED_LOCALE_CODES = [
   'tl-ph',
   'tl-001',
   'wuu-cn',
-  'wuu-001'
+  'wuu-001',
+  'yue-hk',
+  'yue-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

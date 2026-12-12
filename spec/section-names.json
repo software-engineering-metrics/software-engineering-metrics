@@ -847,6 +847,20 @@
       "examples": "例子",
       "contributing": "贡献",
       "project": "项目"
+    },
+    "yue-hk": {
+      "chapters": "課題",
+      "front-matter": "前言",
+      "examples": "例子",
+      "contributing": "貢獻",
+      "project": "項目"
+    },
+    "yue-001": {
+      "chapters": "課題",
+      "front-matter": "前言",
+      "examples": "例子",
+      "contributing": "貢獻",
+      "project": "項目"
     }
   }
 }

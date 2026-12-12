@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "yue-001",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-foundations-of-measurement",
+          "title": "第 1 部分介紹：量度嘅基礎",
+          "heading": "1.0 第 1 部分介紹：量度嘅基礎",
+          "file": "chapters/01-00-foundations-of-measurement.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-why-measure-software-engineering",
+          "title": "點解要量度軟件工程",
+          "heading": "1.1 點解要量度軟件工程",
+          "file": "chapters/01-01-why-measure-software-engineering.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-goodharts-law-and-the-psychology-of-metrics",
+          "title": "古德哈特定律同指標嘅心理學",
+          "heading": "1.2 古德哈特定律同指標嘅心理學",
+          "file": "chapters/01-02-goodharts-law-and-the-psychology-of-metrics.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-outcomes-over-output",
+          "title": "結果重過產出：揀乜嘢嚟量",
+          "heading": "1.3 結果重過產出：揀乜嘢嚟量",
+          "file": "chapters/01-03-outcomes-over-output.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-metrics-governance-and-ownership",
+          "title": "指標管治同擁有權",
+          "heading": "1.4 指標管治同擁有權",
+          "file": "chapters/01-04-metrics-governance-and-ownership.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-data-sources-and-instrumentation",
+          "title": "數據來源同埋點",
+          "heading": "1.5 數據來源同埋點",
+          "file": "chapters/01-05-data-sources-and-instrumentation.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-statistical-literacy-for-engineering-metrics",
+          "title": "工程指標嘅統計素養",
+          "heading": "1.6 工程指標嘅統計素養",
+          "file": "chapters/01-06-statistical-literacy-for-engineering-metrics.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-flow-metrics",
+          "title": "第 2 部分介紹：流動指標",
+          "heading": "2.0 第 2 部分介紹：流動指標",
+          "file": "chapters/02-00-flow-metrics.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-the-flow-framework",
+          "title": "流動框架",
+          "heading": "2.1 流動框架",
+          "file": "chapters/02-01-the-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-flow-items",
+          "title": "流動項目：功能、缺陷、風險同債務",
+          "heading": "2.2 流動項目：功能、缺陷、風險同債務",
+          "file": "chapters/02-02-flow-items.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-flow-velocity-and-flow-distribution",
+          "title": "流動速度同流動分佈",
+          "heading": "2.3 流動速度同流動分佈",
+          "file": "chapters/02-03-flow-velocity-and-flow-distribution.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-flow-time-and-flow-load",
+          "title": "流動時間同流動負載",
+          "heading": "2.4 流動時間同流動負載",
+          "file": "chapters/02-04-flow-time-and-flow-load.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-flow-efficiency-and-work-in-process",
+          "title": "流動效率同在製品",
+          "heading": "2.5 流動效率同在製品",
+          "file": "chapters/02-05-flow-efficiency-and-work-in-process.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-cycle-time-and-its-components",
+          "title": "週期時間同佢嘅組成",
+          "heading": "2.6 週期時間同佢嘅組成",
+          "file": "chapters/02-06-cycle-time-and-its-components.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-queueing-theory",
+          "title": "排隊理論",
+          "heading": "2.7 排隊理論",
+          "file": "chapters/02-07-queueing-theory.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-lean-value-stream-metrics",
+          "title": "精益價值流指標",
+          "heading": "2.8 精益價值流指標",
+          "file": "chapters/02-08-lean-value-stream-metrics.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-pull-request-and-code-review-metrics",
+          "title": "拉取請求同代碼審查指標",
+          "heading": "2.9 拉取請求同代碼審查指標",
+          "file": "chapters/02-09-pull-request-and-code-review-metrics.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-the-dora-metrics-framework",
+          "title": "DORA 指標框架",
+          "heading": "2.10 DORA 指標框架",
+          "file": "chapters/02-10-the-dora-metrics-framework.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-developer-experience-and-space",
+          "title": "第 3 部分介紹：開發者體驗同 SPACE 框架",
+          "heading": "3.0 第 3 部分介紹：開發者體驗同 SPACE 框架",
+          "file": "chapters/03-00-developer-experience-and-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-the-space-framework",
+          "title": "SPACE 框架",
+          "heading": "3.1 SPACE 框架",
+          "file": "chapters/03-01-the-space-framework.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-satisfaction-and-well-being-metrics",
+          "title": "滿意度同幸福感指標",
+          "heading": "3.2 滿意度同幸福感指標",
+          "file": "chapters/03-02-satisfaction-and-well-being-metrics.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-performance-metrics-and-outcome-proxies",
+          "title": "績效指標同結果代理",
+          "heading": "3.3 績效指標同結果代理",
+          "file": "chapters/03-03-performance-metrics-and-outcome-proxies.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-activity-metrics-and-their-limits",
+          "title": "活動指標同佢哋嘅局限",
+          "heading": "3.4 活動指標同佢哋嘅局限",
+          "file": "chapters/03-04-activity-metrics-and-their-limits.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-communication-and-collaboration-metrics",
+          "title": "溝通同協作指標",
+          "heading": "3.5 溝通同協作指標",
+          "file": "chapters/03-05-communication-and-collaboration-metrics.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-efficiency-and-flow",
+          "title": "效率同流動：深度工作同打擾",
+          "heading": "3.6 效率同流動：深度工作同打擾",
+          "file": "chapters/03-06-efficiency-and-flow.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-developer-experience-surveys-and-devex-metrics",
+          "title": "開發者體驗調查同 DevEx 指標",
+          "heading": "3.7 開發者體驗調查同 DevEx 指標",
+          "file": "chapters/03-07-developer-experience-surveys-and-devex-metrics.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-code-and-quality-metrics",
+          "title": "第 4 部分介紹：代碼同質素指標",
+          "heading": "4.0 第 4 部分介紹：代碼同質素指標",
+          "file": "chapters/04-00-code-and-quality-metrics.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-code-complexity-metrics",
+          "title": "代碼複雜度指標",
+          "heading": "4.1 代碼複雜度指標",
+          "file": "chapters/04-01-code-complexity-metrics.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-test-coverage-and-test-effectiveness",
+          "title": "測試覆蓋率同測試有效性",
+          "heading": "4.2 測試覆蓋率同測試有效性",
+          "file": "chapters/04-02-test-coverage-and-test-effectiveness.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-code-churn-and-hotspot-analysis",
+          "title": "代碼流失同熱點分析",
+          "heading": "4.3 代碼流失同熱點分析",
+          "file": "chapters/04-03-code-churn-and-hotspot-analysis.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-static-analysis-and-code-smell-metrics",
+          "title": "靜態分析同代碼異味指標",
+          "heading": "4.4 靜態分析同代碼異味指標",
+          "file": "chapters/04-04-static-analysis-and-code-smell-metrics.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-technical-debt-measurement",
+          "title": "技術債量度",
+          "heading": "4.5 技術債量度",
+          "file": "chapters/04-05-technical-debt-measurement.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-documentation-and-knowledge-metrics",
+          "title": "文件同知識指標",
+          "heading": "4.6 文件同知識指標",
+          "file": "chapters/04-06-documentation-and-knowledge-metrics.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-product-and-business-metrics",
+          "title": "第 5 部分介紹：產品同業務指標",
+          "heading": "5.0 第 5 部分介紹：產品同業務指標",
+          "file": "chapters/05-00-product-and-business-metrics.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-escaped-defect-rate-and-quality-escapes",
+          "title": "缺陷逃逸率同質素逃逸",
+          "heading": "5.1 缺陷逃逸率同質素逃逸",
+          "file": "chapters/05-01-escaped-defect-rate-and-quality-escapes.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-feature-adoption-and-usage-metrics",
+          "title": "功能採用同使用指標",
+          "heading": "5.2 功能採用同使用指標",
+          "file": "chapters/05-02-feature-adoption-and-usage-metrics.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-customer-and-business-outcome-metrics",
+          "title": "客戶同業務結果指標",
+          "heading": "5.3 客戶同業務結果指標",
+          "file": "chapters/05-03-customer-and-business-outcome-metrics.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-cost-and-unit-economics-of-engineering",
+          "title": "工程成本同單位經濟",
+          "heading": "5.4 工程成本同單位經濟",
+          "file": "chapters/05-04-cost-and-unit-economics-of-engineering.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-return-on-investment-for-engineering-initiatives",
+          "title": "工程計劃投資回報",
+          "heading": "5.5 工程計劃投資回報",
+          "file": "chapters/05-05-return-on-investment-for-engineering-initiatives.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-reliability-operations-and-security-metrics",
+          "title": "第 6 部分介紹：可靠性、營運同安全指標",
+          "heading": "6.0 第 6 部分介紹：可靠性、營運同安全指標",
+          "file": "chapters/06-00-reliability-operations-and-security-metrics.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-slis-slos-and-error-budgets",
+          "title": "服務水平指標、目標同錯誤預算",
+          "heading": "6.1 服務水平指標、目標同錯誤預算",
+          "file": "chapters/06-01-slis-slos-and-error-budgets.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-incident-metrics",
+          "title": "事故指標：偵測、回應同恢復",
+          "heading": "6.2 事故指標：偵測、回應同恢復",
+          "file": "chapters/06-02-incident-metrics.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-on-call-capacity-and-operational-load-metrics",
+          "title": "值班、容量同營運負載指標",
+          "heading": "6.3 值班、容量同營運負載指標",
+          "file": "chapters/06-03-on-call-capacity-and-operational-load-metrics.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-security-and-vulnerability-management-metrics",
+          "title": "安全同漏洞管理指標",
+          "heading": "6.4 安全同漏洞管理指標",
+          "file": "chapters/06-04-security-and-vulnerability-management-metrics.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-metrics-in-the-age-of-ai",
+          "title": "第 7 部分介紹：AI 時代嘅指標",
+          "heading": "7.0 第 7 部分介紹：AI 時代嘅指標",
+          "file": "chapters/07-00-metrics-in-the-age-of-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-the-generative-ai-paradigm-shift",
+          "title": "生成式 AI 範式轉移",
+          "heading": "7.1 生成式 AI 範式轉移",
+          "file": "chapters/07-01-the-generative-ai-paradigm-shift.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-measuring-ai-assisted-software-development",
+          "title": "量度 AI 輔助軟件開發",
+          "heading": "7.2 量度 AI 輔助軟件開發",
+          "file": "chapters/07-02-measuring-ai-assisted-software-development.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-metric-inflation-and-quality-dilution-risks",
+          "title": "指標通脹同質素稀釋風險",
+          "heading": "7.3 指標通脹同質素稀釋風險",
+          "file": "chapters/07-03-metric-inflation-and-quality-dilution-risks.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-outcome-telemetry-as-the-new-north-star",
+          "title": "結果遙測做新北極星",
+          "heading": "7.4 結果遙測做新北極星",
+          "file": "chapters/07-04-outcome-telemetry-as-the-new-north-star.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-building-a-metrics-program",
+          "title": "第 8 部分介紹：建立指標計劃",
+          "heading": "8.0 第 8 部分介紹：建立指標計劃",
+          "file": "chapters/08-00-building-a-metrics-program.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-designing-an-engineering-metrics-dashboard",
+          "title": "設計工程指標儀表板",
+          "heading": "8.1 設計工程指標儀表板",
+          "file": "chapters/08-01-designing-an-engineering-metrics-dashboard.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-tooling-landscape-build-versus-buy",
+          "title": "工具格局：自建對購買",
+          "heading": "8.2 工具格局：自建對購買",
+          "file": "chapters/08-02-tooling-landscape-build-versus-buy.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-rolling-out-metrics-without-breeding-fear",
+          "title": "推出指標而唔滋生恐懼",
+          "heading": "8.3 推出指標而唔滋生恐懼",
+          "file": "chapters/08-03-rolling-out-metrics-without-breeding-fear.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-maturity-model-for-engineering-metrics-programs",
+          "title": "工程指標計劃成熟度模型",
+          "heading": "8.4 工程指標計劃成熟度模型",
+          "file": "chapters/08-04-maturity-model-for-engineering-metrics-programs.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-an-incremental-adoption-roadmap",
+          "title": "漸進採用路線圖",
+          "heading": "8.5 漸進採用路線圖",
+          "file": "chapters/08-05-an-incremental-adoption-roadmap.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-appendices",
+          "title": "附錄",
+          "heading": "9.0 附錄",
+          "file": "chapters/09-00-appendices.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-glossary",
+          "title": "詞彙表",
+          "heading": "9.1 詞彙表",
+          "file": "chapters/09-01-glossary.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-metric-definitions-and-formulas-reference",
+          "title": "指標定義同公式參考",
+          "heading": "9.2 指標定義同公式參考",
+          "file": "chapters/09-02-metric-definitions-and-formulas-reference.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-checklists",
+          "title": "檢查清單",
+          "heading": "9.3 檢查清單",
+          "file": "chapters/09-03-checklists.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-templates",
+          "title": "範本",
+          "heading": "9.4 範本",
+          "file": "chapters/09-04-templates.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-maturity-self-assessment",
+          "title": "成熟度自我評估",
+          "heading": "9.5 成熟度自我評估",
+          "file": "chapters/09-05-maturity-self-assessment.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-references-and-further-reading",
+          "title": "參考資料同延伸閱讀",
+          "heading": "9.6 參考資料同延伸閱讀",
+          "file": "chapters/09-06-references-and-further-reading.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-index",
+          "title": "索引",
+          "heading": "9.7 索引",
+          "file": "chapters/09-07-index.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-foundations-of-measurement",
+      "title": "第 1 部分介紹：量度嘅基礎",
+      "heading": "1.0 第 1 部分介紹：量度嘅基礎",
+      "file": "chapters/01-00-foundations-of-measurement.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-why-measure-software-engineering",
+      "title": "點解要量度軟件工程",
+      "heading": "1.1 點解要量度軟件工程",
+      "file": "chapters/01-01-why-measure-software-engineering.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodharts-law-and-the-psychology-of-metrics",
+      "title": "古德哈特定律同指標嘅心理學",
+      "heading": "1.2 古德哈特定律同指標嘅心理學",
+      "file": "chapters/01-02-goodharts-law-and-the-psychology-of-metrics.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-outcomes-over-output",
+      "title": "結果重過產出：揀乜嘢嚟量",
+      "heading": "1.3 結果重過產出：揀乜嘢嚟量",
+      "file": "chapters/01-03-outcomes-over-output.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-metrics-governance-and-ownership",
+      "title": "指標管治同擁有權",
+      "heading": "1.4 指標管治同擁有權",
+      "file": "chapters/01-04-metrics-governance-and-ownership.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-data-sources-and-instrumentation",
+      "title": "數據來源同埋點",
+      "heading": "1.5 數據來源同埋點",
+      "file": "chapters/01-05-data-sources-and-instrumentation.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statistical-literacy-for-engineering-metrics",
+      "title": "工程指標嘅統計素養",
+      "heading": "1.6 工程指標嘅統計素養",
+      "file": "chapters/01-06-statistical-literacy-for-engineering-metrics.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-flow-metrics",
+      "title": "第 2 部分介紹：流動指標",
+      "heading": "2.0 第 2 部分介紹：流動指標",
+      "file": "chapters/02-00-flow-metrics.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-the-flow-framework",
+      "title": "流動框架",
+      "heading": "2.1 流動框架",
+      "file": "chapters/02-01-the-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-flow-items",
+      "title": "流動項目：功能、缺陷、風險同債務",
+      "heading": "2.2 流動項目：功能、缺陷、風險同債務",
+      "file": "chapters/02-02-flow-items.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-flow-velocity-and-flow-distribution",
+      "title": "流動速度同流動分佈",
+      "heading": "2.3 流動速度同流動分佈",
+      "file": "chapters/02-03-flow-velocity-and-flow-distribution.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-flow-time-and-flow-load",
+      "title": "流動時間同流動負載",
+      "heading": "2.4 流動時間同流動負載",
+      "file": "chapters/02-04-flow-time-and-flow-load.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-flow-efficiency-and-work-in-process",
+      "title": "流動效率同在製品",
+      "heading": "2.5 流動效率同在製品",
+      "file": "chapters/02-05-flow-efficiency-and-work-in-process.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-and-its-components",
+      "title": "週期時間同佢嘅組成",
+      "heading": "2.6 週期時間同佢嘅組成",
+      "file": "chapters/02-06-cycle-time-and-its-components.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-queueing-theory",
+      "title": "排隊理論",
+      "heading": "2.7 排隊理論",
+      "file": "chapters/02-07-queueing-theory.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-value-stream-metrics",
+      "title": "精益價值流指標",
+      "heading": "2.8 精益價值流指標",
+      "file": "chapters/02-08-lean-value-stream-metrics.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-pull-request-and-code-review-metrics",
+      "title": "拉取請求同代碼審查指標",
+      "heading": "2.9 拉取請求同代碼審查指標",
+      "file": "chapters/02-09-pull-request-and-code-review-metrics.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-the-dora-metrics-framework",
+      "title": "DORA 指標框架",
+      "heading": "2.10 DORA 指標框架",
+      "file": "chapters/02-10-the-dora-metrics-framework.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-developer-experience-and-space",
+      "title": "第 3 部分介紹：開發者體驗同 SPACE 框架",
+      "heading": "3.0 第 3 部分介紹：開發者體驗同 SPACE 框架",
+      "file": "chapters/03-00-developer-experience-and-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-the-space-framework",
+      "title": "SPACE 框架",
+      "heading": "3.1 SPACE 框架",
+      "file": "chapters/03-01-the-space-framework.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-satisfaction-and-well-being-metrics",
+      "title": "滿意度同幸福感指標",
+      "heading": "3.2 滿意度同幸福感指標",
+      "file": "chapters/03-02-satisfaction-and-well-being-metrics.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-performance-metrics-and-outcome-proxies",
+      "title": "績效指標同結果代理",
+      "heading": "3.3 績效指標同結果代理",
+      "file": "chapters/03-03-performance-metrics-and-outcome-proxies.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-activity-metrics-and-their-limits",
+      "title": "活動指標同佢哋嘅局限",
+      "heading": "3.4 活動指標同佢哋嘅局限",
+      "file": "chapters/03-04-activity-metrics-and-their-limits.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-communication-and-collaboration-metrics",
+      "title": "溝通同協作指標",
+      "heading": "3.5 溝通同協作指標",
+      "file": "chapters/03-05-communication-and-collaboration-metrics.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-efficiency-and-flow",
+      "title": "效率同流動：深度工作同打擾",
+      "heading": "3.6 效率同流動：深度工作同打擾",
+      "file": "chapters/03-06-efficiency-and-flow.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-developer-experience-surveys-and-devex-metrics",
+      "title": "開發者體驗調查同 DevEx 指標",
+      "heading": "3.7 開發者體驗調查同 DevEx 指標",
+      "file": "chapters/03-07-developer-experience-surveys-and-devex-metrics.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-code-and-quality-metrics",
+      "title": "第 4 部分介紹：代碼同質素指標",
+      "heading": "4.0 第 4 部分介紹：代碼同質素指標",
+      "file": "chapters/04-00-code-and-quality-metrics.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-code-complexity-metrics",
+      "title": "代碼複雜度指標",
+      "heading": "4.1 代碼複雜度指標",
+      "file": "chapters/04-01-code-complexity-metrics.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-test-coverage-and-test-effectiveness",
+      "title": "測試覆蓋率同測試有效性",
+      "heading": "4.2 測試覆蓋率同測試有效性",
+      "file": "chapters/04-02-test-coverage-and-test-effectiveness.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-code-churn-and-hotspot-analysis",
+      "title": "代碼流失同熱點分析",
+      "heading": "4.3 代碼流失同熱點分析",
+      "file": "chapters/04-03-code-churn-and-hotspot-analysis.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-static-analysis-and-code-smell-metrics",
+      "title": "靜態分析同代碼異味指標",
+      "heading": "4.4 靜態分析同代碼異味指標",
+      "file": "chapters/04-04-static-analysis-and-code-smell-metrics.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-technical-debt-measurement",
+      "title": "技術債量度",
+      "heading": "4.5 技術債量度",
+      "file": "chapters/04-05-technical-debt-measurement.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-documentation-and-knowledge-metrics",
+      "title": "文件同知識指標",
+      "heading": "4.6 文件同知識指標",
+      "file": "chapters/04-06-documentation-and-knowledge-metrics.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-product-and-business-metrics",
+      "title": "第 5 部分介紹：產品同業務指標",
+      "heading": "5.0 第 5 部分介紹：產品同業務指標",
+      "file": "chapters/05-00-product-and-business-metrics.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-escaped-defect-rate-and-quality-escapes",
+      "title": "缺陷逃逸率同質素逃逸",
+      "heading": "5.1 缺陷逃逸率同質素逃逸",
+      "file": "chapters/05-01-escaped-defect-rate-and-quality-escapes.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-feature-adoption-and-usage-metrics",
+      "title": "功能採用同使用指標",
+      "heading": "5.2 功能採用同使用指標",
+      "file": "chapters/05-02-feature-adoption-and-usage-metrics.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-customer-and-business-outcome-metrics",
+      "title": "客戶同業務結果指標",
+      "heading": "5.3 客戶同業務結果指標",
+      "file": "chapters/05-03-customer-and-business-outcome-metrics.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-cost-and-unit-economics-of-engineering",
+      "title": "工程成本同單位經濟",
+      "heading": "5.4 工程成本同單位經濟",
+      "file": "chapters/05-04-cost-and-unit-economics-of-engineering.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-return-on-investment-for-engineering-initiatives",
+      "title": "工程計劃投資回報",
+      "heading": "5.5 工程計劃投資回報",
+      "file": "chapters/05-05-return-on-investment-for-engineering-initiatives.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-reliability-operations-and-security-metrics",
+      "title": "第 6 部分介紹：可靠性、營運同安全指標",
+      "heading": "6.0 第 6 部分介紹：可靠性、營運同安全指標",
+      "file": "chapters/06-00-reliability-operations-and-security-metrics.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-slis-slos-and-error-budgets",
+      "title": "服務水平指標、目標同錯誤預算",
+      "heading": "6.1 服務水平指標、目標同錯誤預算",
+      "file": "chapters/06-01-slis-slos-and-error-budgets.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-incident-metrics",
+      "title": "事故指標：偵測、回應同恢復",
+      "heading": "6.2 事故指標：偵測、回應同恢復",
+      "file": "chapters/06-02-incident-metrics.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-on-call-capacity-and-operational-load-metrics",
+      "title": "值班、容量同營運負載指標",
+      "heading": "6.3 值班、容量同營運負載指標",
+      "file": "chapters/06-03-on-call-capacity-and-operational-load-metrics.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-security-and-vulnerability-management-metrics",
+      "title": "安全同漏洞管理指標",
+      "heading": "6.4 安全同漏洞管理指標",
+      "file": "chapters/06-04-security-and-vulnerability-management-metrics.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-metrics-in-the-age-of-ai",
+      "title": "第 7 部分介紹：AI 時代嘅指標",
+      "heading": "7.0 第 7 部分介紹：AI 時代嘅指標",
+      "file": "chapters/07-00-metrics-in-the-age-of-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-the-generative-ai-paradigm-shift",
+      "title": "生成式 AI 範式轉移",
+      "heading": "7.1 生成式 AI 範式轉移",
+      "file": "chapters/07-01-the-generative-ai-paradigm-shift.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-measuring-ai-assisted-software-development",
+      "title": "量度 AI 輔助軟件開發",
+      "heading": "7.2 量度 AI 輔助軟件開發",
+      "file": "chapters/07-02-measuring-ai-assisted-software-development.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-metric-inflation-and-quality-dilution-risks",
+      "title": "指標通脹同質素稀釋風險",
+      "heading": "7.3 指標通脹同質素稀釋風險",
+      "file": "chapters/07-03-metric-inflation-and-quality-dilution-risks.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-outcome-telemetry-as-the-new-north-star",
+      "title": "結果遙測做新北極星",
+      "heading": "7.4 結果遙測做新北極星",
+      "file": "chapters/07-04-outcome-telemetry-as-the-new-north-star.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-building-a-metrics-program",
+      "title": "第 8 部分介紹：建立指標計劃",
+      "heading": "8.0 第 8 部分介紹：建立指標計劃",
+      "file": "chapters/08-00-building-a-metrics-program.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-designing-an-engineering-metrics-dashboard",
+      "title": "設計工程指標儀表板",
+      "heading": "8.1 設計工程指標儀表板",
+      "file": "chapters/08-01-designing-an-engineering-metrics-dashboard.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tooling-landscape-build-versus-buy",
+      "title": "工具格局：自建對購買",
+      "heading": "8.2 工具格局：自建對購買",
+      "file": "chapters/08-02-tooling-landscape-build-versus-buy.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-rolling-out-metrics-without-breeding-fear",
+      "title": "推出指標而唔滋生恐懼",
+      "heading": "8.3 推出指標而唔滋生恐懼",
+      "file": "chapters/08-03-rolling-out-metrics-without-breeding-fear.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-maturity-model-for-engineering-metrics-programs",
+      "title": "工程指標計劃成熟度模型",
+      "heading": "8.4 工程指標計劃成熟度模型",
+      "file": "chapters/08-04-maturity-model-for-engineering-metrics-programs.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-an-incremental-adoption-roadmap",
+      "title": "漸進採用路線圖",
+      "heading": "8.5 漸進採用路線圖",
+      "file": "chapters/08-05-an-incremental-adoption-roadmap.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-appendices",
+      "title": "附錄",
+      "heading": "9.0 附錄",
+      "file": "chapters/09-00-appendices.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-glossary",
+      "title": "詞彙表",
+      "heading": "9.1 詞彙表",
+      "file": "chapters/09-01-glossary.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-metric-definitions-and-formulas-reference",
+      "title": "指標定義同公式參考",
+      "heading": "9.2 指標定義同公式參考",
+      "file": "chapters/09-02-metric-definitions-and-formulas-reference.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-checklists",
+      "title": "檢查清單",
+      "heading": "9.3 檢查清單",
+      "file": "chapters/09-03-checklists.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-templates",
+      "title": "範本",
+      "heading": "9.4 範本",
+      "file": "chapters/09-04-templates.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-maturity-self-assessment",
+      "title": "成熟度自我評估",
+      "heading": "9.5 成熟度自我評估",
+      "file": "chapters/09-05-maturity-self-assessment.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-references-and-further-reading",
+      "title": "參考資料同延伸閱讀",
+      "heading": "9.6 參考資料同延伸閱讀",
+      "file": "chapters/09-06-references-and-further-reading.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-index",
+      "title": "索引",
+      "heading": "9.7 索引",
+      "file": "chapters/09-07-index.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-foundations-of-measurement",
+      "title": "第 1 部分介紹：量度嘅基礎",
+      "heading": "1.0 第 1 部分介紹：量度嘅基礎",
+      "file": "chapters/01-00-foundations-of-measurement.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-why-measure-software-engineering",
+      "title": "點解要量度軟件工程",
+      "heading": "1.1 點解要量度軟件工程",
+      "file": "chapters/01-01-why-measure-software-engineering.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodharts-law-and-the-psychology-of-metrics",
+      "title": "古德哈特定律同指標嘅心理學",
+      "heading": "1.2 古德哈特定律同指標嘅心理學",
+      "file": "chapters/01-02-goodharts-law-and-the-psychology-of-metrics.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-outcomes-over-output",
+      "title": "結果重過產出：揀乜嘢嚟量",
+      "heading": "1.3 結果重過產出：揀乜嘢嚟量",
+      "file": "chapters/01-03-outcomes-over-output.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-metrics-governance-and-ownership",
+      "title": "指標管治同擁有權",
+      "heading": "1.4 指標管治同擁有權",
+      "file": "chapters/01-04-metrics-governance-and-ownership.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-data-sources-and-instrumentation",
+      "title": "數據來源同埋點",
+      "heading": "1.5 數據來源同埋點",
+      "file": "chapters/01-05-data-sources-and-instrumentation.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statistical-literacy-for-engineering-metrics",
+      "title": "工程指標嘅統計素養",
+      "heading": "1.6 工程指標嘅統計素養",
+      "file": "chapters/01-06-statistical-literacy-for-engineering-metrics.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-flow-metrics",
+      "title": "第 2 部分介紹：流動指標",
+      "heading": "2.0 第 2 部分介紹：流動指標",
+      "file": "chapters/02-00-flow-metrics.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-the-flow-framework",
+      "title": "流動框架",
+      "heading": "2.1 流動框架",
+      "file": "chapters/02-01-the-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-flow-items",
+      "title": "流動項目：功能、缺陷、風險同債務",
+      "heading": "2.2 流動項目：功能、缺陷、風險同債務",
+      "file": "chapters/02-02-flow-items.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-flow-velocity-and-flow-distribution",
+      "title": "流動速度同流動分佈",
+      "heading": "2.3 流動速度同流動分佈",
+      "file": "chapters/02-03-flow-velocity-and-flow-distribution.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-flow-time-and-flow-load",
+      "title": "流動時間同流動負載",
+      "heading": "2.4 流動時間同流動負載",
+      "file": "chapters/02-04-flow-time-and-flow-load.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-flow-efficiency-and-work-in-process",
+      "title": "流動效率同在製品",
+      "heading": "2.5 流動效率同在製品",
+      "file": "chapters/02-05-flow-efficiency-and-work-in-process.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-and-its-components",
+      "title": "週期時間同佢嘅組成",
+      "heading": "2.6 週期時間同佢嘅組成",
+      "file": "chapters/02-06-cycle-time-and-its-components.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-queueing-theory",
+      "title": "排隊理論",
+      "heading": "2.7 排隊理論",
+      "file": "chapters/02-07-queueing-theory.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-lean-value-stream-metrics",
+      "title": "精益價值流指標",
+      "heading": "2.8 精益價值流指標",
+      "file": "chapters/02-08-lean-value-stream-metrics.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-pull-request-and-code-review-metrics",
+      "title": "拉取請求同代碼審查指標",
+      "heading": "2.9 拉取請求同代碼審查指標",
+      "file": "chapters/02-09-pull-request-and-code-review-metrics.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-the-dora-metrics-framework",
+      "title": "DORA 指標框架",
+      "heading": "2.10 DORA 指標框架",
+      "file": "chapters/02-10-the-dora-metrics-framework.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-developer-experience-and-space",
+      "title": "第 3 部分介紹：開發者體驗同 SPACE 框架",
+      "heading": "3.0 第 3 部分介紹：開發者體驗同 SPACE 框架",
+      "file": "chapters/03-00-developer-experience-and-space.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-the-space-framework",
+      "title": "SPACE 框架",
+      "heading": "3.1 SPACE 框架",
+      "file": "chapters/03-01-the-space-framework.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-satisfaction-and-well-being-metrics",
+      "title": "滿意度同幸福感指標",
+      "heading": "3.2 滿意度同幸福感指標",
+      "file": "chapters/03-02-satisfaction-and-well-being-metrics.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-performance-metrics-and-outcome-proxies",
+      "title": "績效指標同結果代理",
+      "heading": "3.3 績效指標同結果代理",
+      "file": "chapters/03-03-performance-metrics-and-outcome-proxies.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-activity-metrics-and-their-limits",
+      "title": "活動指標同佢哋嘅局限",
+      "heading": "3.4 活動指標同佢哋嘅局限",
+      "file": "chapters/03-04-activity-metrics-and-their-limits.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-communication-and-collaboration-metrics",
+      "title": "溝通同協作指標",
+      "heading": "3.5 溝通同協作指標",
+      "file": "chapters/03-05-communication-and-collaboration-metrics.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-efficiency-and-flow",
+      "title": "效率同流動：深度工作同打擾",
+      "heading": "3.6 效率同流動：深度工作同打擾",
+      "file": "chapters/03-06-efficiency-and-flow.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-developer-experience-surveys-and-devex-metrics",
+      "title": "開發者體驗調查同 DevEx 指標",
+      "heading": "3.7 開發者體驗調查同 DevEx 指標",
+      "file": "chapters/03-07-developer-experience-surveys-and-devex-metrics.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-code-and-quality-metrics",
+      "title": "第 4 部分介紹：代碼同質素指標",
+      "heading": "4.0 第 4 部分介紹：代碼同質素指標",
+      "file": "chapters/04-00-code-and-quality-metrics.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-code-complexity-metrics",
+      "title": "代碼複雜度指標",
+      "heading": "4.1 代碼複雜度指標",
+      "file": "chapters/04-01-code-complexity-metrics.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-test-coverage-and-test-effectiveness",
+      "title": "測試覆蓋率同測試有效性",
+      "heading": "4.2 測試覆蓋率同測試有效性",
+      "file": "chapters/04-02-test-coverage-and-test-effectiveness.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-code-churn-and-hotspot-analysis",
+      "title": "代碼流失同熱點分析",
+      "heading": "4.3 代碼流失同熱點分析",
+      "file": "chapters/04-03-code-churn-and-hotspot-analysis.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-static-analysis-and-code-smell-metrics",
+      "title": "靜態分析同代碼異味指標",
+      "heading": "4.4 靜態分析同代碼異味指標",
+      "file": "chapters/04-04-static-analysis-and-code-smell-metrics.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-technical-debt-measurement",
+      "title": "技術債量度",
+      "heading": "4.5 技術債量度",
+      "file": "chapters/04-05-technical-debt-measurement.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-documentation-and-knowledge-metrics",
+      "title": "文件同知識指標",
+      "heading": "4.6 文件同知識指標",
+      "file": "chapters/04-06-documentation-and-knowledge-metrics.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-product-and-business-metrics",
+      "title": "第 5 部分介紹：產品同業務指標",
+      "heading": "5.0 第 5 部分介紹：產品同業務指標",
+      "file": "chapters/05-00-product-and-business-metrics.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-escaped-defect-rate-and-quality-escapes",
+      "title": "缺陷逃逸率同質素逃逸",
+      "heading": "5.1 缺陷逃逸率同質素逃逸",
+      "file": "chapters/05-01-escaped-defect-rate-and-quality-escapes.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-feature-adoption-and-usage-metrics",
+      "title": "功能採用同使用指標",
+      "heading": "5.2 功能採用同使用指標",
+      "file": "chapters/05-02-feature-adoption-and-usage-metrics.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-customer-and-business-outcome-metrics",
+      "title": "客戶同業務結果指標",
+      "heading": "5.3 客戶同業務結果指標",
+      "file": "chapters/05-03-customer-and-business-outcome-metrics.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-cost-and-unit-economics-of-engineering",
+      "title": "工程成本同單位經濟",
+      "heading": "5.4 工程成本同單位經濟",
+      "file": "chapters/05-04-cost-and-unit-economics-of-engineering.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-return-on-investment-for-engineering-initiatives",
+      "title": "工程計劃投資回報",
+      "heading": "5.5 工程計劃投資回報",
+      "file": "chapters/05-05-return-on-investment-for-engineering-initiatives.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-reliability-operations-and-security-metrics",
+      "title": "第 6 部分介紹：可靠性、營運同安全指標",
+      "heading": "6.0 第 6 部分介紹：可靠性、營運同安全指標",
+      "file": "chapters/06-00-reliability-operations-and-security-metrics.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-slis-slos-and-error-budgets",
+      "title": "服務水平指標、目標同錯誤預算",
+      "heading": "6.1 服務水平指標、目標同錯誤預算",
+      "file": "chapters/06-01-slis-slos-and-error-budgets.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-incident-metrics",
+      "title": "事故指標：偵測、回應同恢復",
+      "heading": "6.2 事故指標：偵測、回應同恢復",
+      "file": "chapters/06-02-incident-metrics.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-on-call-capacity-and-operational-load-metrics",
+      "title": "值班、容量同營運負載指標",
+      "heading": "6.3 值班、容量同營運負載指標",
+      "file": "chapters/06-03-on-call-capacity-and-operational-load-metrics.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-security-and-vulnerability-management-metrics",
+      "title": "安全同漏洞管理指標",
+      "heading": "6.4 安全同漏洞管理指標",
+      "file": "chapters/06-04-security-and-vulnerability-management-metrics.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-metrics-in-the-age-of-ai",
+      "title": "第 7 部分介紹：AI 時代嘅指標",
+      "heading": "7.0 第 7 部分介紹：AI 時代嘅指標",
+      "file": "chapters/07-00-metrics-in-the-age-of-ai.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-the-generative-ai-paradigm-shift",
+      "title": "生成式 AI 範式轉移",
+      "heading": "7.1 生成式 AI 範式轉移",
+      "file": "chapters/07-01-the-generative-ai-paradigm-shift.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-measuring-ai-assisted-software-development",
+      "title": "量度 AI 輔助軟件開發",
+      "heading": "7.2 量度 AI 輔助軟件開發",
+      "file": "chapters/07-02-measuring-ai-assisted-software-development.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-metric-inflation-and-quality-dilution-risks",
+      "title": "指標通脹同質素稀釋風險",
+      "heading": "7.3 指標通脹同質素稀釋風險",
+      "file": "chapters/07-03-metric-inflation-and-quality-dilution-risks.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-outcome-telemetry-as-the-new-north-star",
+      "title": "結果遙測做新北極星",
+      "heading": "7.4 結果遙測做新北極星",
+      "file": "chapters/07-04-outcome-telemetry-as-the-new-north-star.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-building-a-metrics-program",
+      "title": "第 8 部分介紹：建立指標計劃",
+      "heading": "8.0 第 8 部分介紹：建立指標計劃",
+      "file": "chapters/08-00-building-a-metrics-program.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-designing-an-engineering-metrics-dashboard",
+      "title": "設計工程指標儀表板",
+      "heading": "8.1 設計工程指標儀表板",
+      "file": "chapters/08-01-designing-an-engineering-metrics-dashboard.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tooling-landscape-build-versus-buy",
+      "title": "工具格局：自建對購買",
+      "heading": "8.2 工具格局：自建對購買",
+      "file": "chapters/08-02-tooling-landscape-build-versus-buy.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-rolling-out-metrics-without-breeding-fear",
+      "title": "推出指標而唔滋生恐懼",
+      "heading": "8.3 推出指標而唔滋生恐懼",
+      "file": "chapters/08-03-rolling-out-metrics-without-breeding-fear.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-maturity-model-for-engineering-metrics-programs",
+      "title": "工程指標計劃成熟度模型",
+      "heading": "8.4 工程指標計劃成熟度模型",
+      "file": "chapters/08-04-maturity-model-for-engineering-metrics-programs.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-an-incremental-adoption-roadmap",
+      "title": "漸進採用路線圖",
+      "heading": "8.5 漸進採用路線圖",
+      "file": "chapters/08-05-an-incremental-adoption-roadmap.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-appendices",
+      "title": "附錄",
+      "heading": "9.0 附錄",
+      "file": "chapters/09-00-appendices.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-glossary",
+      "title": "詞彙表",
+      "heading": "9.1 詞彙表",
+      "file": "chapters/09-01-glossary.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-metric-definitions-and-formulas-reference",
+      "title": "指標定義同公式參考",
+      "heading": "9.2 指標定義同公式參考",
+      "file": "chapters/09-02-metric-definitions-and-formulas-reference.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-checklists",
+      "title": "檢查清單",
+      "heading": "9.3 檢查清單",
+      "file": "chapters/09-03-checklists.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-templates",
+      "title": "範本",
+      "heading": "9.4 範本",
+      "file": "chapters/09-04-templates.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-maturity-self-assessment",
+      "title": "成熟度自我評估",
+      "heading": "9.5 成熟度自我評估",
+      "file": "chapters/09-05-maturity-self-assessment.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-references-and-further-reading",
+      "title": "參考資料同延伸閱讀",
+      "heading": "9.6 參考資料同延伸閱讀",
+      "file": "chapters/09-06-references-and-further-reading.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-index",
+      "title": "索引",
+      "heading": "9.7 索引",
+      "file": "chapters/09-07-index.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "導言",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "目錄",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "乜嘢係軟件工程指標？",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "例子：交付指標儀表板嘅儀表板規格",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "例子：支付平台團隊嘅指標約章",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "撰寫：寫同改課題",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "課題範本（共用）",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "導覽：生成檔案點運作",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "部分索引（共用參考）",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "風格規則（共用、可執行）",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "測試：驗證套件",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Changelog",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

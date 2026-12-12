@@ -857,6 +857,24 @@ export const HERO = {
   "examples": "ಕೆಲಸ ಮಾಡಿದ ಉದಾಹರಣೆಗಳು",
   "contents": "ವಿಷಯಗಳ ಪಟ್ಟಿ",
   "translations": "ಅನುವಾದಗಳು: "
+ },
+ "lb-lu": {
+  "headline": "Software-Engineering gutt moossen.",
+  "tagline": "Gratis · Oppen · Spezifikatiounsgedriwwen",
+  "intro": "E Aarbechtsbuch fir Praktiker doriwwer, wéi ee Metriken auswielt, déi wierklech Resultater amplaz Aktivitéit reflektéieren: de Flow Framework, de SPACE-Kader, d'Warteschlaangentheorie an d'DORA-Metriken, Code- a Qualitéitsmetriken, Produkt- a Geschäftsresultater, Zouverlässegkeet a Sécherheet, a wéi generativ KI ëmformt, wat dës Zuelen bedeiten.",
+  "start": "Ufänke mat Liesen",
+  "examples": "Ausgeschafft Beispiller",
+  "contents": "Inhaltsverzeechnes",
+  "translations": "Iwwersetzungen: "
+ },
+ "lb-001": {
+  "headline": "Software-Engineering gutt moossen.",
+  "tagline": "Gratis · Oppen · Spezifikatiounsgedriwwen",
+  "intro": "E Aarbechtsbuch fir Praktiker doriwwer, wéi ee Metriken auswielt, déi wierklech Resultater amplaz Aktivitéit reflektéieren: de Flow Framework, de SPACE-Kader, d'Warteschlaangentheorie an d'DORA-Metriken, Code- a Qualitéitsmetriken, Produkt- a Geschäftsresultater, Zouverlässegkeet a Sécherheet, a wéi generativ KI ëmformt, wat dës Zuelen bedeiten.",
+  "start": "Ufänke mat Liesen",
+  "examples": "Ausgeschafft Beispiller",
+  "contents": "Inhaltsverzeechnes",
+  "translations": "Iwwersetzungen: "
  }
 };
 
@@ -955,5 +973,7 @@ export const ENDONYMS = {
  "hr-001": "Hrvatski",
  "jv-001": "Basa Jawa",
  "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
- "kn-001": "ಕನ್ನಡ"
+ "kn-001": "ಕನ್ನಡ",
+ "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
+ "lb-001": "Lëtzebuergesch"
 };

@@ -27060,6 +27060,650 @@
      "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-07-ಸೂಚಿ/"
     }
    ]
+  },
+  {
+   "code": "lb-lu",
+   "label": "Lëtzebuergesch (Lëtzebuerg)",
+   "home": "https://software-engineering-metrics.github.io/lb-lu/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Aféierung an den Deel 1: Fundamenter vum Moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-00-fundamenter-vum-moossen/"
+    },
+    {
+     "number": "1.1",
+     "title": "Firwat Softwareengineering moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-01-firwat-softwareengineering-moossen/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhart säi Gesetz an d'Psychologie vun de Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-02-goodhart-säi-gesetz-an-d-psychologie-vun-de-metriken/"
+    },
+    {
+     "number": "1.3",
+     "title": "Resultater virum Output: wat een als Moossnam wielt",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-03-resultater-virum-output/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metriken-Gouvernance a Besëtz",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-04-metriken-gouvernance-a-besëtz/"
+    },
+    {
+     "number": "1.5",
+     "title": "Donnéeësourcen an Instrumentéierung",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-05-donnéeësourcen-an-instrumentéierung/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistesch Kompetenz fir Engineering-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/01-06-statistesch-kompetenz-fir-engineering-metriken/"
+    },
+    {
+     "number": "2.0",
+     "title": "Aféierung an den Deel 2: Flow-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-00-aféierung-an-den-deel-2-flow-metriken/"
+    },
+    {
+     "number": "2.1",
+     "title": "De Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-01-de-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow Items: Features, Defekter, Risiken a Scholden",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-02-flow-items-features-defekter-risiken-a-scholden/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow Velocity a Flow Distribution",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-03-flow-velocity-a-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow Time a Flow Load",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-04-flow-time-a-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Flow Efficiency a Work in Process",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-05-flow-efficiency-a-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle Time a seng Komponenten",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-06-cycle-time-a-seng-komponenten/"
+    },
+    {
+     "number": "2.7",
+     "title": "Warteschlaangentheorie (Queueing Theory)",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-07-warteschlaangentheorie/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean-Value-Stream-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-08-lean-value-stream-metriken/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull-Request- a Code-Review-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-09-pull-request-a-code-review-metriken/"
+    },
+    {
+     "number": "2.10",
+     "title": "Den DORA-Metriken-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/02-10-den-dora-metriken-kader/"
+    },
+    {
+     "number": "3.0",
+     "title": "Aféierung an den Deel 3: Entwécklererfahrung an de SPACE-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-00-aféierung-an-den-deel-3-entwécklererfahrung-an-de-space-kader/"
+    },
+    {
+     "number": "3.1",
+     "title": "De SPACE-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-01-de-space-kader/"
+    },
+    {
+     "number": "3.2",
+     "title": "Zefriddenheets- a Wuelbefanne-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-02-zefriddenheets-a-wuelbefanne-metriken/"
+    },
+    {
+     "number": "3.3",
+     "title": "Leeschtungsmetriken an Outcome-Proxyen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-03-leeschtungsmetriken-an-outcome-proxyen/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktivitéitsmetriken an hir Limiten",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-04-aktivitéitsmetriken-an-hir-limiten/"
+    },
+    {
+     "number": "3.5",
+     "title": "Kommunikatiouns- a Zesummenaarbechtsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-05-kommunikatiouns-a-zesummenaarbechtsmetriken/"
+    },
+    {
+     "number": "3.6",
+     "title": "Effizienz a Flow: Deep Work an Ënnerbriechungen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-06-effizienz-a-flow-deep-work-an-ennerbriechungen/"
+    },
+    {
+     "number": "3.7",
+     "title": "Entwécklererfahrungs-Ëmfroen an DevEx-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/03-07-entwécklererfahrungs-ëmfroen-an-devex-metriken/"
+    },
+    {
+     "number": "4.0",
+     "title": "Aféierung an den Deel 4: Code- a Qualitéitsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-00-aféierung-an-den-deel-4-code-a-qualitéitsmetriken/"
+    },
+    {
+     "number": "4.1",
+     "title": "Code-Komplexitéitsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-01-code-komplexitéitsmetriken/"
+    },
+    {
+     "number": "4.2",
+     "title": "Test-Ofdeckung an Test-Effektivitéit",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-02-test-ofdeckung-an-test-effektivitéit/"
+    },
+    {
+     "number": "4.3",
+     "title": "Code-Churn an Hotspot-Analyse",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-03-code-churn-an-hotspot-analyse/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statesch Analyse a Code-Smell-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-04-statesch-analyse-a-code-smell-metriken/"
+    },
+    {
+     "number": "4.5",
+     "title": "Technesch-Scholden-Moossung",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-05-technesch-scholden-moossung/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentatiouns- a Wëssensmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/04-06-dokumentatiouns-a-wëssensmetriken/"
+    },
+    {
+     "number": "5.0",
+     "title": "Aféierung an den Deel 5: Produkt- a Geschäftsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-00-aféierung-an-den-deel-5-produkt-a-geschäftsmetriken/"
+    },
+    {
+     "number": "5.1",
+     "title": "Entkomm-Defekter-Rate a Qualitéitsentkommen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-01-entkomm-defekter-rate-a-qualitéitsentkommen/"
+    },
+    {
+     "number": "5.2",
+     "title": "Feature-Adoptioun a Notzungsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-02-feature-adoptioun-a-notzungsmetriken/"
+    },
+    {
+     "number": "5.3",
+     "title": "Client- a Geschäftsresultatmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-03-client-a-geschäftsresultatmetriken/"
+    },
+    {
+     "number": "5.4",
+     "title": "Käschten an Unit Economics vum Engineering",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-04-käschten-an-unit-economics-vum-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "Return on Investment fir Engineering-Initiativen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/05-05-return-on-investment-fir-engineering-initiativen/"
+    },
+    {
+     "number": "6.0",
+     "title": "Aféierung an den Deel 6: Zouverlässegkeets-, Operatiouns- a Sécherheetsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/06-00-aféierung-an-den-deel-6-zouverlässegkeets-operatiouns-a-sécherheetsmetriken/"
+    },
+    {
+     "number": "6.1",
+     "title": "Service Level Indicators, Objectives an Error Budgets",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/06-01-service-level-indicators-objectives-an-error-budgets/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incident-Metriken: Detektioun, Äntwert an Erhuelung",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/06-02-incident-metriken-detektioun-äntwert-an-erhuelung/"
+    },
+    {
+     "number": "6.3",
+     "title": "On-Call-, Kapazitéits- an operationell Laaschtmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/06-03-on-call-kapazitéits-an-operationell-laaschtmetriken/"
+    },
+    {
+     "number": "6.4",
+     "title": "Sécherheets- a Schwachstellmanagement-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/06-04-sécherheets-a-schwachstellmanagement-metriken/"
+    },
+    {
+     "number": "7.0",
+     "title": "Aféierung an den Deel 7: Metriken am Zäitalter vun der KI",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/07-00-aféierung-an-den-deel-7-metriken-am-zäitalter-vun-der-ki/"
+    },
+    {
+     "number": "7.1",
+     "title": "De Paradigmewiessel vun der generativer KI",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/07-01-de-paradigmewiessel-vun-der-generativer-ki/"
+    },
+    {
+     "number": "7.2",
+     "title": "KI-ënnerstëtzt Softwareentwécklung moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/07-02-ki-ënnerstëtzt-softwareentwécklung-moossen/"
+    },
+    {
+     "number": "7.3",
+     "title": "Risike vun der Metrikopbléiung a vun der Qualitéitsverdënnung",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/07-03-risike-vun-der-metrikopbléiung-a-vun-der-qualitéitsverdënnung/"
+    },
+    {
+     "number": "7.4",
+     "title": "Resultat-Telemetrie als neie Nordstär",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/07-04-resultat-telemetrie-als-neie-nordstär/"
+    },
+    {
+     "number": "8.0",
+     "title": "Aféierung an den Deel 8: E Metrikprogramm opbauen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-00-aféierung-an-den-deel-8-e-metrikprogramm-opbauen/"
+    },
+    {
+     "number": "8.1",
+     "title": "E Engineering-Metrik-Dashboard designen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-01-e-engineering-metrik-dashboard-designen/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tooling-Landschaft: Bauen versus Kafen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-02-tooling-landschaft-bauen-versus-kafen/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metriken ausrollen, ouni Angscht ze erzeegen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-03-metriken-ausrollen-ouni-angscht-ze-erzeegen/"
+    },
+    {
+     "number": "8.4",
+     "title": "Reifegradmodell fir Engineering-Metrikprogrammer",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-04-reifegradmodell-fir-engineering-metrikprogrammer/"
+    },
+    {
+     "number": "8.5",
+     "title": "Eng inkremental Adoptiouns-Roadmap",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/08-05-eng-inkremental-adoptiouns-roadmap/"
+    },
+    {
+     "number": "9.0",
+     "title": "Annexen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-00-annexen/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glossar",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-01-glossar/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenz vu Metrikdefinitiounen a Formelen",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-02-referenz-vu-metrikdefinitiounen-a-formelen/"
+    },
+    {
+     "number": "9.3",
+     "title": "Checklëschten",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-03-checklëschten/"
+    },
+    {
+     "number": "9.4",
+     "title": "Templates",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-04-templates/"
+    },
+    {
+     "number": "9.5",
+     "title": "Reifegrad-Selbstbewäertung",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-05-reifegrad-selbstbewäertung/"
+    },
+    {
+     "number": "9.6",
+     "title": "Referenzen a weiderféierend Lektür",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-06-referenzen-a-weiderféierend-lektür/"
+    },
+    {
+     "number": "9.7",
+     "title": "Index",
+     "url": "https://software-engineering-metrics.github.io/lb-lu/chapters/09-07-index/"
+    }
+   ]
+  },
+  {
+   "code": "lb-001",
+   "label": "Lëtzebuergesch",
+   "home": "https://software-engineering-metrics.github.io/lb-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Aféierung an den Deel 1: Fundamenter vum Moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-00-fundamenter-vum-moossen/"
+    },
+    {
+     "number": "1.1",
+     "title": "Firwat Softwareengineering moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-01-firwat-softwareengineering-moossen/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhart säi Gesetz an d'Psychologie vun de Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-02-goodhart-säi-gesetz-an-d-psychologie-vun-de-metriken/"
+    },
+    {
+     "number": "1.3",
+     "title": "Resultater virum Output: wat een als Moossnam wielt",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-03-resultater-virum-output/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metriken-Gouvernance a Besëtz",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-04-metriken-gouvernance-a-besëtz/"
+    },
+    {
+     "number": "1.5",
+     "title": "Donnéeësourcen an Instrumentéierung",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-05-donnéeësourcen-an-instrumentéierung/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistesch Kompetenz fir Engineering-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/01-06-statistesch-kompetenz-fir-engineering-metriken/"
+    },
+    {
+     "number": "2.0",
+     "title": "Aféierung an den Deel 2: Flow-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-00-aféierung-an-den-deel-2-flow-metriken/"
+    },
+    {
+     "number": "2.1",
+     "title": "De Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-01-de-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow Items: Features, Defekter, Risiken a Scholden",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-02-flow-items-features-defekter-risiken-a-scholden/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow Velocity a Flow Distribution",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-03-flow-velocity-a-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow Time a Flow Load",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-04-flow-time-a-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Flow Efficiency a Work in Process",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-05-flow-efficiency-a-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle Time a seng Komponenten",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-06-cycle-time-a-seng-komponenten/"
+    },
+    {
+     "number": "2.7",
+     "title": "Warteschlaangentheorie (Queueing Theory)",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-07-warteschlaangentheorie/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean-Value-Stream-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-08-lean-value-stream-metriken/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull-Request- a Code-Review-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-09-pull-request-a-code-review-metriken/"
+    },
+    {
+     "number": "2.10",
+     "title": "Den DORA-Metriken-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/02-10-den-dora-metriken-kader/"
+    },
+    {
+     "number": "3.0",
+     "title": "Aféierung an den Deel 3: Entwécklererfahrung an de SPACE-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-00-aféierung-an-den-deel-3-entwécklererfahrung-an-de-space-kader/"
+    },
+    {
+     "number": "3.1",
+     "title": "De SPACE-Kader",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-01-de-space-kader/"
+    },
+    {
+     "number": "3.2",
+     "title": "Zefriddenheets- a Wuelbefanne-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-02-zefriddenheets-a-wuelbefanne-metriken/"
+    },
+    {
+     "number": "3.3",
+     "title": "Leeschtungsmetriken an Outcome-Proxyen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-03-leeschtungsmetriken-an-outcome-proxyen/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktivitéitsmetriken an hir Limiten",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-04-aktivitéitsmetriken-an-hir-limiten/"
+    },
+    {
+     "number": "3.5",
+     "title": "Kommunikatiouns- a Zesummenaarbechtsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-05-kommunikatiouns-a-zesummenaarbechtsmetriken/"
+    },
+    {
+     "number": "3.6",
+     "title": "Effizienz a Flow: Deep Work an Ënnerbriechungen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-06-effizienz-a-flow-deep-work-an-ennerbriechungen/"
+    },
+    {
+     "number": "3.7",
+     "title": "Entwécklererfahrungs-Ëmfroen an DevEx-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/03-07-entwécklererfahrungs-ëmfroen-an-devex-metriken/"
+    },
+    {
+     "number": "4.0",
+     "title": "Aféierung an den Deel 4: Code- a Qualitéitsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-00-aféierung-an-den-deel-4-code-a-qualitéitsmetriken/"
+    },
+    {
+     "number": "4.1",
+     "title": "Code-Komplexitéitsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-01-code-komplexitéitsmetriken/"
+    },
+    {
+     "number": "4.2",
+     "title": "Test-Ofdeckung an Test-Effektivitéit",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-02-test-ofdeckung-an-test-effektivitéit/"
+    },
+    {
+     "number": "4.3",
+     "title": "Code-Churn an Hotspot-Analyse",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-03-code-churn-an-hotspot-analyse/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statesch Analyse a Code-Smell-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-04-statesch-analyse-a-code-smell-metriken/"
+    },
+    {
+     "number": "4.5",
+     "title": "Technesch-Scholden-Moossung",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-05-technesch-scholden-moossung/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentatiouns- a Wëssensmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/04-06-dokumentatiouns-a-wëssensmetriken/"
+    },
+    {
+     "number": "5.0",
+     "title": "Aféierung an den Deel 5: Produkt- a Geschäftsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-00-aféierung-an-den-deel-5-produkt-a-geschäftsmetriken/"
+    },
+    {
+     "number": "5.1",
+     "title": "Entkomm-Defekter-Rate a Qualitéitsentkommen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-01-entkomm-defekter-rate-a-qualitéitsentkommen/"
+    },
+    {
+     "number": "5.2",
+     "title": "Feature-Adoptioun a Notzungsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-02-feature-adoptioun-a-notzungsmetriken/"
+    },
+    {
+     "number": "5.3",
+     "title": "Client- a Geschäftsresultatmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-03-client-a-geschäftsresultatmetriken/"
+    },
+    {
+     "number": "5.4",
+     "title": "Käschten an Unit Economics vum Engineering",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-04-käschten-an-unit-economics-vum-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "Return on Investment fir Engineering-Initiativen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/05-05-return-on-investment-fir-engineering-initiativen/"
+    },
+    {
+     "number": "6.0",
+     "title": "Aféierung an den Deel 6: Zouverlässegkeets-, Operatiouns- a Sécherheetsmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/06-00-aféierung-an-den-deel-6-zouverlässegkeets-operatiouns-a-sécherheetsmetriken/"
+    },
+    {
+     "number": "6.1",
+     "title": "Service Level Indicators, Objectives an Error Budgets",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/06-01-service-level-indicators-objectives-an-error-budgets/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incident-Metriken: Detektioun, Äntwert an Erhuelung",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/06-02-incident-metriken-detektioun-äntwert-an-erhuelung/"
+    },
+    {
+     "number": "6.3",
+     "title": "On-Call-, Kapazitéits- an operationell Laaschtmetriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/06-03-on-call-kapazitéits-an-operationell-laaschtmetriken/"
+    },
+    {
+     "number": "6.4",
+     "title": "Sécherheets- a Schwachstellmanagement-Metriken",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/06-04-sécherheets-a-schwachstellmanagement-metriken/"
+    },
+    {
+     "number": "7.0",
+     "title": "Aféierung an den Deel 7: Metriken am Zäitalter vun der KI",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/07-00-aféierung-an-den-deel-7-metriken-am-zäitalter-vun-der-ki/"
+    },
+    {
+     "number": "7.1",
+     "title": "De Paradigmewiessel vun der generativer KI",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/07-01-de-paradigmewiessel-vun-der-generativer-ki/"
+    },
+    {
+     "number": "7.2",
+     "title": "KI-ënnerstëtzt Softwareentwécklung moossen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/07-02-ki-ënnerstëtzt-softwareentwécklung-moossen/"
+    },
+    {
+     "number": "7.3",
+     "title": "Risike vun der Metrikopbléiung a vun der Qualitéitsverdënnung",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/07-03-risike-vun-der-metrikopbléiung-a-vun-der-qualitéitsverdënnung/"
+    },
+    {
+     "number": "7.4",
+     "title": "Resultat-Telemetrie als neie Nordstär",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/07-04-resultat-telemetrie-als-neie-nordstär/"
+    },
+    {
+     "number": "8.0",
+     "title": "Aféierung an den Deel 8: E Metrikprogramm opbauen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-00-aféierung-an-den-deel-8-e-metrikprogramm-opbauen/"
+    },
+    {
+     "number": "8.1",
+     "title": "E Engineering-Metrik-Dashboard designen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-01-e-engineering-metrik-dashboard-designen/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tooling-Landschaft: Bauen versus Kafen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-02-tooling-landschaft-bauen-versus-kafen/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metriken ausrollen, ouni Angscht ze erzeegen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-03-metriken-ausrollen-ouni-angscht-ze-erzeegen/"
+    },
+    {
+     "number": "8.4",
+     "title": "Reifegradmodell fir Engineering-Metrikprogrammer",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-04-reifegradmodell-fir-engineering-metrikprogrammer/"
+    },
+    {
+     "number": "8.5",
+     "title": "Eng inkremental Adoptiouns-Roadmap",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/08-05-eng-inkremental-adoptiouns-roadmap/"
+    },
+    {
+     "number": "9.0",
+     "title": "Annexen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-00-annexen/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glossar",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-01-glossar/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenz vu Metrikdefinitiounen a Formelen",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-02-referenz-vu-metrikdefinitiounen-a-formelen/"
+    },
+    {
+     "number": "9.3",
+     "title": "Checklëschten",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-03-checklëschten/"
+    },
+    {
+     "number": "9.4",
+     "title": "Templates",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-04-templates/"
+    },
+    {
+     "number": "9.5",
+     "title": "Reifegrad-Selbstbewäertung",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-05-reifegrad-selbstbewäertung/"
+    },
+    {
+     "number": "9.6",
+     "title": "Referenzen a weiderféierend Lektür",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-06-referenzen-a-weiderféierend-lektür/"
+    },
+    {
+     "number": "9.7",
+     "title": "Index",
+     "url": "https://software-engineering-metrics.github.io/lb-001/chapters/09-07-index/"
+    }
+   ]
   }
  ]
 }

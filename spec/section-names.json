@@ -672,6 +672,20 @@
       "examples": "ಉದಾಹರಣೆಗಳು",
       "contributing": "ಕೊಡುಗೆ",
       "project": "ಯೋಜನೆ"
+    },
+    "lb-lu": {
+      "chapters": "themen",
+      "front-matter": "virwuert",
+      "examples": "beispiller",
+      "contributing": "matwierken",
+      "project": "projet"
+    },
+    "lb-001": {
+      "chapters": "themen",
+      "front-matter": "virwuert",
+      "examples": "beispiller",
+      "contributing": "matwierken",
+      "project": "projet"
     }
   }
 }

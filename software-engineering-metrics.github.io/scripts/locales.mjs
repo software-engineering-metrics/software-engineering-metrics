@@ -91,7 +91,9 @@ export const LOCALE_LABELS = {
   'hr-001': 'Hrvatski',
   'jv-001': 'Basa Jawa',
   'kn-in': 'ಕನ್ನಡ (ಭಾರತ)',
-  'kn-001': 'ಕನ್ನಡ'
+  'kn-001': 'ಕನ್ನಡ',
+  'lb-lu': 'Lëtzebuergesch (Lëtzebuerg)',
+  'lb-001': 'Lëtzebuergesch'
 };
 
 /** @param {string} code */
@@ -195,7 +197,9 @@ const SERVED_LOCALE_CODES = [
   'hr-001',
   'jv-001',
   'kn-in',
-  'kn-001'
+  'kn-001',
+  'lb-lu',
+  'lb-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

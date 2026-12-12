@@ -1,0 +1,22 @@
+# 4.0 Aféierung an den Deel 4: Code- a Qualitéitsmetriken
+
+D'Deeler 2 an 3 hunn gemooss, wéi Aarbecht sech beweegt a wéi et de Leit geet, déi se produzéieren. Dësen Deel wennt sech dem Artefakt selwer zou: dem Code, an dem, wat eng Metrik iwwer seng Qualitéit soen kann a wat net. Codequalitéitsmetriken hunn déi längst Geschicht vun all Metrikfamill an dësem Buch, d'zyklomatesch Komplexitéit staamt vun 1976, an déi längst Geschicht vum Mëssbrauch, déi dozou passt. Dësen Deel behandelt dës Geschicht eescht: all Thema nennt e wierklech nëtzlecht Signal niewent dem spezifesche, gutt dokumentéierte Wee, wéi dat Signal manipuléiert gëtt, soubal et zu engem Zil gëtt.
+
+De roude Fuedem, deen dës sechs Themen verbënnt, ass, datt keng eenzeg Code-Metrik d'Qualitéit eleng erfaasst, an datt verschidde vun de beléifste aktiv irreféieren, wa se isoléiert verfollegt ginn. Eng héich Test-Ofdeckungsprozentzuel ka mat Tester zesummeliewen, déi näischt Sënnvolles verifizéieren. Eng niddreg Komplexitéitsscore ka mat Code zesummeliewen, deen technesch einfach, awer konzeptionell inkohärent ass. All Thema vun dësem Deel paart seng Haaptmetrik mat dem komplementäre Check, deen hire spezifesche blanne Fleck fänkt: Komplexitéit mat Maintainabilitéitskontext, Ofdeckung mat Mutatiounstesten, Churn mat Hotspot-Analyse, statesch Analyse mat mënschlecher Uerteelskraaft, an technesch Scholden mat prioritiséierter Behiewung amplaz engem ëmmer méi grousse, ongeliebte Réckstand.
+
+Fir grouss Equipë maachen Code- a Qualitéitsmetriken et méiglech, eng Codebase ze managen, déi ze grouss ass, fir datt eng eenzel Persoun se am Kapp hale kéint. Eng Fënnef-Persounen-Equipe ka sech op gedeelt, stillschweigend Wëssen doriwwer verloossen, wéi eng Deeler vum System fragil sinn; eng Organisatioun mat fënnefhonnert Ingenieuren iwwer Dosende vu Servicer brauch instrumentéiert Signaler, fir déi Fragilitéit systematesch ze fannen. Entreprisen a Regierungsorganisatiounen, déi dacks Codebasen droen, déi a Joerzéngten amplaz a Joren gemooss ginn, hänken vun de Metriken vun dësem Deel of, fir ze prioritiséieren, wou limitéiert Ënnerhaltsinvestitioun am meeschte Gutt mécht.
+
+## Themen an dësem Deel
+
+- **4.1 Code-Komplexitéitsmetriken:** Zyklomatesch Komplexitéit a seng Verwandten, wat si tatsächlech viraussoen, a hir gutt dokumentéiert Manipulatiounsrisiko.
+- **4.2 Test-Ofdeckung an Test-Effektivitéit:** Firwat eng Ofdeckungsprozentzuel eleng manner seet, wéi se schéngt, a wéi Mutatiounstesten d'Lück zoumaacht.
+- **4.3 Code-Churn an Hotspot-Analyse:** De spezifesche, klenge Bruchdeel vun enger Codebase fannen, deen e disproportionalen Undeel vun Defekter an Ënnerhaltskäschte verursaacht.
+- **4.4 Statesch Analyse a Code-Smell-Metriken:** Automatiséiert Code-Qualitéitssignaler, hire reelle Wäert an hir Limitten géintiwwer mënschlecher Uerteelskraaft.
+- **4.5 Technesch-Scholden-Moossung:** Eng onsiichtbar, informell diskutéiert Verbindlechkeet an e siichtbart, prioritiséiert, handhabbart Portfolio verwandelen.
+- **4.6 Dokumentatiouns- a Wëssensmetriken:** Moossen, ob Dokumentatioun tatsächlech hëlleft, net nëmmen, ob se existéiert.
+
+## Wéi dës Themen zesummenhänken
+
+Dës sechs Themen bauen vun der klengster Eenheet vum Code no baussen op. Thema 4.1 fänkt um Niveau vun enger eenzeler Funktioun oder Methode un; Thema 4.2 freet, ob Tester dat Verhalen vun där Eenheet tatsächlech verifizéieren; Thema 4.3 zoomt eraus, fir ze fannen, wéi eng Dateien a Moduler iwwer déi ganz Codebase als éischt Opmierksamkeet verdéngen; Thema 4.4 füügt déi automatiséiert Tooling-Schicht derbäi, déi kontinuéierlech iwwer alles scannt; Thema 4.5 verwandelt déi accumuléiert Befunde vun alle véier an e manageten, prioritiséierte Réckstand amplaz enger diffuser, net adresséierter Suerg; an Thema 4.6 schléisst den Deel of, andeems et mécht, ob d'Wëssen, dat néideg ass, fir all dëst sécher z'ënnerhalen, tatsächlech dokumentéiert a fannbar ass.
+
+Dësen Deel verbënnt sech direkt zréck mat de Stabilitéitsmetriken vum Deel 2: Change-Failure-Rate (Thema 2.10) ass zu engem groussen Deel eng Downstream-Konsequenz vun der Codequalitéit, déi dësen Deel Upstream mécht. Hien verbënnt sech och no vir mat de Produktmetriken vum Deel 5, well entkomm Defekter (Thema 5.1) dacks op genee d'Komplexitéits-Hotspots an Ofdeckungslücke zréckzeféieren sinn, déi dësen Deel gebaut ass, fir opzedecken, ier se iwwerhaapt an d'Produktioun kommen.

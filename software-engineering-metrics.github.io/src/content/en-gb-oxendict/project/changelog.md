@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added the Tagalog locales `tl-ph` (Philippines) and `tl-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Telugu locales `te-in` (India) and `te-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Tamil locales `ta-in` (India) and `ta-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Slovenian locales `sl-si` (Slovenia) and `sl-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.

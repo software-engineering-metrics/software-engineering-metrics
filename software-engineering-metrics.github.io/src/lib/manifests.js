@@ -106,6 +106,8 @@ import taIn from './manifest/ta-in.json';
 import ta001 from './manifest/ta-001.json';
 import teIn from './manifest/te-in.json';
 import te001 from './manifest/te-001.json';
+import tlPh from './manifest/tl-ph.json';
+import tl001 from './manifest/tl-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -243,7 +245,9 @@ const MANIFESTS = {
   'ta-in': taIn,
   'ta-001': ta001,
   'te-in': teIn,
-  'te-001': te001
+  'te-001': te001,
+  'tl-ph': tlPh,
+  'tl-001': tl001
 };
 
 /**

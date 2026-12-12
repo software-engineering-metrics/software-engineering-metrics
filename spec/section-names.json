@@ -819,6 +819,20 @@
       "examples": "ఉదాహరణలు",
       "contributing": "సహకారం",
       "project": "ప్రాజెక్ట్"
+    },
+    "tl-ph": {
+      "chapters": "mga-paksa",
+      "front-matter": "panimulang-bahagi",
+      "examples": "mga-halimbawa",
+      "contributing": "pag-aambag",
+      "project": "proyekto"
+    },
+    "tl-001": {
+      "chapters": "mga-paksa",
+      "front-matter": "panimulang-bahagi",
+      "examples": "mga-halimbawa",
+      "contributing": "pag-aambag",
+      "project": "proyekto"
     }
   }
 }

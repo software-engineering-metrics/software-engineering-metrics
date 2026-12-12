@@ -33822,6 +33822,650 @@
      "url": "https://software-engineering-metrics.github.io/te-001/chapters/09-07-విషయసూచిక/"
     }
    ]
+  },
+  {
+   "code": "tl-ph",
+   "label": "Tagalog (Pilipinas)",
+   "home": "https://software-engineering-metrics.github.io/tl-ph/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-00-mga-pundasyon-ng-pagsukat/"
+    },
+    {
+     "number": "1.1",
+     "title": "Bakit susukatin ang software engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-01-bakit-susukatin-ang-software-engineering/"
+    },
+    {
+     "number": "1.2",
+     "title": "Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan/"
+    },
+    {
+     "number": "1.3",
+     "title": "Kinalabasan kaysa output: pagpili ng susukatin",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin/"
+    },
+    {
+     "number": "1.4",
+     "title": "Pamamahala at pagmamay-ari ng mga sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan/"
+    },
+    {
+     "number": "1.5",
+     "title": "Mga pinagmumulan ng datos at instrumentasyon",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon/"
+    },
+    {
+     "number": "1.6",
+     "title": "Kaalamang estadistikal para sa mga sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/01-06-kaalamang-estadistikal-para-sa-mga-sukatan/"
+    },
+    {
+     "number": "2.0",
+     "title": "Panimula sa Bahagi 2: Mga sukatan ng daloy",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy/"
+    },
+    {
+     "number": "2.1",
+     "title": "Ang Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-01-ang-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Mga flow item: feature, depekto, panganib, at utang",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-02-mga-flow-item-feature-depekto-panganib-at-utang/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow velocity at flow distribution",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-03-flow-velocity-at-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow time at flow load",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-04-flow-time-at-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Flow efficiency at work in process",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-05-flow-efficiency-at-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time at ang mga bahagi nito",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-06-cycle-time-at-ang-mga-bahagi-nito/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorya ng pila",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-07-teorya-ng-pila/"
+    },
+    {
+     "number": "2.8",
+     "title": "Mga sukatan ng Lean value stream",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-08-mga-sukatan-ng-lean-value-stream/"
+    },
+    {
+     "number": "2.9",
+     "title": "Mga sukatan ng pull request at code review",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-09-mga-sukatan-ng-pull-request-at-code-review/"
+    },
+    {
+     "number": "2.10",
+     "title": "Ang framework ng mga sukatang DORA",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/02-10-ang-framework-ng-mga-sukatang-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework/"
+    },
+    {
+     "number": "3.1",
+     "title": "Ang SPACE framework",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-01-ang-space-framework/"
+    },
+    {
+     "number": "3.2",
+     "title": "Mga sukatan ng kasiyahan at kagalingan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-02-mga-sukatan-ng-kasiyahan-at-kagalingan/"
+    },
+    {
+     "number": "3.3",
+     "title": "Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan/"
+    },
+    {
+     "number": "3.4",
+     "title": "Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon/"
+    },
+    {
+     "number": "3.5",
+     "title": "Mga sukatan ng komunikasyon at pakikipagtulungan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan/"
+    },
+    {
+     "number": "3.6",
+     "title": "Kahusayan at daloy: malalim na trabaho at mga abala",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala/"
+    },
+    {
+     "number": "3.7",
+     "title": "Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad/"
+    },
+    {
+     "number": "4.1",
+     "title": "Mga sukatan ng kasalimuotan ng code",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-01-mga-sukatan-ng-kasalimuotan-ng-code/"
+    },
+    {
+     "number": "4.2",
+     "title": "Test coverage at bisa ng pagsubok",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-02-test-coverage-at-bisa-ng-pagsubok/"
+    },
+    {
+     "number": "4.3",
+     "title": "Code churn at pagsusuri ng hotspot",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-03-code-churn-at-pagsusuri-ng-hotspot/"
+    },
+    {
+     "number": "4.4",
+     "title": "Mga sukatan ng static analysis at code smell",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-04-mga-sukatan-ng-static-analysis-at-code-smell/"
+    },
+    {
+     "number": "4.5",
+     "title": "Pagsukat ng teknikal na utang",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-05-pagsukat-ng-teknikal-na-utang/"
+    },
+    {
+     "number": "4.6",
+     "title": "Mga sukatan ng dokumentasyon at kaalaman",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman/"
+    },
+    {
+     "number": "5.0",
+     "title": "Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo/"
+    },
+    {
+     "number": "5.1",
+     "title": "Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad/"
+    },
+    {
+     "number": "5.2",
+     "title": "Mga sukatan ng pagtanggap at paggamit ng feature",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature/"
+    },
+    {
+     "number": "5.3",
+     "title": "Mga sukatan ng kinalabasan ng customer at negosyo",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo/"
+    },
+    {
+     "number": "5.4",
+     "title": "Gastos at unit economics ng engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-04-gastos-at-unit-economics-ng-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering/"
+    },
+    {
+     "number": "6.0",
+     "title": "Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad/"
+    },
+    {
+     "number": "6.1",
+     "title": "Mga service level indicator, objective, at error budget",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/06-01-mga-service-level-indicator-objective-at-error-budget/"
+    },
+    {
+     "number": "6.2",
+     "title": "Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi/"
+    },
+    {
+     "number": "6.3",
+     "title": "Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal/"
+    },
+    {
+     "number": "6.4",
+     "title": "Mga sukatan ng seguridad at pamamahala ng kahinaan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan/"
+    },
+    {
+     "number": "7.0",
+     "title": "Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Ang pagbabago ng paradigma ng generative AI",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/07-01-ang-pagbabago-ng-paradigma-ng-generative-ai/"
+    },
+    {
+     "number": "7.2",
+     "title": "Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay/"
+    },
+    {
+     "number": "8.0",
+     "title": "Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan/"
+    },
+    {
+     "number": "8.1",
+     "title": "Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tanawin ng mga tool: bumuo laban sa bumili",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili/"
+    },
+    {
+     "number": "8.3",
+     "title": "Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot/"
+    },
+    {
+     "number": "8.4",
+     "title": "Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering/"
+    },
+    {
+     "number": "8.5",
+     "title": "Isang paunti-unting roadmap ng pagtibay",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/08-05-isang-paunti-unting-roadmap-ng-pagtibay/"
+    },
+    {
+     "number": "9.0",
+     "title": "Mga apendiks",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-00-mga-apendiks/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glosaryo",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-01-glosaryo/"
+    },
+    {
+     "number": "9.2",
+     "title": "Sanggunian ng mga depinisyon at pormula ng sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan/"
+    },
+    {
+     "number": "9.3",
+     "title": "Mga checklist",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-03-mga-checklist/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mga template",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-04-mga-template/"
+    },
+    {
+     "number": "9.5",
+     "title": "Sariling pagtatasa ng pagkahinog",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-05-sariling-pagtatasa-ng-pagkahinog/"
+    },
+    {
+     "number": "9.6",
+     "title": "Mga sanggunian at karagdagang babasahin",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-06-mga-sanggunian-at-karagdagang-babasahin/"
+    },
+    {
+     "number": "9.7",
+     "title": "Indeks",
+     "url": "https://software-engineering-metrics.github.io/tl-ph/chapters/09-07-indeks/"
+    }
+   ]
+  },
+  {
+   "code": "tl-001",
+   "label": "Tagalog",
+   "home": "https://software-engineering-metrics.github.io/tl-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-00-mga-pundasyon-ng-pagsukat/"
+    },
+    {
+     "number": "1.1",
+     "title": "Bakit susukatin ang software engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-01-bakit-susukatin-ang-software-engineering/"
+    },
+    {
+     "number": "1.2",
+     "title": "Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan/"
+    },
+    {
+     "number": "1.3",
+     "title": "Kinalabasan kaysa output: pagpili ng susukatin",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin/"
+    },
+    {
+     "number": "1.4",
+     "title": "Pamamahala at pagmamay-ari ng mga sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan/"
+    },
+    {
+     "number": "1.5",
+     "title": "Mga pinagmumulan ng datos at instrumentasyon",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon/"
+    },
+    {
+     "number": "1.6",
+     "title": "Kaalamang estadistikal para sa mga sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/01-06-kaalamang-estadistikal-para-sa-mga-sukatan/"
+    },
+    {
+     "number": "2.0",
+     "title": "Panimula sa Bahagi 2: Mga sukatan ng daloy",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy/"
+    },
+    {
+     "number": "2.1",
+     "title": "Ang Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-01-ang-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Mga flow item: feature, depekto, panganib, at utang",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-02-mga-flow-item-feature-depekto-panganib-at-utang/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow velocity at flow distribution",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-03-flow-velocity-at-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow time at flow load",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-04-flow-time-at-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Flow efficiency at work in process",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-05-flow-efficiency-at-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time at ang mga bahagi nito",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-06-cycle-time-at-ang-mga-bahagi-nito/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorya ng pila",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-07-teorya-ng-pila/"
+    },
+    {
+     "number": "2.8",
+     "title": "Mga sukatan ng Lean value stream",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-08-mga-sukatan-ng-lean-value-stream/"
+    },
+    {
+     "number": "2.9",
+     "title": "Mga sukatan ng pull request at code review",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-09-mga-sukatan-ng-pull-request-at-code-review/"
+    },
+    {
+     "number": "2.10",
+     "title": "Ang framework ng mga sukatang DORA",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/02-10-ang-framework-ng-mga-sukatang-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework/"
+    },
+    {
+     "number": "3.1",
+     "title": "Ang SPACE framework",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-01-ang-space-framework/"
+    },
+    {
+     "number": "3.2",
+     "title": "Mga sukatan ng kasiyahan at kagalingan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-02-mga-sukatan-ng-kasiyahan-at-kagalingan/"
+    },
+    {
+     "number": "3.3",
+     "title": "Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan/"
+    },
+    {
+     "number": "3.4",
+     "title": "Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon/"
+    },
+    {
+     "number": "3.5",
+     "title": "Mga sukatan ng komunikasyon at pakikipagtulungan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan/"
+    },
+    {
+     "number": "3.6",
+     "title": "Kahusayan at daloy: malalim na trabaho at mga abala",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala/"
+    },
+    {
+     "number": "3.7",
+     "title": "Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad/"
+    },
+    {
+     "number": "4.1",
+     "title": "Mga sukatan ng kasalimuotan ng code",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-01-mga-sukatan-ng-kasalimuotan-ng-code/"
+    },
+    {
+     "number": "4.2",
+     "title": "Test coverage at bisa ng pagsubok",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-02-test-coverage-at-bisa-ng-pagsubok/"
+    },
+    {
+     "number": "4.3",
+     "title": "Code churn at pagsusuri ng hotspot",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-03-code-churn-at-pagsusuri-ng-hotspot/"
+    },
+    {
+     "number": "4.4",
+     "title": "Mga sukatan ng static analysis at code smell",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-04-mga-sukatan-ng-static-analysis-at-code-smell/"
+    },
+    {
+     "number": "4.5",
+     "title": "Pagsukat ng teknikal na utang",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-05-pagsukat-ng-teknikal-na-utang/"
+    },
+    {
+     "number": "4.6",
+     "title": "Mga sukatan ng dokumentasyon at kaalaman",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman/"
+    },
+    {
+     "number": "5.0",
+     "title": "Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo/"
+    },
+    {
+     "number": "5.1",
+     "title": "Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad/"
+    },
+    {
+     "number": "5.2",
+     "title": "Mga sukatan ng pagtanggap at paggamit ng feature",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature/"
+    },
+    {
+     "number": "5.3",
+     "title": "Mga sukatan ng kinalabasan ng customer at negosyo",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo/"
+    },
+    {
+     "number": "5.4",
+     "title": "Gastos at unit economics ng engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-04-gastos-at-unit-economics-ng-engineering/"
+    },
+    {
+     "number": "5.5",
+     "title": "Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering/"
+    },
+    {
+     "number": "6.0",
+     "title": "Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad/"
+    },
+    {
+     "number": "6.1",
+     "title": "Mga service level indicator, objective, at error budget",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/06-01-mga-service-level-indicator-objective-at-error-budget/"
+    },
+    {
+     "number": "6.2",
+     "title": "Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi/"
+    },
+    {
+     "number": "6.3",
+     "title": "Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal/"
+    },
+    {
+     "number": "6.4",
+     "title": "Mga sukatan ng seguridad at pamamahala ng kahinaan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan/"
+    },
+    {
+     "number": "7.0",
+     "title": "Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Ang pagbabago ng paradigma ng generative AI",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/07-01-ang-pagbabago-ng-paradigma-ng-generative-ai/"
+    },
+    {
+     "number": "7.2",
+     "title": "Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay/"
+    },
+    {
+     "number": "8.0",
+     "title": "Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan/"
+    },
+    {
+     "number": "8.1",
+     "title": "Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering/"
+    },
+    {
+     "number": "8.2",
+     "title": "Tanawin ng mga tool: bumuo laban sa bumili",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili/"
+    },
+    {
+     "number": "8.3",
+     "title": "Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot/"
+    },
+    {
+     "number": "8.4",
+     "title": "Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering/"
+    },
+    {
+     "number": "8.5",
+     "title": "Isang paunti-unting roadmap ng pagtibay",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/08-05-isang-paunti-unting-roadmap-ng-pagtibay/"
+    },
+    {
+     "number": "9.0",
+     "title": "Mga apendiks",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-00-mga-apendiks/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glosaryo",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-01-glosaryo/"
+    },
+    {
+     "number": "9.2",
+     "title": "Sanggunian ng mga depinisyon at pormula ng sukatan",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan/"
+    },
+    {
+     "number": "9.3",
+     "title": "Mga checklist",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-03-mga-checklist/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mga template",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-04-mga-template/"
+    },
+    {
+     "number": "9.5",
+     "title": "Sariling pagtatasa ng pagkahinog",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-05-sariling-pagtatasa-ng-pagkahinog/"
+    },
+    {
+     "number": "9.6",
+     "title": "Mga sanggunian at karagdagang babasahin",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-06-mga-sanggunian-at-karagdagang-babasahin/"
+    },
+    {
+     "number": "9.7",
+     "title": "Indeks",
+     "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-07-indeks/"
+    }
+   ]
   }
  ]
 }

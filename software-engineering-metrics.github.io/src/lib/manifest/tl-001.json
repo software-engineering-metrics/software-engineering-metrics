@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "tl-001",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-mga-pundasyon-ng-pagsukat",
+          "title": "Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+          "heading": "1.0 Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+          "file": "chapters/01-00-mga-pundasyon-ng-pagsukat.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-bakit-susukatin-ang-software-engineering",
+          "title": "Bakit susukatin ang software engineering",
+          "heading": "1.1 Bakit susukatin ang software engineering",
+          "file": "chapters/01-01-bakit-susukatin-ang-software-engineering.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan",
+          "title": "Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+          "heading": "1.2 Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+          "file": "chapters/01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin",
+          "title": "Kinalabasan kaysa output: pagpili ng susukatin",
+          "heading": "1.3 Kinalabasan kaysa output: pagpili ng susukatin",
+          "file": "chapters/01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan",
+          "title": "Pamamahala at pagmamay-ari ng mga sukatan",
+          "heading": "1.4 Pamamahala at pagmamay-ari ng mga sukatan",
+          "file": "chapters/01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon",
+          "title": "Mga pinagmumulan ng datos at instrumentasyon",
+          "heading": "1.5 Mga pinagmumulan ng datos at instrumentasyon",
+          "file": "chapters/01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-kaalamang-estadistikal-para-sa-mga-sukatan",
+          "title": "Kaalamang estadistikal para sa mga sukatan sa engineering",
+          "heading": "1.6 Kaalamang estadistikal para sa mga sukatan sa engineering",
+          "file": "chapters/01-06-kaalamang-estadistikal-para-sa-mga-sukatan.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy",
+          "title": "Panimula sa Bahagi 2: Mga sukatan ng daloy",
+          "heading": "2.0 Panimula sa Bahagi 2: Mga sukatan ng daloy",
+          "file": "chapters/02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-ang-flow-framework",
+          "title": "Ang Flow Framework",
+          "heading": "2.1 Ang Flow Framework",
+          "file": "chapters/02-01-ang-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-mga-flow-item-feature-depekto-panganib-at-utang",
+          "title": "Mga flow item: feature, depekto, panganib, at utang",
+          "heading": "2.2 Mga flow item: feature, depekto, panganib, at utang",
+          "file": "chapters/02-02-mga-flow-item-feature-depekto-panganib-at-utang.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-flow-velocity-at-flow-distribution",
+          "title": "Flow velocity at flow distribution",
+          "heading": "2.3 Flow velocity at flow distribution",
+          "file": "chapters/02-03-flow-velocity-at-flow-distribution.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-flow-time-at-flow-load",
+          "title": "Flow time at flow load",
+          "heading": "2.4 Flow time at flow load",
+          "file": "chapters/02-04-flow-time-at-flow-load.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-flow-efficiency-at-work-in-process",
+          "title": "Flow efficiency at work in process",
+          "heading": "2.5 Flow efficiency at work in process",
+          "file": "chapters/02-05-flow-efficiency-at-work-in-process.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-cycle-time-at-ang-mga-bahagi-nito",
+          "title": "Cycle time at ang mga bahagi nito",
+          "heading": "2.6 Cycle time at ang mga bahagi nito",
+          "file": "chapters/02-06-cycle-time-at-ang-mga-bahagi-nito.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-teorya-ng-pila",
+          "title": "Teorya ng pila",
+          "heading": "2.7 Teorya ng pila",
+          "file": "chapters/02-07-teorya-ng-pila.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-mga-sukatan-ng-lean-value-stream",
+          "title": "Mga sukatan ng Lean value stream",
+          "heading": "2.8 Mga sukatan ng Lean value stream",
+          "file": "chapters/02-08-mga-sukatan-ng-lean-value-stream.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-mga-sukatan-ng-pull-request-at-code-review",
+          "title": "Mga sukatan ng pull request at code review",
+          "heading": "2.9 Mga sukatan ng pull request at code review",
+          "file": "chapters/02-09-mga-sukatan-ng-pull-request-at-code-review.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-ang-framework-ng-mga-sukatang-dora",
+          "title": "Ang framework ng mga sukatang DORA",
+          "heading": "2.10 Ang framework ng mga sukatang DORA",
+          "file": "chapters/02-10-ang-framework-ng-mga-sukatang-dora.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework",
+          "title": "Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+          "heading": "3.0 Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+          "file": "chapters/03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-ang-space-framework",
+          "title": "Ang SPACE framework",
+          "heading": "3.1 Ang SPACE framework",
+          "file": "chapters/03-01-ang-space-framework.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-mga-sukatan-ng-kasiyahan-at-kagalingan",
+          "title": "Mga sukatan ng kasiyahan at kagalingan",
+          "heading": "3.2 Mga sukatan ng kasiyahan at kagalingan",
+          "file": "chapters/03-02-mga-sukatan-ng-kasiyahan-at-kagalingan.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan",
+          "title": "Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+          "heading": "3.3 Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+          "file": "chapters/03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon",
+          "title": "Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+          "heading": "3.4 Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+          "file": "chapters/03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan",
+          "title": "Mga sukatan ng komunikasyon at pakikipagtulungan",
+          "heading": "3.5 Mga sukatan ng komunikasyon at pakikipagtulungan",
+          "file": "chapters/03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala",
+          "title": "Kahusayan at daloy: malalim na trabaho at mga abala",
+          "heading": "3.6 Kahusayan at daloy: malalim na trabaho at mga abala",
+          "file": "chapters/03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex",
+          "title": "Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+          "heading": "3.7 Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+          "file": "chapters/03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad",
+          "title": "Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+          "heading": "4.0 Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+          "file": "chapters/04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-mga-sukatan-ng-kasalimuotan-ng-code",
+          "title": "Mga sukatan ng kasalimuotan ng code",
+          "heading": "4.1 Mga sukatan ng kasalimuotan ng code",
+          "file": "chapters/04-01-mga-sukatan-ng-kasalimuotan-ng-code.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-test-coverage-at-bisa-ng-pagsubok",
+          "title": "Test coverage at bisa ng pagsubok",
+          "heading": "4.2 Test coverage at bisa ng pagsubok",
+          "file": "chapters/04-02-test-coverage-at-bisa-ng-pagsubok.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-code-churn-at-pagsusuri-ng-hotspot",
+          "title": "Code churn at pagsusuri ng hotspot",
+          "heading": "4.3 Code churn at pagsusuri ng hotspot",
+          "file": "chapters/04-03-code-churn-at-pagsusuri-ng-hotspot.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-mga-sukatan-ng-static-analysis-at-code-smell",
+          "title": "Mga sukatan ng static analysis at code smell",
+          "heading": "4.4 Mga sukatan ng static analysis at code smell",
+          "file": "chapters/04-04-mga-sukatan-ng-static-analysis-at-code-smell.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-pagsukat-ng-teknikal-na-utang",
+          "title": "Pagsukat ng teknikal na utang",
+          "heading": "4.5 Pagsukat ng teknikal na utang",
+          "file": "chapters/04-05-pagsukat-ng-teknikal-na-utang.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman",
+          "title": "Mga sukatan ng dokumentasyon at kaalaman",
+          "heading": "4.6 Mga sukatan ng dokumentasyon at kaalaman",
+          "file": "chapters/04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo",
+          "title": "Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+          "heading": "5.0 Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+          "file": "chapters/05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad",
+          "title": "Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+          "heading": "5.1 Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+          "file": "chapters/05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature",
+          "title": "Mga sukatan ng pagtanggap at paggamit ng feature",
+          "heading": "5.2 Mga sukatan ng pagtanggap at paggamit ng feature",
+          "file": "chapters/05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo",
+          "title": "Mga sukatan ng kinalabasan ng customer at negosyo",
+          "heading": "5.3 Mga sukatan ng kinalabasan ng customer at negosyo",
+          "file": "chapters/05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-gastos-at-unit-economics-ng-engineering",
+          "title": "Gastos at unit economics ng engineering",
+          "heading": "5.4 Gastos at unit economics ng engineering",
+          "file": "chapters/05-04-gastos-at-unit-economics-ng-engineering.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering",
+          "title": "Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+          "heading": "5.5 Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+          "file": "chapters/05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad",
+          "title": "Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+          "heading": "6.0 Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+          "file": "chapters/06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-mga-service-level-indicator-objective-at-error-budget",
+          "title": "Mga service level indicator, objective, at error budget",
+          "heading": "6.1 Mga service level indicator, objective, at error budget",
+          "file": "chapters/06-01-mga-service-level-indicator-objective-at-error-budget.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi",
+          "title": "Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+          "heading": "6.2 Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+          "file": "chapters/06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal",
+          "title": "Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+          "heading": "6.3 Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+          "file": "chapters/06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan",
+          "title": "Mga sukatan ng seguridad at pamamahala ng kahinaan",
+          "heading": "6.4 Mga sukatan ng seguridad at pamamahala ng kahinaan",
+          "file": "chapters/06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai",
+          "title": "Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+          "heading": "7.0 Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+          "file": "chapters/07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-ang-pagbabago-ng-paradigma-ng-generative-ai",
+          "title": "Ang pagbabago ng paradigma ng generative AI",
+          "heading": "7.1 Ang pagbabago ng paradigma ng generative AI",
+          "file": "chapters/07-01-ang-pagbabago-ng-paradigma-ng-generative-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai",
+          "title": "Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+          "heading": "7.2 Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+          "file": "chapters/07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad",
+          "title": "Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+          "heading": "7.3 Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+          "file": "chapters/07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay",
+          "title": "Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+          "heading": "7.4 Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+          "file": "chapters/07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan",
+          "title": "Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+          "heading": "8.0 Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+          "file": "chapters/08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering",
+          "title": "Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+          "heading": "8.1 Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+          "file": "chapters/08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili",
+          "title": "Tanawin ng mga tool: bumuo laban sa bumili",
+          "heading": "8.2 Tanawin ng mga tool: bumuo laban sa bumili",
+          "file": "chapters/08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot",
+          "title": "Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+          "heading": "8.3 Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+          "file": "chapters/08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering",
+          "title": "Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+          "heading": "8.4 Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+          "file": "chapters/08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-isang-paunti-unting-roadmap-ng-pagtibay",
+          "title": "Isang paunti-unting roadmap ng pagtibay",
+          "heading": "8.5 Isang paunti-unting roadmap ng pagtibay",
+          "file": "chapters/08-05-isang-paunti-unting-roadmap-ng-pagtibay.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-mga-apendiks",
+          "title": "Mga apendiks",
+          "heading": "9.0 Mga apendiks",
+          "file": "chapters/09-00-mga-apendiks.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-glosaryo",
+          "title": "Glosaryo",
+          "heading": "9.1 Glosaryo",
+          "file": "chapters/09-01-glosaryo.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan",
+          "title": "Sanggunian ng mga depinisyon at pormula ng sukatan",
+          "heading": "9.2 Sanggunian ng mga depinisyon at pormula ng sukatan",
+          "file": "chapters/09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-mga-checklist",
+          "title": "Mga checklist",
+          "heading": "9.3 Mga checklist",
+          "file": "chapters/09-03-mga-checklist.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-mga-template",
+          "title": "Mga template",
+          "heading": "9.4 Mga template",
+          "file": "chapters/09-04-mga-template.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-sariling-pagtatasa-ng-pagkahinog",
+          "title": "Sariling pagtatasa ng pagkahinog",
+          "heading": "9.5 Sariling pagtatasa ng pagkahinog",
+          "file": "chapters/09-05-sariling-pagtatasa-ng-pagkahinog.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-mga-sanggunian-at-karagdagang-babasahin",
+          "title": "Mga sanggunian at karagdagang babasahin",
+          "heading": "9.6 Mga sanggunian at karagdagang babasahin",
+          "file": "chapters/09-06-mga-sanggunian-at-karagdagang-babasahin.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-indeks",
+          "title": "Indeks",
+          "heading": "9.7 Indeks",
+          "file": "chapters/09-07-indeks.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-mga-pundasyon-ng-pagsukat",
+      "title": "Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+      "heading": "1.0 Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+      "file": "chapters/01-00-mga-pundasyon-ng-pagsukat.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-bakit-susukatin-ang-software-engineering",
+      "title": "Bakit susukatin ang software engineering",
+      "heading": "1.1 Bakit susukatin ang software engineering",
+      "file": "chapters/01-01-bakit-susukatin-ang-software-engineering.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan",
+      "title": "Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+      "heading": "1.2 Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+      "file": "chapters/01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin",
+      "title": "Kinalabasan kaysa output: pagpili ng susukatin",
+      "heading": "1.3 Kinalabasan kaysa output: pagpili ng susukatin",
+      "file": "chapters/01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan",
+      "title": "Pamamahala at pagmamay-ari ng mga sukatan",
+      "heading": "1.4 Pamamahala at pagmamay-ari ng mga sukatan",
+      "file": "chapters/01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon",
+      "title": "Mga pinagmumulan ng datos at instrumentasyon",
+      "heading": "1.5 Mga pinagmumulan ng datos at instrumentasyon",
+      "file": "chapters/01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-kaalamang-estadistikal-para-sa-mga-sukatan",
+      "title": "Kaalamang estadistikal para sa mga sukatan sa engineering",
+      "heading": "1.6 Kaalamang estadistikal para sa mga sukatan sa engineering",
+      "file": "chapters/01-06-kaalamang-estadistikal-para-sa-mga-sukatan.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy",
+      "title": "Panimula sa Bahagi 2: Mga sukatan ng daloy",
+      "heading": "2.0 Panimula sa Bahagi 2: Mga sukatan ng daloy",
+      "file": "chapters/02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-ang-flow-framework",
+      "title": "Ang Flow Framework",
+      "heading": "2.1 Ang Flow Framework",
+      "file": "chapters/02-01-ang-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-mga-flow-item-feature-depekto-panganib-at-utang",
+      "title": "Mga flow item: feature, depekto, panganib, at utang",
+      "heading": "2.2 Mga flow item: feature, depekto, panganib, at utang",
+      "file": "chapters/02-02-mga-flow-item-feature-depekto-panganib-at-utang.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-flow-velocity-at-flow-distribution",
+      "title": "Flow velocity at flow distribution",
+      "heading": "2.3 Flow velocity at flow distribution",
+      "file": "chapters/02-03-flow-velocity-at-flow-distribution.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-flow-time-at-flow-load",
+      "title": "Flow time at flow load",
+      "heading": "2.4 Flow time at flow load",
+      "file": "chapters/02-04-flow-time-at-flow-load.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-flow-efficiency-at-work-in-process",
+      "title": "Flow efficiency at work in process",
+      "heading": "2.5 Flow efficiency at work in process",
+      "file": "chapters/02-05-flow-efficiency-at-work-in-process.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-at-ang-mga-bahagi-nito",
+      "title": "Cycle time at ang mga bahagi nito",
+      "heading": "2.6 Cycle time at ang mga bahagi nito",
+      "file": "chapters/02-06-cycle-time-at-ang-mga-bahagi-nito.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teorya-ng-pila",
+      "title": "Teorya ng pila",
+      "heading": "2.7 Teorya ng pila",
+      "file": "chapters/02-07-teorya-ng-pila.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-mga-sukatan-ng-lean-value-stream",
+      "title": "Mga sukatan ng Lean value stream",
+      "heading": "2.8 Mga sukatan ng Lean value stream",
+      "file": "chapters/02-08-mga-sukatan-ng-lean-value-stream.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-mga-sukatan-ng-pull-request-at-code-review",
+      "title": "Mga sukatan ng pull request at code review",
+      "heading": "2.9 Mga sukatan ng pull request at code review",
+      "file": "chapters/02-09-mga-sukatan-ng-pull-request-at-code-review.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-ang-framework-ng-mga-sukatang-dora",
+      "title": "Ang framework ng mga sukatang DORA",
+      "heading": "2.10 Ang framework ng mga sukatang DORA",
+      "file": "chapters/02-10-ang-framework-ng-mga-sukatang-dora.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework",
+      "title": "Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+      "heading": "3.0 Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+      "file": "chapters/03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-ang-space-framework",
+      "title": "Ang SPACE framework",
+      "heading": "3.1 Ang SPACE framework",
+      "file": "chapters/03-01-ang-space-framework.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-mga-sukatan-ng-kasiyahan-at-kagalingan",
+      "title": "Mga sukatan ng kasiyahan at kagalingan",
+      "heading": "3.2 Mga sukatan ng kasiyahan at kagalingan",
+      "file": "chapters/03-02-mga-sukatan-ng-kasiyahan-at-kagalingan.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan",
+      "title": "Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+      "heading": "3.3 Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+      "file": "chapters/03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon",
+      "title": "Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+      "heading": "3.4 Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+      "file": "chapters/03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan",
+      "title": "Mga sukatan ng komunikasyon at pakikipagtulungan",
+      "heading": "3.5 Mga sukatan ng komunikasyon at pakikipagtulungan",
+      "file": "chapters/03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala",
+      "title": "Kahusayan at daloy: malalim na trabaho at mga abala",
+      "heading": "3.6 Kahusayan at daloy: malalim na trabaho at mga abala",
+      "file": "chapters/03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex",
+      "title": "Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+      "heading": "3.7 Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+      "file": "chapters/03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad",
+      "title": "Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+      "heading": "4.0 Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+      "file": "chapters/04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-mga-sukatan-ng-kasalimuotan-ng-code",
+      "title": "Mga sukatan ng kasalimuotan ng code",
+      "heading": "4.1 Mga sukatan ng kasalimuotan ng code",
+      "file": "chapters/04-01-mga-sukatan-ng-kasalimuotan-ng-code.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-test-coverage-at-bisa-ng-pagsubok",
+      "title": "Test coverage at bisa ng pagsubok",
+      "heading": "4.2 Test coverage at bisa ng pagsubok",
+      "file": "chapters/04-02-test-coverage-at-bisa-ng-pagsubok.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-code-churn-at-pagsusuri-ng-hotspot",
+      "title": "Code churn at pagsusuri ng hotspot",
+      "heading": "4.3 Code churn at pagsusuri ng hotspot",
+      "file": "chapters/04-03-code-churn-at-pagsusuri-ng-hotspot.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-mga-sukatan-ng-static-analysis-at-code-smell",
+      "title": "Mga sukatan ng static analysis at code smell",
+      "heading": "4.4 Mga sukatan ng static analysis at code smell",
+      "file": "chapters/04-04-mga-sukatan-ng-static-analysis-at-code-smell.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-pagsukat-ng-teknikal-na-utang",
+      "title": "Pagsukat ng teknikal na utang",
+      "heading": "4.5 Pagsukat ng teknikal na utang",
+      "file": "chapters/04-05-pagsukat-ng-teknikal-na-utang.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman",
+      "title": "Mga sukatan ng dokumentasyon at kaalaman",
+      "heading": "4.6 Mga sukatan ng dokumentasyon at kaalaman",
+      "file": "chapters/04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo",
+      "title": "Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+      "heading": "5.0 Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+      "file": "chapters/05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad",
+      "title": "Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+      "heading": "5.1 Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+      "file": "chapters/05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature",
+      "title": "Mga sukatan ng pagtanggap at paggamit ng feature",
+      "heading": "5.2 Mga sukatan ng pagtanggap at paggamit ng feature",
+      "file": "chapters/05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo",
+      "title": "Mga sukatan ng kinalabasan ng customer at negosyo",
+      "heading": "5.3 Mga sukatan ng kinalabasan ng customer at negosyo",
+      "file": "chapters/05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-gastos-at-unit-economics-ng-engineering",
+      "title": "Gastos at unit economics ng engineering",
+      "heading": "5.4 Gastos at unit economics ng engineering",
+      "file": "chapters/05-04-gastos-at-unit-economics-ng-engineering.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering",
+      "title": "Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+      "heading": "5.5 Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+      "file": "chapters/05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad",
+      "title": "Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+      "heading": "6.0 Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+      "file": "chapters/06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-mga-service-level-indicator-objective-at-error-budget",
+      "title": "Mga service level indicator, objective, at error budget",
+      "heading": "6.1 Mga service level indicator, objective, at error budget",
+      "file": "chapters/06-01-mga-service-level-indicator-objective-at-error-budget.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi",
+      "title": "Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+      "heading": "6.2 Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+      "file": "chapters/06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal",
+      "title": "Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+      "heading": "6.3 Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+      "file": "chapters/06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan",
+      "title": "Mga sukatan ng seguridad at pamamahala ng kahinaan",
+      "heading": "6.4 Mga sukatan ng seguridad at pamamahala ng kahinaan",
+      "file": "chapters/06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai",
+      "title": "Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+      "heading": "7.0 Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+      "file": "chapters/07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-ang-pagbabago-ng-paradigma-ng-generative-ai",
+      "title": "Ang pagbabago ng paradigma ng generative AI",
+      "heading": "7.1 Ang pagbabago ng paradigma ng generative AI",
+      "file": "chapters/07-01-ang-pagbabago-ng-paradigma-ng-generative-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai",
+      "title": "Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+      "heading": "7.2 Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+      "file": "chapters/07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad",
+      "title": "Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+      "heading": "7.3 Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+      "file": "chapters/07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay",
+      "title": "Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+      "heading": "7.4 Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+      "file": "chapters/07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan",
+      "title": "Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+      "heading": "8.0 Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+      "file": "chapters/08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering",
+      "title": "Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+      "heading": "8.1 Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+      "file": "chapters/08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili",
+      "title": "Tanawin ng mga tool: bumuo laban sa bumili",
+      "heading": "8.2 Tanawin ng mga tool: bumuo laban sa bumili",
+      "file": "chapters/08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot",
+      "title": "Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+      "heading": "8.3 Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+      "file": "chapters/08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering",
+      "title": "Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+      "heading": "8.4 Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+      "file": "chapters/08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-isang-paunti-unting-roadmap-ng-pagtibay",
+      "title": "Isang paunti-unting roadmap ng pagtibay",
+      "heading": "8.5 Isang paunti-unting roadmap ng pagtibay",
+      "file": "chapters/08-05-isang-paunti-unting-roadmap-ng-pagtibay.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-mga-apendiks",
+      "title": "Mga apendiks",
+      "heading": "9.0 Mga apendiks",
+      "file": "chapters/09-00-mga-apendiks.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-glosaryo",
+      "title": "Glosaryo",
+      "heading": "9.1 Glosaryo",
+      "file": "chapters/09-01-glosaryo.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan",
+      "title": "Sanggunian ng mga depinisyon at pormula ng sukatan",
+      "heading": "9.2 Sanggunian ng mga depinisyon at pormula ng sukatan",
+      "file": "chapters/09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-mga-checklist",
+      "title": "Mga checklist",
+      "heading": "9.3 Mga checklist",
+      "file": "chapters/09-03-mga-checklist.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-mga-template",
+      "title": "Mga template",
+      "heading": "9.4 Mga template",
+      "file": "chapters/09-04-mga-template.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-sariling-pagtatasa-ng-pagkahinog",
+      "title": "Sariling pagtatasa ng pagkahinog",
+      "heading": "9.5 Sariling pagtatasa ng pagkahinog",
+      "file": "chapters/09-05-sariling-pagtatasa-ng-pagkahinog.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-mga-sanggunian-at-karagdagang-babasahin",
+      "title": "Mga sanggunian at karagdagang babasahin",
+      "heading": "9.6 Mga sanggunian at karagdagang babasahin",
+      "file": "chapters/09-06-mga-sanggunian-at-karagdagang-babasahin.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-indeks",
+      "title": "Indeks",
+      "heading": "9.7 Indeks",
+      "file": "chapters/09-07-indeks.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-mga-pundasyon-ng-pagsukat",
+      "title": "Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+      "heading": "1.0 Panimula sa Bahagi 1: Mga Pundasyon ng Pagsukat",
+      "file": "chapters/01-00-mga-pundasyon-ng-pagsukat.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-bakit-susukatin-ang-software-engineering",
+      "title": "Bakit susukatin ang software engineering",
+      "heading": "1.1 Bakit susukatin ang software engineering",
+      "file": "chapters/01-01-bakit-susukatin-ang-software-engineering.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan",
+      "title": "Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+      "heading": "1.2 Ang batas ni Goodhart at ang sikolohiya ng mga sukatan",
+      "file": "chapters/01-02-ang-batas-ni-goodhart-at-ang-sikolohiya-ng-mga-sukatan.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin",
+      "title": "Kinalabasan kaysa output: pagpili ng susukatin",
+      "heading": "1.3 Kinalabasan kaysa output: pagpili ng susukatin",
+      "file": "chapters/01-03-kinalabasan-kaysa-output-pagpili-ng-susukatin.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan",
+      "title": "Pamamahala at pagmamay-ari ng mga sukatan",
+      "heading": "1.4 Pamamahala at pagmamay-ari ng mga sukatan",
+      "file": "chapters/01-04-pamamahala-at-pagmamay-ari-ng-mga-sukatan.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon",
+      "title": "Mga pinagmumulan ng datos at instrumentasyon",
+      "heading": "1.5 Mga pinagmumulan ng datos at instrumentasyon",
+      "file": "chapters/01-05-mga-pinagmumulan-ng-datos-at-instrumentasyon.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-kaalamang-estadistikal-para-sa-mga-sukatan",
+      "title": "Kaalamang estadistikal para sa mga sukatan sa engineering",
+      "heading": "1.6 Kaalamang estadistikal para sa mga sukatan sa engineering",
+      "file": "chapters/01-06-kaalamang-estadistikal-para-sa-mga-sukatan.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy",
+      "title": "Panimula sa Bahagi 2: Mga sukatan ng daloy",
+      "heading": "2.0 Panimula sa Bahagi 2: Mga sukatan ng daloy",
+      "file": "chapters/02-00-panimula-sa-bahagi-2-mga-sukatan-ng-daloy.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-ang-flow-framework",
+      "title": "Ang Flow Framework",
+      "heading": "2.1 Ang Flow Framework",
+      "file": "chapters/02-01-ang-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-mga-flow-item-feature-depekto-panganib-at-utang",
+      "title": "Mga flow item: feature, depekto, panganib, at utang",
+      "heading": "2.2 Mga flow item: feature, depekto, panganib, at utang",
+      "file": "chapters/02-02-mga-flow-item-feature-depekto-panganib-at-utang.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-flow-velocity-at-flow-distribution",
+      "title": "Flow velocity at flow distribution",
+      "heading": "2.3 Flow velocity at flow distribution",
+      "file": "chapters/02-03-flow-velocity-at-flow-distribution.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-flow-time-at-flow-load",
+      "title": "Flow time at flow load",
+      "heading": "2.4 Flow time at flow load",
+      "file": "chapters/02-04-flow-time-at-flow-load.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-flow-efficiency-at-work-in-process",
+      "title": "Flow efficiency at work in process",
+      "heading": "2.5 Flow efficiency at work in process",
+      "file": "chapters/02-05-flow-efficiency-at-work-in-process.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-at-ang-mga-bahagi-nito",
+      "title": "Cycle time at ang mga bahagi nito",
+      "heading": "2.6 Cycle time at ang mga bahagi nito",
+      "file": "chapters/02-06-cycle-time-at-ang-mga-bahagi-nito.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teorya-ng-pila",
+      "title": "Teorya ng pila",
+      "heading": "2.7 Teorya ng pila",
+      "file": "chapters/02-07-teorya-ng-pila.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-mga-sukatan-ng-lean-value-stream",
+      "title": "Mga sukatan ng Lean value stream",
+      "heading": "2.8 Mga sukatan ng Lean value stream",
+      "file": "chapters/02-08-mga-sukatan-ng-lean-value-stream.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-mga-sukatan-ng-pull-request-at-code-review",
+      "title": "Mga sukatan ng pull request at code review",
+      "heading": "2.9 Mga sukatan ng pull request at code review",
+      "file": "chapters/02-09-mga-sukatan-ng-pull-request-at-code-review.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-ang-framework-ng-mga-sukatang-dora",
+      "title": "Ang framework ng mga sukatang DORA",
+      "heading": "2.10 Ang framework ng mga sukatang DORA",
+      "file": "chapters/02-10-ang-framework-ng-mga-sukatang-dora.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework",
+      "title": "Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+      "heading": "3.0 Panimula sa Bahagi 3: Karanasan ng developer at ang SPACE framework",
+      "file": "chapters/03-00-panimula-sa-bahagi-3-karanasan-ng-developer-at-ang-space-framework.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-ang-space-framework",
+      "title": "Ang SPACE framework",
+      "heading": "3.1 Ang SPACE framework",
+      "file": "chapters/03-01-ang-space-framework.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-mga-sukatan-ng-kasiyahan-at-kagalingan",
+      "title": "Mga sukatan ng kasiyahan at kagalingan",
+      "heading": "3.2 Mga sukatan ng kasiyahan at kagalingan",
+      "file": "chapters/03-02-mga-sukatan-ng-kasiyahan-at-kagalingan.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan",
+      "title": "Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+      "heading": "3.3 Mga sukatan ng pagganap at mga kinatawan ng kinalabasan",
+      "file": "chapters/03-03-mga-sukatan-ng-pagganap-at-mga-kinatawan-ng-kinalabasan.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon",
+      "title": "Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+      "heading": "3.4 Mga sukatan ng aktibidad at ang kanilang mga limitasyon",
+      "file": "chapters/03-04-mga-sukatan-ng-aktibidad-at-ang-kanilang-mga-limitasyon.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan",
+      "title": "Mga sukatan ng komunikasyon at pakikipagtulungan",
+      "heading": "3.5 Mga sukatan ng komunikasyon at pakikipagtulungan",
+      "file": "chapters/03-05-mga-sukatan-ng-komunikasyon-at-pakikipagtulungan.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala",
+      "title": "Kahusayan at daloy: malalim na trabaho at mga abala",
+      "heading": "3.6 Kahusayan at daloy: malalim na trabaho at mga abala",
+      "file": "chapters/03-06-kahusayan-at-daloy-malalim-na-trabaho-at-mga-abala.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex",
+      "title": "Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+      "heading": "3.7 Mga survey sa karanasan ng developer at mga sukatan ng DevEx",
+      "file": "chapters/03-07-mga-survey-sa-karanasan-ng-developer-at-mga-sukatan-ng-devex.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad",
+      "title": "Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+      "heading": "4.0 Panimula sa Bahagi 4: Mga sukatan ng code at kalidad",
+      "file": "chapters/04-00-panimula-sa-bahagi-4-mga-sukatan-ng-code-at-kalidad.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-mga-sukatan-ng-kasalimuotan-ng-code",
+      "title": "Mga sukatan ng kasalimuotan ng code",
+      "heading": "4.1 Mga sukatan ng kasalimuotan ng code",
+      "file": "chapters/04-01-mga-sukatan-ng-kasalimuotan-ng-code.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-test-coverage-at-bisa-ng-pagsubok",
+      "title": "Test coverage at bisa ng pagsubok",
+      "heading": "4.2 Test coverage at bisa ng pagsubok",
+      "file": "chapters/04-02-test-coverage-at-bisa-ng-pagsubok.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-code-churn-at-pagsusuri-ng-hotspot",
+      "title": "Code churn at pagsusuri ng hotspot",
+      "heading": "4.3 Code churn at pagsusuri ng hotspot",
+      "file": "chapters/04-03-code-churn-at-pagsusuri-ng-hotspot.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-mga-sukatan-ng-static-analysis-at-code-smell",
+      "title": "Mga sukatan ng static analysis at code smell",
+      "heading": "4.4 Mga sukatan ng static analysis at code smell",
+      "file": "chapters/04-04-mga-sukatan-ng-static-analysis-at-code-smell.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-pagsukat-ng-teknikal-na-utang",
+      "title": "Pagsukat ng teknikal na utang",
+      "heading": "4.5 Pagsukat ng teknikal na utang",
+      "file": "chapters/04-05-pagsukat-ng-teknikal-na-utang.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman",
+      "title": "Mga sukatan ng dokumentasyon at kaalaman",
+      "heading": "4.6 Mga sukatan ng dokumentasyon at kaalaman",
+      "file": "chapters/04-06-mga-sukatan-ng-dokumentasyon-at-kaalaman.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo",
+      "title": "Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+      "heading": "5.0 Panimula sa Bahagi 5: Mga sukatan ng produkto at negosyo",
+      "file": "chapters/05-00-panimula-sa-bahagi-5-mga-sukatan-ng-produkto-at-negosyo.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad",
+      "title": "Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+      "heading": "5.1 Antas ng nakalulusot na depekto at pagtakas ng kalidad",
+      "file": "chapters/05-01-antas-ng-nakalulusot-na-depekto-at-pagtakas-ng-kalidad.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature",
+      "title": "Mga sukatan ng pagtanggap at paggamit ng feature",
+      "heading": "5.2 Mga sukatan ng pagtanggap at paggamit ng feature",
+      "file": "chapters/05-02-mga-sukatan-ng-pagtanggap-at-paggamit-ng-feature.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo",
+      "title": "Mga sukatan ng kinalabasan ng customer at negosyo",
+      "heading": "5.3 Mga sukatan ng kinalabasan ng customer at negosyo",
+      "file": "chapters/05-03-mga-sukatan-ng-kinalabasan-ng-customer-at-negosyo.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-gastos-at-unit-economics-ng-engineering",
+      "title": "Gastos at unit economics ng engineering",
+      "heading": "5.4 Gastos at unit economics ng engineering",
+      "file": "chapters/05-04-gastos-at-unit-economics-ng-engineering.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering",
+      "title": "Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+      "heading": "5.5 Balik sa pamumuhunan ng mga inisyatiba sa engineering",
+      "file": "chapters/05-05-balik-sa-pamumuhunan-ng-mga-inisyatiba-sa-engineering.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad",
+      "title": "Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+      "heading": "6.0 Panimula sa Bahagi 6: Mga sukatan ng pagiging maaasahan, operasyon, at seguridad",
+      "file": "chapters/06-00-panimula-sa-bahagi-6-mga-sukatan-ng-pagiging-maaasahan-operasyon-at-seguridad.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-mga-service-level-indicator-objective-at-error-budget",
+      "title": "Mga service level indicator, objective, at error budget",
+      "heading": "6.1 Mga service level indicator, objective, at error budget",
+      "file": "chapters/06-01-mga-service-level-indicator-objective-at-error-budget.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi",
+      "title": "Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+      "heading": "6.2 Mga sukatan ng insidente: pagtuklas, pagtugon, at pagbawi",
+      "file": "chapters/06-02-mga-sukatan-ng-insidente-pagtuklas-pagtugon-at-pagbawi.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal",
+      "title": "Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+      "heading": "6.3 Mga sukatan ng on-call, kapasidad, at kargang operasyonal",
+      "file": "chapters/06-03-mga-sukatan-ng-on-call-kapasidad-at-kargang-operasyonal.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan",
+      "title": "Mga sukatan ng seguridad at pamamahala ng kahinaan",
+      "heading": "6.4 Mga sukatan ng seguridad at pamamahala ng kahinaan",
+      "file": "chapters/06-04-mga-sukatan-ng-seguridad-at-pamamahala-ng-kahinaan.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai",
+      "title": "Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+      "heading": "7.0 Panimula sa Bahagi 7: Mga sukatan sa panahon ng AI",
+      "file": "chapters/07-00-panimula-sa-bahagi-7-mga-sukatan-sa-panahon-ng-ai.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-ang-pagbabago-ng-paradigma-ng-generative-ai",
+      "title": "Ang pagbabago ng paradigma ng generative AI",
+      "heading": "7.1 Ang pagbabago ng paradigma ng generative AI",
+      "file": "chapters/07-01-ang-pagbabago-ng-paradigma-ng-generative-ai.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai",
+      "title": "Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+      "heading": "7.2 Pagsukat ng pagbuo ng software na tinutulungan ng AI",
+      "file": "chapters/07-02-pagsukat-ng-pagbuo-ng-software-na-tinutulungan-ng-ai.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad",
+      "title": "Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+      "heading": "7.3 Mga panganib ng paglobo ng sukatan at paglabnaw ng kalidad",
+      "file": "chapters/07-03-mga-panganib-ng-paglobo-ng-sukatan-at-paglabnaw-ng-kalidad.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay",
+      "title": "Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+      "heading": "7.4 Telemetry ng kinalabasan bilang bagong pangunahing gabay",
+      "file": "chapters/07-04-telemetry-ng-kinalabasan-bilang-bagong-pangunahing-gabay.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan",
+      "title": "Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+      "heading": "8.0 Panimula sa Bahagi 8: Pagbuo ng programa ng sukatan",
+      "file": "chapters/08-00-panimula-sa-bahagi-8-pagbuo-ng-programa-ng-sukatan.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering",
+      "title": "Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+      "heading": "8.1 Pagdidisenyo ng dashboard ng mga sukatan sa engineering",
+      "file": "chapters/08-01-pagdidisenyo-ng-dashboard-ng-mga-sukatan-sa-engineering.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili",
+      "title": "Tanawin ng mga tool: bumuo laban sa bumili",
+      "heading": "8.2 Tanawin ng mga tool: bumuo laban sa bumili",
+      "file": "chapters/08-02-tanawin-ng-mga-tool-bumuo-laban-sa-bumili.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot",
+      "title": "Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+      "heading": "8.3 Paglulunsad ng mga sukatan nang hindi nagpapalaganap ng takot",
+      "file": "chapters/08-03-paglulunsad-ng-mga-sukatan-nang-hindi-nagpapalaganap-ng-takot.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering",
+      "title": "Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+      "heading": "8.4 Modelo ng pagkahinog para sa mga programa ng sukatan sa engineering",
+      "file": "chapters/08-04-modelo-ng-pagkahinog-para-sa-mga-programa-ng-sukatan-sa-engineering.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-isang-paunti-unting-roadmap-ng-pagtibay",
+      "title": "Isang paunti-unting roadmap ng pagtibay",
+      "heading": "8.5 Isang paunti-unting roadmap ng pagtibay",
+      "file": "chapters/08-05-isang-paunti-unting-roadmap-ng-pagtibay.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-mga-apendiks",
+      "title": "Mga apendiks",
+      "heading": "9.0 Mga apendiks",
+      "file": "chapters/09-00-mga-apendiks.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-glosaryo",
+      "title": "Glosaryo",
+      "heading": "9.1 Glosaryo",
+      "file": "chapters/09-01-glosaryo.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan",
+      "title": "Sanggunian ng mga depinisyon at pormula ng sukatan",
+      "heading": "9.2 Sanggunian ng mga depinisyon at pormula ng sukatan",
+      "file": "chapters/09-02-sanggunian-ng-mga-depinisyon-at-pormula-ng-sukatan.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-mga-checklist",
+      "title": "Mga checklist",
+      "heading": "9.3 Mga checklist",
+      "file": "chapters/09-03-mga-checklist.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-mga-template",
+      "title": "Mga template",
+      "heading": "9.4 Mga template",
+      "file": "chapters/09-04-mga-template.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-sariling-pagtatasa-ng-pagkahinog",
+      "title": "Sariling pagtatasa ng pagkahinog",
+      "heading": "9.5 Sariling pagtatasa ng pagkahinog",
+      "file": "chapters/09-05-sariling-pagtatasa-ng-pagkahinog.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-mga-sanggunian-at-karagdagang-babasahin",
+      "title": "Mga sanggunian at karagdagang babasahin",
+      "heading": "9.6 Mga sanggunian at karagdagang babasahin",
+      "file": "chapters/09-06-mga-sanggunian-at-karagdagang-babasahin.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-indeks",
+      "title": "Indeks",
+      "heading": "9.7 Indeks",
+      "file": "chapters/09-07-indeks.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "Panimula",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "Talaan ng nilalaman",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "Ano ang mga sukatan ng software engineering?",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "Halimbawa: espesipikasyon ng dashboard para sa dashboard ng sukatan ng delivery",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "Halimbawa: metrics charter para sa isang payments platform team",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "Pagsulat: pagsulat at pag-edit ng paksa",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "Template ng paksa (ibinabahagi)",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "Nabigasyon: paano gumagana ang mga nalilikhang file",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "Indeks ng mga bahagi (ibinabahaging sanggunian)",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "Mga tuntunin sa estilo (ibinabahagi, ipinatutupad)",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "Pagsubok: ang hanay ng pagpapatunay",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Changelog",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

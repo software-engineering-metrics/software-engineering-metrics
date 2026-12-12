@@ -1082,6 +1082,24 @@ export const HERO = {
   "examples": "ఆచరణాత్మక ఉదాహరణలు",
   "contents": "విషయసూచిక",
   "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "headline": "Sukatin nang mahusay ang software engineering.",
+  "tagline": "Libre · Bukas · Itinutulak ng espesipikasyon",
+  "intro": "Praktikal na aklat para sa mga taong gumagawa ng tunay na gawain: paano pumili ng mga sukatang sumasalamin sa tunay na kinalabasan sa halip na aktibidad, ang Flow Framework, ang balangkas na SPACE, teorya ng pagpila, mga sukatang DORA, mga sukatan ng code at kalidad, kinalabasan sa produkto at negosyo, pagiging maaasahan, seguridad, at kung paano binabago ng generative AI ang kahulugan ng mga numerong ito.",
+  "start": "Simulan ang pagbasa",
+  "examples": "Mga praktikal na halimbawa",
+  "contents": "Talaan ng nilalaman",
+  "translations": "Mga salin: "
+ },
+ "tl-001": {
+  "headline": "Sukatin nang mahusay ang software engineering.",
+  "tagline": "Libre · Bukas · Itinutulak ng espesipikasyon",
+  "intro": "Praktikal na aklat para sa mga taong gumagawa ng tunay na gawain: paano pumili ng mga sukatang sumasalamin sa tunay na kinalabasan sa halip na aktibidad, ang Flow Framework, ang balangkas na SPACE, teorya ng pagpila, mga sukatang DORA, mga sukatan ng code at kalidad, kinalabasan sa produkto at negosyo, pagiging maaasahan, seguridad, at kung paano binabago ng generative AI ang kahulugan ng mga numerong ito.",
+  "start": "Simulan ang pagbasa",
+  "examples": "Mga praktikal na halimbawa",
+  "contents": "Talaan ng nilalaman",
+  "translations": "Mga salin: "
  }
 };
 
@@ -1205,5 +1223,7 @@ export const ENDONYMS = {
  "ta-in": "தமிழ் (இந்தியா)",
  "ta-001": "தமிழ்",
  "te-in": "తెలుగు (భారతదేశం)",
- "te-001": "తెలుగు"
+ "te-001": "తెలుగు",
+ "tl-ph": "Tagalog (Pilipinas)",
+ "tl-001": "Tagalog"
 };

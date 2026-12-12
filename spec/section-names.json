@@ -658,6 +658,20 @@
       "examples": "conto",
       "contributing": "sumbangan",
       "project": "proyek"
+    },
+    "kn-in": {
+      "chapters": "ವಿಷಯಗಳು",
+      "front-matter": "ಪೀಠಿಕೆ",
+      "examples": "ಉದಾಹರಣೆಗಳು",
+      "contributing": "ಕೊಡುಗೆ",
+      "project": "ಯೋಜನೆ"
+    },
+    "kn-001": {
+      "chapters": "ವಿಷಯಗಳು",
+      "front-matter": "ಪೀಠಿಕೆ",
+      "examples": "ಉದಾಹರಣೆಗಳು",
+      "contributing": "ಕೊಡುಗೆ",
+      "project": "ಯೋಜನೆ"
     }
   }
 }

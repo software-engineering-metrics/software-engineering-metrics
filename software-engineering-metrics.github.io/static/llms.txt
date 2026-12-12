@@ -184,6 +184,8 @@ The book is published in several locales. The English locale below is the defaul
 - [Hrvatski (Hrvatska) (hr-hr)](https://software-engineering-metrics.github.io/hr-hr/)
 - [Hrvatski (hr-001)](https://software-engineering-metrics.github.io/hr-001/)
 - [Basa Jawa (jv-001)](https://software-engineering-metrics.github.io/jv-001/)
+- [ಕನ್ನಡ (ಭಾರತ) (kn-in)](https://software-engineering-metrics.github.io/kn-in/)
+- [ಕನ್ನಡ (kn-001)](https://software-engineering-metrics.github.io/kn-001/)
 
 ## For contributors and agents
 

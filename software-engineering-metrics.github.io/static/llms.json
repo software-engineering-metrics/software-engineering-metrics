@@ -26416,6 +26416,650 @@
      "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-07-indeks/"
     }
    ]
+  },
+  {
+   "code": "kn-in",
+   "label": "ಕನ್ನಡ (ಭಾರತ)",
+   "home": "https://software-engineering-metrics.github.io/kn-in/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "ಭಾಗ 1 ರ ಪರಿಚಯ: ಅಳತೆಯ ಅಡಿಪಾಯ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-00-ಅಳತೆಯ-ಅಡಿಪಾಯ-ಪರಿಚಯ/"
+    },
+    {
+     "number": "1.1",
+     "title": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಅನ್ನು ಏಕೆ ಅಳೆಯಬೇಕು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-01-ಸಾಫ್ಟ್‌ವೇರ್-ಎಂಜಿನಿಯರಿಂಗ್-ಅನ್ನು-ಏಕೆ-ಅಳೆಯಬೇಕು/"
+    },
+    {
+     "number": "1.2",
+     "title": "ಗುಡ್‌ಹಾರ್ಟ್‌ನ ನಿಯಮ ಮತ್ತು ಮೆಟ್ರಿಕ್‌ಗಳ ಮನೋವಿಜ್ಞಾನ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-02-ಗುಡ್‌ಹಾರ್ಟ್‌ನ-ನಿಯಮ-ಮತ್ತು-ಮೆಟ್ರಿಕ್‌ಗಳ-ಮನೋವಿಜ್ಞಾನ/"
+    },
+    {
+     "number": "1.3",
+     "title": "ಔಟ್‌ಪುಟ್‌ಗಿಂತ ಫಲಿತಾಂಶಗಳು: ಏನನ್ನು ಅಳೆಯಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-03-ಔಟ್‌ಪುಟ್‌ಗಿಂತ-ಫಲಿತಾಂಶಗಳು-ಏನನ್ನು-ಅಳೆಯಬೇಕು/"
+    },
+    {
+     "number": "1.4",
+     "title": "ಮೆಟ್ರಿಕ್ ಆಡಳಿತ ಮತ್ತು ಮಾಲೀಕತ್ವ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-04-ಮೆಟ್ರಿಕ್-ಆಡಳಿತ-ಮತ್ತು-ಮಾಲೀಕತ್ವ/"
+    },
+    {
+     "number": "1.5",
+     "title": "ದತ್ತಾಂಶ ಮೂಲಗಳು ಮತ್ತು ಇನ್‌ಸ್ಟ್ರುಮೆಂಟೇಶನ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-05-ದತ್ತಾಂಶ-ಮೂಲಗಳು-ಮತ್ತು-ಇನ್‌ಸ್ಟ್ರುಮೆಂಟೇಶನ್/"
+    },
+    {
+     "number": "1.6",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್‌ಗಳಿಗೆ ಅಂಕಿಅಂಶ ಸಾಕ್ಷರತೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/01-06-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್‌ಗಳಿಗೆ-ಅಂಕಿಅಂಶ-ಸಾಕ್ಷರತೆ/"
+    },
+    {
+     "number": "2.0",
+     "title": "ಭಾಗ 2 ರ ಪರಿಚಯ: ಫ್ಲೋ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-00-ಫ್ಲೋ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "2.1",
+     "title": "ಫ್ಲೋ ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-01-ಫ್ಲೋ-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "2.2",
+     "title": "ಫ್ಲೋ ಐಟಂಗಳು: ವೈಶಿಷ್ಟ್ಯಗಳು, ದೋಷಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸಾಲ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-02-ಫ್ಲೋ-ಐಟಂಗಳು-ವೈಶಿಷ್ಟ್ಯಗಳು-ದೋಷಗಳು-ಅಪಾಯಗಳು-ಮತ್ತು-ಸಾಲ/"
+    },
+    {
+     "number": "2.3",
+     "title": "ಫ್ಲೋ ವೇಗ ಮತ್ತು ಫ್ಲೋ ವಿತರಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-03-ಫ್ಲೋ-ವೇಗ-ಮತ್ತು-ಫ್ಲೋ-ವಿತರಣೆ/"
+    },
+    {
+     "number": "2.4",
+     "title": "ಫ್ಲೋ ಸಮಯ ಮತ್ತು ಫ್ಲೋ ಲೋಡ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-04-ಫ್ಲೋ-ಸಮಯ-ಮತ್ತು-ಫ್ಲೋ-ಲೋಡ್/"
+    },
+    {
+     "number": "2.5",
+     "title": "ಫ್ಲೋ ದಕ್ಷತೆ ಮತ್ತು ಪ್ರಗತಿಯಲ್ಲಿರುವ ಕೆಲಸ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-05-ಫ್ಲೋ-ದಕ್ಷತೆ-ಮತ್ತು-ಪ್ರಗತಿಯಲ್ಲಿರುವ-ಕೆಲಸ/"
+    },
+    {
+     "number": "2.6",
+     "title": "ಸೈಕಲ್ ಸಮಯ ಮತ್ತು ಅದರ ಘಟಕಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-06-ಸೈಕಲ್-ಸಮಯ-ಮತ್ತು-ಅದರ-ಘಟಕಗಳು/"
+    },
+    {
+     "number": "2.7",
+     "title": "ಕ್ಯೂಯಿಂಗ್ ಸಿದ್ಧಾಂತ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-07-ಕ್ಯೂಯಿಂಗ್-ಸಿದ್ಧಾಂತ/"
+    },
+    {
+     "number": "2.8",
+     "title": "ಲೀನ್ ಮೌಲ್ಯ ಪ್ರವಾಹ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-08-ಲೀನ್-ಮೌಲ್ಯ-ಪ್ರವಾಹ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "2.9",
+     "title": "ಪುಲ್ ರಿಕ್ವೆಸ್ಟ್ ಮತ್ತು ಕೋಡ್ ಪರಿಶೀಲನೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-09-ಪುಲ್-ರಿಕ್ವೆಸ್ಟ್-ಮತ್ತು-ಕೋಡ್-ಪರಿಶೀಲನೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA ಮೆಟ್ರಿಕ್ಸ್ ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/02-10-DORA-ಮೆಟ್ರಿಕ್ಸ್-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "3.0",
+     "title": "ಭಾಗ 3 ರ ಪರಿಚಯ: ಡೆವಲಪರ್ ಅನುಭವ ಮತ್ತು SPACE ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-00-ಡೆವಲಪರ್-ಅನುಭವ-ಮತ್ತು-SPACE-ಚೌಕಟ್ಟು-ಪರಿಚಯ/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-01-SPACE-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "3.2",
+     "title": "ತೃಪ್ತಿ ಮತ್ತು ಯೋಗಕ್ಷೇಮ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-02-ತೃಪ್ತಿ-ಮತ್ತು-ಯೋಗಕ್ಷೇಮ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "3.3",
+     "title": "ಕಾರ್ಯಕ್ಷಮತೆ ಮೆಟ್ರಿಕ್ಸ್ ಮತ್ತು ಫಲಿತಾಂಶ ಪ್ರಾಕ್ಸಿಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-03-ಕಾರ್ಯಕ್ಷಮತೆ-ಮೆಟ್ರಿಕ್ಸ್-ಮತ್ತು-ಫಲಿತಾಂಶ-ಪ್ರಾಕ್ಸಿಗಳು/"
+    },
+    {
+     "number": "3.4",
+     "title": "ಚಟುವಟಿಕೆ ಮೆಟ್ರಿಕ್ಸ್ ಮತ್ತು ಅವುಗಳ ಮಿತಿಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-04-ಚಟುವಟಿಕೆ-ಮೆಟ್ರಿಕ್ಸ್-ಮತ್ತು-ಅವುಗಳ-ಮಿತಿಗಳು/"
+    },
+    {
+     "number": "3.5",
+     "title": "ಸಂವಹನ ಮತ್ತು ಸಹಯೋಗ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-05-ಸಂವಹನ-ಮತ್ತು-ಸಹಯೋಗ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "3.6",
+     "title": "ದಕ್ಷತೆ ಮತ್ತು ಹರಿವು: ಆಳವಾದ ಕೆಲಸ ಮತ್ತು ಅಡಚಣೆಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-06-ದಕ್ಷತೆ-ಮತ್ತು-ಹರಿವು-ಆಳವಾದ-ಕೆಲಸ-ಮತ್ತು-ಅಡಚಣೆಗಳು/"
+    },
+    {
+     "number": "3.7",
+     "title": "ಡೆವಲಪರ್ ಅನುಭವ ಸಮೀಕ್ಷೆಗಳು ಮತ್ತು DevEx ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/03-07-ಡೆವಲಪರ್-ಅನುಭವ-ಸಮೀಕ್ಷೆಗಳು-ಮತ್ತು-DevEx-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.0",
+     "title": "ಭಾಗ 4 ರ ಪರಿಚಯ: ಕೋಡ್ ಮತ್ತು ಗುಣಮಟ್ಟ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-00-ಕೋಡ್-ಮತ್ತು-ಗುಣಮಟ್ಟ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "4.1",
+     "title": "ಕೋಡ್ ಸಂಕೀರ್ಣತೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-01-ಕೋಡ್-ಸಂಕೀರ್ಣತೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.2",
+     "title": "ಟೆಸ್ಟ್ ಕವರೇಜ್ ಮತ್ತು ಟೆಸ್ಟ್ ಪರಿಣಾಮಕಾರಿತ್ವ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-02-ಟೆಸ್ಟ್-ಕವರೇಜ್-ಮತ್ತು-ಟೆಸ್ಟ್-ಪರಿಣಾಮಕಾರಿತ್ವ/"
+    },
+    {
+     "number": "4.3",
+     "title": "ಕೋಡ್ ಚರ್ನ್ ಮತ್ತು ಹಾಟ್‌ಸ್ಪಾಟ್ ವಿಶ್ಲೇಷಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-03-ಕೋಡ್-ಚರ್ನ್-ಮತ್ತು-ಹಾಟ್‌ಸ್ಪಾಟ್-ವಿಶ್ಲೇಷಣೆ/"
+    },
+    {
+     "number": "4.4",
+     "title": "ಸ್ಥಿರ ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ಕೋಡ್ ಸ್ಮೆಲ್ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-04-ಸ್ಥಿರ-ವಿಶ್ಲೇಷಣೆ-ಮತ್ತು-ಕೋಡ್-ಸ್ಮೆಲ್-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.5",
+     "title": "ತಾಂತ್ರಿಕ ಸಾಲ ಅಳತೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-05-ತಾಂತ್ರಿಕ-ಸಾಲ-ಅಳತೆ/"
+    },
+    {
+     "number": "4.6",
+     "title": "ದಸ್ತಾವೇಜು ಮತ್ತು ಜ್ಞಾನ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/04-06-ದಸ್ತಾವೇಜು-ಮತ್ತು-ಜ್ಞಾನ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.0",
+     "title": "ಭಾಗ 5 ರ ಪರಿಚಯ: ಉತ್ಪನ್ನ ಮತ್ತು ವ್ಯವಹಾರ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-00-ಉತ್ಪನ್ನ-ಮತ್ತು-ವ್ಯವಹಾರ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "5.1",
+     "title": "ತಪ್ಪಿಸಿಕೊಂಡ ದೋಷ ದರ ಮತ್ತು ಗುಣಮಟ್ಟ ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-01-ತಪ್ಪಿಸಿಕೊಂಡ-ದೋಷ-ದರ-ಮತ್ತು-ಗುಣಮಟ್ಟ-ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆಗಳು/"
+    },
+    {
+     "number": "5.2",
+     "title": "ವೈಶಿಷ್ಟ್ಯ ಅಳವಡಿಕೆ ಮತ್ತು ಬಳಕೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-02-ವೈಶಿಷ್ಟ್ಯ-ಅಳವಡಿಕೆ-ಮತ್ತು-ಬಳಕೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.3",
+     "title": "ಗ್ರಾಹಕ ಮತ್ತು ವ್ಯವಹಾರ ಫಲಿತಾಂಶ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-03-ಗ್ರಾಹಕ-ಮತ್ತು-ವ್ಯವಹಾರ-ಫಲಿತಾಂಶ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.4",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್‌ನ ವೆಚ್ಚ ಮತ್ತು ಯೂನಿಟ್ ಎಕನಾಮಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-04-ಎಂಜಿನಿಯರಿಂಗ್‌ನ-ವೆಚ್ಚ-ಮತ್ತು-ಯೂನಿಟ್-ಎಕನಾಮಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.5",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಉಪಕ್ರಮಗಳ ಮೇಲಿನ ಹೂಡಿಕೆ ಲಾಭ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/05-05-ಎಂಜಿನಿಯರಿಂಗ್-ಉಪಕ್ರಮಗಳ-ಮೇಲಿನ-ಹೂಡಿಕೆ-ಲಾಭ/"
+    },
+    {
+     "number": "6.0",
+     "title": "ಭಾಗ 6 ರ ಪರಿಚಯ: ವಿಶ್ವಾಸಾರ್ಹತೆ, ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ಭದ್ರತಾ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/06-00-ವಿಶ್ವಾಸಾರ್ಹತೆ-ಕಾರ್ಯಾಚರಣೆ-ಮತ್ತು-ಭದ್ರತಾ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "6.1",
+     "title": "ಸೇವಾ ಮಟ್ಟದ ಸೂಚಕಗಳು, ಉದ್ದೇಶಗಳು ಮತ್ತು ದೋಷ ಬಜೆಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/06-01-ಸೇವಾ-ಮಟ್ಟದ-ಸೂಚಕಗಳು-ಉದ್ದೇಶಗಳು-ಮತ್ತು-ದೋಷ-ಬಜೆಟ್‌ಗಳು/"
+    },
+    {
+     "number": "6.2",
+     "title": "ಘಟನೆ ಮೆಟ್ರಿಕ್ಸ್: ಪತ್ತೆ, ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಚೇತರಿಕೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/06-02-ಘಟನೆ-ಮೆಟ್ರಿಕ್ಸ್-ಪತ್ತೆ-ಪ್ರತಿಕ್ರಿಯೆ-ಮತ್ತು-ಚೇತರಿಕೆ/"
+    },
+    {
+     "number": "6.3",
+     "title": "ಆನ್-ಕಾಲ್, ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆ ಹೊರೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/06-03-ಆನ್-ಕಾಲ್-ಸಾಮರ್ಥ್ಯ-ಮತ್ತು-ಕಾರ್ಯಾಚರಣೆ-ಹೊರೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "6.4",
+     "title": "ಭದ್ರತೆ ಮತ್ತು ದುರ್ಬಲತೆ ನಿರ್ವಹಣೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/06-04-ಭದ್ರತೆ-ಮತ್ತು-ದುರ್ಬಲತೆ-ನಿರ್ವಹಣೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "7.0",
+     "title": "ಭಾಗ 7 ರ ಪರಿಚಯ: AI ಯುಗದ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/07-00-ಎಐ-ಯುಗದ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "7.1",
+     "title": "ಜನರೇಟಿವ್ AI ಮಾದರಿ ಬದಲಾವಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/07-01-ಜನರೇಟಿವ್-ಎಐ-ಮಾದರಿ-ಬದಲಾವಣೆ/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-ಸಹಾಯಿತ ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಯನ್ನು ಅಳೆಯುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/07-02-ಎಐ-ಸಹಾಯಿತ-ಸಾಫ್ಟ್‌ವೇರ್-ಅಭಿವೃದ್ಧಿಯನ್ನು-ಅಳೆಯುವುದು/"
+    },
+    {
+     "number": "7.3",
+     "title": "ಮೆಟ್ರಿಕ್ ಹಣದುಬ್ಬರ ಮತ್ತು ಗುಣಮಟ್ಟ ದುರ್ಬಲಗೊಳ್ಳುವ ಅಪಾಯಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/07-03-ಮೆಟ್ರಿಕ್-ಹಣದುಬ್ಬರ-ಮತ್ತು-ಗುಣಮಟ್ಟ-ದುರ್ಬಲಗೊಳ್ಳುವ-ಅಪಾಯಗಳು/"
+    },
+    {
+     "number": "7.4",
+     "title": "ಹೊಸ ಧ್ರುವತಾರೆಯಾಗಿ ಫಲಿತಾಂಶ ಟೆಲಿಮೆಟ್ರಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/07-04-ಹೊಸ-ಧ್ರುವತಾರೆಯಾಗಿ-ಫಲಿತಾಂಶ-ಟೆಲಿಮೆಟ್ರಿ/"
+    },
+    {
+     "number": "8.0",
+     "title": "ಭಾಗ 8 ರ ಪರಿಚಯ: ಮೆಟ್ರಿಕ್ಸ್ ಕಾರ್ಯಕ್ರಮ ನಿರ್ಮಾಣ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-00-ಮೆಟ್ರಿಕ್ಸ್-ಕಾರ್ಯಕ್ರಮ-ನಿರ್ಮಾಣ-ಪರಿಚಯ/"
+    },
+    {
+     "number": "8.1",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್ಸ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ವಿನ್ಯಾಸ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-01-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್ಸ್-ಡ್ಯಾಶ್‌ಬೋರ್ಡ್-ವಿನ್ಯಾಸ/"
+    },
+    {
+     "number": "8.2",
+     "title": "ಉಪಕರಣ ಭೂದೃಶ್ಯ: ನಿರ್ಮಿಸುವುದೇ ಅಥವಾ ಖರೀದಿಸುವುದೇ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-02-ಉಪಕರಣ-ಭೂದೃಶ್ಯ-ನಿರ್ಮಿಸುವುದೇ-ಅಥವಾ-ಖರೀದಿಸುವುದೇ/"
+    },
+    {
+     "number": "8.3",
+     "title": "ಭಯವನ್ನು ಹುಟ್ಟಿಸದೆ ಮೆಟ್ರಿಕ್ಸ್ ಹೊರತರುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-03-ಭಯವನ್ನು-ಹುಟ್ಟಿಸದೆ-ಮೆಟ್ರಿಕ್ಸ್-ಹೊರತರುವುದು/"
+    },
+    {
+     "number": "8.4",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್ಸ್ ಕಾರ್ಯಕ್ರಮಗಳ ಪರಿಪಕ್ವತೆ ಮಾದರಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-04-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್ಸ್-ಕಾರ್ಯಕ್ರಮಗಳ-ಪರಿಪಕ್ವತೆ-ಮಾದರಿ/"
+    },
+    {
+     "number": "8.5",
+     "title": "ಹಂತಹಂತದ ಅಳವಡಿಕೆ ಮಾರ್ಗಸೂಚಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/08-05-ಹಂತಹಂತದ-ಅಳವಡಿಕೆ-ಮಾರ್ಗಸೂಚಿ/"
+    },
+    {
+     "number": "9.0",
+     "title": "ಅನುಬಂಧಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-00-ಅನುಬಂಧಗಳು/"
+    },
+    {
+     "number": "9.1",
+     "title": "ಪದಕೋಶ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-01-ಪದಕೋಶ/"
+    },
+    {
+     "number": "9.2",
+     "title": "ಮೆಟ್ರಿಕ್ ವ್ಯಾಖ್ಯಾನಗಳು ಮತ್ತು ಸೂತ್ರಗಳ ಉಲ್ಲೇಖ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-02-ಮೆಟ್ರಿಕ್-ವ್ಯಾಖ್ಯಾನಗಳು-ಮತ್ತು-ಸೂತ್ರಗಳ-ಉಲ್ಲೇಖ/"
+    },
+    {
+     "number": "9.3",
+     "title": "ಚೆಕ್‌ಲಿಸ್ಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-03-ಚೆಕ್‌ಲಿಸ್ಟ್‌ಗಳು/"
+    },
+    {
+     "number": "9.4",
+     "title": "ಟೆಂಪ್ಲೇಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-04-ಟೆಂಪ್ಲೇಟ್‌ಗಳು/"
+    },
+    {
+     "number": "9.5",
+     "title": "ಪರಿಪಕ್ವತೆ ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-05-ಪರಿಪಕ್ವತೆ-ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನ/"
+    },
+    {
+     "number": "9.6",
+     "title": "ಉಲ್ಲೇಖಗಳು ಮತ್ತು ಹೆಚ್ಚಿನ ಓದು",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-06-ಉಲ್ಲೇಖಗಳು-ಮತ್ತು-ಹೆಚ್ಚಿನ-ಓದು/"
+    },
+    {
+     "number": "9.7",
+     "title": "ಸೂಚಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-in/chapters/09-07-ಸೂಚಿ/"
+    }
+   ]
+  },
+  {
+   "code": "kn-001",
+   "label": "ಕನ್ನಡ",
+   "home": "https://software-engineering-metrics.github.io/kn-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "ಭಾಗ 1 ರ ಪರಿಚಯ: ಅಳತೆಯ ಅಡಿಪಾಯ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-00-ಅಳತೆಯ-ಅಡಿಪಾಯ-ಪರಿಚಯ/"
+    },
+    {
+     "number": "1.1",
+     "title": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಅನ್ನು ಏಕೆ ಅಳೆಯಬೇಕು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-01-ಸಾಫ್ಟ್‌ವೇರ್-ಎಂಜಿನಿಯರಿಂಗ್-ಅನ್ನು-ಏಕೆ-ಅಳೆಯಬೇಕು/"
+    },
+    {
+     "number": "1.2",
+     "title": "ಗುಡ್‌ಹಾರ್ಟ್‌ನ ನಿಯಮ ಮತ್ತು ಮೆಟ್ರಿಕ್‌ಗಳ ಮನೋವಿಜ್ಞಾನ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-02-ಗುಡ್‌ಹಾರ್ಟ್‌ನ-ನಿಯಮ-ಮತ್ತು-ಮೆಟ್ರಿಕ್‌ಗಳ-ಮನೋವಿಜ್ಞಾನ/"
+    },
+    {
+     "number": "1.3",
+     "title": "ಔಟ್‌ಪುಟ್‌ಗಿಂತ ಫಲಿತಾಂಶಗಳು: ಏನನ್ನು ಅಳೆಯಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-03-ಔಟ್‌ಪುಟ್‌ಗಿಂತ-ಫಲಿತಾಂಶಗಳು-ಏನನ್ನು-ಅಳೆಯಬೇಕು/"
+    },
+    {
+     "number": "1.4",
+     "title": "ಮೆಟ್ರಿಕ್ ಆಡಳಿತ ಮತ್ತು ಮಾಲೀಕತ್ವ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-04-ಮೆಟ್ರಿಕ್-ಆಡಳಿತ-ಮತ್ತು-ಮಾಲೀಕತ್ವ/"
+    },
+    {
+     "number": "1.5",
+     "title": "ದತ್ತಾಂಶ ಮೂಲಗಳು ಮತ್ತು ಇನ್‌ಸ್ಟ್ರುಮೆಂಟೇಶನ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-05-ದತ್ತಾಂಶ-ಮೂಲಗಳು-ಮತ್ತು-ಇನ್‌ಸ್ಟ್ರುಮೆಂಟೇಶನ್/"
+    },
+    {
+     "number": "1.6",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್‌ಗಳಿಗೆ ಅಂಕಿಅಂಶ ಸಾಕ್ಷರತೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/01-06-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್‌ಗಳಿಗೆ-ಅಂಕಿಅಂಶ-ಸಾಕ್ಷರತೆ/"
+    },
+    {
+     "number": "2.0",
+     "title": "ಭಾಗ 2 ರ ಪರಿಚಯ: ಫ್ಲೋ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-00-ಫ್ಲೋ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "2.1",
+     "title": "ಫ್ಲೋ ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-01-ಫ್ಲೋ-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "2.2",
+     "title": "ಫ್ಲೋ ಐಟಂಗಳು: ವೈಶಿಷ್ಟ್ಯಗಳು, ದೋಷಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸಾಲ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-02-ಫ್ಲೋ-ಐಟಂಗಳು-ವೈಶಿಷ್ಟ್ಯಗಳು-ದೋಷಗಳು-ಅಪಾಯಗಳು-ಮತ್ತು-ಸಾಲ/"
+    },
+    {
+     "number": "2.3",
+     "title": "ಫ್ಲೋ ವೇಗ ಮತ್ತು ಫ್ಲೋ ವಿತರಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-03-ಫ್ಲೋ-ವೇಗ-ಮತ್ತು-ಫ್ಲೋ-ವಿತರಣೆ/"
+    },
+    {
+     "number": "2.4",
+     "title": "ಫ್ಲೋ ಸಮಯ ಮತ್ತು ಫ್ಲೋ ಲೋಡ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-04-ಫ್ಲೋ-ಸಮಯ-ಮತ್ತು-ಫ್ಲೋ-ಲೋಡ್/"
+    },
+    {
+     "number": "2.5",
+     "title": "ಫ್ಲೋ ದಕ್ಷತೆ ಮತ್ತು ಪ್ರಗತಿಯಲ್ಲಿರುವ ಕೆಲಸ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-05-ಫ್ಲೋ-ದಕ್ಷತೆ-ಮತ್ತು-ಪ್ರಗತಿಯಲ್ಲಿರುವ-ಕೆಲಸ/"
+    },
+    {
+     "number": "2.6",
+     "title": "ಸೈಕಲ್ ಸಮಯ ಮತ್ತು ಅದರ ಘಟಕಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-06-ಸೈಕಲ್-ಸಮಯ-ಮತ್ತು-ಅದರ-ಘಟಕಗಳು/"
+    },
+    {
+     "number": "2.7",
+     "title": "ಕ್ಯೂಯಿಂಗ್ ಸಿದ್ಧಾಂತ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-07-ಕ್ಯೂಯಿಂಗ್-ಸಿದ್ಧಾಂತ/"
+    },
+    {
+     "number": "2.8",
+     "title": "ಲೀನ್ ಮೌಲ್ಯ ಪ್ರವಾಹ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-08-ಲೀನ್-ಮೌಲ್ಯ-ಪ್ರವಾಹ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "2.9",
+     "title": "ಪುಲ್ ರಿಕ್ವೆಸ್ಟ್ ಮತ್ತು ಕೋಡ್ ಪರಿಶೀಲನೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-09-ಪುಲ್-ರಿಕ್ವೆಸ್ಟ್-ಮತ್ತು-ಕೋಡ್-ಪರಿಶೀಲನೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA ಮೆಟ್ರಿಕ್ಸ್ ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/02-10-DORA-ಮೆಟ್ರಿಕ್ಸ್-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "3.0",
+     "title": "ಭಾಗ 3 ರ ಪರಿಚಯ: ಡೆವಲಪರ್ ಅನುಭವ ಮತ್ತು SPACE ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-00-ಡೆವಲಪರ್-ಅನುಭವ-ಮತ್ತು-SPACE-ಚೌಕಟ್ಟು-ಪರಿಚಯ/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ಚೌಕಟ್ಟು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-01-SPACE-ಚೌಕಟ್ಟು/"
+    },
+    {
+     "number": "3.2",
+     "title": "ತೃಪ್ತಿ ಮತ್ತು ಯೋಗಕ್ಷೇಮ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-02-ತೃಪ್ತಿ-ಮತ್ತು-ಯೋಗಕ್ಷೇಮ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "3.3",
+     "title": "ಕಾರ್ಯಕ್ಷಮತೆ ಮೆಟ್ರಿಕ್ಸ್ ಮತ್ತು ಫಲಿತಾಂಶ ಪ್ರಾಕ್ಸಿಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-03-ಕಾರ್ಯಕ್ಷಮತೆ-ಮೆಟ್ರಿಕ್ಸ್-ಮತ್ತು-ಫಲಿತಾಂಶ-ಪ್ರಾಕ್ಸಿಗಳು/"
+    },
+    {
+     "number": "3.4",
+     "title": "ಚಟುವಟಿಕೆ ಮೆಟ್ರಿಕ್ಸ್ ಮತ್ತು ಅವುಗಳ ಮಿತಿಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-04-ಚಟುವಟಿಕೆ-ಮೆಟ್ರಿಕ್ಸ್-ಮತ್ತು-ಅವುಗಳ-ಮಿತಿಗಳು/"
+    },
+    {
+     "number": "3.5",
+     "title": "ಸಂವಹನ ಮತ್ತು ಸಹಯೋಗ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-05-ಸಂವಹನ-ಮತ್ತು-ಸಹಯೋಗ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "3.6",
+     "title": "ದಕ್ಷತೆ ಮತ್ತು ಹರಿವು: ಆಳವಾದ ಕೆಲಸ ಮತ್ತು ಅಡಚಣೆಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-06-ದಕ್ಷತೆ-ಮತ್ತು-ಹರಿವು-ಆಳವಾದ-ಕೆಲಸ-ಮತ್ತು-ಅಡಚಣೆಗಳು/"
+    },
+    {
+     "number": "3.7",
+     "title": "ಡೆವಲಪರ್ ಅನುಭವ ಸಮೀಕ್ಷೆಗಳು ಮತ್ತು DevEx ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/03-07-ಡೆವಲಪರ್-ಅನುಭವ-ಸಮೀಕ್ಷೆಗಳು-ಮತ್ತು-DevEx-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.0",
+     "title": "ಭಾಗ 4 ರ ಪರಿಚಯ: ಕೋಡ್ ಮತ್ತು ಗುಣಮಟ್ಟ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-00-ಕೋಡ್-ಮತ್ತು-ಗುಣಮಟ್ಟ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "4.1",
+     "title": "ಕೋಡ್ ಸಂಕೀರ್ಣತೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-01-ಕೋಡ್-ಸಂಕೀರ್ಣತೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.2",
+     "title": "ಟೆಸ್ಟ್ ಕವರೇಜ್ ಮತ್ತು ಟೆಸ್ಟ್ ಪರಿಣಾಮಕಾರಿತ್ವ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-02-ಟೆಸ್ಟ್-ಕವರೇಜ್-ಮತ್ತು-ಟೆಸ್ಟ್-ಪರಿಣಾಮಕಾರಿತ್ವ/"
+    },
+    {
+     "number": "4.3",
+     "title": "ಕೋಡ್ ಚರ್ನ್ ಮತ್ತು ಹಾಟ್‌ಸ್ಪಾಟ್ ವಿಶ್ಲೇಷಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-03-ಕೋಡ್-ಚರ್ನ್-ಮತ್ತು-ಹಾಟ್‌ಸ್ಪಾಟ್-ವಿಶ್ಲೇಷಣೆ/"
+    },
+    {
+     "number": "4.4",
+     "title": "ಸ್ಥಿರ ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ಕೋಡ್ ಸ್ಮೆಲ್ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-04-ಸ್ಥಿರ-ವಿಶ್ಲೇಷಣೆ-ಮತ್ತು-ಕೋಡ್-ಸ್ಮೆಲ್-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "4.5",
+     "title": "ತಾಂತ್ರಿಕ ಸಾಲ ಅಳತೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-05-ತಾಂತ್ರಿಕ-ಸಾಲ-ಅಳತೆ/"
+    },
+    {
+     "number": "4.6",
+     "title": "ದಸ್ತಾವೇಜು ಮತ್ತು ಜ್ಞಾನ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/04-06-ದಸ್ತಾವೇಜು-ಮತ್ತು-ಜ್ಞಾನ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.0",
+     "title": "ಭಾಗ 5 ರ ಪರಿಚಯ: ಉತ್ಪನ್ನ ಮತ್ತು ವ್ಯವಹಾರ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-00-ಉತ್ಪನ್ನ-ಮತ್ತು-ವ್ಯವಹಾರ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "5.1",
+     "title": "ತಪ್ಪಿಸಿಕೊಂಡ ದೋಷ ದರ ಮತ್ತು ಗುಣಮಟ್ಟ ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-01-ತಪ್ಪಿಸಿಕೊಂಡ-ದೋಷ-ದರ-ಮತ್ತು-ಗುಣಮಟ್ಟ-ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆಗಳು/"
+    },
+    {
+     "number": "5.2",
+     "title": "ವೈಶಿಷ್ಟ್ಯ ಅಳವಡಿಕೆ ಮತ್ತು ಬಳಕೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-02-ವೈಶಿಷ್ಟ್ಯ-ಅಳವಡಿಕೆ-ಮತ್ತು-ಬಳಕೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.3",
+     "title": "ಗ್ರಾಹಕ ಮತ್ತು ವ್ಯವಹಾರ ಫಲಿತಾಂಶ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-03-ಗ್ರಾಹಕ-ಮತ್ತು-ವ್ಯವಹಾರ-ಫಲಿತಾಂಶ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.4",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್‌ನ ವೆಚ್ಚ ಮತ್ತು ಯೂನಿಟ್ ಎಕನಾಮಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-04-ಎಂಜಿನಿಯರಿಂಗ್‌ನ-ವೆಚ್ಚ-ಮತ್ತು-ಯೂನಿಟ್-ಎಕನಾಮಿಕ್ಸ್/"
+    },
+    {
+     "number": "5.5",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಉಪಕ್ರಮಗಳ ಮೇಲಿನ ಹೂಡಿಕೆ ಲಾಭ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/05-05-ಎಂಜಿನಿಯರಿಂಗ್-ಉಪಕ್ರಮಗಳ-ಮೇಲಿನ-ಹೂಡಿಕೆ-ಲಾಭ/"
+    },
+    {
+     "number": "6.0",
+     "title": "ಭಾಗ 6 ರ ಪರಿಚಯ: ವಿಶ್ವಾಸಾರ್ಹತೆ, ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ಭದ್ರತಾ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/06-00-ವಿಶ್ವಾಸಾರ್ಹತೆ-ಕಾರ್ಯಾಚರಣೆ-ಮತ್ತು-ಭದ್ರತಾ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "6.1",
+     "title": "ಸೇವಾ ಮಟ್ಟದ ಸೂಚಕಗಳು, ಉದ್ದೇಶಗಳು ಮತ್ತು ದೋಷ ಬಜೆಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/06-01-ಸೇವಾ-ಮಟ್ಟದ-ಸೂಚಕಗಳು-ಉದ್ದೇಶಗಳು-ಮತ್ತು-ದೋಷ-ಬಜೆಟ್‌ಗಳು/"
+    },
+    {
+     "number": "6.2",
+     "title": "ಘಟನೆ ಮೆಟ್ರಿಕ್ಸ್: ಪತ್ತೆ, ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಚೇತರಿಕೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/06-02-ಘಟನೆ-ಮೆಟ್ರಿಕ್ಸ್-ಪತ್ತೆ-ಪ್ರತಿಕ್ರಿಯೆ-ಮತ್ತು-ಚೇತರಿಕೆ/"
+    },
+    {
+     "number": "6.3",
+     "title": "ಆನ್-ಕಾಲ್, ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆ ಹೊರೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/06-03-ಆನ್-ಕಾಲ್-ಸಾಮರ್ಥ್ಯ-ಮತ್ತು-ಕಾರ್ಯಾಚರಣೆ-ಹೊರೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "6.4",
+     "title": "ಭದ್ರತೆ ಮತ್ತು ದುರ್ಬಲತೆ ನಿರ್ವಹಣೆ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/06-04-ಭದ್ರತೆ-ಮತ್ತು-ದುರ್ಬಲತೆ-ನಿರ್ವಹಣೆ-ಮೆಟ್ರಿಕ್ಸ್/"
+    },
+    {
+     "number": "7.0",
+     "title": "ಭಾಗ 7 ರ ಪರಿಚಯ: AI ಯುಗದ ಮೆಟ್ರಿಕ್ಸ್",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/07-00-ಎಐ-ಯುಗದ-ಮೆಟ್ರಿಕ್ಸ್-ಪರಿಚಯ/"
+    },
+    {
+     "number": "7.1",
+     "title": "ಜನರೇಟಿವ್ AI ಮಾದರಿ ಬದಲಾವಣೆ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/07-01-ಜನರೇಟಿವ್-ಎಐ-ಮಾದರಿ-ಬದಲಾವಣೆ/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-ಸಹಾಯಿತ ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಯನ್ನು ಅಳೆಯುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/07-02-ಎಐ-ಸಹಾಯಿತ-ಸಾಫ್ಟ್‌ವೇರ್-ಅಭಿವೃದ್ಧಿಯನ್ನು-ಅಳೆಯುವುದು/"
+    },
+    {
+     "number": "7.3",
+     "title": "ಮೆಟ್ರಿಕ್ ಹಣದುಬ್ಬರ ಮತ್ತು ಗುಣಮಟ್ಟ ದುರ್ಬಲಗೊಳ್ಳುವ ಅಪಾಯಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/07-03-ಮೆಟ್ರಿಕ್-ಹಣದುಬ್ಬರ-ಮತ್ತು-ಗುಣಮಟ್ಟ-ದುರ್ಬಲಗೊಳ್ಳುವ-ಅಪಾಯಗಳು/"
+    },
+    {
+     "number": "7.4",
+     "title": "ಹೊಸ ಧ್ರುವತಾರೆಯಾಗಿ ಫಲಿತಾಂಶ ಟೆಲಿಮೆಟ್ರಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/07-04-ಹೊಸ-ಧ್ರುವತಾರೆಯಾಗಿ-ಫಲಿತಾಂಶ-ಟೆಲಿಮೆಟ್ರಿ/"
+    },
+    {
+     "number": "8.0",
+     "title": "ಭಾಗ 8 ರ ಪರಿಚಯ: ಮೆಟ್ರಿಕ್ಸ್ ಕಾರ್ಯಕ್ರಮ ನಿರ್ಮಾಣ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-00-ಮೆಟ್ರಿಕ್ಸ್-ಕಾರ್ಯಕ್ರಮ-ನಿರ್ಮಾಣ-ಪರಿಚಯ/"
+    },
+    {
+     "number": "8.1",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್ಸ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ವಿನ್ಯಾಸ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-01-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್ಸ್-ಡ್ಯಾಶ್‌ಬೋರ್ಡ್-ವಿನ್ಯಾಸ/"
+    },
+    {
+     "number": "8.2",
+     "title": "ಉಪಕರಣ ಭೂದೃಶ್ಯ: ನಿರ್ಮಿಸುವುದೇ ಅಥವಾ ಖರೀದಿಸುವುದೇ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-02-ಉಪಕರಣ-ಭೂದೃಶ್ಯ-ನಿರ್ಮಿಸುವುದೇ-ಅಥವಾ-ಖರೀದಿಸುವುದೇ/"
+    },
+    {
+     "number": "8.3",
+     "title": "ಭಯವನ್ನು ಹುಟ್ಟಿಸದೆ ಮೆಟ್ರಿಕ್ಸ್ ಹೊರತರುವುದು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-03-ಭಯವನ್ನು-ಹುಟ್ಟಿಸದೆ-ಮೆಟ್ರಿಕ್ಸ್-ಹೊರತರುವುದು/"
+    },
+    {
+     "number": "8.4",
+     "title": "ಎಂಜಿನಿಯರಿಂಗ್ ಮೆಟ್ರಿಕ್ಸ್ ಕಾರ್ಯಕ್ರಮಗಳ ಪರಿಪಕ್ವತೆ ಮಾದರಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-04-ಎಂಜಿನಿಯರಿಂಗ್-ಮೆಟ್ರಿಕ್ಸ್-ಕಾರ್ಯಕ್ರಮಗಳ-ಪರಿಪಕ್ವತೆ-ಮಾದರಿ/"
+    },
+    {
+     "number": "8.5",
+     "title": "ಹಂತಹಂತದ ಅಳವಡಿಕೆ ಮಾರ್ಗಸೂಚಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/08-05-ಹಂತಹಂತದ-ಅಳವಡಿಕೆ-ಮಾರ್ಗಸೂಚಿ/"
+    },
+    {
+     "number": "9.0",
+     "title": "ಅನುಬಂಧಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-00-ಅನುಬಂಧಗಳು/"
+    },
+    {
+     "number": "9.1",
+     "title": "ಪದಕೋಶ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-01-ಪದಕೋಶ/"
+    },
+    {
+     "number": "9.2",
+     "title": "ಮೆಟ್ರಿಕ್ ವ್ಯಾಖ್ಯಾನಗಳು ಮತ್ತು ಸೂತ್ರಗಳ ಉಲ್ಲೇಖ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-02-ಮೆಟ್ರಿಕ್-ವ್ಯಾಖ್ಯಾನಗಳು-ಮತ್ತು-ಸೂತ್ರಗಳ-ಉಲ್ಲೇಖ/"
+    },
+    {
+     "number": "9.3",
+     "title": "ಚೆಕ್‌ಲಿಸ್ಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-03-ಚೆಕ್‌ಲಿಸ್ಟ್‌ಗಳು/"
+    },
+    {
+     "number": "9.4",
+     "title": "ಟೆಂಪ್ಲೇಟ್‌ಗಳು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-04-ಟೆಂಪ್ಲೇಟ್‌ಗಳು/"
+    },
+    {
+     "number": "9.5",
+     "title": "ಪರಿಪಕ್ವತೆ ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-05-ಪರಿಪಕ್ವತೆ-ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನ/"
+    },
+    {
+     "number": "9.6",
+     "title": "ಉಲ್ಲೇಖಗಳು ಮತ್ತು ಹೆಚ್ಚಿನ ಓದು",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-06-ಉಲ್ಲೇಖಗಳು-ಮತ್ತು-ಹೆಚ್ಚಿನ-ಓದು/"
+    },
+    {
+     "number": "9.7",
+     "title": "ಸೂಚಿ",
+     "url": "https://software-engineering-metrics.github.io/kn-001/chapters/09-07-ಸೂಚಿ/"
+    }
+   ]
   }
  ]
 }

@@ -92,7 +92,7 @@ D'Gesamtbesëtzkäschte (TCO) si niddreg: dës fënnef Metriken brauche keng nei
 - **Takt Time aus der aktueller Kapazitéit amplaz aus der reeller Clientsnofro setzen:** verfehlt den Zweck vun der Metrik, déi eng Lück tëscht Nofro a Kapazitéit opdeckt, net bestätegt, wéi eng Tempo schonn existéiert.
 - **Klassesch Lean-Metriken als iwwerholl behandelen, soubal e softwarespezifesche Kader adoptéiert ass:** verwerft eng glafwierdeg, evidenzbaséiert Bréck zu Prozessverbesserungs-Expertise, déi scho an der Organisatioun existéiere kann.
 - **E bestoend Lean-Six-Sigma-Programm anzwousch anescht an der Organisatioun ignoréieren:** verléiert Finanzéierung, Expertise an institutionell Glafwierdegkeet, déi d'Ëmrahmung vun de Liwwermetriken a gedeelter Sprooch fräisetze kéint.
-- **%C/A ouni Paarung géint Flow Velocity rapportéieren:** erlaabt eng klammend Throughput-Zuel, eng falend Nacharbecht-Taux ze verstoppen, déi selwecht Guardrail-Lück, géint déi dëst Buch duerchgängeg warnt.
+- **%C/A ouni Paarung géint Flow Velocity rapportéieren:** erlaabt eng klammend Throughput-Zuel, eng klammend Nacharbecht-Taux ze verstoppen, déi selwecht Guardrail-Lück, géint déi dëst Buch duerchgängeg warnt.
 
 ## Reifegradmodell
 

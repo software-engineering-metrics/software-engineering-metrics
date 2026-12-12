@@ -48,7 +48,7 @@ udržuje čísla organizace tak, aby za pět let znamenala totéž co dnes.
 **Charta metrik** je krátký, živý dokument, který uvádí účel sady metrik, její
 výslovné necíle (sem patří rozlišení diagnostické a hodnoticí z tématu 1.1),
 vlastníka a zdroj pravdy každé metriky a rytmus revizí. Držte ji na jedné
-stránce. Soubor docs/examples/metrics-charter-example.md v doprovodném
+stránce. Soubor [priklad-charty-metrik.md](../priklady/priklad-charty-metrik.md) v doprovodném
 repozitáři této knihy ukazuje podobu. Takto krátká charta se čte; charta, která
 se rozroste v politický dokument, ne.
 

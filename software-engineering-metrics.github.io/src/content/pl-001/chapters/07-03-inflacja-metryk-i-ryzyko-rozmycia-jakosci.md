@@ -62,7 +62,7 @@ inżynierski.
 ### Rekalibruj progi odsetka nieudanych zmian i uciekających defektów dla pracy intensywnie wspomaganej przez AI
 
 Tam, gdzie zespół lub obszar kodu intensywnie przyjął pomoc AI, stosuj
-śledzenie ważone dotkliwością z tematów 2.4 i 5.1 ze zwiększoną
+śledzenie ważone dotkliwością z tematów 2.10 i 5.1 ze zwiększoną
 czułością, przynajmniej dopóki organizacja nie zbierze dość dowodów
 (temat 7.2), by wiedzieć, czy historyczna zależność między tymi metrykami
 a realnym ryzykiem nadal obowiązuje bez zmian dla pracy wspomaganej przez

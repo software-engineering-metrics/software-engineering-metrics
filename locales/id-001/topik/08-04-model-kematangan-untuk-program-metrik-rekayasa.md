@@ -33,7 +33,7 @@ pemeriksaan kematangan per topik yang disediakan buku ini di sepanjang
 halamannya. Organisasi perusahaan besar yang membandingkan kematangan metrik
 antar unit bisnis, dan organisasi pemerintahan yang melaporkan kematangan
 program kepada badan pengawas, sama-sama diuntungkan oleh penilaian tunggal
-lintas bidang ini, alih-alih harus menyintesis sendiri empat puluh lima
+lintas bidang ini, alih-alih harus menyintesis sendiri empat puluh tujuh
 pembacaan kematangan tingkat topik yang terpisah menjadi gambaran
 keseluruhan yang koheren.
 

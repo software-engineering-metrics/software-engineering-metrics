@@ -20,7 +20,7 @@ Uzņēmumu un valsts organizācijām pārvaldībai ir papildu svars, jo metrikas
 
 ### Uzrakstiet metriku hartu katrai metriku kopai, kas šķērso komandas robežu
 
-**Metriku harta** ir īss, dzīvs dokuments, kas norāda metriku kopas mērķi, tās skaidros ne-mērķus (šeit pieder tēmas 1.1 atšķirība starp diagnostisko un vērtējošo), katras metrikas īpašnieku un patiesības avotu un pārskatīšanas grafiku. Turiet to vienas lapas apjomā. Fails docs/examples/metrics-charter-example.md šīs grāmatas papildu krātuvē parāda formu. Tik īsu hartu izlasa; hartu, kas izplešas līdz politikas dokumentam, neizlasa.
+**Metriku harta** ir īss, dzīvs dokuments, kas norāda metriku kopas mērķi, tās skaidros ne-mērķus (šeit pieder tēmas 1.1 atšķirība starp diagnostisko un vērtējošo), katras metrikas īpašnieku un patiesības avotu un pārskatīšanas grafiku. Turiet to vienas lapas apjomā. Fails [metriku-hartas-piemers.md](../piemeri/metriku-hartas-piemers.md) šīs grāmatas papildu krātuvē parāda formu. Tik īsu hartu izlasa; hartu, kas izplešas līdz politikas dokumentam, neizlasa.
 
 ### Piešķiriet katrai metrikai vārdā nosauktu īpašnieku, nevis komandu
 

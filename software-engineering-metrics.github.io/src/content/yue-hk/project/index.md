@@ -4,7 +4,7 @@
 
 ## 項目地圖
 
-- **本書：** 喺 `locales/` 下以四個語言地區版本出版；見 [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)。本版本，`en-gb-oxendict/topics/`（63 個檔案）、`en-gb-oxendict/front-matter/` 同第 9 部分附錄係人手撰寫嘅來源；`en-001`、`en-gb` 同 `en-us` 由佢衍生。
+- **本書：** 喺 `locales/` 下以多個語言地區版本出版；見 [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)。本版本，`en-gb-oxendict/topics/`（63 個檔案）、`en-gb-oxendict/front-matter/` 同第 9 部分附錄係人手撰寫嘅來源；`en-001`、`en-gb` 同 `en-us` 由佢衍生。
 - **真相來源：** 儲存庫根目錄嘅 `spec/`（唔發布到網站）。結構喺 `spec/structure.md` 宣告、寫作規則喺 `spec/conventions.md`、拼寫喺 `spec/oxford-spelling.md`。其他一切起嚟配合。
 - **工具：** `tools/localize.py` 衍生其他三個版本；`tools/gen_nav.py` 生成導覽；`tests/validate.py` 執行規格；`justfile` 將佢哋串埋。
 - **貢獻者指引：** 儲存庫根目錄嘅 [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md)，同[貢獻部分](../contributing/index.md)嘅指南。

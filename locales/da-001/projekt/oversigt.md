@@ -4,7 +4,7 @@ Projektdokumentation til bogen: hvordan den er sat sammen, hvordan den bygges og
 
 ## Kort over projektet
 
-- **Bogen:** udgivet i fire lokaliteter under `locales/`; se [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Denne lokalitet, `en-gb-oxendict/topics/` (63 filer), `en-gb-oxendict/front-matter/` og bilagene i del 9 er den håndskrevne kilde; `en-001`, `en-gb` og `en-us` udledes af den.
+- **Bogen:** udgivet i mange lokaliteter under `locales/`; se [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Denne lokalitet, `en-gb-oxendict/topics/` (63 filer), `en-gb-oxendict/front-matter/` og bilagene i del 9 er den håndskrevne kilde; `en-001`, `en-gb` og `en-us` udledes af den.
 - **Autoritativ kilde:** `spec/` i repositoriets rod (ikke udgivet på sitet). Strukturen er erklæret i `spec/structure.md`, skrivereglerne i `spec/conventions.md` og stavningen i `spec/oxford-spelling.md`. Alt andet bygges, så det passer.
 - **Værktøj:** `tools/localize.py` udleder de tre andre lokaliteter; `tools/gen_nav.py` genererer navigationen; `tests/validate.py` håndhæver specifikationen; `justfile` binder dem sammen.
 - **Vejledning til bidragydere:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) i repositoriets rod og vejledningerne i [afsnittet om bidrag](../bidrag/oversigt.md).

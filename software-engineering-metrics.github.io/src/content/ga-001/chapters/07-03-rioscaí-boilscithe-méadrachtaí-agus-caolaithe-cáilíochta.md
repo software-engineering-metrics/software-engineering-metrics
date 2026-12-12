@@ -20,7 +20,7 @@ D'fhoirne móra, carnann rioscaí an ábhair seo le scála ar bhealach ar cheart
 
 ### Athchalabraigh tairseacha rátaí teipe athraithe agus lochtanna a d'éalaigh d'obair atá trom ar intleacht shaorga
 
-San áit ar ghlac foireann nó réimse cóid le cúnamh intleachta saorga go trom, cuir rianú ualaithe de réir déine ábhar 2.4 agus ábhar 5.1 i bhfeidhm le híogaireacht mhéadaithe, ar a laghad go dtí go mbeidh dóthain fianaise tógtha ag d'eagraíocht (ábhar 7.2) chun a fhios a bheith agaibh an seasann an gaol stairiúil idir na méadrachtaí seo agus fíorriosca fós gan athrú d'obair chuidithe ag intleacht shaorga go sonrach. Caith leis an athchalabrú seo mar sheasamh sealadach chun fianaise a bhailiú, ní mar thoimhde bhuan, gan scrúdú i gceachtar treo.
+San áit ar ghlac foireann nó réimse cóid le cúnamh intleachta saorga go trom, cuir rianú ualaithe de réir déine ábhar 2.10 agus ábhar 5.1 i bhfeidhm le híogaireacht mhéadaithe, ar a laghad go dtí go mbeidh dóthain fianaise tógtha ag d'eagraíocht (ábhar 7.2) chun a fhios a bheith agaibh an seasann an gaol stairiúil idir na méadrachtaí seo agus fíorriosca fós gan athrú d'obair chuidithe ag intleacht shaorga go sonrach. Caith leis an athchalabrú seo mar sheasamh sealadach chun fianaise a bhailiú, ní mar thoimhde bhuan, gan scrúdú i gceachtar treo.
 
 ### Infheistigh go sonrach i gcumas braite a sheasann i gcoinne fhadhb "tá cuma cheart air"
 

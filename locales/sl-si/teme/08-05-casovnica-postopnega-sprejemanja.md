@@ -4,7 +4,7 @@
 
 Ta tema sklene del 8 in vsebino te knjige z vprašanjem, ki si ga verjetno
 zastavlja vsak bralec, ki je prišel do sem: glede na vse, kar knjiga obravnava,
-petinštirideset tem, ki zajemajo dostavo, izkušnjo razvijalcev, kakovost kode,
+sedeminštirideset tem, ki zajemajo dostavo, izkušnjo razvijalcev, kakovost kode,
 poslovne izide, zanesljivost, varnost in premik dobe UI, kje organizacija v
 resnici začne. Pošten odgovor te teme je: ne povsod hkrati. [Uvajanje velikega
 poka](https://en.wikipedia.org/wiki/Big_bang_adoption) celotnega obsega knjige, poskušano naenkrat, neposredno krši

@@ -4,7 +4,7 @@ Takardun aikin littafin: yadda aka haɗa shi, yadda ake gina shi da bincika shi,
 
 ## Taswirar aikin
 
-- **Littafin:** an buga shi a cikin locale huɗu a ƙarƙashin `locales/`; duba [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Wannan locale, `en-gb-oxendict/topics/` (fayiloli 63), `en-gb-oxendict/front-matter/`, da ƙarin bayanai a Sashe na 9 su ne tushen da aka rubuta da hannu; `en-001`, `en-gb`, da `en-us` an samo su daga gare shi.
+- **Littafin:** an buga shi a cikin locale da yawa a ƙarƙashin `locales/`; duba [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Wannan locale, `en-gb-oxendict/topics/` (fayiloli 63), `en-gb-oxendict/front-matter/`, da ƙarin bayanai a Sashe na 9 su ne tushen da aka rubuta da hannu; `en-001`, `en-gb`, da `en-us` an samo su daga gare shi.
 - **Tushen gaskiya:** `spec/` a tushen ma'ajiya (ba a buga shi a shafin ba). Ana bayyana tsari a `spec/structure.md`, ƙa'idodin rubutu a `spec/conventions.md`, da rubutun harafi a `spec/oxford-spelling.md`. Duk sauran an gina su don su dace.
 - **Kayan aiki:** `tools/localize.py` yana samo sauran locale uku; `tools/gen_nav.py` yana samar da jagora; `tests/validate.py` yana tilasta ƙayyadaddun; `justfile` yana haɗa su.
 - **Jagorar masu ba da gudunmawa:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) a tushen ma'ajiya, da jagororin da ke cikin [sashen gudunmawa](../contributing/index.md).

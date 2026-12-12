@@ -1,6 +1,6 @@
 # 9.4 Teimpléid
 
-Teimpléid le cóipeáil agus greamú do dhoiciméid athfhillteacha. Tá samplaí oibrithe, líonta isteach den chéad dá cheann in [`docs/examples/`](../samplaí/forbhreathnú.md).
+Teimpléid le cóipeáil agus greamú do dhoiciméid athfhillteacha. Tá samplaí oibrithe, líonta isteach den chéad dá cheann in [`samplaí/`](../samplaí/forbhreathnú.md).
 
 ## Teimpléad cairte méadrachtaí
 

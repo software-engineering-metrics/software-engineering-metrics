@@ -1,6 +1,6 @@
 # 9.4 Šablonai
 
-Kopijuojami šablonai pasikartojantiems dokumentams. Išplėtoti, užpildyti pirmųjų dviejų pavyzdžiai yra [`docs/examples/`](../pavyzdziai/apzvalga.md).
+Kopijuojami šablonai pasikartojantiems dokumentams. Išplėtoti, užpildyti pirmųjų dviejų pavyzdžiai yra [`pavyzdziai/`](../pavyzdziai/apzvalga.md).
 
 ## Metrikų chartijos šablonas
 

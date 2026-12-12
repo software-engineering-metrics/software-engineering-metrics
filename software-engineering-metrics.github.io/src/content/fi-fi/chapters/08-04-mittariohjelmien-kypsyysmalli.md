@@ -31,7 +31,7 @@ kirjan aihe kerrallaan tarjoamia kypsyystarkistuksia. Suuryritykset, jotka
 vertailevat mittarien kypsyyttä liiketoimintayksiköiden välillä, ja
 julkishallinto, joka raportoi ohjelman kypsyyttä valvontaelimille, hyötyvät
 molemmat tästä yhdestä, läpileikkaavasta arvioinnista sen sijaan, että niiden
-pitäisi itse yhdistää neljäkymmentäviisi erillistä aihetason kypsyyslukemaa
+pitäisi itse yhdistää neljäkymmentäseitsemän erillistä aihetason kypsyyslukemaa
 johdonmukaiseksi kokonaiskuvaksi.
 
 ## Keskeiset periaatteet

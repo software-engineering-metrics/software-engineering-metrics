@@ -20,7 +20,7 @@ Pour les organisations d'entreprise et gouvernementales, la gouvernance porte un
 
 ### Écrivez une charte des métriques pour chaque ensemble de métriques qui traverse une frontière d'équipe
 
-Une **charte des métriques** est un document court et vivant qui énonce l'objectif d'un ensemble de métriques, ses non-objectifs explicites (la distinction diagnostique-contre-évaluative du sujet 1.1 a sa place ici), le propriétaire et la source de vérité de chaque métrique, et une cadence de revue. Gardez-la à une page. Le fichier docs/examples/metrics-charter-example.md dans le dépôt compagnon de ce livre montre la forme. Une charte aussi courte est lue ; une charte qui s'étend en document de politique ne l'est pas.
+Une **charte des métriques** est un document court et vivant qui énonce l'objectif d'un ensemble de métriques, ses non-objectifs explicites (la distinction diagnostique-contre-évaluative du sujet 1.1 a sa place ici), le propriétaire et la source de vérité de chaque métrique, et une cadence de revue. Gardez-la à une page. Le fichier [exemple-charte-de-métriques.md](../exemples/exemple-charte-de-métriques.md) dans le dépôt compagnon de ce livre montre la forme. Une charte aussi courte est lue ; une charte qui s'étend en document de politique ne l'est pas.
 
 ### Assignez un propriétaire nommé à chaque métrique, pas une équipe
 

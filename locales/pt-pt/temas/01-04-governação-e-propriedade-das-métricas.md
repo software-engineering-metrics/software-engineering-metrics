@@ -20,7 +20,7 @@ Para organizações empresariais e governamentais, a governação carrega um pes
 
 ### Escrever uma carta de métricas para todo o conjunto de métricas que atravesse uma fronteira de equipa
 
-Uma **carta de métricas** é um documento curto e vivo que declara o propósito de um conjunto de métricas, os seus não-objetivos explícitos (a distinção diagnóstica-versus-avaliativa do tema 1.1 pertence aqui), o dono e a fonte da verdade de cada métrica, e uma cadência de revisão. Mantenha-a numa página. O ficheiro docs/examples/metrics-charter-example.md no repositório companheiro deste livro mostra a forma. Uma carta tão curta é lida; uma carta que se expande para um documento de política não é.
+Uma **carta de métricas** é um documento curto e vivo que declara o propósito de um conjunto de métricas, os seus não-objetivos explícitos (a distinção diagnóstica-versus-avaliativa do tema 1.1 pertence aqui), o dono e a fonte da verdade de cada métrica, e uma cadência de revisão. Mantenha-a numa página. O ficheiro [exemplo-de-carta-de-metricas.md](../exemplos/exemplo-de-carta-de-metricas.md) no repositório companheiro deste livro mostra a forma. Uma carta tão curta é lida; uma carta que se expande para um documento de política não é.
 
 ### Atribuir um dono nomeado a cada métrica, não a uma equipa
 

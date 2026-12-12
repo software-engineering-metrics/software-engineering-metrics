@@ -92,7 +92,7 @@ Bendra nuosavybės kaina maža: šiems penkiems matams nereikia jokio naujo inst
 - **Taktinio laiko nustatymas iš dabartinių pajėgumų, o ne iš tikros kliento paklausos:** sugriauna metrikos paskirtį, kuri yra atskleisti spragą tarp paklausos ir pajėgumų, o ne patvirtinti bet kokį jau esantį tempą.
 - **Klasikinių Lean metrikų traktavimas kaip pasenusių, kai priimta programinei įrangai specifinė sistema:** atmeta patikimą, įrodymais pagrįstą tiltą į procesų tobulinimo patirtį, kuri jau gali egzistuoti organizacijoje.
 - **Esamos Lean Six Sigma programos kitur organizacijoje ignoravimas:** atsisako finansavimo, patirties ir institucinio patikimumo, kurį galėtų atrakinti pristatymo metrikų pergalvojimas bendra kalba.
-- **%C/A pateikimas nesuporuojant jo su srauto greičiu:** leidžia augančiam pralaidumo skaičiui paslėpti krentantį pakartotinio darbo dažnį, ta pati apsauginės tvoros spraga, nuo kurios ši knyga įspėja visur.
+- **%C/A pateikimas nesuporuojant jo su srauto greičiu:** leidžia augančiam pralaidumo skaičiui paslėpti augantį pakartotinio darbo dažnį, ta pati apsauginės tvoros spraga, nuo kurios ši knyga įspėja visur.
 
 ## Brandos modelis
 

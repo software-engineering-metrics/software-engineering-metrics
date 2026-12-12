@@ -92,7 +92,7 @@ Ukupni trošak vlasništva je nizak: ovih pet metrika ne traže novu instrumenta
 - **Postavljanje takt timea iz trenutnog kapaciteta umjesto stvarne potražnje kupaca:** poništava svrhu metrike, a to je otkriti jaz između potražnje i kapaciteta, a ne potvrditi koji god tempo već postoji.
 - **Tretiranje klasičnih Lean metrika kao zastarjelih nakon usvajanja softverski specifičnog okvira:** odbacuje vjerodostojan, dokazima potkrijepljen most prema stručnosti poboljšanja procesa koja već može postojati u organizaciji.
 - **Ignoriranje postojećeg Lean Six Sigma programa drugdje u organizaciji:** gubi financiranje, stručnost i institucionalni kredibilitet koje bi preoblikovanje metrika isporuke u zajednički jezik moglo otključati.
-- **Izvještavanje %C/A bez uparivanja s brzinom toka:** dopušta da rastući broj propusnosti sakrije padajuću stopu ponovnog rada, isti jaz zaštitne ograde protiv kojeg ova knjiga upozorava kroz cijelo vrijeme.
+- **Izvještavanje %C/A bez uparivanja s brzinom toka:** dopušta da rastući broj propusnosti sakrije rastuću stopu ponovnog rada, isti jaz zaštitne ograde protiv kojeg ova knjiga upozorava kroz cijelo vrijeme.
 
 ## Model zrelosti
 

@@ -92,7 +92,7 @@ Omistamisen kokonaiskustannus (TCO) on matala: nämä viisi mittaria eivät vaad
 - **Taktiajan asettaminen nykykapasiteetista todellisen asiakaskysynnän sijaan:** romuttaa mittarin tarkoituksen, joka on paljastaa kuilu kysynnän ja kapasiteetin välillä, ei vahvistaa jo olemassa olevaa tahtia.
 - **Klassisten Lean-mittarien kohteleminen vanhentuneina kun ohjelmistokohtainen viitekehys on otettu käyttöön:** hylkää uskottavan, näyttöön perustuvan sillan prosessiparannusosaamiseen, joka voi jo olla organisaatiossa.
 - **Organisaation muualla olevan Lean Six Sigma -ohjelman sivuuttaminen:** menettää rahoituksen, osaamisen ja institutionaalisen uskottavuuden, jonka toimitusmittarien uudelleenkehystäminen jaetulla kielellä voisi avata.
-- **%C/A:n raportointi ilman pariutusta flow-nopeuden kanssa:** antaa nousevan läpivirtausluvun piilottaa laskevan uudelleentyöstöosuuden, sama suojakaideaukko, jota tämä kirja varoittaa läpi kirjan.
+- **%C/A:n raportointi ilman pariutusta flow-nopeuden kanssa:** antaa nousevan läpivirtausluvun piilottaa nousevan uudelleentyöstöosuuden, sama suojakaideaukko, jota tämä kirja varoittaa läpi kirjan.
 
 ## Kypsyysmalli
 

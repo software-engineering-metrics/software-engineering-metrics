@@ -5,7 +5,7 @@
 
 ## خريطة المشروع
 
-- **الكتاب:** منشور بأربع محليات تحت `locales/`؛ انظر
+- **الكتاب:** منشور بمحليات عديدة تحت `locales/`؛ انظر
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   هذه المحلية، `en-gb-oxendict/topics/` (63 ملفًا)، و`en-gb-oxendict/front-matter/`،
   وملاحق الجزء 9 هي المصدر المكتوب يدويًا؛ أما `en-001` و`en-gb` و`en-us`

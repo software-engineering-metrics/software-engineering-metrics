@@ -4,7 +4,7 @@
 
 ## Карта на проекта
 
-- **Книгата:** публикувана в четири локала под `locales/`; вижте [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Този локал, `en-gb-oxendict/topics/` (63 файла), `en-gb-oxendict/front-matter/` и приложенията в част 9 са ръчно написаният източник; `en-001`, `en-gb` и `en-us` се извеждат от него.
+- **Книгата:** публикувана в много локали под `locales/`; вижте [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Този локал, `en-gb-oxendict/topics/` (63 файла), `en-gb-oxendict/front-matter/` и приложенията в част 9 са ръчно написаният източник; `en-001`, `en-gb` и `en-us` се извеждат от него.
 - **Източник на истината:** `spec/` в корена на хранилището (не се публикува в сайта). Структурата е описана в `spec/structure.md`, правилата за писане в `spec/conventions.md`, а правописът в `spec/oxford-spelling.md`. Всичко останало е изградено да съвпада с тях.
 - **Инструменти:** `tools/localize.py` извежда другите три локала; `tools/gen_nav.py` генерира навигацията; `tests/validate.py` налага спецификацията; `justfile` ги свързва.
 - **Насоки за сътрудници:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) в корена на хранилището и ръководствата в [раздела за принос](../contributing/index.md).

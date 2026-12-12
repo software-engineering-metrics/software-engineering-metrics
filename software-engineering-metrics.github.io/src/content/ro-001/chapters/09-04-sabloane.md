@@ -1,7 +1,7 @@
 # 9.4 Șabloane
 
 Șabloane de copiat pentru documente recurente. Exemple lucrate și completate
-pentru primele două se găsesc în [`docs/examples/`](../examples/index.md).
+pentru primele două se găsesc în [`exemple/`](../examples/index.md).
 
 ## Șablon de cartă a metricilor
 

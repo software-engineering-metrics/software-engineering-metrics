@@ -20,7 +20,7 @@ Für Konzerne und Behörden trägt Governance zusätzliches Gewicht, weil Metrik
 
 ### Für jeden Metrik-Satz, der eine Teamgrenze überschreitet, einen Metrik-Charter schreiben
 
-Ein **Metrik-Charter** ist ein kurzes, lebendiges Dokument, das den Zweck eines Metrik-Satzes, seine expliziten Nicht-Ziele (die Unterscheidung zwischen diagnostisch und bewertend aus Thema 1.1 gehört hierher), die Eigentümerin oder den Eigentümer und die Quelle der Wahrheit jeder Metrik sowie einen Überprüfungsrhythmus festhält. Es sollte auf einer Seite bleiben. Die Datei docs/examples/metrics-charter-example.md im Begleit-Repository dieses Buches zeigt die Form. Ein so kurzer Charter wird gelesen; ein Charter, der zu einem Richtliniendokument aufgebläht wird, nicht.
+Ein **Metrik-Charter** ist ein kurzes, lebendiges Dokument, das den Zweck eines Metrik-Satzes, seine expliziten Nicht-Ziele (die Unterscheidung zwischen diagnostisch und bewertend aus Thema 1.1 gehört hierher), die Eigentümerin oder den Eigentümer und die Quelle der Wahrheit jeder Metrik sowie einen Überprüfungsrhythmus festhält. Es sollte auf einer Seite bleiben. Die Datei [beispiel-metrik-charta.md](../examples/metrics-charter-example.md) im Begleit-Repository dieses Buches zeigt die Form. Ein so kurzer Charter wird gelesen; ein Charter, der zu einem Richtliniendokument aufgebläht wird, nicht.
 
 ### Jeder Metrik eine benannte Person zuweisen, kein Team
 

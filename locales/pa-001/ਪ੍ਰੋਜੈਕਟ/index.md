@@ -5,7 +5,7 @@
 
 ## ਪ੍ਰੋਜੈਕਟ ਦਾ ਨਕਸ਼ਾ
 
-- **ਕਿਤਾਬ:** `locales/` ਹੇਠ ਚਾਰ locales ਵਿੱਚ ਛਪੀ; ਦੇਖੋ
+- **ਕਿਤਾਬ:** `locales/` ਹੇਠ ਕਈ locales ਵਿੱਚ ਛਪੀ; ਦੇਖੋ
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)।
   ਇਹ locale, `en-gb-oxendict/topics/` (63 ਫ਼ਾਈਲਾਂ), `en-gb-oxendict/front-matter/`,
   ਅਤੇ ਭਾਗ 9 ਦੇ ਅੰਤਿਕੇ ਹੱਥੀਂ-ਲਿਖਿਆ ਸਰੋਤ; `en-001`, `en-gb`, ਅਤੇ `en-us` ਇਸ ਤੋਂ

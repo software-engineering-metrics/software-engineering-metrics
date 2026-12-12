@@ -5,7 +5,7 @@
 
 ## แผนที่ของโครงการ
 
-- **หนังสือ:** เผยแพร่ในสี่ locale ภายใต้ `locales/` ดู
+- **หนังสือ:** เผยแพร่ในหลาย locale ภายใต้ `locales/` ดู
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)
   locale นี้ คือ `en-gb-oxendict/topics/` (63 ไฟล์) `en-gb-oxendict/front-matter/`
   และภาคผนวกในส่วนที่ 9 เป็นต้นฉบับที่เขียนด้วยมือ ส่วน `en-001`

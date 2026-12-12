@@ -20,7 +20,7 @@ Za velike timove rizici ove teme pojačavaju se s opsegom na način koji bi treb
 
 ### Rekalibrirajte pragove stope neuspjeha promjena i pobjeglih grešaka za rad s mnogo umjetne inteligencije
 
-Gdje je tim ili područje koda intenzivno usvojilo asistenciju umjetne inteligencije, primijenite praćenje ponderirano ozbiljnošću iz tema 2.4 i 5.1 s pojačanom osjetljivošću, barem dok vaša organizacija ne izgradi dovoljno dokaza (tema 7.2) da zna vrijedi li povijesni odnos između tih metrika i stvarnog rizika nepromijenjen za rad uz pomoć umjetne inteligencije specifično. Tretirajte tu rekalibraciju kao privremeno držanje za prikupljanje dokaza, a ne trajnu, neispitanu pretpostavku u bilo kojem smjeru.
+Gdje je tim ili područje koda intenzivno usvojilo asistenciju umjetne inteligencije, primijenite praćenje ponderirano ozbiljnošću iz tema 2.10 i 5.1 s pojačanom osjetljivošću, barem dok vaša organizacija ne izgradi dovoljno dokaza (tema 7.2) da zna vrijedi li povijesni odnos između tih metrika i stvarnog rizika nepromijenjen za rad uz pomoć umjetne inteligencije specifično. Tretirajte tu rekalibraciju kao privremeno držanje za prikupljanje dokaza, a ne trajnu, neispitanu pretpostavku u bilo kojem smjeru.
 
 ### Uložite specifično u sposobnost otkrivanja koja se opire problemu "izgleda ispravno"
 

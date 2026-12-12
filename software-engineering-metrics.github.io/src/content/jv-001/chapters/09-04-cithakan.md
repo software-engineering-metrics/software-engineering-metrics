@@ -1,6 +1,6 @@
 # 9.4 Cithakan
 
-Cithakan salin-tempel kanggo dokumen sing bola-bali. Conto lengkap sing wis diisi saka rong cithakan pisanan ana ing [`docs/examples/`](../examples/index.md).
+Cithakan salin-tempel kanggo dokumen sing bola-bali. Conto lengkap sing wis diisi saka rong cithakan pisanan ana ing [`conto/`](../examples/index.md).
 
 ## Cithakan piagam metrik
 

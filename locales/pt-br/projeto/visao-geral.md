@@ -4,7 +4,7 @@ Documentação do projeto deste livro: como está montado, como o construir e ve
 
 ## Mapa do projeto
 
-- **O livro:** publicado em quatro locales em `locales/`; veja
+- **O livro:** publicado em muitos locales em `locales/`; veja
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Este locale, `en-gb-oxendict/topics/` (63 arquivos), `en-gb-oxendict/front-matter/` e os apêndices da Parte 9 são a fonte escrita à mão;
   `en-001`, `en-gb` e `en-us` derivam dela.

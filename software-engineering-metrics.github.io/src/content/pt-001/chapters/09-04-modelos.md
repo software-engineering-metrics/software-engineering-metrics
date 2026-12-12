@@ -1,6 +1,6 @@
 # 9.4 Modelos
 
-Modelos para copiar e colar para documentos recorrentes. Exemplos trabalhados e preenchidos dos dois primeiros vivem em `docs/examples/`.
+Modelos para copiar e colar para documentos recorrentes. Exemplos trabalhados e preenchidos dos dois primeiros vivem em [`exemplos/`](../examples/index.md).
 
 ## Modelo de carta de métricas
 

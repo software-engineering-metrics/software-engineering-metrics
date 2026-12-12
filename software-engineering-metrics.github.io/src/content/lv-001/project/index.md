@@ -4,7 +4,7 @@ Grāmatas projekta dokumentācija: kā tā ir salikta, kā to būvēt un pārbau
 
 ## Projekta karte
 
-- **Grāmata:** publicēta četrās lokalizācijās zem `locales/`; skatiet [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Šī lokalizācija, `en-gb-oxendict/topics/` (63 faili), `en-gb-oxendict/front-matter/` un pielikumi 9. daļā ir ar roku rakstītais avots; `en-001`, `en-gb` un `en-us` ir atvasināti no tā.
+- **Grāmata:** publicēta daudzās lokalizācijās zem `locales/`; skatiet [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Šī lokalizācija, `en-gb-oxendict/topics/` (63 faili), `en-gb-oxendict/front-matter/` un pielikumi 9. daļā ir ar roku rakstītais avots; `en-001`, `en-gb` un `en-us` ir atvasināti no tā.
 - **Patiesības avots:** `spec/` repozitorija saknē (netiek publicēts vietnē). Struktūra ir deklarēta `spec/structure.md`, rakstīšanas noteikumi `spec/conventions.md` un pareizrakstība `spec/oxford-spelling.md`. Viss pārējais tiek būvēts, lai atbilstu.
 - **Rīki:** `tools/localize.py` atvasina pārējās trīs lokalizācijas; `tools/gen_nav.py` ģenerē navigāciju; `tests/validate.py` nodrošina specifikāciju; `justfile` tos sasaista.
 - **Norādījumi līdzdalībniekiem:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) repozitorija saknē un ceļveži [līdzdalības sadaļā](../contributing/index.md).

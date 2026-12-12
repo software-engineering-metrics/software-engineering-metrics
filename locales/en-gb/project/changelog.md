@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Fixed errors in the English source and in the translations that carried them: the change failure rate reference in topic 7.3 now points to topic 2.10; topic 2.8 warns of hiding a rising rework rate; topics 8.4 and 8.5 count forty-seven topics; a doubled word in topic 8.5 and a wrong article in topic 6.1 are gone; the examples paths in topics 1.4 and 9.4 are now working links; and the project page no longer says there are only four locales.
 - Added the Cantonese locales `yue-hk` (Hong Kong) and `yue-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Wu Chinese locales `wuu-cn` (China) and `wuu-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Tagalog locales `tl-ph` (Philippines) and `tl-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.

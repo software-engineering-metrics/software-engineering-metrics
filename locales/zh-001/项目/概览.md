@@ -4,7 +4,7 @@
 
 ## 项目地图
 
-- **书：**以四个语言区域（locale）发布在 `locales/` 下；参见
+- **书：**以多个语言区域（locale）发布在 `locales/` 下；参见
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)。
   该语言区域 `en-gb-oxendict/topics/`（63 个文件）、`en-gb-oxendict/front-matter/` 以及第 9 部分的附录是手写的源头；
   `en-001`、`en-gb` 和 `en-us` 由它派生。

@@ -262,7 +262,7 @@ interfunzionale.
   fa perdere finanziamenti, competenze e credibilità istituzionale che il
   reinquadrare le metriche di consegna in un linguaggio condiviso potrebbe sbloccare.
 - **Riportare la %C/A senza abbinarla alla Flow Velocity:** permette a un numero di
-  throughput in crescita di nascondere un tasso di rifacimento in calo, la stessa
+  throughput in crescita di nascondere un tasso di rifacimento in crescita, la stessa
   lacuna di guardrail da cui questo libro mette in guardia ovunque.
 
 ## Modello di maturità

@@ -20,7 +20,7 @@ För stora team ackumuleras det här ämnets risker med skala på ett sätt som 
 
 ### Omkalibrera ändringsfelfrekvens- och läckt-defekt-tröskelvärden för AI-tungt arbete
 
-Där ett team eller kodområde har antagit AI-assistans tungt, tillämpa ämne 2.4:s och ämne 5.1:s allvarlighetsviktade spårning med höjd känslighet, åtminstone tills er organisation har byggt nog bevis (ämne 7.2) för att veta om det historiska förhållandet mellan de här mätetalen och genuin risk fortfarande håller oförändrat för AI-assisterat arbete specifikt. Behandla den här omkalibreringen som en tillfällig, bevisinsamlande hållning, inte ett permanent, oundersökt antagande i endera riktningen.
+Där ett team eller kodområde har antagit AI-assistans tungt, tillämpa ämne 2.10:s och ämne 5.1:s allvarlighetsviktade spårning med höjd känslighet, åtminstone tills er organisation har byggt nog bevis (ämne 7.2) för att veta om det historiska förhållandet mellan de här mätetalen och genuin risk fortfarande håller oförändrat för AI-assisterat arbete specifikt. Behandla den här omkalibreringen som en tillfällig, bevisinsamlande hållning, inte ett permanent, oundersökt antagande i endera riktningen.
 
 ### Investera specifikt i upptäckningsförmåga som motstår "ser korrekt ut"-problemet
 

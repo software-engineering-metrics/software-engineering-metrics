@@ -4,7 +4,7 @@
 
 ## परियोजना के नक्शा
 
-- **किताब:** `locales/` के नीचे चार लोकेल में छपल; [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md) देखीं। ई लोकेल, `en-gb-oxendict/topics/` (63 फाइल), `en-gb-oxendict/front-matter/` आ भाग 9 के परिशिष्ट हाथ से लिखल स्रोत हईं; `en-001`, `en-gb` आ `en-us` ओकरा से बनेलें।
+- **किताब:** `locales/` के नीचे कई लोकेल में छपल; [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md) देखीं। ई लोकेल, `en-gb-oxendict/topics/` (63 फाइल), `en-gb-oxendict/front-matter/` आ भाग 9 के परिशिष्ट हाथ से लिखल स्रोत हईं; `en-001`, `en-gb` आ `en-us` ओकरा से बनेलें।
 - **सच के स्रोत:** ढाँचा `spec/structure.md` में घोषित बा, लेखन नियम `spec/conventions.md` में, आ वर्तनी `spec/oxford-spelling.md` में। बाकी सब ओकरा से मिलावे खातिर बनल बा।
 - **औजार:** `tools/localize.py` बाकी तीन लोकेल बनावेला; `tools/gen_nav.py` नेविगेशन बनावेला; `tests/validate.py` विनिर्देश लागू करेला; `justfile` इनका के जोड़ेला।
 - **योगदानकर्ता मार्गदर्शन:** भंडार के जड़ में [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) आ [योगदान खंड](../contributing/index.md) के गाइड।

@@ -23,7 +23,7 @@ For big team, dis gathered model give leadership one single, honest instrument f
 self-assessment, different from and complement to di topik-by-topik maturity check wey dis book
 provide throughout. Enterprise organization wey dey compare metrics maturity across business
 unit, and gofament organization wey dey report programme maturity to oversight body, both
-benefit from dis single, cross-cutting assessment instead of need to join forty-five separate
+benefit from dis single, cross-cutting assessment instead of need to join forty-seven separate
 topik-level maturity reading into coherent overall picture by demsef.
 
 ## Main prinsipol dem

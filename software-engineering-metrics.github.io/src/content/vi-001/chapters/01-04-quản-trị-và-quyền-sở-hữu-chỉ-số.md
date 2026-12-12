@@ -48,7 +48,7 @@ cùng một ý nghĩa năm năm nữa như hôm nay.
 Một **hiến chương chỉ số (metrics charter)** là một tài liệu ngắn, sống, nêu mục đích
 của một bộ chỉ số, các phi-mục-tiêu tường minh (sự phân biệt chẩn đoán-so-với-đánh-giá
 của chủ đề 1.1 thuộc về đây), chủ sở hữu và nguồn sự thật của từng chỉ số, và một nhịp
-rà soát. Hãy giữ nó trong một trang. Tệp docs/examples/metrics-charter-example.md
+rà soát. Hãy giữ nó trong một trang. Tệp [hiến-chương-chỉ-số-ví-dụ.md](../examples/metrics-charter-example.md)
 trong kho đi kèm của cuốn sách này cho thấy hình dạng. Một hiến chương ngắn như vậy
 được đọc; một hiến chương lan thành tài liệu chính sách thì không.
 

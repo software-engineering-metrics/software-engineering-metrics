@@ -59,7 +59,7 @@ propósito de un conjunto de métricas, sus no objetivos explícitos (aquí
 pertenece la distinción entre diagnóstico y evaluación del tema 1.1), el
 dueño y la fuente de verdad de cada métrica, y una cadencia de revisión.
 Mantenla en una página. El archivo
-docs/examples/metrics-charter-example.md del repositorio complementario de
+[ejemplo-carta-de-métricas.md](../examples/metrics-charter-example.md) del repositorio complementario de
 este libro muestra la forma. Una carta tan breve se lee; una carta que se
 extiende hasta convertirse en un documento de políticas no.
 

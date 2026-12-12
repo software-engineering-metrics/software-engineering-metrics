@@ -66,7 +66,7 @@ pryder peirianneg uniongyrchol.
 ### Ailgalibrwch drothwyon cyfradd methiant newid a diffygion dianc ar gyfer gwaith trwm-AI
 
 Lle mae tîm neu ardal god wedi mabwysiadu cymorth AI'n drwm,
-cymhwyswch olrhain wedi'i bwysoli-yn-ôl-difrifoldeb pwnc 2.4 a
+cymhwyswch olrhain wedi'i bwysoli-yn-ôl-difrifoldeb pwnc 2.10 a
 phwnc 5.1 â sensitifrwydd uwch, o leiaf hyd nes bod eich sefydliad
 wedi adeiladu digon o dystiolaeth (pwnc 7.2) i wybod a yw'r berthynas
 hanesyddol rhwng y metrigau hyn a risg wirioneddol yn dal i sefyll

@@ -56,7 +56,7 @@ O **cartă a metricilor** este un document scurt și viu care precizează scopul
 unui set de metrici, non-obiectivele lui explicite (aici își are locul
 distincția diagnostic versus evaluativ din subiectul 1.1), responsabilul și
 sursa de adevăr ale fiecărei metrici și o cadență de revizuire. Păstreaz-o la o
-pagină. Fișierul docs/examples/metrics-charter-example.md din depozitul
+pagină. Fișierul [exemplu-carta-metrici.md](../exemple/exemplu-carta-metrici.md) din depozitul
 însoțitor al acestei cărți arată forma. O cartă atât de scurtă este citită; o
 cartă care se întinde până la un document de politici nu este.
 

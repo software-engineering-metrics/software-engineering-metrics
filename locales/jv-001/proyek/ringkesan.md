@@ -4,7 +4,7 @@ Dokumentasi proyek kanggo buku: kepriye disusun, kepriye mbangun lan mriksa, lan
 
 ## Peta proyek
 
-- **Buku:** diterbitake ing papat locale ing sangisore `locales/`; deleng [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Locale iki, `en-gb-oxendict/topics/` (63 file), `en-gb-oxendict/front-matter/`, lan lampiran ing Bagian 9 yaiku sumber sing ditulis kanthi tangan; `en-001`, `en-gb`, lan `en-us` diturunake saka iku.
+- **Buku:** diterbitake ing akeh locale ing sangisore `locales/`; deleng [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Locale iki, `en-gb-oxendict/topics/` (63 file), `en-gb-oxendict/front-matter/`, lan lampiran ing Bagian 9 yaiku sumber sing ditulis kanthi tangan; `en-001`, `en-gb`, lan `en-us` diturunake saka iku.
 - **Sumber bebener:** `spec/` ing root repositori (ora diterbitake menyang situs). Struktur dinyatakake ing `spec/structure.md`, aturan nulis ing `spec/conventions.md`, lan ejaan ing `spec/oxford-spelling.md`. Kabeh liyane dibangun supaya cocog.
 - **Piranti:** `tools/localize.py` nurunake telung locale liyane; `tools/gen_nav.py` nggawe navigasi; `tests/validate.py` negakake spec; `justfile` nyambungake kabeh.
 - **Pituduh kontributor:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) ing root repositori, lan pituduh ing [bagean nyumbang](../sumbangan/ringkesan.md).

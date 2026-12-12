@@ -4,7 +4,7 @@
 
 ## परियोजना का मानचित्र
 
-- **पुस्तक:** `locales/` के अंतर्गत चार लोकेल में प्रकाशित; देखें
+- **पुस्तक:** `locales/` के अंतर्गत कई लोकेल में प्रकाशित; देखें
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)।
   यह लोकेल, `en-gb-oxendict/topics/` (63 फ़ाइलें), `en-gb-oxendict/front-matter/` और भाग 9 के परिशिष्ट हाथ से लिखा स्रोत हैं; `en-001`,
   `en-gb` और `en-us` इससे व्युत्पन्न हैं।

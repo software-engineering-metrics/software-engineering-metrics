@@ -92,7 +92,7 @@ Jumla ya gharama ya umiliki ni ndogo: vipimo hivi vitano havihitaji upimaji mpya
 - **Kuweka muda wa takt kutoka uwezo wa sasa badala ya mahitaji halisi ya wateja:** hushinda madhumuni ya kipimo, ambayo ni kufichua pengo kati ya mahitaji na uwezo, si kuthibitisha kasi yoyote iliyopo tayari.
 - **Kuchukulia vipimo vya kawaida vya Lean kama vilivyopitwa na wakati mara mfumo mahususi wa programu unapopokelewa:** hutupa daraja linaloaminika, lenye ushahidi kwa utaalamu wa uboreshaji wa mchakato ambao huenda tayari upo katika shirika.
 - **Kupuuza programu iliyopo ya Lean Six Sigma kwingineko katika shirika:** hupoteza ufadhili, utaalamu, na uaminifu wa kitaasisi ambao kuweka upya vipimo vya utoaji katika lugha ya pamoja kungefungua.
-- **Kuripoti %C/A bila kuioanisha na kasi ya mtiririko:** huruhusu namba inayopanda ya upitishaji ifiche kiwango kinachoshuka cha kazi ya kurudia, pengo lilelile la kizuizi ambalo kitabu hiki kinaonya dhidi yake kote.
+- **Kuripoti %C/A bila kuioanisha na kasi ya mtiririko:** huruhusu namba inayopanda ya upitishaji ifiche kiwango kinachopanda cha kazi ya kurudia, pengo lilelile la kizuizi ambalo kitabu hiki kinaonya dhidi yake kote.
 
 ## Kielelezo cha ukomavu
 

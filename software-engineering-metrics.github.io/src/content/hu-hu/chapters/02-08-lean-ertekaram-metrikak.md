@@ -245,7 +245,7 @@ egy funkciók közötti félreértést.
   hagyása:** elveszíti a finanszírozást, a szakértelmet és az intézményi hitelességet,
   amelyet a szállítási metrikák közös nyelven való átkeretezése megnyithatna.
 - **A %C/A jelentése a flow-sebességgel való párosítás nélkül:** lehetővé teszi, hogy
-  az emelkedő átbocsátási szám elrejtse az eső újramunka-arányt, ugyanaz a
+  az emelkedő átbocsátási szám elrejtse az emelkedő újramunka-arányt, ugyanaz a
   védőkorlát-hiány, amelytől a könyv végig óv.
 
 ## Érettségi modell

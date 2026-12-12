@@ -92,7 +92,7 @@ Omamise kogukulu on väike: need viis mõõdikut ei vaja uut instrumenteerimist 
 - **Takti aja seadmine praegusest võimsusest, mitte päris klientide nõudlusest:** nurjab mõõdiku eesmärgi, mis on paljastada lõhe nõudluse ja võimsuse vahel, mitte kinnitada juba olemasolevat tempot.
 - **Klassikaliste Lean mõõdikute käsitlemine iganenuna pärast tarkvaraspetsiifilise raamistiku omaksvõttu:** viskab ära usaldusväärse tõendipõhise silla protsessiparenduse oskusteabe juurde, mis võib organisatsioonis juba olemas olla.
 - **Mujal organisatsioonis olemasoleva Lean Six Sigma programmi eiramine:** loovutab rahastuse, oskusteabe ja institutsionaalse usaldusväärsuse, mille tarnemõõdikute ümberraamimine ühises keeles võiks avada.
-- **%C/A esitamine ilma seda voo kiirusega paaritamata:** laseb kasvaval läbilaskevõime numbril varjata langevat ümbertegemise määra, sama kaitsemõõdiku lünk, mille eest see raamat kogu aeg hoiatab.
+- **%C/A esitamine ilma seda voo kiirusega paaritamata:** laseb kasvaval läbilaskevõime numbril varjata kasvavat ümbertegemise määra, sama kaitsemõõdiku lünk, mille eest see raamat kogu aeg hoiatab.
 
 ## Küpsusmudel
 

@@ -4,7 +4,7 @@
 
 Questo argomento chiude la Parte 8, e il contenuto sostanziale di questo libro, con la
 domanda che ogni lettore arrivato fin qui si sta probabilmente ponendo: dato tutto ciò
-che questo libro tratta, quarantacinque argomenti su consegna, esperienza degli
+che questo libro tratta, quarantasette argomenti su consegna, esperienza degli
 sviluppatori, qualità del codice, risultati di business, affidabilità, sicurezza e
 cambiamento dell'era dell'IA, da dove comincia davvero un'organizzazione? La risposta
 onesta che questo argomento dà è: non da tutte le parti insieme. Una diffusione

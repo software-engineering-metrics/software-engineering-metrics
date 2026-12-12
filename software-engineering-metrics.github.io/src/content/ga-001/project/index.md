@@ -6,7 +6,7 @@ féach [clár na n-ábhar](../index.md).
 
 ## Léarscáil an tionscadail
 
-- **An leabhar:** foilsithe i gceithre lógchaighdeán faoi `locales/`; féach
+- **An leabhar:** foilsithe i go leor lógchaighdeán faoi `locales/`; féach
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Is iad `en-gb-oxendict/topics/` (63 comhad), `en-gb-oxendict/front-matter/`,
   agus na haguisíní i gCuid 9 an fhoinse a scríobhtar de láimh; díorthaítear

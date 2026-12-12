@@ -20,7 +20,7 @@ Għal timijiet kbar, ir-riskji ta' dan is-suġġett jiżdiedu mal-iskala b'mod l
 
 ### Ikkalibra mill-ġdid il-limiti tar-rata tal-falliment tal-bidliet u tad-difetti li jaħarbu għax-xogħol b'ħafna AI
 
-Fejn tim jew qasam tal-kodiċi adotta l-għajnuna tal-AI bil-qawwa, applika t-traċċar ippeżat skont is-severità tas-suġġett 2.4 u tas-suġġett 5.1 b'sensittività mtejba, mill-inqas sakemm l-organizzazzjoni tiegħek tkun bniet biżżejjed evidenza (suġġett 7.2) biex tkun taf jekk ir-relazzjoni storika bejn dawn il-metriki u r-riskju ġenwin għadhiex tgħodd mingħajr bidla għax-xogħol assistit mill-AI speċifikament. Ittratta din il-kalibrazzjoni mill-ġdid bħala qagħda temporanja ta' ġbir ta' evidenza, mhux suppożizzjoni permanenti u mhux eżaminata f'xi direzzjoni.
+Fejn tim jew qasam tal-kodiċi adotta l-għajnuna tal-AI bil-qawwa, applika t-traċċar ippeżat skont is-severità tas-suġġett 2.10 u tas-suġġett 5.1 b'sensittività mtejba, mill-inqas sakemm l-organizzazzjoni tiegħek tkun bniet biżżejjed evidenza (suġġett 7.2) biex tkun taf jekk ir-relazzjoni storika bejn dawn il-metriki u r-riskju ġenwin għadhiex tgħodd mingħajr bidla għax-xogħol assistit mill-AI speċifikament. Ittratta din il-kalibrazzjoni mill-ġdid bħala qagħda temporanja ta' ġbir ta' evidenza, mhux suppożizzjoni permanenti u mhux eżaminata f'xi direzzjoni.
 
 ### Investi speċifikament f'kapaċità ta' detezzjoni li tirreżisti l-problema ta' "jidher korrett"
 

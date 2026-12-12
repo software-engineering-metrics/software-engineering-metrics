@@ -56,7 +56,7 @@ sama lima tahun dari sekarang seperti hari ini.
 sebuah kumpulan metrik, non-tujuannya yang eksplisit (pembedaan
 diagnostik-versus-evaluatif dari topik 1.1 termasuk di sini), pemilik dan
 sumber kebenaran setiap metrik, serta irama tinjauan. Jaga agar tetap satu
-halaman. Berkas docs/examples/metrics-charter-example.md di repositori
+halaman. Berkas [contoh-piagam-metrik.md](../examples/metrics-charter-example.md) di repositori
 pendamping buku ini menunjukkan bentuknya. Piagam sesingkat ini akan dibaca;
 piagam yang melebar menjadi dokumen kebijakan tidak.
 

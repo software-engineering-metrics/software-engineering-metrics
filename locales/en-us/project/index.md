@@ -6,7 +6,8 @@ check it, and where the source of truth lives. For the book itself, see the
 
 ## Map of the project
 
-- **The book:** published in four locales under `locales/`; see
+- **The book:** published in four English locales and many translations under
+  `locales/`; see
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   This locale, `en-gb-oxendict/topics/` (63 files), `en-gb-oxendict/front-matter/`,
   and the appendices in Part 9 are the hand-authored source; `en-001`,
@@ -15,7 +16,7 @@ check it, and where the source of truth lives. For the book itself, see the
   site). The structure is declared in `spec/structure.md`, the writing rules
   in `spec/conventions.md`, and the spelling in `spec/oxford-spelling.md`.
   Everything else is built to match.
-- **Tooling:** `tools/localize.py` derives the other three locales;
+- **Tooling:** `tools/localize.py` derives the other three English locales;
   `tools/gen_nav.py` generates navigation; `tests/validate.py` enforces the
   spec; the `justfile` wires them together.
 - **Contributor guidance:**

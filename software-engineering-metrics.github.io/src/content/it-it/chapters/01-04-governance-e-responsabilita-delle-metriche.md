@@ -57,7 +57,7 @@ Una **carta delle metriche** (metrics charter) è un documento breve e vivo che
 dichiara lo scopo di un insieme di metriche, i suoi non-obiettivi espliciti (la
 distinzione diagnostico-valutativo dell'argomento 1.1 va qui), il responsabile e
 la fonte di verità di ciascuna metrica, e una cadenza di revisione. Tienila a
-una pagina. Il file docs/examples/metrics-charter-example.md del repository
+una pagina. Il file [esempio-carta-delle-metriche-team-piattaforma-pagamenti.md](../examples/metrics-charter-example.md) del repository
 di accompagnamento di questo libro ne mostra la forma. Una carta così breve
 viene letta; una che si dilata in un documento di policy no.
 

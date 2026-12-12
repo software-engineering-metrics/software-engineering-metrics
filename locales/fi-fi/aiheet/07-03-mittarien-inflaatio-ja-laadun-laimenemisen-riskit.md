@@ -59,7 +59,7 @@ virheen kustannus ulottuu paljon välitöntä insinöörihuolta pidemmälle.
 ### Kalibroi muutosten epäonnistumisprosentin ja karanneiden virheiden kynnysarvot uudelleen tekoälyvaltaiselle työlle
 
 Kun tiimi tai koodialue on ottanut tekoälyavustuksen voimakkaasti käyttöön,
-sovella aiheiden 2.4 ja 5.1 vakavuuspainotettua seurantaa tavallista
+sovella aiheiden 2.10 ja 5.1 vakavuuspainotettua seurantaa tavallista
 herkemmin, ainakin kunnes organisaatiosi on kerännyt riittävästi näyttöä
 (aihe 7.2) tietääkseen, pätevätkö näiden mittarien ja todellisen riskin
 historiallinen suhde edelleen muuttumattomana nimenomaan tekoälyavusteiseen

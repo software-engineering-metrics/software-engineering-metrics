@@ -55,7 +55,7 @@ rozměr.
 ### Překalibrujte prahy míry selhání změn a uniklých vad pro práci s intenzivním využitím AI
 
 Kde tým nebo oblast kódu přijaly asistenci AI ve velké míře, použijte
-sledování vážené závažností z témat 2.4 a 5.1 se zvýšenou citlivostí, alespoň
+sledování vážené závažností z témat 2.10 a 5.1 se zvýšenou citlivostí, alespoň
 dokud vaše organizace nesestaví dost důkazů (téma 7.2), aby věděla, zda
 historický vztah mezi těmito metrikami a skutečným rizikem platí beze změny
 právě pro práci s podporou AI. Berte tuto rekalibraci jako dočasný postoj

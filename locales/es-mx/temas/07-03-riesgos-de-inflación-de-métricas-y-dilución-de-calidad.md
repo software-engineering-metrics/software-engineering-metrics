@@ -68,7 +68,7 @@ consecuencias mucho más allá de la preocupación de ingeniería inmediata.
 ### Recalibra los umbrales de tasa de fallos de cambio y defectos escapados para el trabajo intensivo en IA
 
 Donde un equipo o área de código haya adoptado intensamente la asistencia
-de IA, aplica el rastreo ponderado por gravedad de los temas 2.4 y
+de IA, aplica el rastreo ponderado por gravedad de los temas 2.10 y
 5.1 con una sensibilidad elevada, al menos hasta que tu organización haya
 construido suficiente evidencia (tema 7.2) para saber si la relación
 histórica entre estas métricas y el riesgo genuino todavía se mantiene

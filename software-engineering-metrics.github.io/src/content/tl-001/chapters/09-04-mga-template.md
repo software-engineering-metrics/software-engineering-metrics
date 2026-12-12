@@ -1,6 +1,6 @@
 # 9.4 Mga template
 
-Mga template na kokopyahin at idi-dikit para sa paulit-ulit na dokumento. Nasa [`docs/examples/`](../examples/index.md) ang napunan nang
+Mga template na kokopyahin at idi-dikit para sa paulit-ulit na dokumento. Nasa [`mga-halimbawa/`](../examples/index.md) ang napunan nang
 halimbawa ng unang dalawa.
 
 ## Template ng metrics charter

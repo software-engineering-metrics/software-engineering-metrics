@@ -92,7 +92,7 @@ Den totala ägandekostnaden är låg: de här fem mätetalen kräver ingen ny in
 - **Att sätta takttid från nuvarande kapacitet istället för verklig kundefterfrågan:** besegrar syftet med mätetalet, vilket är att avslöja ett gap mellan efterfrågan och kapacitet, inte att bekräfta vilket tempo som helst som redan existerar.
 - **Att behandla klassiska Lean-mätetal som föråldrade när ett mjukvaruspecifikt ramverk antagits:** kastar bort en trovärdig, evidensbaserad bro till processförbättringsexpertis som kan redan existera i organisationen.
 - **Att ignorera ett befintligt Lean Six Sigma-program någon annanstans i organisationen:** förverkar finansiering, expertis, och institutionell trovärdighet som omformulering av leveransmätetal i delat språk kunde låsa upp.
-- **Att rapportera %K/K utan att para det mot flödeshastighet:** tillåter ett stigande genomströmningstal att dölja en fallande omarbetsfrekvens, samma skyddsgap den här boken varnar mot tvärsigenom.
+- **Att rapportera %K/K utan att para det mot flödeshastighet:** tillåter ett stigande genomströmningstal att dölja en stigande omarbetsfrekvens, samma skyddsgap den här boken varnar mot tvärsigenom.
 
 ## Mognadsmodell
 

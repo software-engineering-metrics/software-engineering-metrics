@@ -28,7 +28,7 @@ sebahodnotenie organizácie, odlišný od kontrol zrelosti po jednotlivých tém
 celej knihe a doplňujúci ich. Podniky porovnávajúce zrelosť metrík medzi
 obchodnými jednotkami aj štátne organizácie vykazujúce zrelosť programu
 dozorným orgánom majú úžitok z tohto jediného prierezového hodnotenia namiesto
-toho, aby museli samy skladať štyridsaťpäť samostatných hodnôt zrelosti po
+toho, aby museli samy skladať štyridsaťsedem samostatných hodnôt zrelosti po
 témach do súdržného celkového obrazu.
 
 ## Kľúčové zásady

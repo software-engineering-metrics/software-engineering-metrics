@@ -18,7 +18,7 @@ biệt là lòng tin văn hóa, có thể làm suy giảm giá trị của sức
 Với các đội lớn, mô hình hợp nhất này cho lãnh đạo một công cụ duy nhất, trung thực để tổ chức tự đánh giá, khác biệt và bổ sung cho các
 phép kiểm tra trưởng thành theo từng chủ đề mà cuốn sách này cung cấp xuyên suốt. Các tổ chức doanh nghiệp so sánh mức trưởng thành chỉ
 số giữa các đơn vị kinh doanh, và các tổ chức chính phủ báo cáo mức trưởng thành chương trình cho cơ quan giám sát, đều hưởng lợi từ đánh
-giá cắt ngang, duy nhất này thay vì phải tự tổng hợp bốn mươi lăm kết quả trưởng thành riêng theo chủ đề thành một bức tranh tổng thể
+giá cắt ngang, duy nhất này thay vì phải tự tổng hợp bốn mươi bảy kết quả trưởng thành riêng theo chủ đề thành một bức tranh tổng thể
 mạch lạc.
 
 ## Các nguyên tắc chính

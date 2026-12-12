@@ -27,7 +27,7 @@ samooceno organizacije, ločen in dopolnilen do preverjanj zrelosti po temah, ki
 jih knjiga ponuja ves čas. Velika podjetja, ki primerjajo zrelost metrik po
 poslovnih enotah, in javne organizacije, ki o zrelosti programa poročajo
 nadzornim organom, imajo oboje koristi od te ene, presečne ocene, namesto da bi
-morale same sintetizirati petinštirideset ločenih odčitkov zrelosti po temah v
+morale same sintetizirati sedeminštirideset ločenih odčitkov zrelosti po temah v
 skladno celotno sliko.
 
 ## Ključna načela

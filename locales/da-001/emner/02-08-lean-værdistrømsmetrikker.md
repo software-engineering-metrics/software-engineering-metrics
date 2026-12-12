@@ -92,7 +92,7 @@ De samlede ejeromkostninger er lave: disse fem metrikker kræver ingen ny instru
 - **At sætte taktid ud fra nuværende kapacitet i stedet for reel kundeefterspørgsel:** underminerer metrikkens formål, som er at afsløre et hul mellem efterspørgsel og kapacitet, ikke at bekræfte det tempo, der allerede findes.
 - **At behandle klassiske Lean-metrikker som forældede, når et softwarespecifikt framework er indført:** kasserer en troværdig, belægsbaseret bro til procesforbedringsekspertise, der måske allerede findes i organisationen.
 - **At ignorere et eksisterende Lean Six Sigma-program et andet sted i organisationen:** opgiver finansiering, ekspertise og institutionel troværdighed, som en omformulering af leveringsmetrikker på et fælles sprog kunne låse op for.
-- **At rapportere %C/A uden at parre det med flowhastighed:** lader et stigende gennemstrømningstal skjule en faldende omarbejdsrate, det samme hul i værnet, denne bog advarer imod hele vejen igennem.
+- **At rapportere %C/A uden at parre det med flowhastighed:** lader et stigende gennemstrømningstal skjule en stigende omarbejdsrate, det samme hul i værnet, denne bog advarer imod hele vejen igennem.
 
 ## Modenhedsmodel
 

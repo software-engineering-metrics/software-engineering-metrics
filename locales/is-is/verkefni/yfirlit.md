@@ -4,7 +4,7 @@ Verkefnisskjölun fyrir bókina: hvernig hún er sett saman, hvernig á að bygg
 
 ## Kort af verkefninu
 
-- **Bókin:** gefin út á fjórum málsvæðum undir `locales/`; sjá [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Þetta málsvæði, `en-gb-oxendict/topics/` (63 skrár), `en-gb-oxendict/front-matter/` og viðaukarnir í 9. hluta eru handskrifaða uppsprettan; `en-001`, `en-gb` og `en-us` eru leidd út frá henni.
+- **Bókin:** gefin út á mörgum málsvæðum undir `locales/`; sjá [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Þetta málsvæði, `en-gb-oxendict/topics/` (63 skrár), `en-gb-oxendict/front-matter/` og viðaukarnir í 9. hluta eru handskrifaða uppsprettan; `en-001`, `en-gb` og `en-us` eru leidd út frá henni.
 - **Sannleiksgrunnur:** `spec/` í rót geymslunnar (ekki gefið út á vefinn). Byggingin er lýst í `spec/structure.md`, skrifreglurnar í `spec/conventions.md` og stafsetningin í `spec/oxford-spelling.md`. Allt annað er byggt til að passa.
 - **Tól:** `tools/localize.py` leiðir hin þrjú málsvæðin út; `tools/gen_nav.py` myndar leiðsögn; `tests/validate.py` framfylgir forskriftinni; `justfile` tengir þetta saman.
 - **Framlagsleiðbeiningar:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) í rót geymslunnar, og leiðbeiningarnar í [framlagshlutanum](../framlag/yfirlit.md).

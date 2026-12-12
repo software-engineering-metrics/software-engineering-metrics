@@ -1,6 +1,6 @@
 # 9.4 Mallid
 
-Kopeeri-ja-kleebi mallid korduvate dokumentide jaoks. Kahe esimese läbitöötatud täidetud näited on kaustas [`docs/examples/`](../examples/index.md).
+Kopeeri-ja-kleebi mallid korduvate dokumentide jaoks. Kahe esimese läbitöötatud täidetud näited on kaustas [`näited/`](../examples/index.md).
 
 ## Mõõdikute harta mall
 

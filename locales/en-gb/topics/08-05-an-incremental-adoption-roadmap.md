@@ -4,7 +4,7 @@
 
 This topic closes Part 8, and this book's substantive content, with the
 question every reader who has made it this far is likely asking: given
-everything this book covers, forty-five topics spanning delivery,
+everything this book covers, forty-seven topics spanning delivery,
 developer experience, code quality, business outcomes, reliability,
 security, and the AI-era shift, where does an organisation actually start.
 The honest answer this topic gives is: not everywhere at once. A
@@ -258,7 +258,7 @@ large, unproven upfront request.
   phase:** loses the evidence base needed to justify continued investment
   in the next phase.
 - **Treating the roadmap as complete once every phase is technically
-  touched:** misses the ongoing, ongoing maturity-assessment practice
+  touched:** misses the ongoing maturity-assessment practice
   topic 8.4 recommends as a permanent, not one-time, discipline.
 - **Rigidly following this topic's default sequencing regardless of your
   organisation's actual risk profile:** this roadmap should be adapted, not

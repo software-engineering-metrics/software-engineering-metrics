@@ -50,7 +50,7 @@ Bir **metrik tüzüğü**, bir metrik kümesinin amacını, açık hedef olmayan
 (konu 1.1'deki teşhis-değerlendirme ayrımı buraya aittir), her metriğin sahibini
 ve doğruluk kaynağını ve bir gözden geçirme ritmini belirten kısa, yaşayan bir
 belgedir. Bir sayfada tutun. Bu kitabın eşlik eden deposundaki
-docs/examples/metrics-charter-example.md dosyası biçimini gösterir. Bu kadar kısa
+[ornek-odeme-platformu-ekibi-icin-metrik-tuzugu.md](../ornekler/ornek-odeme-platformu-ekibi-icin-metrik-tuzugu.md) dosyası biçimini gösterir. Bu kadar kısa
 bir tüzük okunur; bir politika belgesine dönüşecek kadar uzayan okunmaz.
 
 ### Her metriğe bir ekip değil, adı konmuş bir sahip atayın

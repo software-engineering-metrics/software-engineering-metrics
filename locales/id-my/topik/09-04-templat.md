@@ -1,7 +1,7 @@
 # 9.4 Templat
 
 Templat salin-tempel untuk dokumen yang berulang. Contoh lengkap yang sudah
-terisi untuk dua templat pertama ada di `docs/examples/`.
+terisi untuk dua templat pertama ada di [`contoh/`](../contoh/ikhtisar.md).
 
 ## Templat piagam metrik
 

@@ -4,7 +4,7 @@ Projectdocumentatie voor dit boek: hoe het is opgebouwd, hoe je het bouwt en con
 
 ## Kaart van het project
 
-- **Het boek:** gepubliceerd in vier locales onder `locales/`; zie
+- **Het boek:** gepubliceerd in vele locales onder `locales/`; zie
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Deze locale, `en-gb-oxendict/topics/` (63 bestanden), `en-gb-oxendict/front-matter/` en de bijlagen in deel 9 zijn de met de hand geschreven bron;
   `en-001`, `en-gb` en `en-us` worden ervan afgeleid.

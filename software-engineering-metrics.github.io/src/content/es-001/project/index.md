@@ -6,7 +6,7 @@ la [tabla de contenidos](../index.md).
 
 ## Mapa del proyecto
 
-- **El libro:** publicado en cuatro locales bajo `locales/`; consulta
+- **El libro:** publicado en muchos locales bajo `locales/`; consulta
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Este local, `en-gb-oxendict/topics/` (63 archivos), `en-gb-oxendict/front-matter/`
   y los apéndices de la parte 9 son la fuente escrita a mano; `en-001`,

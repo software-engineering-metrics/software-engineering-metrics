@@ -20,7 +20,7 @@ Lielām komandām šīs tēmas riski saasinās ar mērogu tādā veidā, kam vaj
 
 ### Rekalibrējiet izmaiņu kļūmju īpatsvara un izlaisto defektu sliekšņus ar MI bagātam darbam
 
-Kur komanda vai koda zona ir intensīvi pieņēmusi MI palīdzību, piemērojiet tēmas 2.4 un tēmas 5.1 smagumā svērto izsekošanu ar paaugstinātu jutīgumu, vismaz kamēr jūsu organizācija nav uzkrājusi pietiekami pierādījumu (tēma 7.2), lai zinātu, vai vēsturiskā saistība starp šīm metrikām un patieso risku joprojām ir spēkā nemainīta konkrēti ar MI atbalstītam darbam. Uztveriet šo rekalibrēšanu kā pagaidu, pierādījumu vākšanas pozīciju, nevis pastāvīgu, nepārbaudītu pieņēmumu jebkurā virzienā.
+Kur komanda vai koda zona ir intensīvi pieņēmusi MI palīdzību, piemērojiet tēmas 2.10 un tēmas 5.1 smagumā svērto izsekošanu ar paaugstinātu jutīgumu, vismaz kamēr jūsu organizācija nav uzkrājusi pietiekami pierādījumu (tēma 7.2), lai zinātu, vai vēsturiskā saistība starp šīm metrikām un patieso risku joprojām ir spēkā nemainīta konkrēti ar MI atbalstītam darbam. Uztveriet šo rekalibrēšanu kā pagaidu, pierādījumu vākšanas pozīciju, nevis pastāvīgu, nepārbaudītu pieņēmumu jebkurā virzienā.
 
 ### Ieguldiet konkrēti atklāšanas spējā, kas pretojas „izskatās pareizi“ problēmai
 

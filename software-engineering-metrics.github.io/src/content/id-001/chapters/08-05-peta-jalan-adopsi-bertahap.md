@@ -4,7 +4,7 @@
 
 Topik ini menutup Bagian 8, dan isi substantif buku ini, dengan pertanyaan
 yang kemungkinan diajukan setiap pembaca yang telah sampai sejauh ini: dengan
-semua yang dibahas buku ini, empat puluh lima topik yang mencakup
+semua yang dibahas buku ini, empat puluh tujuh topik yang mencakup
 pengiriman, pengalaman pengembang, kualitas kode, hasil bisnis, keandalan,
 keamanan, dan pergeseran era AI, dari mana sebuah organisasi sebenarnya
 memulai. Jawaban jujur topik ini adalah: tidak di mana-mana sekaligus.

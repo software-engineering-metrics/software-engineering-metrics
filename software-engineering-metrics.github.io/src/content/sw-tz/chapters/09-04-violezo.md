@@ -1,6 +1,6 @@
 # 9.4 Violezo
 
-Violezo vya kunakili-na-kubandika kwa nyaraka zinazojirudia. Mifano iliyofanyiwa kazi, iliyojazwa ya miwili ya kwanza inapatikana katika [`docs/examples/`](../examples/index.md).
+Violezo vya kunakili-na-kubandika kwa nyaraka zinazojirudia. Mifano iliyofanyiwa kazi, iliyojazwa ya miwili ya kwanza inapatikana katika [`mifano/`](../examples/index.md).
 
 ## Kiolezo cha waraka wa vipimo
 

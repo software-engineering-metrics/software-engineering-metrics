@@ -32,7 +32,7 @@ dojrzałości po tematach, które ta książka oferuje od początku do końca, i
 je uzupełniający. Duże przedsiębiorstwa porównujące dojrzałość metryk
 między jednostkami biznesowymi i administracja publiczna raportująca
 dojrzałość programu organom nadzoru korzystają z tej jednej, przekrojowej
-oceny, zamiast musieć samodzielnie syntetyzować czterdzieści pięć
+oceny, zamiast musieć samodzielnie syntetyzować czterdzieści siedem
 oddzielnych odczytów dojrzałości na poziomie tematów w spójny obraz ogólny.
 
 ## Kluczowe zasady

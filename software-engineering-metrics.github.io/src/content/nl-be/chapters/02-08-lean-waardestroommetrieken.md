@@ -92,7 +92,7 @@ De totale eigendomskosten zijn laag: deze vijf metrieken vereisen geen nieuwe in
 - **Takttijd vaststellen vanuit huidige capaciteit in plaats van echte klantvraag:** verslaat het doel van de metriek, wat is om een gat te onthullen tussen vraag en capaciteit, niet om te bevestigen welk tempo er ook al bestaat.
 - **Klassieke Lean-metrieken behandelen als verouderd eenmaal een softwarespecifiek framework geadopteerd is:** gooit een geloofwaardige, bewijsgebaseerde brug weg naar procesverbeteringsexpertise die al in de organisatie kan bestaan.
 - **Een bestaand Lean Six Sigma-programma elders in de organisatie negeren:** verspeelt financiering, expertise, en institutionele geloofwaardigheid die leveringsmetrieken herkaderen in gedeelde taal zou kunnen ontsluiten.
-- **%V/J rapporteren zonder het te koppelen tegen flowsnelheid:** laat een stijgend doorvoercijfer een dalend herwerktempo verhullen, hetzelfde beschermmetriekgat waar dit boek doorheen tegen waarschuwt.
+- **%V/J rapporteren zonder het te koppelen tegen flowsnelheid:** laat een stijgend doorvoercijfer een stijgend herwerktempo verhullen, hetzelfde beschermmetriekgat waar dit boek doorheen tegen waarschuwt.
 
 ## Volwassenheidsmodel
 

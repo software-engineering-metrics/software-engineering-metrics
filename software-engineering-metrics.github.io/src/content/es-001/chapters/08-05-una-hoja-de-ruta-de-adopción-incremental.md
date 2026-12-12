@@ -4,7 +4,7 @@
 
 Este tema cierra la parte 8, y el contenido sustantivo de este libro,
 con la pregunta que probablemente se está haciendo cada lector que ha
-llegado hasta aquí: dado todo lo que cubre este libro, cuarenta y cinco
+llegado hasta aquí: dado todo lo que cubre este libro, cuarenta y siete
 temas que abarcan entrega, experiencia del desarrollador, calidad de
 código, resultados de negocio, fiabilidad, seguridad, y el cambio de la
 era de la IA, ¿por dónde empieza realmente una organización? La respuesta

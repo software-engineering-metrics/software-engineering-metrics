@@ -55,7 +55,7 @@ inžinierskej starosti.
 ### Prekalibrujte prahy miery neúspešných zmien a uniknutých chýb pre prácu s veľkým podielom AI
 
 Kde tím či oblasť kódu intenzívne prijali AI asistenciu, uplatnite sledovanie
-vážené závažnosťou z témy 2.4 a témy 5.1 so zvýšenou citlivosťou aspoň dovtedy,
+vážené závažnosťou z témy 2.10 a témy 5.1 so zvýšenou citlivosťou aspoň dovtedy,
 kým organizácia nenazbiera dosť dôkazov (téma 7.2), aby vedela, či historický
 vzťah medzi týmito metrikami a skutočným rizikom stále platí aj pre prácu s
 pomocou AI. Toto prekalibrovanie berte ako dočasný postoj zberu dôkazov, nie

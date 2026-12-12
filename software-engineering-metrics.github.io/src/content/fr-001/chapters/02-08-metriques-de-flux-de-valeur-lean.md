@@ -92,7 +92,7 @@ Le coût total de possession est faible : ces cinq métriques ne nécessitent au
 - **Établir le temps takt à partir de la capacité actuelle plutôt que de la vraie demande client :** défait le but de la métrique, qui est de révéler un écart entre la demande et la capacité, pas de confirmer quel que soit le rythme déjà existant.
 - **Traiter les métriques Lean classiques comme obsolètes une fois qu'un cadre spécifique au logiciel est adopté :** abandonne un pont crédible et étayé par des preuves vers l'expertise d'amélioration de processus pouvant déjà exister dans l'organisation.
 - **Ignorer un programme Lean Six Sigma existant ailleurs dans l'organisation :** renonce au financement, à l'expertise et à la crédibilité institutionnelle que reformuler les métriques de livraison dans un langage partagé pourrait débloquer.
-- **Rapporter le %C/A sans le jumeler contre la vélocité de flux :** permet à un chiffre de débit croissant de cacher un taux de reprise en baisse, le même écart de garde-fou contre lequel ce livre met en garde tout au long.
+- **Rapporter le %C/A sans le jumeler contre la vélocité de flux :** permet à un chiffre de débit croissant de cacher un taux de reprise en hausse, le même écart de garde-fou contre lequel ce livre met en garde tout au long.
 
 ## Modèle de maturité
 

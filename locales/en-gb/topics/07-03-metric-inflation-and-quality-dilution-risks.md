@@ -60,7 +60,7 @@ concern.
 AI-heavy work
 
 Where a team or code area has adopted AI assistance heavily, apply topic
-2.4 and topic 5.1's severity-weighted tracking with heightened
+2.10 and topic 5.1's severity-weighted tracking with heightened
 sensitivity, at least until your organisation has built enough evidence
 (topic 7.2) to know whether the historical relationship between these
 metrics and genuine risk still holds unchanged for AI-assisted work

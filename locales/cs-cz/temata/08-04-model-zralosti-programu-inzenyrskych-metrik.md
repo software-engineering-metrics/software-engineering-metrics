@@ -29,7 +29,7 @@ organizačního sebehodnocení, odlišný od témat po tématech kontrol zralost
 které kniha poskytuje po celou dobu, a doplňující je. Velké podniky, které
 porovnávají zralost metrik napříč obchodními jednotkami, a státní správa, která
 vykazuje zralost programu kontrolním orgánům, mají oba prospěch z tohoto
-jediného, průřezového hodnocení, místo aby musely samy syntetizovat pětačtyřicet
+jediného, průřezového hodnocení, místo aby musely samy syntetizovat sedmačtyřicet
 samostatných odečtů zralosti na úrovni témat do soudržného celkového obrazu.
 
 ## Klíčové zásady

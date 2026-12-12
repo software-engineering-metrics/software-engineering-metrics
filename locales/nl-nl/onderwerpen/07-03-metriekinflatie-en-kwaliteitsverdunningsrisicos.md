@@ -20,7 +20,7 @@ Voor grote teams groeien de risico's van dit onderwerp samen met schaal op een m
 
 ### Herkalibreer wijzigingsfoutpercentage- en ontsnapte-defect-drempels voor AI-zwaar werk
 
-Waar een team of codegebied AI-assistentie zwaar geadopteerd heeft, pas de ernst-gewogen tracking van onderwerp 2.4 en onderwerp 5.1 toe met verhoogde sensitiviteit, ten minste totdat je organisatie genoeg bewijs opgebouwd heeft (onderwerp 7.2) om te weten of de historische relatie tussen deze metrieken en echt risico nog onveranderd standhoudt voor AI-geassisteerd werk specifiek. Behandel deze herkalibratie als een tijdelijke, bewijs-verzamelende houding, geen permanente, ongeëxamineerde aanname in beide richtingen.
+Waar een team of codegebied AI-assistentie zwaar geadopteerd heeft, pas de ernst-gewogen tracking van onderwerp 2.10 en onderwerp 5.1 toe met verhoogde sensitiviteit, ten minste totdat je organisatie genoeg bewijs opgebouwd heeft (onderwerp 7.2) om te weten of de historische relatie tussen deze metrieken en echt risico nog onveranderd standhoudt voor AI-geassisteerd werk specifiek. Behandel deze herkalibratie als een tijdelijke, bewijs-verzamelende houding, geen permanente, ongeëxamineerde aanname in beide richtingen.
 
 ### Investeer specifiek in detectiecapaciteit die het "oogt correct"-probleem weerstaat
 

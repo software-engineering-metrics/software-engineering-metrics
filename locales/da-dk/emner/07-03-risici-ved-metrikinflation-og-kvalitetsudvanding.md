@@ -20,7 +20,7 @@ For store teams vokser dette emnes risici med skalaen på en måde, der specifik
 
 ### Rekalibrér tærsklerne for ændringsfejlrate og undslupne fejl for AI-tungt arbejde
 
-Hvor et team eller et kodeområde har taget AI-assistance kraftigt i brug, så anvend emne 2.4's og emne 5.1's alvorlighedsvægtede sporing med øget følsomhed, i det mindste indtil jeres organisation har opbygget nok belæg (emne 7.2) til at vide, om den historiske sammenhæng mellem disse metrikker og reel risiko stadig holder uændret for AI-assisteret arbejde specifikt. Behandl denne rekalibrering som en midlertidig, belægsindsamlende holdning, ikke en permanent, ugransket antagelse i nogen af retningerne.
+Hvor et team eller et kodeområde har taget AI-assistance kraftigt i brug, så anvend emne 2.10's og emne 5.1's alvorlighedsvægtede sporing med øget følsomhed, i det mindste indtil jeres organisation har opbygget nok belæg (emne 7.2) til at vide, om den historiske sammenhæng mellem disse metrikker og reel risiko stadig holder uændret for AI-assisteret arbejde specifikt. Behandl denne rekalibrering som en midlertidig, belægsindsamlende holdning, ikke en permanent, ugransket antagelse i nogen af retningerne.
 
 ### Invester specifikt i opdagelsesevne, der modstår "ser korrekt ud"-problemet
 

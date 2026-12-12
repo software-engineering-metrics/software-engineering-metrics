@@ -20,7 +20,7 @@ For store virksomheder og offentlige organisationer har styring yderligere vægt
 
 ### Skriv et metrikcharter for hvert metriksæt, der krydser en teamgrænse
 
-Et **metrikcharter** er et kort, levende dokument, der angiver et metriksæts formål, dets eksplicitte ikke-mål (emne 1.1's skel mellem diagnostisk og evaluerende hører hjemme her), hver metriks ejer og autoritative kilde samt en gennemgangsrytme. Hold det til én side. Filen docs/examples/metrics-charter-example.md i denne bogs ledsagende repositorium viser formen. Et charter, der er så kort, bliver læst; et charter, der vokser til et politikdokument, gør det ikke.
+Et **metrikcharter** er et kort, levende dokument, der angiver et metriksæts formål, dets eksplicitte ikke-mål (emne 1.1's skel mellem diagnostisk og evaluerende hører hjemme her), hver metriks ejer og autoritative kilde samt en gennemgangsrytme. Hold det til én side. Filen [eksempel-på-metrikcharter.md](../examples/metrics-charter-example.md) i denne bogs ledsagende repositorium viser formen. Et charter, der er så kort, bliver læst; et charter, der vokser til et politikdokument, gør det ikke.
 
 ### Tildel en navngiven ejer til hver metrik, ikke et team
 

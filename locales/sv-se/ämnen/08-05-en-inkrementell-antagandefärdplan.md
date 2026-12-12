@@ -2,7 +2,7 @@
 
 ## Översikt och motivation
 
-Det här ämnet avslutar del 8, och den här bokens substantiella innehåll, med frågan varje läsare som har kommit hit troligen frågar: givet allt den här boken täcker, fyrtiofem ämnen som spänner leverans, utvecklarupplevelse, kodkvalitet, affärsutfall, tillförlitlighet, säkerhet, och AI-era-skiftet, var börjar en organisation faktiskt. Det ärliga svaret det här ämnet ger är: inte överallt på en gång. En [big bang](https://en.wikipedia.org/wiki/Big_bang_adoption)-utrullning av den här bokens fulla omfattning, försökt på en gång, bryter ämne 8.3:s kärnvägledning direkt, eftersom ett svepande, heltäckande mätetalsprogram introducerat över natten är exakt den typen av ändring som provocerar fruktan och manipulation snarare än förtroende.
+Det här ämnet avslutar del 8, och den här bokens substantiella innehåll, med frågan varje läsare som har kommit hit troligen frågar: givet allt den här boken täcker, fyrtiosju ämnen som spänner leverans, utvecklarupplevelse, kodkvalitet, affärsutfall, tillförlitlighet, säkerhet, och AI-era-skiftet, var börjar en organisation faktiskt. Det ärliga svaret det här ämnet ger är: inte överallt på en gång. En [big bang](https://en.wikipedia.org/wiki/Big_bang_adoption)-utrullning av den här bokens fulla omfattning, försökt på en gång, bryter ämne 8.3:s kärnvägledning direkt, eftersom ett svepande, heltäckande mätetalsprogram introducerat över natten är exakt den typen av ändring som provocerar fruktan och manipulation snarare än förtroende.
 
 Det här ämnet ger istället en konkret, faserad sekvens, byggd på en enkel, konsekvent princip upprepad genom den här boken: börja med grunder, bevisa värde i ett smalt omfång, sedan expandera medvetet, aldrig hoppande över styrnings- och kulturellt-förtroende-arbetet täckt i ämne 1.4 och ämne 8.3 till förmån för att hoppa direkt till sofistikerade, heltäckande mätetal. Den här sekvenseringen är inte godtycklig; den följer beroendestrukturen den här bokens egna delar etablerar, del 1:s grunder måste genuint komma först, eftersom varje senare del antar styrningen, utfallsorienteringen, och statistiska litteraciteten ämne 1.1 till ämne 1.6 etablerar.
 
@@ -95,7 +95,7 @@ Den totala ägandekostnaden är tid: den här färdplanen tar genuint längre ti
 - **Att hoppa över Fas 1:s styrningsgrund för att röra sig snabbare:** ärver svag styrning in i varje senare fas, dyr att retroaktivt anpassa senare.
 - **Att välja ett ovilligt eller mandaterat pilotteam för Fas 2:** underminerar det förtroendebyggande syftet en genuin pilot är menad att tjäna.
 - **Att misslyckas med att producera eller kommunicera ett demonstrerbart resultat från varje fas:** förlorar evidensbasen behövd för att motivera fortsatt investering i nästa fas.
-- **Att behandla färdplanen som komplett när varje fas tekniskt rörts:** missar den löpande, löpande mognadsbedömningspraxisen ämne 8.4 rekommenderar som en permanent, inte engångs-, disciplin.
+- **Att behandla färdplanen som komplett när varje fas tekniskt rörts:** missar den löpande mognadsbedömningspraxisen ämne 8.4 rekommenderar som en permanent, inte engångs-, disciplin.
 - **Att rigidt följa det här ämnets standardsekvensering oavsett er organisations faktiska riskprofil:** den här färdplanen borde anpassas, inte tillämpas mekaniskt utan omdöme.
 
 ## Mognadsmodell

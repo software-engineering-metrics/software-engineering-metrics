@@ -1,6 +1,6 @@
 # 9.4 Templates
 
-Copy-Paste-Templates fir widderkéierend Dokumenter. Ausgeschafft, ausgefëllt Beispiller vun den éischten zwee fannt Dir an [`docs/examples/`](../examples/index.md).
+Copy-Paste-Templates fir widderkéierend Dokumenter. Ausgeschafft, ausgefëllt Beispiller vun den éischten zwee fannt Dir an [`beispiller/`](../examples/index.md).
 
 ## Template fir e Metrik-Charter
 

@@ -2,7 +2,7 @@
 
 ## Bayani da Dalili
 
-Wannan batu yana rufe Sashe na 8, da abubuwan da ke cikin wannan littafi masu muhimmanci, da tambayar da kowane mai karatu da ya kai nan zai yi wa kansa: bisa duk abin da wannan littafi ya rufe, batutuwa arba'in da biyar da suka shafi isarwa, ƙwarewar mai haɓakawa, ingancin lamba, sakamakon kasuwanci, dogaro, tsaro, da sauyin zamanin AI, a ina ƙungiya take farawa a zahiri. Amsa ta gaskiya da wannan batu yake bayarwa ita ce: ba a ko'ina a lokaci ɗaya ba. Fitarwa ta [big-bang](https://en.wikipedia.org/wiki/Big_bang_adoption)
+Wannan batu yana rufe Sashe na 8, da abubuwan da ke cikin wannan littafi masu muhimmanci, da tambayar da kowane mai karatu da ya kai nan zai yi wa kansa: bisa duk abin da wannan littafi ya rufe, batutuwa arba'in da bakwai da suka shafi isarwa, ƙwarewar mai haɓakawa, ingancin lamba, sakamakon kasuwanci, dogaro, tsaro, da sauyin zamanin AI, a ina ƙungiya take farawa a zahiri. Amsa ta gaskiya da wannan batu yake bayarwa ita ce: ba a ko'ina a lokaci ɗaya ba. Fitarwa ta [big-bang](https://en.wikipedia.org/wiki/Big_bang_adoption)
 ta cikakken faɗin wannan littafi, da aka yi yunƙurin yi gaba ɗaya a lokaci guda, tana keta jagorar tushe ta batu 8.3 kai tsaye, domin cikakken shirin ma'auni, mai faɗi da aka gabatar cikin dare ɗaya shi ne daidai irin canjin da yake haifar da tsoro da yaudara maimakon amincewa.
 
 Wannan batu yana ba da jerin matakai na zahiri maimakon haka, da aka gina a kan ƙa'ida mai sauƙi, mai daidaito da aka maimaita a duk wannan littafi: fara da tushe, tabbatar da ƙima a ƙaramin faɗi, sa'an nan a faɗaɗa da gangan, ba tare da tsallake aikin gudanarwa da amincewar al'ada da batu 1.4 da batu 8.3 suka rufe don tsalle kai tsaye zuwa ma'auni masu ƙwarewa, cikakke ba. Wannan jerin ba na son rai ba ne; yana bin tsarin dogaro da sassan wannan littafi kansu suka kafa, tushen Sashe na 1 dole ne ya zo da farko gaske, domin kowane sashe na baya yana ɗaukar gudanarwa, jagorancin sakamako, da ilimin ƙididdiga da batu 1.1 zuwa batu 1.6 suka kafa.
@@ -98,7 +98,7 @@ Cikakken farashin mallaka lokaci ne: wannan taswirar a zahiri tana ɗaukar lokac
 - **Tsallake tushen gudanarwa na Mataki na 1 don motsawa da sauri:** yana gado raunin gudanarwa cikin kowane mataki na gaba, mai tsada wajen gyarawa daga baya.
 - **Zaɓar tawaga mara yarda ko wadda aka tilasta don gwajin Mataki na 2:** yana raunana manufar gina amincewa da gwaji na gaske yake nufin yi wa hidima.
 - **Kasa samarwa ko sadar da sakamako da za a iya nunawa daga kowane mataki:** yana rasa tushen shaidar da ake buƙata don tabbatar da ci gaba da jari a mataki na gaba.
-- **Ɗaukar taswirar a matsayin cikakke da zarar an taɓa kowane mataki a fasaha:** yana rasa aikin tantancewar balaga mai ci gaba, mai ci gaba da batu 8.4 yake ba da shawara a matsayin ladabi na dindindin, ba na lokaci ɗaya ba.
+- **Ɗaukar taswirar a matsayin cikakke da zarar an taɓa kowane mataki a fasaha:** yana rasa aikin tantancewar balaga mai ci gaba da batu 8.4 yake ba da shawara a matsayin ladabi na dindindin, ba na lokaci ɗaya ba.
 - **Bin jerin tsohon wannan batu da tauri ba tare da la'akari da ainihin bayanin haɗarin ƙungiyarka ba:** wannan taswira ya kamata a daidaita ta, ba a yi amfani da ita ta inji ba tare da hukunci ba.
 
 ## Matakan Balaga

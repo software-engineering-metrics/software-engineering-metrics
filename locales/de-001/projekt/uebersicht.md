@@ -6,7 +6,7 @@ prüft und wo die Quelle der Wahrheit liegt. Für das Buch selbst siehe das
 
 ## Karte des Projekts
 
-- **Das Buch:** in vier Locales unter `locales/` veröffentlicht; siehe
+- **Das Buch:** in vielen Locales unter `locales/` veröffentlicht; siehe
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Diese Locale, `en-gb-oxendict/topics/` (63 Dateien), `en-gb-oxendict/front-matter/`
   und die Anhänge in Teil 9 sind die handgeschriebene Quelle; `en-001`,

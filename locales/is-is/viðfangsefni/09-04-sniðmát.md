@@ -1,6 +1,6 @@
 # 9.4 Sniðmát
 
-Afritaðu-og-límdu sniðmát fyrir endurtekin skjöl. Unnin, útfyllt dæmi af fyrstu tveimur eru í [`docs/examples/`](../dæmi/yfirlit.md).
+Afritaðu-og-límdu sniðmát fyrir endurtekin skjöl. Unnin, útfyllt dæmi af fyrstu tveimur eru í [`dæmi/`](../dæmi/yfirlit.md).
 
 ## Sniðmát mælikvarðasáttmála
 

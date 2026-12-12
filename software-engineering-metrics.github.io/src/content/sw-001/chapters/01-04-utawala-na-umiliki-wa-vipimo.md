@@ -20,7 +20,7 @@ Kwa mashirika ya biashara kubwa na ya serikali, utawala hubeba uzito wa ziada kw
 
 ### Andika hati ya vipimo kwa kila seti ya vipimo inayovuka mpaka wa timu
 
-**Hati ya vipimo** ni hati fupi, hai inayoeleza madhumuni ya seti ya vipimo, yasiyo malengo yake waziwazi (tofauti ya uchunguzi-dhidi-ya-tathmini ya mada ya 1.1 inaingia hapa), mmiliki na chanzo cha ukweli cha kila kipimo, na mdundo wa mapitio. Iweke kwenye ukurasa mmoja. Faili ya docs/examples/metrics-charter-example.md katika hazina mwenzi ya kitabu hiki inaonyesha umbo lake. Hati fupi hivi inasomwa; hati inayosambaa kuwa waraka wa sera haisomwi.
+**Hati ya vipimo** ni hati fupi, hai inayoeleza madhumuni ya seti ya vipimo, yasiyo malengo yake waziwazi (tofauti ya uchunguzi-dhidi-ya-tathmini ya mada ya 1.1 inaingia hapa), mmiliki na chanzo cha ukweli cha kila kipimo, na mdundo wa mapitio. Iweke kwenye ukurasa mmoja. Faili ya [mfano-waraka-wa-vipimo-kwa-timu-ya-jukwaa-la-malipo.md](../examples/metrics-charter-example.md) katika hazina mwenzi ya kitabu hiki inaonyesha umbo lake. Hati fupi hivi inasomwa; hati inayosambaa kuwa waraka wa sera haisomwi.
 
 ### Mpe kila kipimo mmiliki aliyetajwa jina, si timu
 

@@ -5,7 +5,7 @@
 
 ## প্রকল্পের মানচিত্র
 
-- **বই:** `locales/`-এর অধীনে চারটি লোকেলে প্রকাশিত; দেখুন
+- **বই:** `locales/`-এর অধীনে অনেক লোকেলে প্রকাশিত; দেখুন
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)।
   এই লোকেল, `en-gb-oxendict/topics/` (৬৩টি ফাইল), `en-gb-oxendict/front-matter/` এবং পর্ব ৯-এর পরিশিষ্ট
   হাতে লেখা উৎস; `en-001`, `en-gb` ও `en-us` এ থেকে উৎপন্ন।

@@ -3,7 +3,7 @@
 ## Pangkalahatang-ideya at motibasyon
 
 Isinasara ng paksang ito ang Bahagi 8, at ang pangunahing nilalaman ng aklat, sa tanong na malamang itinatanong ng bawat
-mambabasang umabot dito: sa lahat ng saklaw ng aklat, apatnapu't limang paksang sumasaklaw sa delivery, karanasan ng developer,
+mambabasang umabot dito: sa lahat ng saklaw ng aklat, apatnapu't pitong paksang sumasaklaw sa delivery, karanasan ng developer,
 kalidad ng code, kinalabasan sa negosyo, pagiging maaasahan, seguridad, at pagbabago sa panahon ng AI, saan talaga magsisimula
 ang organisasyon. Ang tapat na sagot ng paksang ito: hindi sa lahat ng lugar nang sabay. Direktang lumalabag sa ubod na gabay ng
 paksa 8.3 ang [big-bang](https://en.wikipedia.org/wiki/Big_bang_adoption) na paglulunsad ng buong saklaw ng aklat nang sabay-sabay,

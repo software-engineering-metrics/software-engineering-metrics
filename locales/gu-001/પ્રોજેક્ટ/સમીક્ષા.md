@@ -5,7 +5,7 @@
 
 ## પ્રોજેક્ટનો નકશો
 
-- **પુસ્તક:** `locales/` નીચે ચાર લોકેલમાં પ્રકાશિત; જુઓ
+- **પુસ્તક:** `locales/` નીચે ઘણા લોકેલમાં પ્રકાશિત; જુઓ
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   આ લોકેલ, `en-gb-oxendict/topics/` (63 ફાઇલ), `en-gb-oxendict/front-matter/` અને ભાગ 9 ના
   પરિશિષ્ટો હાથે લખાયેલો સ્રોત છે; `en-001`, `en-gb` અને `en-us` તેના પરથી બને છે.

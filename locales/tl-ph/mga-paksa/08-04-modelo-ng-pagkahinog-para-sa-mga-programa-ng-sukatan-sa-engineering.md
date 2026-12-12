@@ -22,7 +22,7 @@ Sa malalaking team, nagbibigay ang pinagsamang modelong ito sa pamunuan ng iisan
 ng organisasyon, naiiba at kapuno ng mga pagsusuri sa pagkahinog sa bawat paksa na ibinibigay ng aklat. Kapwa nakikinabang ang
 malalaking organisasyong naghahambing ng pagkahinog ng sukatan sa mga business unit, at mga pamahalaang nag-uulat ng pagkahinog
 ng programa sa mga lupong tagapangasiwa, sa iisang tumatawid na pagtatasang ito sa halip na sila pa ang magsanib ng apatnapu't
-limang hiwalay na basa sa antas ng paksa tungo sa magkakaugnay na kabuuang larawan.
+pitong hiwalay na basa sa antas ng paksa tungo sa magkakaugnay na kabuuang larawan.
 
 ## Mga pangunahing prinsipyo
 

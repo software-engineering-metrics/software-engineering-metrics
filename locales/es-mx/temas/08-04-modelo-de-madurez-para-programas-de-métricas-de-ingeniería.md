@@ -37,7 +37,7 @@ organizaciones empresariales que comparan la madurez de métricas entre
 unidades de negocio, y las organizaciones gubernamentales que reportan la
 madurez del programa a órganos de supervisión, ambas se benefician de
 esta única evaluación transversal en lugar de necesitar sintetizar
-cuarenta y cinco lecturas de madurez a nivel de tema separadas en una
+cuarenta y siete lecturas de madurez a nivel de tema separadas en una
 imagen general coherente por sí mismas.
 
 ## Principios clave

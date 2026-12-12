@@ -253,7 +253,7 @@ kesalahpahaman lintas fungsi.
   organisasi:** kehilangan pendanaan, keahlian, dan kredibilitas institusional
   yang bisa dibuka dengan membingkai ulang metrik pengiriman dalam bahasa bersama.
 - **Melaporkan %C/A tanpa memasangkannya dengan kecepatan aliran:** membiarkan
-  angka throughput yang naik menyembunyikan laju pengerjaan ulang yang turun, celah
+  angka throughput yang naik menyembunyikan laju pengerjaan ulang yang naik, celah
   pagar pengaman yang sama yang diperingatkan buku ini sepanjang halamannya.
 
 ## Model kematangan

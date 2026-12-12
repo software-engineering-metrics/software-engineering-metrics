@@ -238,7 +238,7 @@ mezifunkčnímu nedorozumění.
   financování, expertízu a institucionální důvěryhodnost, které by přerámcování
   dodacích metrik do sdíleného jazyka mohlo odemknout.
 - **Vykazovat %C/A bez spárování s rychlostí toku:** dovoluje, aby rostoucí číslo
-  propustnosti skrylo klesající míru předělávek, tutéž mezeru v pojistkách,
+  propustnosti skrylo rostoucí míru předělávek, tutéž mezeru v pojistkách,
   před kterou tato kniha varuje v celém textu.
 
 ## Model zralosti

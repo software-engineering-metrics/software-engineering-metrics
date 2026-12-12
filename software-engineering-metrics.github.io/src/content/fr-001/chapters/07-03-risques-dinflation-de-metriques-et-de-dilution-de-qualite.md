@@ -20,7 +20,7 @@ Pour les grandes équipes, les risques de ce sujet se composent avec l'échelle 
 
 ### Recalibrez le taux d'échecs de changement et les seuils de défaut échappé pour le travail lourd en IA
 
-Là où une équipe ou une zone de code a lourdement adopté l'assistance IA, appliquez le suivi pondéré par sévérité des sujets 2.4 et 5.1 avec une sensibilité accrue, au moins jusqu'à ce que votre organisation ait construit assez de preuves (sujet 7.2) pour savoir si la relation historique entre ces métriques et le risque authentique tient encore inchangée pour le travail assisté par IA spécifiquement. Traitez cette recalibration comme une posture temporaire de collecte de preuves, pas une hypothèse permanente et non examinée dans un sens ou l'autre.
+Là où une équipe ou une zone de code a lourdement adopté l'assistance IA, appliquez le suivi pondéré par sévérité des sujets 2.10 et 5.1 avec une sensibilité accrue, au moins jusqu'à ce que votre organisation ait construit assez de preuves (sujet 7.2) pour savoir si la relation historique entre ces métriques et le risque authentique tient encore inchangée pour le travail assisté par IA spécifiquement. Traitez cette recalibration comme une posture temporaire de collecte de preuves, pas une hypothèse permanente et non examinée dans un sens ou l'autre.
 
 ### Investissez spécifiquement dans une capacité de détection qui résiste au problème « a l'air correct »
 

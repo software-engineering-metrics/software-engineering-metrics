@@ -3,7 +3,7 @@
 ## Overview and why e matter
 
 Dis topik close Part 8, and dis book main content, wit di kweshon wey every reader wey don
-reach here likely dey ask: given everytin wey dis book cover, forty-five topik wey span
+reach here likely dey ask: given everytin wey dis book cover, forty-seven topik wey span
 delivery, developer experience, code quality, business outcome, reliability, security, and
 di AI-era shift, where organization really start. Di honest ansa wey dis topik give na: no be
 everywhere at once. [Big-bang](https://en.wikipedia.org/wiki/Big_bang_adoption) rollout of dis book full scope, wey dem try all at

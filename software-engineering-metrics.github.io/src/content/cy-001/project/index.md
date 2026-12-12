@@ -6,7 +6,7 @@ gweler y [cynnwys](../index.md).
 
 ## Map o'r prosiect
 
-- **Y llyfr:** wedi'i gyhoeddi mewn pedair locale o dan `locales/`; gweler
+- **Y llyfr:** wedi'i gyhoeddi mewn sawl locale o dan `locales/`; gweler
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Y locale hon, `en-gb-oxendict/topics/` (63 ffeil), `en-gb-oxendict/front-matter/`,
   a'r atodiadau yn Rhan 9 yw'r ffynhonnell a ysgrifennir â llaw; mae `en-001`,

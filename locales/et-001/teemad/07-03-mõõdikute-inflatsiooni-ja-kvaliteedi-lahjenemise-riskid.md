@@ -20,7 +20,7 @@ Suurte meeskondade jaoks kuhjuvad selle teema riskid mastaabiga viisil, mis peak
 
 ### Kalibreerige muudatuste ebaõnnestumise määra ja läbilipsanud defektide läved tehisintellekti rohke töö jaoks ümber
 
-Kus meeskond või koodiala on tehisintellekti abi intensiivselt omaks võtnud, rakendage teema 2.4 ja teema 5.1 tõsidusega kaalutud jälgimist kõrgendatud tundlikkusega, vähemalt seni, kuni teie organisatsioon on kogunud piisavalt tõendeid (teema 7.2), et teada, kas ajalooline seos nende mõõdikute ja tegeliku riski vahel kehtib spetsiaalselt tehisintellekti abiga töö puhul endiselt muutumatult. Käsitlege seda ümberkalibreerimist ajutise tõendeid koguva hoiakuna, mitte püsiva uurimata eeldusena kummaski suunas.
+Kus meeskond või koodiala on tehisintellekti abi intensiivselt omaks võtnud, rakendage teema 2.10 ja teema 5.1 tõsidusega kaalutud jälgimist kõrgendatud tundlikkusega, vähemalt seni, kuni teie organisatsioon on kogunud piisavalt tõendeid (teema 7.2), et teada, kas ajalooline seos nende mõõdikute ja tegeliku riski vahel kehtib spetsiaalselt tehisintellekti abiga töö puhul endiselt muutumatult. Käsitlege seda ümberkalibreerimist ajutise tõendeid koguva hoiakuna, mitte püsiva uurimata eeldusena kummaski suunas.
 
 ### Investeerige spetsiaalselt tuvastamisvõimekusse, mis peab „näib õige" probleemile vastu
 

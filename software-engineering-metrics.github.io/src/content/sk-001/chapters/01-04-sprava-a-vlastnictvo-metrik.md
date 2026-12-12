@@ -51,7 +51,7 @@ prežije fluktuáciu zamestnancov a ktorú si môže prečítať a pochopiť ka�
 **Charta metrík** je krátky živý dokument, ktorý uvádza účel súboru metrík,
 jeho výslovné necieľe (patrí sem rozlíšenie diagnostická verzus hodnotiaca z
 témy 1.1), vlastníka a zdroj pravdy každej metriky a rytmus kontroly. Udržte
-ju na jednej strane. Súbor docs/examples/metrics-charter-example.md v
+ju na jednej strane. Súbor [metrics-charter-example.md](../examples/metrics-charter-example.md) v
 sprievodnom repozitári tejto knihy ukazuje jej tvar. Takto krátka charta sa
 číta; charta, ktorá sa rozrastie do politického dokumentu, nie.
 

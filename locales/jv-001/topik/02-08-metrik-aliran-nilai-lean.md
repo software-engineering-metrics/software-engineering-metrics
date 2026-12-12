@@ -92,7 +92,7 @@ Total biaya kepemilikan kurang: lima metrik iki ora butuh instrumentasi anyar ng
 - **Netepake takt time saka kapasitas saiki tinimbang panjaluk pelanggan nyata:** ngalahake tujuan metrik, yaiku mbukak celah antarane panjaluk lan kapasitas, dudu ngonfirmasi kacepetan apa wae sing wis ana.
 - **Nganggep metrik Lean klasik wis kadaluwarsa sawise kerangka khusus piranti lunak diadopsi:** mbuwang jembatan kredibel lan didhukung bukti menyang keahlian perbaikan proses sing mbokmenawa wis ana ing organisasi.
 - **Ora nggatekake program Lean Six Sigma sing wis ana ing panggonan liya ing organisasi:** ngilangake pendanaan, keahlian, lan kredibilitas institusional sing bisa dibukak mbingkai maneh metrik pangiriman nganggo basa bareng.
-- **Nglaporake %C/A tanpa dipasangake karo flow velocity:** ngidini angka throughput sing mundhak ndhelikake laju rework sing mudhun, celah pager pengaman padha sing diperingatake buku iki ing saindhenge.
+- **Nglaporake %C/A tanpa dipasangake karo flow velocity:** ngidini angka throughput sing mundhak ndhelikake laju rework sing mundhak, celah pager pengaman padha sing diperingatake buku iki ing saindhenge.
 
 ## Model kematangan
 

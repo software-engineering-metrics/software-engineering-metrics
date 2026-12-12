@@ -5,7 +5,7 @@ tingnan ang [talaan ng nilalaman](../index.md).
 
 ## Mapa ng proyekto
 
-- **Ang aklat:** inilalathala sa apat na locale sa ilalim ng `locales/`; tingnan ang
+- **Ang aklat:** inilalathala sa maraming locale sa ilalim ng `locales/`; tingnan ang
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Ang locale na
   ito, ang `en-gb-oxendict/topics/` (63 file), `en-gb-oxendict/front-matter/`, at ang mga apendiks sa Bahagi 9 ang isinulat-kamay na
   pinagkunan; hango rito ang `en-001`, `en-gb`, at `en-us`.

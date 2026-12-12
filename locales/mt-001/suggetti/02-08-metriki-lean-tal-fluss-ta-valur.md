@@ -92,7 +92,7 @@ L-ispiża totali tas-sjieda hija baxxa: dawn il-ħames metriki ma jeħtieġu l-e
 - **Tissettja t-takt time mill-kapaċità kurrenti minflok mid-domanda reali tal-klijenti:** iċċaħħad l-iskop tal-metrika, li huwa li tiżvela lakuna bejn id-domanda u l-kapaċità, mhux li tikkonferma kwalunkwe ritmu li diġà jeżisti.
 - **Tittratta l-metriki klassiċi Lean bħala skaduti ladarba jiġi adottat qafas speċifiku għas-softwer:** tarmi pont kredibbli u ibbażat fuq l-evidenza lejn l-għarfien espert tat-titjib tal-proċess li jista' diġà jeżisti fl-organizzazzjoni.
 - **Tinjora programm eżistenti ta' Lean Six Sigma x'imkien ieħor fl-organizzazzjoni:** titlef finanzjament, għarfien espert, u kredibbiltà istituzzjonali li t-tfassil mill-ġdid tal-metriki tal-konsenja f'lingwa maqsuma jista' jiftaħ.
-- **Tirrapporta l-%C/A mingħajr ma tqabbilha mal-veloċità tal-fluss:** tħalli numru ta' throughput li jitla' jaħbi rata ta' xogħol mill-ġdid li tinżel, l-istess lakuna ta' garanzija li dan il-ktieb iwissi kontriha matul il-ktieb kollu.
+- **Tirrapporta l-%C/A mingħajr ma tqabbilha mal-veloċità tal-fluss:** tħalli numru ta' throughput li jitla' jaħbi rata ta' xogħol mill-ġdid li titla', l-istess lakuna ta' garanzija li dan il-ktieb iwissi kontriha matul il-ktieb kollu.
 
 ## Mudell ta' maturità
 

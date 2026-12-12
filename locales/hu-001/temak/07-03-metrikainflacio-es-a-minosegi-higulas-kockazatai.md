@@ -20,7 +20,7 @@ A nagy csapatoknál a téma kockázatai úgy halmozódnak a mérettel, hogy az k
 
 ### Kalibráld újra a változtatási hibaarány és a kiszökött hibák küszöbeit az MI-intenzív munkára
 
-Ahol egy csapat vagy kódterület intenzíven vezette be az MI-támogatást, alkalmazd a 2.4 és az 5.1 téma súlyosság szerint súlyozott követését fokozott érzékenységgel, legalább addig, amíg a szervezeted elég bizonyítékot nem gyűjtött (7.2 téma) annak megállapításához, hogy e metrikák és a valódi kockázat közötti történeti összefüggés változatlanul érvényes-e kifejezetten az MI-támogatott munkára. Ezt az újrakalibrálást ideiglenes, bizonyítékgyűjtő tartásként kezeld, ne tartós, vizsgálatlan feltevésként egyik irányban sem.
+Ahol egy csapat vagy kódterület intenzíven vezette be az MI-támogatást, alkalmazd a 2.10 és az 5.1 téma súlyosság szerint súlyozott követését fokozott érzékenységgel, legalább addig, amíg a szervezeted elég bizonyítékot nem gyűjtött (7.2 téma) annak megállapításához, hogy e metrikák és a valódi kockázat közötti történeti összefüggés változatlanul érvényes-e kifejezetten az MI-támogatott munkára. Ezt az újrakalibrálást ideiglenes, bizonyítékgyűjtő tartásként kezeld, ne tartós, vizsgálatlan feltevésként egyik irányban sem.
 
 ### Fektess be kifejezetten olyan észlelési képességbe, amely ellenáll a „helyesnek látszik" problémának
 

@@ -54,7 +54,7 @@ posledice daleč onkraj neposredne inženirske skrbi.
 ### Za delo z veliko UI znova umerite pragove stopnje neuspešnih sprememb in ubežnih napak
 
 Kjer ekipa ali področje kode močno uporablja pomoč UI, uporabite po resnosti
-obteženo spremljanje iz tem 2.4 in 5.1 s povečano občutljivostjo vsaj, dokler
+obteženo spremljanje iz tem 2.10 in 5.1 s povečano občutljivostjo vsaj, dokler
 organizacija ne zgradi dovolj dokazov (tema 7.2), ali zgodovinsko razmerje med
 temi metrikami in pravim tveganjem za delo ob pomoči UI še velja nespremenjeno.
 To ponovno umeritev obravnavajte kot začasno držo zbiranja dokazov, ne kot

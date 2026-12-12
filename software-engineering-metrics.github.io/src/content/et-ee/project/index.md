@@ -4,7 +4,7 @@ Raamatu projektidokumentatsioon: kuidas see on kokku pandud, kuidas seda ehitada
 
 ## Projekti kaart
 
-- **Raamat:** avaldatud neljas lokaadis kaustas `locales/`; vt [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). See lokaat, `en-gb-oxendict/topics/` (63 faili), `en-gb-oxendict/front-matter/` ja 9. osa lisad on käsitsi kirjutatud lähe; `en-001`, `en-gb` ja `en-us` tuletatakse sellest.
+- **Raamat:** avaldatud paljudes lokaatides kaustas `locales/`; vt [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). See lokaat, `en-gb-oxendict/topics/` (63 faili), `en-gb-oxendict/front-matter/` ja 9. osa lisad on käsitsi kirjutatud lähe; `en-001`, `en-gb` ja `en-us` tuletatakse sellest.
 - **Tõe allikas:** `spec/` hoidla juurkaustas (ei avaldata saidil). Struktuur on deklareeritud failis `spec/structure.md`, kirjutamisreeglid failis `spec/conventions.md` ja õigekiri failis `spec/oxford-spelling.md`. Kõik muu ehitatakse nende järgi.
 - **Tööriistad:** `tools/localize.py` tuletab teised kolm lokaati; `tools/gen_nav.py` genereerib navigatsiooni; `tests/validate.py` jõustab spetsifikatsiooni; `justfile` seob need kokku.
 - **Kaastöö juhised:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) hoidla juurkaustas ja juhendid [kaastöö jaotises](../contributing/index.md).

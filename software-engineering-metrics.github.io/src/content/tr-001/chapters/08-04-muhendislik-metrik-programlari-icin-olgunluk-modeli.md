@@ -26,7 +26,7 @@ Büyük ekipler için bu birleşik model, liderliğe kitabın boyunca sunduğu k
 olgunluk kontrollerinden ayrı ve onları tamamlayan, kurumsal öz değerlendirme için
 tek, dürüst bir araç sağlar. Metrik olgunluğunu iş birimleri arasında karşılaştıran
 kurumsal şirketler ve program olgunluğunu denetim organlarına bildiren kamu
-kuruluşları, kırk beş ayrı konu düzeyindeki olgunluk okumasını kendilerinin tutarlı
+kuruluşları, kırk yedi ayrı konu düzeyindeki olgunluk okumasını kendilerinin tutarlı
 bir genel tabloda sentezlemesine gerek kalmadan, bu tek, kesen değerlendirmeden
 yararlanır.
 

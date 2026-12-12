@@ -20,7 +20,7 @@ För stora företag och myndigheter bär styrning extra tyngd eftersom mätetal 
 
 ### Skriv en metrikstadga för varje uppsättning mätetal som korsar en teamgräns
 
-En **metrikstadga** är ett kort, levande dokument som anger en uppsättning mätetals syfte, dess explicita icke-mål (distinktionen mellan diagnostisk och utvärderande användning från ämne 1.1 hör hemma här), varje mätetals ägare och sanningskälla, och en granskningscadens. Håll den till en sida. Filen docs/examples/metrics-charter-example.md i den här bokens följeslagarförråd visar formen. En stadga så här kort blir läst; en stadga som sväller till ett policydokument blir det inte.
+En **metrikstadga** är ett kort, levande dokument som anger en uppsättning mätetals syfte, dess explicita icke-mål (distinktionen mellan diagnostisk och utvärderande användning från ämne 1.1 hör hemma här), varje mätetals ägare och sanningskälla, och en granskningscadens. Håll den till en sida. Filen [exempel-på-metrikstadga.md](../exempel/exempel-på-metrikstadga.md) i den här bokens följeslagarförråd visar formen. En stadga så här kort blir läst; en stadga som sväller till ett policydokument blir det inte.
 
 ### Tilldela en namngiven ägare till varje mätetal, inte ett team
 

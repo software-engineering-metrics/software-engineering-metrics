@@ -20,7 +20,7 @@ Für große Teams verstärken sich die Risiken dieses Themas mit Maßstab auf ei
 
 ### Änderungsfehlerrate und entwichene-Fehler-Schwellenwerte für KI-lastige Arbeit neu kalibrieren
 
-Wo ein Team oder ein Codebereich KI-Unterstützung stark übernommen hat, sollte die schweregrad-gewichtete Verfolgung aus Thema 2.4 und Thema 5.1 mit erhöhter Sensibilität angewandt werden, zumindest bis die Organisation genug Evidenz aufgebaut hat (Thema 7.2), um zu wissen, ob die historische Beziehung zwischen diesen Metriken und echtem Risiko für KI-unterstützte Arbeit speziell noch unverändert gilt. Diese Neukalibrierung sollte als temporäre, evidenzsammelnde Haltung behandelt werden, keine permanente, ungeprüfte Annahme in beide Richtungen.
+Wo ein Team oder ein Codebereich KI-Unterstützung stark übernommen hat, sollte die schweregrad-gewichtete Verfolgung aus Thema 2.10 und Thema 5.1 mit erhöhter Sensibilität angewandt werden, zumindest bis die Organisation genug Evidenz aufgebaut hat (Thema 7.2), um zu wissen, ob die historische Beziehung zwischen diesen Metriken und echtem Risiko für KI-unterstützte Arbeit speziell noch unverändert gilt. Diese Neukalibrierung sollte als temporäre, evidenzsammelnde Haltung behandelt werden, keine permanente, ungeprüfte Annahme in beide Richtungen.
 
 ### Speziell in Erkennungsfähigkeit investieren, die dem „sieht korrekt aus"-Problem widersteht
 

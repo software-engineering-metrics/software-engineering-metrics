@@ -1,7 +1,7 @@
 # 9.4 Šablóny
 
 Šablóny na skopírovanie pre opakujúce sa dokumenty. Vypracované vyplnené
-príklady prvých dvoch sú v [`docs/examples/`](../priklady/index.md).
+príklady prvých dvoch sú v [`priklady/`](../priklady/index.md).
 
 ## Šablóna charty metrík
 

@@ -44,7 +44,7 @@ lambobin ƙungiya su ci gaba da nufin abu guda shekaru biyar daga yanzu kamar ya
 **Yarjejeniyar ma'auni** gajeren takarda ce mai rai da take faɗin manufar rukunin ma'auni, abubuwan da
 ba manufa ba a fili (bambancin bincike da tantancewa na batu 1.1 yana nan), mai shi da majiyar gaskiya
 na kowane ma'auni, da jadawalin bita. A riƙe ta a shafi guda. Fayil ɗin
-docs/examples/metrics-charter-example.md a ma'ajiyar abokiyar littafin nan yana nuna siffar. Yarjejeniya
+[misalin-takardar-maaunai.md](../examples/metrics-charter-example.md) a ma'ajiyar abokiyar littafin nan yana nuna siffar. Yarjejeniya
 gajeriya haka ana karanta ta; yarjejeniyar da ta bazu zuwa takardar manufofi ba a karanta ta.
 
 ### Sanya mai shi mai suna ga kowane ma'auni, ba tawaga ba

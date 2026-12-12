@@ -274,7 +274,7 @@ atal camddealltwriaeth traws-swyddogaethol.
   sefydliad:** yn colli cyllid, arbenigedd, a chredadwyedd sefydliadol y
   gallai ail-fframio metrigau cyflenwi mewn iaith a rennir eu datgloi.
 - **Adrodd %C/A heb ei barejo yn erbyn cyflymder llif:** yn caniatáu i
-  rif trwybwn cynyddol guddio cyfradd ailwaith gostyngol, yr un bwlch
+  rif trwybwn cynyddol guddio cyfradd ailwaith gynyddol, yr un bwlch
   cledr ddiogelwch y mae'r llyfr hwn yn rhybuddio yn ei erbyn drwyddo
   draw.
 

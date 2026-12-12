@@ -1,6 +1,6 @@
 # 9.4 Vorlagen
 
-Kopier-und-einfügen-Vorlagen für wiederkehrende Dokumente. Durchgearbeitete, ausgefüllte Beispiele der ersten beiden finden sich in der englischen Version unter `docs/examples/`.
+Kopier-und-einfügen-Vorlagen für wiederkehrende Dokumente. Durchgearbeitete, ausgefüllte Beispiele der ersten beiden finden sich unter [`beispiele/`](../examples/index.md).
 
 ## Metrik-Charter-Vorlage
 

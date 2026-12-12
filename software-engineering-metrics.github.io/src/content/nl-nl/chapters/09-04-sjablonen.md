@@ -1,6 +1,6 @@
 # 9.4 Sjablonen
 
-Kopieer-plak-sjablonen voor terugkerende documenten. Doorgewerkte, ingevulde voorbeelden van de eerste twee leven in `docs/examples/`.
+Kopieer-plak-sjablonen voor terugkerende documenten. Doorgewerkte, ingevulde voorbeelden van de eerste twee leven in [`voorbeelden/`](../examples/index.md).
 
 ## Metriekcharter-sjabloon
 

@@ -39,7 +39,7 @@ nghiêm trọng hơn trong các bối cảnh được quản lý, an toàn trọ
 
 ### Hiệu chuẩn lại ngưỡng tỷ lệ thay đổi thất bại và tỷ lệ lỗi lọt cho công việc dùng nhiều AI
 
-Ở nơi một đội hay một vùng mã đã áp dụng sự hỗ trợ của AI nhiều, hãy áp dụng việc theo dõi gia quyền theo mức nghiêm trọng của chủ đề 2.4
+Ở nơi một đội hay một vùng mã đã áp dụng sự hỗ trợ của AI nhiều, hãy áp dụng việc theo dõi gia quyền theo mức nghiêm trọng của chủ đề 2.10
 và 5.1 với độ nhạy cao hơn, ít nhất cho đến khi tổ chức của bạn xây đủ bằng chứng (chủ đề 7.2) để biết mối quan hệ lịch sử giữa các chỉ
 số này và rủi ro thật có còn nguyên không đổi cho riêng công việc có AI hỗ trợ không. Hãy coi việc hiệu chuẩn lại này là một tư thế tạm
 thời, thu thập bằng chứng, không phải một giả định lâu dài, không được xem xét theo bất kỳ hướng nào.

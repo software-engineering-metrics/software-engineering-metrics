@@ -22,7 +22,7 @@ Ga manyan tawagogi, haɗarin wannan batu yana taruwa da sikeli ta hanyar da ya k
 
 ### Sake daidaita ƙimar gazawar canji da iyakokin lahani da suka tsere ga aikin da AI ta yi yawa a ciki
 
-Inda tawaga ko yankin lamba ya ɗauki taimakon AI sosai, yi amfani da bin diddigin da aka auna ta tsanani na batu 2.4 da batu 5.1 da ƙarin hankali, aƙalla har sai ƙungiyarka ta gina isasshiyar shaida (batu 7.2) don sanin ko alaƙar tarihi tsakanin waɗannan ma'auni da ainihin haɗari har yanzu tana riƙe ba tare da canji ba ga aikin da AI ke taimakawa musamman. Ɗauki wannan sake daidaitawa a matsayin matsayi na ɗan lokaci, na tara shaida, ba zato na dindindin, wanda ba a bincika ba a kowace hanya ba.
+Inda tawaga ko yankin lamba ya ɗauki taimakon AI sosai, yi amfani da bin diddigin da aka auna ta tsanani na batu 2.10 da batu 5.1 da ƙarin hankali, aƙalla har sai ƙungiyarka ta gina isasshiyar shaida (batu 7.2) don sanin ko alaƙar tarihi tsakanin waɗannan ma'auni da ainihin haɗari har yanzu tana riƙe ba tare da canji ba ga aikin da AI ke taimakawa musamman. Ɗauki wannan sake daidaitawa a matsayin matsayi na ɗan lokaci, na tara shaida, ba zato na dindindin, wanda ba a bincika ba a kowace hanya ba.
 
 ### Saka jari musamman a ikon ganowa da yake tsayayya wa matsalar "yana kama da daidai"
 

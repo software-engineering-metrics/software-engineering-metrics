@@ -1,7 +1,7 @@
 # 9.4 Plantillas
 
 Plantillas de copiar y pegar para documentos recurrentes. Ejemplos
-trabajados y rellenados de las dos primeras viven en `docs/examples/`.
+trabajados y rellenados de las dos primeras viven en [`ejemplos/`](../ejemplos/resumen.md).
 
 ## Plantilla de carta de métricas
 

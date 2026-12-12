@@ -20,7 +20,7 @@ Fir Entreprisen an ëffentlech Verwaltunge dréit Gouvernance zousätzlecht Gewi
 
 ### Eng Metriken-Charta fir all Metrik-Set schreiwen, dee eng Equipegrenz iwwerschreit
 
-Eng **Metriken-Charta** ass en kuerzt, liewegt Dokument, dat den Zweck vun engem Metrik-Set, seng expliziten Non-Goals (d'Ënnerscheedung diagnostesch-versus-evaluativ aus dem Thema 1.1 gehéiert heihin), de Besëtzer an d'Source of Truth vun all Metrik an e Review-Rhythmus festhält. Haalt se op enger Säit. D'Datei docs/examples/metrics-charter-example.md am Begleet-Repository vun dësem Buch weist d'Form. Eng Charta dës Kuerzt gëtt gelies; eng Charta, déi zu engem Policy-Dokument ausufert, net.
+Eng **Metriken-Charta** ass en kuerzt, liewegt Dokument, dat den Zweck vun engem Metrik-Set, seng expliziten Non-Goals (d'Ënnerscheedung diagnostesch-versus-evaluativ aus dem Thema 1.1 gehéiert heihin), de Besëtzer an d'Source of Truth vun all Metrik an e Review-Rhythmus festhält. Haalt se op enger Säit. D'Datei [metrik-charter-beispill.md](../examples/metrics-charter-example.md) am Begleet-Repository vun dësem Buch weist d'Form. Eng Charta dës Kuerzt gëtt gelies; eng Charta, déi zu engem Policy-Dokument ausufert, net.
 
 ### All Metrik e benannte Besëtzer zouweisen, keng Equipe
 

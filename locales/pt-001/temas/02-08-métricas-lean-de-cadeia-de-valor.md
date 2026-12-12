@@ -92,7 +92,7 @@ O custo total de propriedade é baixo: estas cinco métricas não exigem nenhuma
 - **Definir o tempo takt a partir da capacidade atual em vez da procura real do cliente:** derrota o propósito da métrica, que é revelar uma lacuna entre a procura e a capacidade, não confirmar o ritmo que já existe.
 - **Tratar as métricas Lean clássicas como obsoletas uma vez adotada uma estrutura específica de software:** descarta uma ponte credível e apoiada em evidência para especialização de melhoria de processos que pode já existir na organização.
 - **Ignorar um programa Lean Six Sigma existente noutro lugar na organização:** perde financiamento, especialização, e credibilidade institucional que reformular as métricas de entrega em linguagem partilhada poderia desbloquear.
-- **Reportar a %C/A sem a emparelhar contra a velocidade de fluxo:** permite que um número crescente de rendimento esconda uma taxa de retrabalho a cair, a mesma lacuna de salvaguarda contra a qual este livro avisa ao longo de todo o texto.
+- **Reportar a %C/A sem a emparelhar contra a velocidade de fluxo:** permite que um número crescente de rendimento esconda uma taxa de retrabalho a subir, a mesma lacuna de salvaguarda contra a qual este livro avisa ao longo de todo o texto.
 
 ## Modelo de maturidade
 

@@ -6,7 +6,7 @@ preveriti ter kje je vir resnice. Za samo knjigo glejte
 
 ## Zemljevid projekta
 
-- **Knjiga:** objavljena v štirih krajevnih različicah pod `locales/`; glejte
+- **Knjiga:** objavljena v številnih krajevnih različicah pod `locales/`; glejte
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Ta različica, `en-gb-oxendict/topics/` (63 datotek), `en-gb-oxendict/front-matter/`
   in priloge v delu 9 so ročno napisan vir; `en-001`,

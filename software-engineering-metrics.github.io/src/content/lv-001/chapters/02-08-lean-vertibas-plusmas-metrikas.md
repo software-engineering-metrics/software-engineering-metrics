@@ -92,7 +92,7 @@ Kopējās īpašumtiesību izmaksas ir zemas: šīm piecām metrikām nav vajadz
 - **Takta laika noteikšana no pašreizējās kapacitātes, nevis reāla klientu pieprasījuma:** sakauj metrikas mērķi, kas ir atklāt plaisu starp pieprasījumu un kapacitāti, nevis apstiprināt jebkuru jau esošo tempu.
 - **Klasisko Lean metriku uzskatīšana par novecojušām, tiklīdz pieņemts programmatūrai specifisks ietvars:** atmet ticamu, uz pierādījumiem balstītu tiltu uz procesu uzlabošanas pieredzi, kas jau var pastāvēt organizācijā.
 - **Esošas Lean Six Sigma programmas ignorēšana citur organizācijā:** zaudē finansējumu, pieredzi un institucionālo ticamību, ko piegādes metriku pārformulēšana kopīgā valodā varētu atslēgt.
-- **%C/A ziņošana bez savienošanas ar plūsmas ātrumu:** ļauj pieaugošam caurlaides skaitlim paslēpt krītošu pārstrādes rādītāju, tā pati aizsargbarjeru plaisa, pret ko šī grāmata brīdina visā tekstā.
+- **%C/A ziņošana bez savienošanas ar plūsmas ātrumu:** ļauj pieaugošam caurlaides skaitlim paslēpt pieaugošu pārstrādes rādītāju, tā pati aizsargbarjeru plaisa, pret ko šī grāmata brīdina visā tekstā.
 
 ## Brieduma modelis
 

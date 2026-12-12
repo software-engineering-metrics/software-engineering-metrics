@@ -4,7 +4,7 @@
 
 Toto téma uzavírá část 8 a věcný obsah této knihy otázkou, kterou si každý
 čtenář, jenž se až sem dostal, pravděpodobně klade: když kniha pokrývá
-pětačtyřicet témat zahrnujících dodávku, zkušenost vývojářů, kvalitu kódu,
+sedmačtyřicet témat zahrnujících dodávku, zkušenost vývojářů, kvalitu kódu,
 obchodní výsledky, spolehlivost, bezpečnost a změnu věku AI, kde má organizace
 skutečně začít? Poctivá odpověď tohoto tématu zní: ne všude najednou. Zavedení
 celého rozsahu knihy

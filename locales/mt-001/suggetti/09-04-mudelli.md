@@ -1,6 +1,6 @@
 # 9.4 Mudelli
 
-Mudelli biex tikkopja u twaħħal għal dokumenti rikorrenti. Eżempji maħduma u mimlija tal-ewwel tnejn jinsabu f'[`docs/examples/`](../ezempji/index.md).
+Mudelli biex tikkopja u twaħħal għal dokumenti rikorrenti. Eżempji maħduma u mimlija tal-ewwel tnejn jinsabu f'[`ezempji/`](../ezempji/index.md).
 
 ## Mudell ta' karta tal-metriki
 

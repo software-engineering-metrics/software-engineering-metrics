@@ -1,7 +1,7 @@
 # 9.4 Predloge
 
 Predloge za kopiranje za ponavljajoče se dokumente. Izpolnjeni primeri prvih
-dveh so v [`docs/examples/`](../primeri/index.md).
+dveh so v [`primeri/`](../primeri/index.md).
 
 ## Predloga listine metrik
 

@@ -1,6 +1,6 @@
 # 9.4 Samfura
 
-Samfuran kwafi-da-manna don takardun da ake maimaitawa. Misalan da aka cika, aka yi aiki a kansu na biyun farko suna cikin [`docs/examples/`](../examples/index.md).
+Samfuran kwafi-da-manna don takardun da ake maimaitawa. Misalan da aka cika, aka yi aiki a kansu na biyun farko suna cikin [`misalai/`](../examples/index.md).
 
 ## Samfurin takardar ma'auni
 

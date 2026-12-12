@@ -4,7 +4,7 @@ Dokumentazzjoni tal-proġett għall-ktieb: kif huwa magħmul, kif tibnih u tiċ�
 
 ## Mappa tal-proġett
 
-- **Il-ktieb:** ippubblikat f'erba' lokali taħt `locales/`; ara [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Dan il-lokal, `en-gb-oxendict/topics/` (63 fajl), `en-gb-oxendict/front-matter/`, u l-appendiċi fil-Parti 9 huma s-sors miktub bl-idejn; `en-001`, `en-gb`, u `en-us` huma derivati minnu.
+- **Il-ktieb:** ippubblikat f'ħafna lokali taħt `locales/`; ara [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Dan il-lokal, `en-gb-oxendict/topics/` (63 fajl), `en-gb-oxendict/front-matter/`, u l-appendiċi fil-Parti 9 huma s-sors miktub bl-idejn; `en-001`, `en-gb`, u `en-us` huma derivati minnu.
 - **Sors tal-verità:** `spec/` fil-għerq tar-repożitorju (mhux ippubblikat fis-sit). L-istruttura hija ddikjarata f'`spec/structure.md`, ir-regoli tal-kitba f'`spec/conventions.md`, u l-ortografija f'`spec/oxford-spelling.md`. Kull ħaġa oħra hija mibnija biex taqbel.
 - **Għodda:** `tools/localize.py` jidderiva t-tliet lokali l-oħra; `tools/gen_nav.py` jiġġenera n-navigazzjoni; `tests/validate.py` jinforza l-ispeċifikazzjoni; il-`justfile` jorbothom flimkien.
 - **Gwida għall-kontributuri:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) fil-għerq tar-repożitorju, u l-gwidi fis-[sezzjoni tal-kontribut](../kontribut/index.md).

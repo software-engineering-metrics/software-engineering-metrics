@@ -4,7 +4,7 @@
 
 ## 项目地图
 
-- **书：** 辣 `locales/` 下以四个语言区域发布；见 [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)。本区域 `wuu-cn` 是吴语译本；`en-gb-oxendict/topics/`（63 个文件）、`en-gb-oxendict/front-matter/` 搭第 9 部分附录是手写源头；`en-001`、`en-gb`、`en-us` 从伊派生。
+- **书：** 辣 `locales/` 下以多个语言区域发布；见 [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)。本区域 `wuu-cn` 是吴语译本；`en-gb-oxendict/topics/`（63 个文件）、`en-gb-oxendict/front-matter/` 搭第 9 部分附录是手写源头；`en-001`、`en-gb`、`en-us` 从伊派生。
 - **真相来源：** 仓库根个 `spec/`（勿发布到网站）。结构辣 `spec/structure.md` 声明，写作规则辣 `spec/conventions.md`，拼写辣 `spec/oxford-spelling.md`。别个一切按伊建。
 - **工具：** `tools/localize.py` 派生另外三个区域；`tools/gen_nav.py` 生成导航；`tests/validate.py` 执行规范；`justfile` 拿伊拉接起来。
 - **贡献者指南：** 仓库根个 [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md)，搭[贡献章节](../contributing/index.md)里个指南。

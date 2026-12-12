@@ -31,7 +31,7 @@ maturità argomento per argomento che questo libro offre ovunque. Le organizzazi
 enterprise che confrontano la maturità delle metriche tra unità di business e le
 organizzazioni governative che riferiscono la maturità del programma agli organi di
 controllo traggono entrambe vantaggio da questa singola valutazione trasversale anziché
-dover sintetizzare da sole quarantacinque letture separate di maturità a livello di
+dover sintetizzare da sole quarantasette letture separate di maturità a livello di
 argomento in un quadro complessivo coerente.
 
 ## Principi chiave

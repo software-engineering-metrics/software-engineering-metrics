@@ -20,7 +20,7 @@ Ettevõtetes ja valitsusasutustes on juhtimisel lisakaal, sest mõõdikud toidav
 
 ### Kirjutage mõõdikute harta iga meeskonnapiiri ületava mõõdikute komplekti jaoks
 
-**Mõõdikute harta** on lühike elav dokument, mis sätestab mõõdikute komplekti eesmärgi, selgesõnalised mitte-eesmärgid (teema 1.1 diagnostilise ja hindava eristus kuulub siia), iga mõõdiku omaniku ja tõeallika ning ülevaatuse rütmi. Hoidke see ühel lehel. Selle raamatu kaasasoleva repositooriumi fail docs/examples/metrics-charter-example.md näitab kuju. Nii lühikest hartat loetakse; poliitikadokumendiks laiali valguvat hartat mitte.
+**Mõõdikute harta** on lühike elav dokument, mis sätestab mõõdikute komplekti eesmärgi, selgesõnalised mitte-eesmärgid (teema 1.1 diagnostilise ja hindava eristus kuulub siia), iga mõõdiku omaniku ja tõeallika ning ülevaatuse rütmi. Hoidke see ühel lehel. Selle raamatu kaasasoleva repositooriumi fail [mõõdikute-harta-näide.md](../examples/metrics-charter-example.md) näitab kuju. Nii lühikest hartat loetakse; poliitikadokumendiks laiali valguvat hartat mitte.
 
 ### Määrake igale mõõdikule nimeline omanik, mitte meeskond
 

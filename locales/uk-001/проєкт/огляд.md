@@ -6,7 +6,7 @@
 
 ## Карта проєкту
 
-- **Книга:** опублікована чотирма локалями в `locales/`; див.
+- **Книга:** опублікована багатьма локалями в `locales/`; див.
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Ця локаль, `en-gb-oxendict/topics/` (63 файли), `en-gb-oxendict/front-matter/`
   і додатки в частині 9 становлять вручну написане джерело; `en-001`, `en-gb` і

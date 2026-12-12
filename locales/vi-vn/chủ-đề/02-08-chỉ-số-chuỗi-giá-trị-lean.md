@@ -209,7 +209,7 @@ ngăn một sự hiểu lầm liên chức năng.
 - **Bỏ qua một chương trình Lean Six Sigma sẵn có ở nơi khác trong tổ chức:** mất đi nguồn vốn, chuyên
   môn và uy tín thể chế mà việc định khung lại các chỉ số phân phối bằng ngôn ngữ chung có thể mở khóa.
 - **Báo cáo %C/A mà không ghép nó với vận tốc luồng:** cho phép một con số thông lượng tăng giấu một tỷ
-  lệ làm lại giảm, cùng khoảng trống rào chắn mà cuốn sách này cảnh báo xuyên suốt.
+  lệ làm lại tăng, cùng khoảng trống rào chắn mà cuốn sách này cảnh báo xuyên suốt.
 
 ## Mô hình trưởng thành
 

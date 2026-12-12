@@ -1,6 +1,6 @@
 # 9.4 Templedi
 
-Templedi copïo-a-gludo ar gyfer dogfennau ailadroddus. Mae enghreifftiau wedi'u gweithio, wedi'u llenwi o'r ddau gyntaf i'w cael yn fersiwn Saesneg `docs/examples/`.
+Templedi copïo-a-gludo ar gyfer dogfennau ailadroddus. Mae enghreifftiau wedi'u gweithio, wedi'u llenwi o'r ddau gyntaf i'w cael yn [`enghreifftiau/`](../enghreifftiau/trosolwg.md).
 
 ## Templed siarter metrigau
 

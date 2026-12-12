@@ -293,7 +293,7 @@ que se paga solo la primera vez que evita un malentendido multifuncional.
   compartido podría desbloquear.
 - **Reportar el %C/A sin emparejarlo con la velocidad de flujo:** permite
   que un número de rendimiento en aumento esconda una tasa de retrabajo en
-  caída, el mismo vacío de barrera de contención contra el que advierte
+  aumento, el mismo vacío de barrera de contención contra el que advierte
   este libro en todo momento.
 
 ## Modelo de madurez

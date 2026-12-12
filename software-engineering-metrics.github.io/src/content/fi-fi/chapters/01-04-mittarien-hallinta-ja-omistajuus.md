@@ -20,7 +20,7 @@ Suuryrityksille ja julkishallinnolle hallinta kantaa lisäpainoa, koska mittarit
 
 ### Kirjoita mittarien peruskirja jokaiselle mittarisarjalle, joka ylittää tiimirajan
 
-**Mittarien peruskirja** on lyhyt, elävä dokumentti, joka kertoo mittarisarjan tarkoituksen, sen nimenomaiset ei-tavoitteet (aiheen 1.1 ero diagnostisen ja arvioivan välillä kuuluu tänne), kunkin mittarin omistajan ja totuuden lähteen sekä katselmointirytmin. Pidä se yhdellä sivulla. Tämän kirjan oheisarkiston tiedosto docs/examples/metrics-charter-example.md näyttää muodon. Näin lyhyt peruskirja luetaan. Poliittiseksi dokumentiksi rönsyilevää ei lueta.
+**Mittarien peruskirja** on lyhyt, elävä dokumentti, joka kertoo mittarisarjan tarkoituksen, sen nimenomaiset ei-tavoitteet (aiheen 1.1 ero diagnostisen ja arvioivan välillä kuuluu tänne), kunkin mittarin omistajan ja totuuden lähteen sekä katselmointirytmin. Pidä se yhdellä sivulla. Tämän kirjan oheisarkiston tiedosto [esimerkki-mittarien-peruskirja.md](../examples/metrics-charter-example.md) näyttää muodon. Näin lyhyt peruskirja luetaan. Poliittiseksi dokumentiksi rönsyilevää ei lueta.
 
 ### Nimeä jokaiselle mittarille omistaja henkilönä, älä tiimi
 

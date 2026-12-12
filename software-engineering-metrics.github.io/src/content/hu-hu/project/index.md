@@ -4,7 +4,7 @@ A könyv projektdokumentációja: hogyan áll össze, hogyan építhető és ell
 
 ## A projekt térképe
 
-- **A könyv:** négy nyelvi változatban jelenik meg a `locales/` alatt; lásd a
+- **A könyv:** számos nyelvi változatban jelenik meg a `locales/` alatt; lásd a
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md) fájlt.
   Ez a nyelvi változat, az `en-gb-oxendict/topics/` (63 fájl), az `en-gb-oxendict/front-matter/`
   és a 9. rész függelékei a kézzel írt forrás; az `en-001`, `en-gb` és `en-us` ebből származik.

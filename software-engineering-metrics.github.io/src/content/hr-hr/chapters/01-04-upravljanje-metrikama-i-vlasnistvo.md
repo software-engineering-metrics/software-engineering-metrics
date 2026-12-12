@@ -20,7 +20,7 @@ Za poduzeća i vladine organizacije upravljanje nosi dodatnu težinu jer metrike
 
 ### Napišite povelju o metrikama za svaki skup metrika koji prelazi granicu tima
 
-**Povelja o metrikama** je kratak, živ dokument koji navodi svrhu skupa metrika, njegove izričite neciljeve (ovdje pripada razlika dijagnostičko-naspram-evaluacijskog iz teme 1.1), vlasnika i izvor istine svake metrike te ritam pregleda. Držite je na jednoj stranici. Datoteka docs/examples/metrics-charter-example.md u pratećem repozitoriju ove knjige pokazuje oblik. Ovako kratka povelja se čita; povelja koja se razlije u dokument politike ne.
+**Povelja o metrikama** je kratak, živ dokument koji navodi svrhu skupa metrika, njegove izričite neciljeve (ovdje pripada razlika dijagnostičko-naspram-evaluacijskog iz teme 1.1), vlasnika i izvor istine svake metrike te ritam pregleda. Držite je na jednoj stranici. Datoteka [primjer-povelje-o-metrikama.md](../examples/metrics-charter-example.md) u pratećem repozitoriju ove knjige pokazuje oblik. Ovako kratka povelja se čita; povelja koja se razlije u dokument politike ne.
 
 ### Dodijelite imenovanog vlasnika svakoj metrici, a ne tim
 

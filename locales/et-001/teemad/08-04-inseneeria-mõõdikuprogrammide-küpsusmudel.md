@@ -6,7 +6,7 @@ Iga selle raamatu 1. kuni 7. osa teema lõpeb oma viietasemelise [küpsusmudelig
 
 Selle teema mudel on ehitatud viie mõõtme ümber, mis lõikuvad läbi iga raamatu käsitletud üksiku mõõdikuperekonna: juhtimine ja omand (teema 1.4), instrumenteerimise kvaliteet (teema 1.5), tulemuste ja väljundi tasakaal (teemad 1.3, 7.4), kultuuriline usaldus (teema 8.3) ja pidev täiustamine (kõrvaldamise ja muutmise distsipliin, mille teema 1.1 kehtestas raamatu alguses). Organisatsiooni programmi üldine küpsus on realistlikult nende viie mõõtme miinimum, mitte keskmine, sest tõsine nõrkus ükskõik millises, eriti kultuurilises usalduses, võib õõnestada kõigi teiste tugevuse väärtust, täpselt nagu teema 8.3 otse väitis.
 
-Suurte meeskondade jaoks annab see koondmudel juhtkonnale ühe ausa instrumendi organisatsiooni enesehindamiseks, mis on eraldiseisev ja täiendab selle raamatu läbivalt pakutavaid teemakaupa küpsuse kontrolle. Äriüksuste vahel mõõdikute küpsust võrdlevad ettevõtted ja järelevalveorganitele programmi küpsusest teatavad valitsusorganisatsioonid saavad mõlemad kasu sellest ühest lõikuvast hindamisest, selle asemel et peaksid ise sünteesima nelikümmend viis eraldi teematasandi küpsusnäitu sidusaks üldpildiks.
+Suurte meeskondade jaoks annab see koondmudel juhtkonnale ühe ausa instrumendi organisatsiooni enesehindamiseks, mis on eraldiseisev ja täiendab selle raamatu läbivalt pakutavaid teemakaupa küpsuse kontrolle. Äriüksuste vahel mõõdikute küpsust võrdlevad ettevõtted ja järelevalveorganitele programmi küpsusest teatavad valitsusorganisatsioonid saavad mõlemad kasu sellest ühest lõikuvast hindamisest, selle asemel et peaksid ise sünteesima nelikümmend seitse eraldi teematasandi küpsusnäitu sidusaks üldpildiks.
 
 ## Põhiprintsiibid
 

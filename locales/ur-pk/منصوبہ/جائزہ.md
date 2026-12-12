@@ -4,7 +4,7 @@
 
 ## منصوبے کا نقشہ
 
-- **کتاب:** `locales/` کے تحت چار لوکیلز میں شائع ہوتی ہے؛ دیکھیں
+- **کتاب:** `locales/` کے تحت کئی لوکیلز میں شائع ہوتی ہے؛ دیکھیں
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)۔
   یہ لوکیل، `en-gb-oxendict/topics/` (63 فائلیں)، `en-gb-oxendict/front-matter/`، اور حصہ 9 کے ضمیمے ہاتھ سے لکھا ہوا ماخذ ہیں؛
   `en-001`، `en-gb`، اور `en-us` اسی سے اخذ ہوتے ہیں۔

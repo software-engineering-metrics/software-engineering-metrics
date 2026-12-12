@@ -6,7 +6,7 @@
 
 ## திட்ட வரைபடம்
 
-- **புத்தகம்:** `locales/` கீழ் நான்கு localeகளில் வெளியிடப்படுகிறது;
+- **புத்தகம்:** `locales/` கீழ் பல localeகளில் வெளியிடப்படுகிறது;
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)
   பார்க்கவும். இந்த locale, `en-gb-oxendict/topics/` (63 கோப்புகள்),
   `en-gb-oxendict/front-matter/`, பகுதி 9இன் பின்னிணைப்புகள் கையால் எழுதிய

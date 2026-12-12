@@ -32,7 +32,7 @@ verificărilor de maturitate subiect cu subiect pe care le oferă cartea peste
 tot. Organizațiile mari care compară maturitatea metricilor între unități de
 business și administrațiile publice care raportează maturitatea programului
 către organe de supraveghere beneficiază amândouă de această evaluare unică și
-transversală, în loc să fie nevoite să sintetizeze singure patruzeci și cinci de
+transversală, în loc să fie nevoite să sintetizeze singure patruzeci și șapte de
 citiri separate de maturitate la nivel de subiect într-o imagine generală
 coerentă.
 

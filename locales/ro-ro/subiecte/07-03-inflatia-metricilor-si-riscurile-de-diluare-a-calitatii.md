@@ -61,7 +61,7 @@ consecințe mult dincolo de preocuparea imediată a ingineriei.
 ### Recalibrează pragurile ratei de eșec a modificărilor și ale defectelor scăpate pentru munca intens asistată de IA
 
 Acolo unde o echipă sau o zonă de cod a adoptat intens asistența IA, aplică
-urmărirea ponderată după severitate din subiectele 2.4 și 5.1 cu sensibilitate
+urmărirea ponderată după severitate din subiectele 2.10 și 5.1 cu sensibilitate
 sporită, cel puțin până când organizația ta a strâns suficiente dovezi
 (subiectul 7.2) ca să știe dacă relația istorică dintre aceste metrici și
 riscul real se mai menține neschimbată pentru munca asistată de IA în special.

@@ -4,7 +4,7 @@
 
 ## प्रकल्पाचा नकाशा
 
-- **पुस्तक:** `locales/` अंतर्गत चार लोकेलमध्ये प्रकाशित; [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md) पाहा. हा लोकेल, `en-gb-oxendict/topics/` (63 फाइली), `en-gb-oxendict/front-matter/`, आणि भाग 9 मधील परिशिष्टे हाताने लिहिलेला स्रोत आहे; `en-001`, `en-gb` आणि `en-us` त्यातून तयार होतात.
+- **पुस्तक:** `locales/` अंतर्गत अनेक लोकेलमध्ये प्रकाशित; [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md) पाहा. हा लोकेल, `en-gb-oxendict/topics/` (63 फाइली), `en-gb-oxendict/front-matter/`, आणि भाग 9 मधील परिशिष्टे हाताने लिहिलेला स्रोत आहे; `en-001`, `en-gb` आणि `en-us` त्यातून तयार होतात.
 - **सत्याचा स्रोत:** रिपॉझिटरी मुळातील `spec/` (साइटवर प्रकाशित नाही). रचना `spec/structure.md` मध्ये, लेखन नियम `spec/conventions.md` मध्ये आणि स्पेलिंग `spec/oxford-spelling.md` मध्ये घोषित आहे. बाकी सर्व काही त्याच्याशी जुळवून बांधलेले आहे.
 - **टूलिंग:** `tools/localize.py` इतर तीन लोकेल तयार करतो; `tools/gen_nav.py` नॅव्हिगेशन निर्माण करतो; `tests/validate.py` विनिर्देश लागू करतो; `justfile` त्यांना एकत्र जोडतो.
 - **योगदानकर्ता मार्गदर्शन:** रिपॉझिटरी मुळातील [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md), आणि [योगदान विभागातील](../योगदान/index.md) मार्गदर्शक.

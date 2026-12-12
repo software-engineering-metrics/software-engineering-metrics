@@ -6,7 +6,7 @@ check am, and where di source of truth dey live. For di book imself, see di
 
 ## Map of di projekt
 
-- **Di book:** dem publish am for four locale under `locales/`; see
+- **Di book:** dem publish am for many locale under `locales/`; see
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Dis locale, `en-gb-oxendict/topics/` (63 files), `en-gb-oxendict/front-matter/`,
   and di appendix for Part 9 na di hand-written source; `en-001`,

@@ -20,7 +20,7 @@ Fir grouss Equipë verstäerken sech dem Thema seng Risike mat der Skala op eng 
 
 ### Change-Failure-Rate- an Entkomm-Defekter-Schwellen fir KI-intensiv Aarbecht nei kalibréieren
 
-Wou eng Equipe oder e Code-Beräich KI-Ënnerstëtzung staark adoptéiert huet, wennt dem Thema 2.4 an dem Thema 5.1 seng schwéierwäert-gewiichtet Verfollegung mat erhéngter Sensibilitéit un, op d'mannst bis Är Organisatioun genuch Beweiser opgebaut huet (Thema 7.2), fir ze wëssen, ob déi historesch Bezéiung tëscht dëse Metriken a wierklechem Risiko fir KI-ënnerstëtzt Aarbecht spezifesch onverännert nach ëmmer gëllt. Behandelt dës Nokalibrierung als temporär, beweissammelend Haltung, net als permanent, ongepréift Unhuelen an eng vun den zwou Richtungen.
+Wou eng Equipe oder e Code-Beräich KI-Ënnerstëtzung staark adoptéiert huet, wennt dem Thema 2.10 an dem Thema 5.1 seng schwéierwäert-gewiichtet Verfollegung mat erhéngter Sensibilitéit un, op d'mannst bis Är Organisatioun genuch Beweiser opgebaut huet (Thema 7.2), fir ze wëssen, ob déi historesch Bezéiung tëscht dëse Metriken a wierklechem Risiko fir KI-ënnerstëtzt Aarbecht spezifesch onverännert nach ëmmer gëllt. Behandelt dës Nokalibrierung als temporär, beweissammelend Haltung, net als permanent, ongepréift Unhuelen an eng vun den zwou Richtungen.
 
 ### Spezifesch an Detektiounsfäegkeet investéieren, déi dem "gesäit korrekt aus"-Problem widdersteet
 

@@ -49,7 +49,7 @@ organization number mean di same tin five years from now like dem mean today.
 **Metrics charter** na short, living document wey state one metric set
 purpose, im clear non-goal (topik 1.1 diagnosis-versus-evaluation difference
 belong here), each metric owner and source of truth, and review schedule. Keep
-am to one page. Di docs/examples/metrics-charter-example.md file for dis book
+am to one page. Di [metrics-charter-example.md](../examples/metrics-charter-example.md) file for dis book
 companion repository show di shape. Charter wey short like dis pipol go read;
 charter wey spread turn policy document pipol no go read.
 

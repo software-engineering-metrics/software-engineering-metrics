@@ -1,7 +1,7 @@
 # 9.4 Şablonlar
 
 Yinelenen belgeler için kopyala-yapıştır şablonlar. İlk ikisinin işlenmiş,
-doldurulmuş örnekleri [`docs/examples/`](../ornekler/index.md) içinde yer alır.
+doldurulmuş örnekleri [`ornekler/`](../ornekler/index.md) içinde yer alır.
 
 ## Metrik tüzüğü şablonu
 

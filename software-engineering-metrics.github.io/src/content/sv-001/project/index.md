@@ -4,7 +4,7 @@ Projektdokumentation för den här boken: hur den är sammansatt, hur du bygger 
 
 ## Projektkarta
 
-- **Boken:** publiceras i fyra lokaler under `locales/`; se
+- **Boken:** publiceras i många lokaler under `locales/`; se
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Den här lokalen, `en-gb-oxendict/topics/` (63 filer), `en-gb-oxendict/front-matter/` och bilagorna i del 9 är den handskrivna källan;
   `en-001`, `en-gb` och `en-us` härleds ur den.

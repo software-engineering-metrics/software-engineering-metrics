@@ -48,7 +48,7 @@ kadra in jo lahko vsak nov član ekipe prebere in razume, je tisto, zaradi česa
 **Listina metrik** je kratek, živ dokument, ki navaja namen nabora, izrecne
 necilje (sem sodi razlikovanje med diagnostično in ocenjevalno rabo iz teme
 1.1), lastnika in vir resnice vsake metrike ter ritem pregledov. Naj ostane na
-eni strani. Datoteka docs/examples/metrics-charter-example.md v spremljevalnem
+eni strani. Datoteka [metrics-charter-example.md](../primeri/metrics-charter-example.md) v spremljevalnem
 repozitoriju te knjige pokaže obliko. Tako kratko listino ljudje preberejo;
 listine, ki se razleze v politični dokument, ne.
 

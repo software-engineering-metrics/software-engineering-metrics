@@ -3,7 +3,7 @@
 ## Tổng quan và động lực
 
 Chủ đề này khép lại Phần 8, và nội dung chính của cuốn sách này, bằng câu hỏi mà mọi độc giả đã đi đến đây nhiều khả năng đang hỏi: với
-mọi thứ cuốn sách này bao quát, bốn mươi lăm chủ đề trải từ phân phối, trải nghiệm lập trình viên, chất lượng mã, kết quả kinh doanh,
+mọi thứ cuốn sách này bao quát, bốn mươi bảy chủ đề trải từ phân phối, trải nghiệm lập trình viên, chất lượng mã, kết quả kinh doanh,
 độ tin cậy, bảo mật đến sự chuyển dịch kỷ nguyên AI, một tổ chức thực sự bắt đầu từ đâu. Câu trả lời trung thực mà chủ đề này đưa ra là:
 không phải ở mọi nơi cùng lúc. Một đợt triển khai [bùng nổ một lần (big-bang)](https://en.wikipedia.org/wiki/Big_bang_adoption) toàn bộ
 phạm vi của cuốn sách này, thử làm tất cả cùng lúc, vi phạm trực tiếp hướng dẫn cốt lõi của chủ đề 8.3, vì một chương trình chỉ số toàn

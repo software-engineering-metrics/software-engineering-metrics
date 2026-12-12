@@ -4,7 +4,7 @@
 
 ## 프로젝트 지도
 
-- **책:** `locales/` 아래 네 개의 로케일로 발행된다.
+- **책:** `locales/` 아래 여러 로케일로 발행된다.
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)를 보라.
   이 로케일, 곧 `en-gb-oxendict/topics/`(63개 파일), `en-gb-oxendict/front-matter/`, 9부의 부록이 손으로 쓴 원천이며,
   `en-001`, `en-gb`, `en-us`는 여기서 파생된다.

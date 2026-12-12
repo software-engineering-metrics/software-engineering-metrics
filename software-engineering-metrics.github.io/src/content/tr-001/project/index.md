@@ -6,7 +6,7 @@ doğruluk kaynağının nerede durduğu. Kitabın kendisi için
 
 ## Projenin haritası
 
-- **Kitap:** `locales/` altında dört yerelde yayımlanır; bkz.
+- **Kitap:** `locales/` altında birçok yerelde yayımlanır; bkz.
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   `en-gb-oxendict/topics/` (63 dosya), `en-gb-oxendict/front-matter/` ve 9. Bölümdeki
   ekler elle yazılmış kaynaktır; `en-001`, `en-gb` ve `en-us` bundan türetilir.

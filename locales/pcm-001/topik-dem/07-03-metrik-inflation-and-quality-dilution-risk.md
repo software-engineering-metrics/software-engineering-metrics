@@ -49,7 +49,7 @@ consequence well pass di immediate engineering concern.
 
 ### Recalibrate change failure rate and escaped defect threshold for AI-heavy work
 
-Where team or code area don adopt AI assistance heavily, apply topik 2.4 and topik 5.1
+Where team or code area don adopt AI assistance heavily, apply topik 2.10 and topik 5.1
 severity-weighted tracking wit extra sensitivity, at least until your organization don
 build enough evidence (topik 7.2) to sabi whether di historical relationship between dis
 metric and real risk still hold unchanged for AI-assisted work specifically. Treat dis

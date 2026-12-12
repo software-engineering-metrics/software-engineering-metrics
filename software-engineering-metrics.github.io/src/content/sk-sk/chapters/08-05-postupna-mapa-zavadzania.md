@@ -4,7 +4,7 @@
 
 Táto téma uzatvára časť 8 a obsahovú časť tejto knihy otázkou, ktorú si
 pravdepodobne kladie každý čitateľ, ktorý došiel až sem: keď kniha pokrýva to
-všetko, štyridsaťpäť tém o dodávaní, skúsenosti vývojárov, kvalite kódu,
+všetko, štyridsaťsedem tém o dodávaní, skúsenosti vývojárov, kvalite kódu,
 obchodných výsledkoch, spoľahlivosti, bezpečnosti a posune éry AI, kde má
 organizácia vlastne začať? Poctivá odpoveď tejto témy znie: nie všade naraz.
 Zavádzanie celého rozsahu knihy štýlom

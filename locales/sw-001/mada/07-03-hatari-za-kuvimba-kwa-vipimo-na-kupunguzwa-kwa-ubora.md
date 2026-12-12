@@ -20,7 +20,7 @@ Kwa timu kubwa, hatari za mada hii zinajumlika kwa ukubwa kwa njia ambayo inapas
 
 ### Rekebisha upya vizingiti vya kiwango cha kushindwa kwa mabadiliko na kasoro zilizotoroka kwa kazi nzito ya akili bandia
 
-Pale timu au eneo la msimbo limepokea msaada wa akili bandia kwa wingi, tumia ufuatiliaji uliopimwa kwa ukali wa mada ya 2.4 na mada ya 5.1 kwa hisia ya juu zaidi, angalau hadi shirika lako lijenge ushahidi wa kutosha (mada ya 7.2) kujua kama uhusiano wa kihistoria kati ya vipimo hivi na hatari halisi bado unashikilia bila kubadilika kwa kazi inayosaidiwa na akili bandia mahususi. Chukulia urekebishaji huu kama msimamo wa muda wa kukusanya ushahidi, si dhana ya kudumu isiyochunguzwa kwa mwelekeo wowote.
+Pale timu au eneo la msimbo limepokea msaada wa akili bandia kwa wingi, tumia ufuatiliaji uliopimwa kwa ukali wa mada ya 2.10 na mada ya 5.1 kwa hisia ya juu zaidi, angalau hadi shirika lako lijenge ushahidi wa kutosha (mada ya 7.2) kujua kama uhusiano wa kihistoria kati ya vipimo hivi na hatari halisi bado unashikilia bila kubadilika kwa kazi inayosaidiwa na akili bandia mahususi. Chukulia urekebishaji huu kama msimamo wa muda wa kukusanya ushahidi, si dhana ya kudumu isiyochunguzwa kwa mwelekeo wowote.
 
 ### Wekeza mahususi katika uwezo wa ugunduzi unaopinga tatizo la "kuonekana sahihi"
 

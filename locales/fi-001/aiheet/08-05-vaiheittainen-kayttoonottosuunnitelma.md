@@ -4,7 +4,7 @@
 
 Tämä aihe päättää osan 8 ja kirjan sisällöllisen osuuden kysymyksellä, jota
 jokainen tänne asti lukenut lukija todennäköisesti kysyy: kun otetaan
-huomioon kaikki, mitä kirja käsittelee, eli neljäkymmentäviisi aihetta
+huomioon kaikki, mitä kirja käsittelee, eli neljäkymmentäseitsemän aihetta
 toimituksesta, kehittäjäkokemuksesta, koodin laadusta, liiketoimintatuloksista,
 luotettavuudesta, tietoturvasta ja tekoälyajan muutoksesta, mistä
 organisaation pitäisi oikeasti aloittaa. Rehellinen vastaus tässä aiheessa on:

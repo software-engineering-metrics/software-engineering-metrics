@@ -20,7 +20,7 @@ D'eagraíochtaí fiontair agus rialtais, tá meáchan breise ar an rialachas mar
 
 ### Scríobh cairt méadrachtaí do gach tacar méadrachtaí a thrasnaíonn teorainn foirne
 
-Is doiciméad gearr, beo í **cairt méadrachtaí** a luann cuspóir tacair méadrachtaí, a neamhspriocanna sainráite (is anseo a bhaineann an t-idirdhealú diagnóiseach in aghaidh measúnaitheach ó ábhar 1.1), úinéir agus foinse fírinne gach méadracha, agus rithim athbhreithnithe. Coinnigh ar leathanach amháin í. Taispeánann an comhad docs/examples/metrics-charter-example.md i stór comhlántach an leabhair seo an cruth. Léitear cairt chomh gearr sin; cairt a shraoilleann ina doiciméad beartais, ní léitear í.
+Is doiciméad gearr, beo í **cairt méadrachtaí** a luann cuspóir tacair méadrachtaí, a neamhspriocanna sainráite (is anseo a bhaineann an t-idirdhealú diagnóiseach in aghaidh measúnaitheach ó ábhar 1.1), úinéir agus foinse fírinne gach méadracha, agus rithim athbhreithnithe. Coinnigh ar leathanach amháin í. Taispeánann an comhad [sampla-cairt-mhéadrachtaí.md](../samplaí/sampla-cairt-mhéadrachtaí.md) i stór comhlántach an leabhair seo an cruth. Léitear cairt chomh gearr sin; cairt a shraoilleann ina doiciméad beartais, ní léitear í.
 
 ### Sannadh úinéir ainmnithe do gach méadrach, ní foireann
 

@@ -32,7 +32,7 @@ complementary to the topic-by-topic maturity checks this book provides
 throughout. Enterprise organizations comparing metrics maturity across
 business units, and government organizations reporting programme maturity
 to oversight bodies, both benefit from this single, cross-cutting
-assessment rather than needing to synthesize forty-five separate
+assessment rather than needing to synthesize forty-seven separate
 topic-level maturity readings into a coherent overall picture themselves.
 
 ## Key principles

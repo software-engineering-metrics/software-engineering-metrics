@@ -50,7 +50,7 @@ five years from now as they do today.
 A **metrics charter** is a short, living document that states a metric set's
 purpose, its explicit non-goals (topic 1.1's diagnostic-versus-evaluative
 distinction belongs here), each metric's owner and source of truth, and a
-review cadence. Keep it to one page. The docs/examples/metrics-charter-example.md
+review cadence. Keep it to one page. The [metrics-charter-example.md](../examples/metrics-charter-example.md)
 file in this book's companion repository shows the shape. A charter this
 short gets read; a charter that sprawls into a policy document does not.
 

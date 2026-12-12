@@ -47,7 +47,7 @@ kasapi, ang nagpapanatiling pareho ng kahulugan ng mga numero limang taon mula n
 Ang **metrics charter** ay maikli at buhay na dokumentong nagsasaad ng layunin ng hanay ng sukatan,
 mga hayag na hindi-layunin (dito nabibilang ang pagkakaiba sa paksa 1.1 ng pang-diagnose at
 pang-ebalwasyon), may-ari at pinagmumulan ng katotohanan ng bawat sukatan, at dalas ng pagsusuri.
-Panatilihin sa isang pahina. Ipinakikita ng file na docs/examples/metrics-charter-example.md sa
+Panatilihin sa isang pahina. Ipinakikita ng file na [metrics-charter-example.md](../examples/metrics-charter-example.md) sa
 kasamang repository ng aklat ang hugis. Nababasa ang ganitong kaikling charter; hindi ang charter na
 lumobo bilang dokumento ng patakaran.
 

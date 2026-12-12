@@ -4,7 +4,7 @@
 
 Ten temat zamyka część 8 i merytoryczną treść tej książki pytaniem, które
 zapewne zadaje sobie każdy czytelnik, który dotarł tak daleko: skoro
-książka obejmuje czterdzieści pięć tematów, od dostarczania, przez
+książka obejmuje czterdzieści siedem tematów, od dostarczania, przez
 doświadczenie programisty, jakość kodu, rezultaty biznesowe, niezawodność i
 bezpieczeństwo po zmianę ery AI, od czego organizacja ma faktycznie zacząć.
 Uczciwa odpowiedź tego tematu brzmi: nie od wszystkiego naraz. Wdrożenie

@@ -1,6 +1,6 @@
 # 9.4 Skabeloner
 
-Kopiér-og-indsæt-skabeloner til tilbagevendende dokumenter. Gennemarbejdede, udfyldte eksempler på de to første findes i [`docs/examples/`](../examples/index.md).
+Kopiér-og-indsæt-skabeloner til tilbagevendende dokumenter. Gennemarbejdede, udfyldte eksempler på de to første findes i [`eksempler/`](../examples/index.md).
 
 ## Skabelon til metrikcharter
 

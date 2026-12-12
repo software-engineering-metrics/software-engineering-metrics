@@ -1,6 +1,6 @@
 # 9.4 Veidnes
 
-Kopējamas un ielīmējamas veidnes atkārtotiem dokumentiem. Izstrādāti, aizpildīti pirmo divu piemēri atrodas [`docs/examples/`](../examples/index.md).
+Kopējamas un ielīmējamas veidnes atkārtotiem dokumentiem. Izstrādāti, aizpildīti pirmo divu piemēri atrodas [`piemeri/`](../examples/index.md).
 
 ## Metriku hartas veidne
 

@@ -1,7 +1,7 @@
 # 9.4 Templates
 
 Copy-paste template for document wey dey repeat. Worked, filled-in eksampol of di first two
-dey inside [`docs/examples/`](../examples/index.md).
+dey inside [`eksampol-dem/`](../examples/index.md).
 
 ## Metrics charter template
 

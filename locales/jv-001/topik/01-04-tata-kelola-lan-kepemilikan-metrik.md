@@ -20,7 +20,7 @@ Kanggo organisasi perusahaan lan pamarentah, tata kelola nggawa bobot tambahan a
 
 ### Tulis piagam metrik kanggo saben set metrik sing nyabrang wates tim
 
-**Piagam metrik** yaiku dokumen cekak lan urip sing nyatakake tujuan set metrik, non-tujuan eksplisit (pembedaan diagnostik-versus-evaluatif topik 1.1 kalebu ing kene), pemilik lan sumber kasunyatan saben metrik, lan irama review. Gawe siji kaca. Berkas docs/examples/metrics-charter-example.md ing repositori pendamping buku iki nuduhake wujude. Piagam sing cekak mangkono diwaca; piagam sing nyebar dadi dokumen kebijakan ora.
+**Piagam metrik** yaiku dokumen cekak lan urip sing nyatakake tujuan set metrik, non-tujuan eksplisit (pembedaan diagnostik-versus-evaluatif topik 1.1 kalebu ing kene), pemilik lan sumber kasunyatan saben metrik, lan irama review. Gawe siji kaca. Berkas [conto-piagam-metrik.md](../conto/conto-piagam-metrik.md) ing repositori pendamping buku iki nuduhake wujude. Piagam sing cekak mangkono diwaca; piagam sing nyebar dadi dokumen kebijakan ora.
 
 ### Tetepake pemilik kanthi jeneng kanggo saben metrik, dudu tim
 

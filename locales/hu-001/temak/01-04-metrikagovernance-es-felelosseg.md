@@ -52,7 +52,7 @@ jelentőnek öt év múlva, mint ma.
 A **metrikacharta** egy rövid, élő dokumentum, amely kimondja a metrikakészlet
 célját, a kifejezett nem céljait (az 1.1 téma diagnosztikai és értékelő használat
 közti különbsége ide tartozik), az egyes metrikák felelősét és igazságforrását,
-valamint a felülvizsgálati ritmust. Tartsd egy oldalon. A docs/examples/metrics-charter-example.md
+valamint a felülvizsgálati ritmust. Tartsd egy oldalon. A [pelda-metrikacharta.md](../peldak/pelda-metrikacharta.md)
 fájl a könyv kísérő tárolójában megmutatja az alakját. Az ilyen rövid chartát
 elolvassák; azt, amely szabályzati dokumentummá burjánzik, nem.
 

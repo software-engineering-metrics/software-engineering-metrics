@@ -58,7 +58,7 @@ Dogfen fer, fyw yw **siarter metrigau** sy'n nodi pwrpas set fetrigau, ei
 diffyg-nodau penodol (mae gwahaniaeth diagnostig-yn-erbyn-gwerthusol pwnc
 1.1 yn perthyn yma), perchennog a ffynhonnell wirionedd pob metrig, a
 chadwedd adolygu. Cadwch hi i un dudalen. Mae'r ffeil
-docs/examples/metrics-charter-example.md yn ystorfa gydymaith y llyfr hwn
+[enghraifft-siarter-metrigau.md](../examples/metrics-charter-example.md) yn ystorfa gydymaith y llyfr hwn
 yn dangos y siâp. Mae siarter mor fyr yn cael ei darllen; nid yw siarter
 sy'n ymledu i ddogfen bolisi.
 

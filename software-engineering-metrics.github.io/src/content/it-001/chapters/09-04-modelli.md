@@ -1,7 +1,7 @@
 # 9.4 Modelli
 
 Modelli da copiare e incollare per documenti ricorrenti. Esempi svolti e compilati dei
-primi due si trovano in [`docs/examples/`](../examples/index.md).
+primi due si trovano in [`esempi/`](../examples/index.md).
 
 ## Modello di carta delle metriche
 

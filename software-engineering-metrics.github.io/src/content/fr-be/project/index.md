@@ -6,7 +6,7 @@ lui-même, voir la [table des matières](../index.md).
 
 ## Carte du projet
 
-- **Le livre :** publié en quatre locales sous `locales/` ; voir
+- **Le livre :** publié en de nombreuses locales sous `locales/` ; voir
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Cette locale, `en-gb-oxendict/topics/` (63 fichiers), `en-gb-oxendict/front-matter/`
   et les annexes de la partie 9 constituent la source écrite à la main ; `en-001`,

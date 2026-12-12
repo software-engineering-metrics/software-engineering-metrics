@@ -5,7 +5,7 @@
 
 ## プロジェクトの地図
 
-- **本:** `locales/`の下に4つのロケールで公開されています。
+- **本:** `locales/`の下に多数のロケールで公開されています。
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)を参照してください。
   このロケール、`en-gb-oxendict/topics/`(63ファイル)、`en-gb-oxendict/front-matter/`、第9部の付録が手書きの原典であり、
   `en-001`、`en-gb`、`en-us`はそこから派生します。

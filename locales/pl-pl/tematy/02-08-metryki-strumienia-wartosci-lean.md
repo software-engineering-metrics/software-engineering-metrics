@@ -254,7 +254,7 @@ się za pierwszym razem, gdy zapobiega nieporozumieniu między funkcjami.
   organizacji:** traci finansowanie, wiedzę i instytucjonalną wiarygodność, które
   mogłoby odblokować przeformułowanie metryk dostarczania we wspólnym języku.
 - **Raportowanie %C/A bez parowania z tempem przepływu:** pozwala rosnącej liczbie
-  przepustowości ukryć spadający odsetek poprawek, ta sama luka w barierze
+  przepustowości ukryć rosnący odsetek poprawek, ta sama luka w barierze
   ochronnej, przed którą ta książka ostrzega w całości.
 
 ## Model dojrzałości

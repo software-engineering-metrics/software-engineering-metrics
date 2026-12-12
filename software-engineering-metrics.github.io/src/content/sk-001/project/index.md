@@ -6,7 +6,7 @@ skontrolovať a kde žije zdroj pravdy. Samotnú knihu nájdete v
 
 ## Mapa projektu
 
-- **Kniha:** vydávaná v štyroch lokalizáciách v `locales/`; pozri
+- **Kniha:** vydávaná v viacerých lokalizáciách v `locales/`; pozri
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Ručne písaným zdrojom je lokalizácia `en-gb-oxendict/topics/` (63 súborov),
   `en-gb-oxendict/front-matter/` a prílohy v časti 9; `en-001`,

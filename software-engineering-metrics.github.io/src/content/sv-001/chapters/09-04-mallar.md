@@ -1,6 +1,6 @@
 # 9.4 Mallar
 
-Kopiera-klistra-mallar för återkommande dokument. Genomarbetade, ifyllda exempel på de första två finns i `docs/examples/`.
+Kopiera-klistra-mallar för återkommande dokument. Genomarbetade, ifyllda exempel på de första två finns i [`exempel/`](../examples/index.md).
 
 ## Metrikstadgamall
 

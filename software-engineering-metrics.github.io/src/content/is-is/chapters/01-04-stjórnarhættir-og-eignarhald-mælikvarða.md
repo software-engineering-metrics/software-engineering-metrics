@@ -20,7 +20,7 @@ Fyrir stórfyrirtæki og hið opinbera vega stjórnarhættir enn þyngra því m
 
 ### Skrifaðu mælikvarðasáttmála fyrir sérhvert mælikvarðasafn sem fer yfir teymismörk
 
-**Mælikvarðasáttmáli** er stutt, lifandi skjal sem lýsir tilgangi mælikvarðasafns, skýrum ekki-markmiðum þess (greining-á-móti-mati greinarmunurinn úr viðfangsefni 1.1 á heima hér), eiganda og sannleiksgrunni hvers mælikvarða og yfirferðartíðni. Haltu honum á einni blaðsíðu. Skráin docs/examples/metrics-charter-example.md í fylgigeymslu þessarar bókar sýnir lögunina. Svo stuttur sáttmáli er lesinn; sáttmáli sem þenst út í stefnuskjal er það ekki.
+**Mælikvarðasáttmáli** er stutt, lifandi skjal sem lýsir tilgangi mælikvarðasafns, skýrum ekki-markmiðum þess (greining-á-móti-mati greinarmunurinn úr viðfangsefni 1.1 á heima hér), eiganda og sannleiksgrunni hvers mælikvarða og yfirferðartíðni. Haltu honum á einni blaðsíðu. Skráin [dæmi-um-mælikvarðasáttmála.md](../examples/metrics-charter-example.md) í fylgigeymslu þessarar bókar sýnir lögunina. Svo stuttur sáttmáli er lesinn; sáttmáli sem þenst út í stefnuskjal er það ekki.
 
 ### Úthlutaðu nafngreindum eiganda á sérhvern mælikvarða, ekki teymi
 

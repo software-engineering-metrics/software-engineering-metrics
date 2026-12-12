@@ -92,7 +92,7 @@ Die Gesamtbetriebskosten sind niedrig: Diese fünf Metriken brauchen keine neue 
 - **Taktzeit aus aktueller Kapazität statt echter Kundennachfrage festlegen:** verfehlt den Zweck der Metrik, der darin besteht, eine Lücke zwischen Nachfrage und Kapazität zu enthüllen, nicht das bereits bestehende Tempo zu bestätigen.
 - **Klassische Lean-Metriken als veraltet behandeln, sobald ein softwarespezifisches Framework übernommen wird:** verwirft eine glaubwürdige, evidenzgestützte Brücke zu Prozessverbesserungsexpertise, die in der Organisation bereits existieren könnte.
 - **Ein bestehendes Lean-Six-Sigma-Programm anderswo in der Organisation ignorieren:** verspielt Finanzierung, Expertise und institutionelle Glaubwürdigkeit, die eine Neurahmung der Liefermetriken in gemeinsamer Sprache erschließen könnte.
-- **%C/A berichten, ohne es gegen Flow-Velocity zu paaren:** erlaubt einer steigenden Durchsatzzahl, eine sinkende Nacharbeitsrate zu verbergen, dieselbe Leitplanken-Lücke, vor der dieses Buch durchgängig warnt.
+- **%C/A berichten, ohne es gegen Flow-Velocity zu paaren:** erlaubt einer steigenden Durchsatzzahl, eine steigende Nacharbeitsrate zu verbergen, dieselbe Leitplanken-Lücke, vor der dieses Buch durchgängig warnt.
 
 ## Reifegradmodell
 

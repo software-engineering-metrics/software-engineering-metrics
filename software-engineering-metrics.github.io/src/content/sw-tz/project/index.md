@@ -4,7 +4,7 @@ Nyaraka za mradi wa kitabu: jinsi kilivyounganishwa, jinsi ya kukijenga na kukik
 
 ## Ramani ya mradi
 
-- **Kitabu:** kimechapishwa katika lugha nne chini ya `locales/`; tazama [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Lugha hii, `en-gb-oxendict/topics/` (faili 63), `en-gb-oxendict/front-matter/`, na viambatisho vya Sehemu ya 9 ndivyo chanzo kilichoandikwa kwa mkono; `en-001`, `en-gb`, na `en-us` zinatokana nacho.
+- **Kitabu:** kimechapishwa katika lugha nyingi chini ya `locales/`; tazama [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Lugha hii, `en-gb-oxendict/topics/` (faili 63), `en-gb-oxendict/front-matter/`, na viambatisho vya Sehemu ya 9 ndivyo chanzo kilichoandikwa kwa mkono; `en-001`, `en-gb`, na `en-us` zinatokana nacho.
 - **Chanzo cha ukweli:** `spec/` kwenye mzizi wa hazina (haichapishwi kwenye tovuti). Muundo unatangazwa katika `spec/structure.md`, kanuni za uandishi katika `spec/conventions.md`, na tahajia katika `spec/oxford-spelling.md`. Kila kitu kingine kimejengwa kulingana.
 - **Zana:** `tools/localize.py` inapata lugha nyingine tatu; `tools/gen_nav.py` inazalisha uelekezaji; `tests/validate.py` inatekeleza vipimo; `justfile` inaviunganisha pamoja.
 - **Mwongozo kwa wachangiaji:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) kwenye mzizi wa hazina, na miongozo katika [sehemu ya kuchangia](../contributing/index.md).

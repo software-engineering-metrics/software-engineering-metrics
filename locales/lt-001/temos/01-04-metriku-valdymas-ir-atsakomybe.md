@@ -20,7 +20,7 @@ Valdymas nėra biurokratija dėl biurokratijos. Būtent jis leidžia metrikų pr
 
 ### Parašykite metrikų chartiją kiekvienam metrikų rinkiniui, kertančiam komandos ribą
 
-**Metrikų chartija** yra trumpas, gyvas dokumentas, nurodantis metrikų rinkinio paskirtį, aiškius ne tikslus (čia tinka 1.1 temos diagnostinio ir vertinamojo skirtumas), kiekvienos metrikos savininką ir tiesos šaltinį bei peržiūros periodiškumą. Laikykite ją vieno puslapio. Failas docs/examples/metrics-charter-example.md šios knygos palydovinėje saugykloje parodo formą. Tokia trumpa chartija yra skaitoma; chartija, išsiplėtusi į politikos dokumentą, nėra.
+**Metrikų chartija** yra trumpas, gyvas dokumentas, nurodantis metrikų rinkinio paskirtį, aiškius ne tikslus (čia tinka 1.1 temos diagnostinio ir vertinamojo skirtumas), kiekvienos metrikos savininką ir tiesos šaltinį bei peržiūros periodiškumą. Laikykite ją vieno puslapio. Failas [metriku-chartijos-pavyzdys.md](../pavyzdziai/metriku-chartijos-pavyzdys.md) šios knygos palydovinėje saugykloje parodo formą. Tokia trumpa chartija yra skaitoma; chartija, išsiplėtusi į politikos dokumentą, nėra.
 
 ### Priskirkite įvardytą savininką kiekvienai metrikai, o ne komandą
 

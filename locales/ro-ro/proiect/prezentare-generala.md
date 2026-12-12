@@ -4,7 +4,7 @@ Documentația proiectului pentru carte: cum este alcătuită, cum se construieș
 
 ## Harta proiectului
 
-- **Cartea:** publicată în patru locale sub `locales/`; vezi [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Acest locale, `en-gb-oxendict/topics/` (63 de fișiere), `en-gb-oxendict/front-matter/` și anexele din Partea 9 sunt sursa scrisă manual; `en-001`, `en-gb` și `en-us` sunt derivate din ea.
+- **Cartea:** publicată în mai multe locale sub `locales/`; vezi [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md). Acest locale, `en-gb-oxendict/topics/` (63 de fișiere), `en-gb-oxendict/front-matter/` și anexele din Partea 9 sunt sursa scrisă manual; `en-001`, `en-gb` și `en-us` sunt derivate din ea.
 - **Sursa de adevăr:** `spec/` din rădăcina depozitului (nepublicat pe site). Structura este declarată în `spec/structure.md`, regulile de scriere în `spec/conventions.md`, iar ortografia în `spec/oxford-spelling.md`. Tot restul este construit să se potrivească.
 - **Unelte:** `tools/localize.py` derivă celelalte trei locale; `tools/gen_nav.py` generează navigarea; `tests/validate.py` impune specificația; `justfile` le leagă între ele.
 - **Îndrumări pentru contribuitori:** [`AGENTS.md`](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/AGENTS.md) din rădăcina depozitului și ghidurile din [secțiunea de contribuții](../contributii/prezentare-generala.md).

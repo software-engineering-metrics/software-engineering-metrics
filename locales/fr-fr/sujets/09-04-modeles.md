@@ -1,6 +1,6 @@
 # 9.4 Modèles
 
-Modèles à copier-coller pour les documents récurrents. Des exemples travaillés et remplis des deux premiers se trouvent dans `docs/examples/`.
+Modèles à copier-coller pour les documents récurrents. Des exemples travaillés et remplis des deux premiers se trouvent dans [`exemples/`](../exemples/aperçu.md).
 
 ## Modèle de charte de métriques
 

@@ -51,7 +51,7 @@ lat co dziś.
 **Karta metryk** to krótki, żywy dokument, który określa cel zestawu metryk,
 jego jawne cele wykluczone (tu należy rozróżnienie diagnostyczne-kontra-oceniające
 z tematu 1.1), właściciela i źródło prawdy każdej metryki oraz rytm
-przeglądu. Zmieść ją na jednej stronie. Plik docs/examples/metrics-charter-example.md
+przeglądu. Zmieść ją na jednej stronie. Plik [przyklad-karty-metryk.md](../przyklady/przyklad-karty-metryk.md)
 w repozytorium towarzyszącym tej książce pokazuje jej kształt. Tak krótka
 karta jest czytana; karta rozrośnięta w dokument polityki nie jest.
 

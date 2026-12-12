@@ -1,6 +1,6 @@
 # 9.4 Predlošci
 
-Predlošci za kopiranje i lijepljenje za dokumente koji se ponavljaju. Razrađeni, popunjeni primjeri prva dva nalaze se u [`docs/examples/`](../primjeri/pregled.md).
+Predlošci za kopiranje i lijepljenje za dokumente koji se ponavljaju. Razrađeni, popunjeni primjeri prva dva nalaze se u [`primjeri/`](../primjeri/pregled.md).
 
 ## Predložak povelje o metrikama
 

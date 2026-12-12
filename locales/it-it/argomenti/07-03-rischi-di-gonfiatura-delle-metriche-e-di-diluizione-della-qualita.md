@@ -62,7 +62,7 @@ immediata.
 ### Ricalibra le soglie del tasso di fallimento dei cambiamenti e dei difetti sfuggiti per il lavoro ad alta intensità di IA
 
 Dove un team o un'area di codice ha adottato in modo intenso l'assistenza dell'IA,
-applica il tracciamento pesato per gravità degli argomenti 2.4 e 5.1 con maggiore
+applica il tracciamento pesato per gravità degli argomenti 2.10 e 5.1 con maggiore
 sensibilità, almeno finché la tua organizzazione non avrà costruito prove sufficienti
 (argomento 7.2) per sapere se il rapporto storico tra queste metriche e il rischio
 genuino valga ancora invariato per il lavoro assistito dall'IA in particolare. Tratta

@@ -56,7 +56,7 @@ kritik ya da kamu güveni bağlamlarında daha da ciddidir.
 Bir ekibin ya da kod alanının yapay zeka desteğini yoğun benimsediği yerlerde,
 en azından kuruluşunuz bu metrikler ile gerçek risk arasındaki tarihsel ilişkinin
 özellikle yapay zeka destekli iş için değişmeden geçerli kalıp kalmadığını bilecek
-kadar kanıt (konu 7.2) biriktirene dek, konu 2.4 ve konu 5.1'in ciddiyet ağırlıklı
+kadar kanıt (konu 7.2) biriktirene dek, konu 2.10 ve konu 5.1'in ciddiyet ağırlıklı
 izlemesini artırılmış hassasiyetle uygulayın. Bu yeniden kalibrasyonu, her iki
 yönde de kalıcı, sorgulanmamış bir varsayım değil, geçici, kanıt toplayan bir
 duruş olarak ele alın.

@@ -261,7 +261,7 @@ cross-functional misunderstanding.
   organisation:** forfeits funding, expertise, and institutional credibility
   that reframing delivery metrics in shared language could unlock.
 - **Reporting %C/A without pairing it against flow velocity:** allows a
-  rising throughput number to hide a falling rework rate, the same
+  rising throughput number to hide a rising rework rate, the same
   guardrail gap this book warns against throughout.
 
 ## Maturity model

@@ -20,7 +20,7 @@ Fyrir stór teymi magnast áhætta þessa viðfangsefnis með umfangi á hátt s
 
 ### Endurkvarðaðu viðmiðunarmörk breytingabilunarhlutfalls og sloppinna galla fyrir gervigreindarþunga vinnu
 
-Þar sem teymi eða kóðasvæði hefur tekið upp gervigreindaraðstoð mikið, beittu alvarleikavegnu rakningunni úr viðfangsefni 2.4 og viðfangsefni 5.1 með aukinni næmni, að minnsta kosti þar til skipulagsheild þín hefur byggt nóg af sönnunargögnum (viðfangsefni 7.2) til að vita hvort sögulegt samband þessara mælikvarða og raunverulegrar áhættu heldur enn óbreytt fyrir gervigreindaraðstoðaða vinnu sérstaklega. Meðhöndlaðu þessa endurkvörðun sem tímabundna, sönnunarsöfnunarstöðu, ekki varanlega, órannsakaða forsendu í hvora átt sem er.
+Þar sem teymi eða kóðasvæði hefur tekið upp gervigreindaraðstoð mikið, beittu alvarleikavegnu rakningunni úr viðfangsefni 2.10 og viðfangsefni 5.1 með aukinni næmni, að minnsta kosti þar til skipulagsheild þín hefur byggt nóg af sönnunargögnum (viðfangsefni 7.2) til að vita hvort sögulegt samband þessara mælikvarða og raunverulegrar áhættu heldur enn óbreytt fyrir gervigreindaraðstoðaða vinnu sérstaklega. Meðhöndlaðu þessa endurkvörðun sem tímabundna, sönnunarsöfnunarstöðu, ekki varanlega, órannsakaða forsendu í hvora átt sem er.
 
 ### Fjárfestu sérstaklega í greiningargetu sem stenst „lítur rétt út“ vandann
 

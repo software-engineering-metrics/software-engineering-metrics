@@ -59,7 +59,7 @@ melampaui urusan teknik semata.
 ### Kalibrasi ulang ambang batas kadar kegagalan perubahan dan cacat lolos untuk pekerjaan yang sarat AI
 
 Di tempat tim atau area kode telah mengadopsi bantuan AI secara intensif,
-terapkan pelacakan berbobot keparahan dari topik 2.4 dan topik 5.1 dengan
+terapkan pelacakan berbobot keparahan dari topik 2.10 dan topik 5.1 dengan
 kepekaan yang lebih tinggi, setidaknya sampai organisasi Anda membangun bukti
 yang cukup (topik 7.2) untuk mengetahui apakah hubungan historis antara metrik
 ini dan risiko sesungguhnya masih berlaku tanpa perubahan untuk pekerjaan

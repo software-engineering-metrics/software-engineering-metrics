@@ -20,7 +20,7 @@ Voor grote bedrijven en overheidsinstanties draagt governance extra gewicht omda
 
 ### Schrijf een metriekcharter voor elke metriekenset die een teamgrens overschrijdt
 
-Een **metriekcharter** is een kort, levend document dat het doel van een metriekenset stelt, zijn expliciete niet-doelen (onderwerp 1.1's diagnostisch-versus-evaluatief-onderscheid hoort hier), elke metrieks eigenaar en waarheidsbron, en een reviewcadans. Houd het tot één pagina. Het bestand docs/examples/metrics-charter-example.md in de begeleidende repository van dit boek toont de vorm. Een charter zo kort wordt gelezen; een charter dat uitdijt tot een beleidsdocument wordt dat niet.
+Een **metriekcharter** is een kort, levend document dat het doel van een metriekenset stelt, zijn expliciete niet-doelen (onderwerp 1.1's diagnostisch-versus-evaluatief-onderscheid hoort hier), elke metrieks eigenaar en waarheidsbron, en een reviewcadans. Houd het tot één pagina. Het bestand [metriekcharter-voorbeeld.md](../examples/metrics-charter-example.md) in de begeleidende repository van dit boek toont de vorm. Een charter zo kort wordt gelezen; een charter dat uitdijt tot een beleidsdocument wordt dat niet.
 
 ### Wijs een benoemde eigenaar toe aan elke metriek, niet een team
 

@@ -23,7 +23,7 @@ reasonable risks; operations wants maximum stability. Without a shared,
 quantified error budget, this becomes an endless, politically charged
 negotiation. With one, it becomes a simple, objective rule: spend freely
 while budget remains, slow down and prioritize stability work automatically
-once it is exhausted. This turns an philosophical disagreement into an
+once it is exhausted. This turns a philosophical disagreement into an
 arithmetic one.
 
 For large teams, SLOs and error budgets are what make reliability

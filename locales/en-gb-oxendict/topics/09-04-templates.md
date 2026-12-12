@@ -1,7 +1,7 @@
 # 9.4 Templates
 
 Copy-paste templates for recurring documents. Worked, filled-in examples
-of the first two live in [`docs/examples/`](../examples/index.md).
+of the first two live in [`examples/`](../examples/index.md).
 
 ## Metrics charter template
 

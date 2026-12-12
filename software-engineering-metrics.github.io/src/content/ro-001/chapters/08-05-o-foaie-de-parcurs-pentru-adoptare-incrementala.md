@@ -4,7 +4,7 @@
 
 Acest subiect încheie Partea 8 și conținutul substanțial al cărții cu întrebarea
 pe care și-o pune probabil fiecare cititor ajuns până aici: dat fiind tot ce
-tratează cartea, patruzeci și cinci de subiecte care acoperă livrarea,
+tratează cartea, patruzeci și șapte de subiecte care acoperă livrarea,
 experiența dezvoltatorilor, calitatea codului, rezultatele de business,
 fiabilitatea, securitatea și schimbarea din era IA, de unde începe de fapt o
 organizație. Răspunsul onest pe care îl dă acest subiect este: nu peste tot

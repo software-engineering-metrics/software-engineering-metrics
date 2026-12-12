@@ -135,7 +135,7 @@ flow-item da ake da shi (batu 2.2). Babban jarin fassara ne, rubuta taswira tsak
 - **Kafa takt time daga ƙarfin yanzu maimakon ainihin buƙatar abokin ciniki:** yana lalata manufar ma'aunin, wato bayyana gibi tsakanin buƙata da ƙarfi, ba tabbatar da duk saurin da ya riga ya kasance ba.
 - **Ɗaukar ma'aunan Lean na gargajiya a matsayin da suka wuce da zarar an ɗauki tsarin manhaja na musamman:** yana watsar da gada mai inganci, mai hujja zuwa ƙwarewar inganta tsari da ka iya kasancewa a ƙungiya tuni.
 - **Watsi da shirin Lean Six Sigma da yake wani wuri a ƙungiya:** yana rasa kuɗi, ƙwarewa, da amincin hukuma da sake tsara ma'aunan isarwa a harshe da aka raba zai iya buɗewa.
-- **Ba da rahoton %C/A ba tare da haɗa shi da flow velocity ba:** yana ba lambar throughput mai hauhawa damar ɓoye ƙimar sake aiki mai faɗuwa, gibin shingen kariya iri ɗaya da littafin nan yake gargaɗi a kai a ko'ina.
+- **Ba da rahoton %C/A ba tare da haɗa shi da flow velocity ba:** yana ba lambar throughput mai hauhawa damar ɓoye ƙimar sake aiki mai hauhawa, gibin shingen kariya iri ɗaya da littafin nan yake gargaɗi a kai a ko'ina.
 
 ## Matakan Balaga
 

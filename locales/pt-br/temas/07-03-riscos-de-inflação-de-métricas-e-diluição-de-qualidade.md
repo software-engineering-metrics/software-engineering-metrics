@@ -20,7 +20,7 @@ Para equipes grandes, os riscos deste tema agravam-se com a escala de uma forma 
 
 ### Recalibre a taxa de falha de mudanças e os limiares de defeitos escapados para trabalho intensivo em IA
 
-Onde uma equipe ou área de código adotou intensivamente a assistência de IA, aplique o rastreio ponderado por gravidade dos temas 2.4 e 5.1 com sensibilidade reforçada, pelo menos até a sua organização ter construído evidência suficiente (tema 7.2) para saber se a relação histórica entre estas métricas e o risco genuíno ainda se mantém inalterada especificamente para trabalho assistido por IA. Trate esta recalibração como uma postura temporária de recolha de evidência, não uma suposição permanente e não examinada em qualquer direção.
+Onde uma equipe ou área de código adotou intensivamente a assistência de IA, aplique o rastreio ponderado por gravidade dos temas 2.10 e 5.1 com sensibilidade reforçada, pelo menos até a sua organização ter construído evidência suficiente (tema 7.2) para saber se a relação histórica entre estas métricas e o risco genuíno ainda se mantém inalterada especificamente para trabalho assistido por IA. Trate esta recalibração como uma postura temporária de recolha de evidência, não uma suposição permanente e não examinada em qualquer direção.
 
 ### Invista especificamente em capacidade de deteção que resista ao problema de "parece correto"
 

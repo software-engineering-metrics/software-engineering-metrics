@@ -6,7 +6,7 @@ tra, và nơi nguồn sự thật nằm. Về nội dung cuốn sách, xem
 
 ## Bản đồ dự án
 
-- **Cuốn sách:** được xuất bản bằng bốn locale dưới `locales/`; xem
+- **Cuốn sách:** được xuất bản bằng nhiều locale dưới `locales/`; xem
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Locale này, `en-gb-oxendict/topics/` (63 tệp), `en-gb-oxendict/front-matter/`,
   và các phụ lục ở Phần 9 là nguồn tự biên soạn; `en-001`, `en-gb` và `en-us`

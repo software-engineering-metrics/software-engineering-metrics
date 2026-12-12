@@ -5,7 +5,7 @@
 
 ## ప్రాజెక్ట్ పటం
 
-- **పుస్తకం:** `locales/` కింద నాలుగు localeలలో ప్రచురితం;
+- **పుస్తకం:** `locales/` కింద అనేక localeలలో ప్రచురితం;
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md)
   చూడండి. ఈ locale, `en-gb-oxendict/topics/` (63 ఫైళ్లు),
   `en-gb-oxendict/front-matter/`, భాగం 9 అనుబంధాలు చేతితో రాసిన మూలం; `en-001`,

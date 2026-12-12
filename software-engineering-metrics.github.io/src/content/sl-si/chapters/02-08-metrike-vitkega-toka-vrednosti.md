@@ -235,7 +235,7 @@ medfunkcijski nesporazum.
   odpove se financiranju, znanju in institucionalni verodostojnosti, ki bi jih
   lahko odklenilo preoblikovanje metrik v skupni jezik.
 - **Poročanje %C/A brez para s hitrostjo toka:** omogoča, da rastoča številka
-  pretočnosti skrije padajočo stopnjo predelave, ista vrzel v varovalu, pred
+  pretočnosti skrije rastočo stopnjo predelave, ista vrzel v varovalu, pred
   katero knjiga svari po vsej dolžini.
 
 ## Model zrelosti

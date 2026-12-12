@@ -6,7 +6,7 @@ memeriksanya, dan di mana sumber kebenaran berada. Untuk bukunya sendiri, lihat
 
 ## Peta proyek
 
-- **Buku:** diterbitkan dalam empat lokal di bawah `locales/`; lihat
+- **Buku:** diterbitkan dalam banyak lokal di bawah `locales/`; lihat
   [spec/locales.md](https://github.com/software-engineering-metrics/software-engineering-metrics/blob/main/spec/locales.md).
   Lokal ini, `en-gb-oxendict/topics/` (63 berkas), `en-gb-oxendict/front-matter/`,
   dan lampiran di Bagian 9 adalah sumber yang ditulis tangan; `en-001`,

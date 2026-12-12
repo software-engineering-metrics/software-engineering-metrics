@@ -44,7 +44,7 @@ di-natuklasang depektong umabot sa production na lampas sa agarang usapin sa eng
 ### Muling i-kalibre ang hangganan ng change failure rate at nakalulusot na depekto para sa gawang mabigat sa AI
 
 Kung mabigat na pinagtibay ng team o bahagi ng code ang tulong ng AI, ilapat ang pagsubaybay na tinimbang sa kalubhaan ng paksa
-2.4 at paksa 5.1 nang may mas mataas na pagkasensitibo, kahit hanggang makabuo ang organisasyon ng sapat na ebidensiya (paksa
+2.10 at paksa 5.1 nang may mas mataas na pagkasensitibo, kahit hanggang makabuo ang organisasyon ng sapat na ebidensiya (paksa
 7.2) para malaman kung totoo pa rin ang dating ugnayan ng mga sukatang ito at tunay na panganib para sa gawang tinulungan ng AI.
 Ituring ang muling pagkakalibreng ito na pansamantalang tindig sa pangangalap ng ebidensiya, hindi permanente at di-nasuring
 palagay sa alinmang direksiyon.

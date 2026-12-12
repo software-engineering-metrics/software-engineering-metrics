@@ -5,7 +5,7 @@
 Bu konu, 8. bölümü ve kitabın esas içeriğini, buraya kadar gelen her okuyucunun
 büyük olasılıkla sorduğu soruyla kapatır: kitabın kapsadığı her şey göz önünde
 bulundurulduğunda (teslimat, geliştirici deneyimi, kod kalitesi, iş sonuçları,
-güvenilirlik, güvenlik ve yapay zeka çağındaki dönüşümü kapsayan kırk beş
+güvenilirlik, güvenlik ve yapay zeka çağındaki dönüşümü kapsayan kırk yedi
 konu), bir kurum gerçekte nereden başlar. Bu konunun verdiği dürüst yanıt şudur:
 her yerden aynı anda değil. Kitabın tüm kapsamının bir [büyük patlama](https://en.wikipedia.org/wiki/Big_bang_adoption)
 usulü, hepsi bir anda denenen devreye alınışı, konu 8.3'ün temel rehberliğini

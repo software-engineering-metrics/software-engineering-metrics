@@ -92,7 +92,7 @@ Toplam sahip olma maliyeti (TCO) düşüktür. Bu beş metrik, konu 2.4'ten 2.6'
 - **Takt time'ı gerçek müşteri talebi yerine mevcut kapasiteden belirlemek:** metriğin amacını boşa çıkarır. Metriğin amacı talep ile kapasite arasındaki boşluğu göstermektir; var olan temponun ne olduğunu onaylamak değil.
 - **Yazılıma özgü bir çerçeve benimsendikten sonra klasik Lean metriklerini eskimiş saymak:** kurumda zaten var olabilecek süreç iyileştirme uzmanlığına giden güvenilir, kanıta dayalı bir köprüyü bırakmak demektir.
 - **Kurumun başka bir yerindeki mevcut Lean Six Sigma programını görmezden gelmek:** teslimat metriklerini ortak dille yeniden çerçevelemenin açabileceği finansmanı, uzmanlığı ve kurumsal güvenilirliği kaçırır.
-- **%C/A'yı akış hızıyla eşleştirmeden raporlamak:** yükselen bir throughput sayısının düşen bir yeniden iş oranını gizlemesine izin verir. Kitabın baştan sona karşı uyardığı korkuluk boşluğunun aynısıdır.
+- **%C/A'yı akış hızıyla eşleştirmeden raporlamak:** yükselen bir throughput sayısının yükselen bir yeniden iş oranını gizlemesine izin verir. Kitabın baştan sona karşı uyardığı korkuluk boşluğunun aynısıdır.
 
 ## Olgunluk modeli
 

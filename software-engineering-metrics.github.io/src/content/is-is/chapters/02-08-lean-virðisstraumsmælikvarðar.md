@@ -92,7 +92,7 @@ Heildareignarkostnaður er lágur: þessir fimm mælikvarðar krefjast engrar n�
 - **Að setja taktur-tíma út frá núverandi getu í stað raunverulegrar eftirspurnar viðskiptavina:** eyðir tilgangi mælikvarðans, sem er að afhjúpa bil milli eftirspurnar og getu, ekki að staðfesta hvaða hraða sem þegar er til.
 - **Að meðhöndla klassíska Lean-mælikvarða sem úrelta þegar hugbúnaðarsértækur rammi er tekinn upp:** hendir trúverðugri, sönnunarstuddri brú að ferlabótaþekkingu sem kann þegar að vera til í skipulagsheildinni.
 - **Að hunsa fyrirliggjandi Lean Six Sigma áætlun annars staðar í skipulagsheildinni:** fórnar fjármögnun, þekkingu og stofnanatrúverðugleika sem endurrömmun afhendingarmælikvarða í sameiginlegu máli gæti opnað.
-- **Að skýra frá %C/A án þess að para það við flæðishraða:** leyfir hækkandi afkastatölu að fela fallandi endurvinnuhlutfall, sama varnarmælikvarðabil og þessi bók varar við í gegnum allt.
+- **Að skýra frá %C/A án þess að para það við flæðishraða:** leyfir hækkandi afkastatölu að fela hækkandi endurvinnuhlutfall, sama varnarmælikvarðabil og þessi bók varar við í gegnum allt.
 
 ## Þroskalíkan
 

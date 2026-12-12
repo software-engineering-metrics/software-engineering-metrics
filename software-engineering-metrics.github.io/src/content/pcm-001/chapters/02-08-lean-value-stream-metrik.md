@@ -227,7 +227,7 @@ misunderstanding.
   organization:** e lose funding, expertise, and institutional credibility wey to
   reframe delivery metric in shared language fit unlock.
 - **To report %C/A without pair am against flow velocity:** e let rising throughput
-  number hide falling rework rate, di same guardrail gap dis book warn against
+  number hide rising rework rate, di same guardrail gap dis book warn against
   everywhere.
 
 ## Maturity model

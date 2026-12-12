@@ -20,7 +20,7 @@ Għal organizzazzjonijiet tal-intrapriża u tal-gvern, il-governanza ġġorr pi�
 
 ### Ikteb karta tal-metriki għal kull sett ta' metriki li jaqsam konfini ta' tim
 
-**Karta tal-metriki** hija dokument qasir u ħaj li jiddikjara l-iskop ta' sett ta' metriki, in-non-għanijiet espliċiti tiegħu (id-distinzjoni dijanjostika-kontra-evalwattiva tas-suġġett 1.1 tappartjeni hawn), is-sid u s-sors ta' verità ta' kull metrika, u ritmu ta' reviżjoni. Żommha f'paġna waħda. Il-fajl docs/examples/metrics-charter-example.md fir-repożitorju kumpanjun ta' dan il-ktieb juri l-forma. Karta daqshekk qasira tinqara; karta li tinfirex f'dokument ta' politika ma tinqarax.
+**Karta tal-metriki** hija dokument qasir u ħaj li jiddikjara l-iskop ta' sett ta' metriki, in-non-għanijiet espliċiti tiegħu (id-distinzjoni dijanjostika-kontra-evalwattiva tas-suġġett 1.1 tappartjeni hawn), is-sid u s-sors ta' verità ta' kull metrika, u ritmu ta' reviżjoni. Żommha f'paġna waħda. Il-fajl [metrics-charter-example.md](../ezempji/metrics-charter-example.md) fir-repożitorju kumpanjun ta' dan il-ktieb juri l-forma. Karta daqshekk qasira tinqara; karta li tinfirex f'dokument ta' politika ma tinqarax.
 
 ### Assenja sid b'isem lil kull metrika, mhux tim
 

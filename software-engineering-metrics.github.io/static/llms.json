@@ -30280,6 +30280,328 @@
      "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-07-indici/"
     }
    ]
+  },
+  {
+   "code": "pa-001",
+   "label": "ਪੰਜਾਬੀ",
+   "home": "https://software-engineering-metrics.github.io/pa-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "ਭਾਗ 1 ਦੀ ਜਾਣ-ਪਛਾਣ: ਮਾਪ ਦੀਆਂ ਨੀਹਾਂ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-00-ਭਾਗ-1-ਜਾਣ-ਪਛਾਣ-ਮਾਪ-ਦੀਆਂ-ਨੀਹਾਂ/"
+    },
+    {
+     "number": "1.1",
+     "title": "ਸਾਫ਼ਟਵੇਅਰ ਇੰਜੀਨੀਅਰਿੰਗ ਨੂੰ ਕਿਉਂ ਮਾਪੀਏ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-01-ਸਾਫ਼ਟਵੇਅਰ-ਇੰਜੀਨੀਅਰਿੰਗ-ਨੂੰ-ਕਿਉਂ-ਮਾਪੀਏ/"
+    },
+    {
+     "number": "1.2",
+     "title": "ਗੁੱਡਹਾਰਟ ਦਾ ਨਿਯਮ ਅਤੇ ਮੈਟ੍ਰਿਕਸ ਦਾ ਮਨੋਵਿਗਿਆਨ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-02-ਗੁੱਡਹਾਰਟ-ਦਾ-ਨਿਯਮ-ਅਤੇ-ਮੈਟ੍ਰਿਕਸ-ਦਾ-ਮਨੋਵਿਗਿਆਨ/"
+    },
+    {
+     "number": "1.3",
+     "title": "ਆਉਟਪੁੱਟ ਨਾਲੋਂ ਨਤੀਜੇ: ਕੀ ਮਾਪਣਾ ਹੈ ਚੁਣਨਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-03-ਆਉਟਪੁੱਟ-ਨਾਲੋਂ-ਨਤੀਜੇ/"
+    },
+    {
+     "number": "1.4",
+     "title": "ਮੈਟ੍ਰਿਕਸ ਦਾ ਸ਼ਾਸਨ ਅਤੇ ਮਾਲਕੀ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-04-ਮੈਟ੍ਰਿਕਸ-ਦਾ-ਸ਼ਾਸਨ-ਅਤੇ-ਮਾਲਕੀ/"
+    },
+    {
+     "number": "1.5",
+     "title": "ਡੇਟਾ ਸਰੋਤ ਅਤੇ ਇੰਸਟ੍ਰੂਮੈਂਟੇਸ਼ਨ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-05-ਡੇਟਾ-ਸਰੋਤ-ਅਤੇ-ਇੰਸਟ੍ਰੂਮੈਂਟੇਸ਼ਨ/"
+    },
+    {
+     "number": "1.6",
+     "title": "ਇੰਜੀਨੀਅਰਿੰਗ ਮੈਟ੍ਰਿਕਸ ਲਈ ਅੰਕੜਾ ਸਾਖਰਤਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/01-06-ਇੰਜੀਨੀਅਰਿੰਗ-ਮੈਟ੍ਰਿਕਸ-ਲਈ-ਅੰਕੜਾ-ਸਾਖਰਤਾ/"
+    },
+    {
+     "number": "2.0",
+     "title": "ਭਾਗ 2 ਦੀ ਜਾਣ-ਪਛਾਣ: ਫ਼ਲੋ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-00-ਭਾਗ-2-ਜਾਣ-ਪਛਾਣ-ਫ਼ਲੋ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-01-Flow-Framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "ਫ਼ਲੋ ਆਈਟਮ: ਫ਼ੀਚਰ, ਨੁਕਸ, ਖ਼ਤਰੇ, ਅਤੇ ਕਰਜ਼ਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-02-ਫ਼ਲੋ-ਆਈਟਮ-ਫ਼ੀਚਰ-ਨੁਕਸ-ਖ਼ਤਰੇ-ਅਤੇ-ਕਰਜ਼ਾ/"
+    },
+    {
+     "number": "2.3",
+     "title": "ਫ਼ਲੋ ਵੇਲੋਸਿਟੀ ਅਤੇ ਫ਼ਲੋ ਡਿਸਟ੍ਰੀਬਿਊਸ਼ਨ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-03-ਫ਼ਲੋ-ਵੇਲੋਸਿਟੀ-ਅਤੇ-ਡਿਸਟ੍ਰੀਬਿਊਸ਼ਨ/"
+    },
+    {
+     "number": "2.4",
+     "title": "ਫ਼ਲੋ ਟਾਈਮ ਅਤੇ ਫ਼ਲੋ ਲੋਡ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-04-ਫ਼ਲੋ-ਟਾਈਮ-ਅਤੇ-ਫ਼ਲੋ-ਲੋਡ/"
+    },
+    {
+     "number": "2.5",
+     "title": "ਫ਼ਲੋ ਐਫ਼ੀਸ਼ੈਂਸੀ ਅਤੇ work in process",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-05-ਫ਼ਲੋ-ਐਫ਼ੀਸ਼ੈਂਸੀ-ਅਤੇ-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "ਸਾਈਕਲ ਟਾਈਮ ਅਤੇ ਇਸਦੇ ਹਿੱਸੇ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-06-ਸਾਈਕਲ-ਟਾਈਮ-ਅਤੇ-ਇਸਦੇ-ਹਿੱਸੇ/"
+    },
+    {
+     "number": "2.7",
+     "title": "ਕਤਾਰ ਸਿਧਾਂਤ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-07-ਕਤਾਰ-ਸਿਧਾਂਤ/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean ਮੁੱਲ ਧਾਰਾ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-08-Lean-ਮੁੱਲ-ਧਾਰਾ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "2.9",
+     "title": "Pull request ਅਤੇ ਕੋਡ ਸਮੀਖਿਆ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-09-Pull-request-ਅਤੇ-ਕੋਡ-ਸਮੀਖਿਆ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA ਮੈਟ੍ਰਿਕਸ ਢਾਂਚਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/02-10-DORA-ਮੈਟ੍ਰਿਕਸ-ਢਾਂਚਾ/"
+    },
+    {
+     "number": "3.0",
+     "title": "ਭਾਗ 3 ਜਾਣ-ਪਛਾਣ: ਡਿਵੈਲਪਰ ਤਜਰਬਾ ਅਤੇ SPACE ਢਾਂਚਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-00-ਭਾਗ-3-ਜਾਣ-ਪਛਾਣ-ਡਿਵੈਲਪਰ-ਤਜਰਬਾ-ਅਤੇ-SPACE-ਢਾਂਚਾ/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ਢਾਂਚਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-01-SPACE-ਢਾਂਚਾ/"
+    },
+    {
+     "number": "3.2",
+     "title": "ਸੰਤੁਸ਼ਟੀ ਅਤੇ ਤੰਦਰੁਸਤੀ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-02-ਸੰਤੁਸ਼ਟੀ-ਅਤੇ-ਤੰਦਰੁਸਤੀ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "3.3",
+     "title": "ਕਾਰਗੁਜ਼ਾਰੀ ਮੈਟ੍ਰਿਕਸ ਅਤੇ ਨਤੀਜਾ ਪ੍ਰਤੀਨਿਧ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-03-ਕਾਰਗੁਜ਼ਾਰੀ-ਮੈਟ੍ਰਿਕਸ-ਅਤੇ-ਨਤੀਜਾ-ਪ੍ਰਤੀਨਿਧ/"
+    },
+    {
+     "number": "3.4",
+     "title": "ਸਰਗਰਮੀ ਮੈਟ੍ਰਿਕਸ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੀਮਾਵਾਂ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-04-ਸਰਗਰਮੀ-ਮੈਟ੍ਰਿਕਸ-ਅਤੇ-ਉਨ੍ਹਾਂ-ਦੀਆਂ-ਸੀਮਾਵਾਂ/"
+    },
+    {
+     "number": "3.5",
+     "title": "ਸੰਚਾਰ ਅਤੇ ਸਹਿਯੋਗ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-05-ਸੰਚਾਰ-ਅਤੇ-ਸਹਿਯੋਗ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "3.6",
+     "title": "ਕੁਸ਼ਲਤਾ ਅਤੇ ਵਹਾਅ: ਡੂੰਘਾ ਕੰਮ ਅਤੇ ਰੁਕਾਵਟਾਂ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-06-ਕੁਸ਼ਲਤਾ-ਅਤੇ-ਵਹਾਅ-ਡੂੰਘਾ-ਕੰਮ-ਅਤੇ-ਰੁਕਾਵਟਾਂ/"
+    },
+    {
+     "number": "3.7",
+     "title": "ਡਿਵੈਲਪਰ ਤਜਰਬਾ ਸਰਵੇਖਣ ਅਤੇ DevEx ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/03-07-ਡਿਵੈਲਪਰ-ਤਜਰਬਾ-ਸਰਵੇਖਣ-ਅਤੇ-DevEx-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "4.0",
+     "title": "ਭਾਗ 4 ਜਾਣ-ਪਛਾਣ: ਕੋਡ ਅਤੇ ਗੁਣਵੱਤਾ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-00-ਭਾਗ-4-ਜਾਣ-ਪਛਾਣ-ਕੋਡ-ਅਤੇ-ਗੁਣਵੱਤਾ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "4.1",
+     "title": "ਕੋਡ ਜਟਿਲਤਾ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-01-ਕੋਡ-ਜਟਿਲਤਾ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "4.2",
+     "title": "ਟੈਸਟ ਕਵਰੇਜ ਅਤੇ ਟੈਸਟ ਅਸਰਦਾਰੀ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-02-ਟੈਸਟ-ਕਵਰੇਜ-ਅਤੇ-ਟੈਸਟ-ਅਸਰਦਾਰੀ/"
+    },
+    {
+     "number": "4.3",
+     "title": "ਕੋਡ churn ਅਤੇ hotspot ਵਿਸ਼ਲੇਸ਼ਣ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-03-ਕੋਡ-churn-ਅਤੇ-hotspot-ਵਿਸ਼ਲੇਸ਼ਣ/"
+    },
+    {
+     "number": "4.4",
+     "title": "Static analysis ਅਤੇ code smell ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-04-Static-analysis-ਅਤੇ-code-smell-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "4.5",
+     "title": "ਤਕਨੀਕੀ ਕਰਜ਼ਾ ਮਾਪ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-05-ਤਕਨੀਕੀ-ਕਰਜ਼ਾ-ਮਾਪ/"
+    },
+    {
+     "number": "4.6",
+     "title": "ਦਸਤਾਵੇਜ਼ ਅਤੇ ਗਿਆਨ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/04-06-ਦਸਤਾਵੇਜ਼-ਅਤੇ-ਗਿਆਨ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "5.0",
+     "title": "ਭਾਗ 5 ਜਾਣ-ਪਛਾਣ: ਉਤਪਾਦ ਅਤੇ ਕਾਰੋਬਾਰੀ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-00-ਭਾਗ-5-ਜਾਣ-ਪਛਾਣ-ਉਤਪਾਦ-ਅਤੇ-ਕਾਰੋਬਾਰੀ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "5.1",
+     "title": "ਨਿਕਲੇ ਨੁਕਸ ਦਰ ਅਤੇ ਗੁਣਵੱਤਾ ਨਿਕਾਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-01-ਨਿਕਲੇ-ਨੁਕਸ-ਦਰ-ਅਤੇ-ਗੁਣਵੱਤਾ-ਨਿਕਾਸ/"
+    },
+    {
+     "number": "5.2",
+     "title": "Feature ਅਪਣਾਉਣਾ ਅਤੇ ਵਰਤੋਂ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-02-Feature-ਅਪਣਾਉਣਾ-ਅਤੇ-ਵਰਤੋਂ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "5.3",
+     "title": "ਗਾਹਕ ਅਤੇ ਕਾਰੋਬਾਰੀ ਨਤੀਜਾ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-03-ਗਾਹਕ-ਅਤੇ-ਕਾਰੋਬਾਰੀ-ਨਤੀਜਾ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "5.4",
+     "title": "ਇੰਜੀਨੀਅਰਿੰਗ ਦੀ ਲਾਗਤ ਅਤੇ unit economics",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-04-ਇੰਜੀਨੀਅਰਿੰਗ-ਦੀ-ਲਾਗਤ-ਅਤੇ-unit-economics/"
+    },
+    {
+     "number": "5.5",
+     "title": "ਇੰਜੀਨੀਅਰਿੰਗ ਪਹਿਲਕਦਮੀਆਂ ਲਈ ਨਿਵੇਸ਼ 'ਤੇ ਫਲ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/05-05-ਇੰਜੀਨੀਅਰਿੰਗ-ਪਹਿਲਕਦਮੀਆਂ-ਲਈ-ਨਿਵੇਸ਼-ਤੇ-ਫਲ/"
+    },
+    {
+     "number": "6.0",
+     "title": "ਭਾਗ 6 ਜਾਣ-ਪਛਾਣ: ਭਰੋਸੇਯੋਗਤਾ, ਸੰਚਾਲਨ, ਅਤੇ ਸੁਰੱਖਿਆ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/06-00-ਭਾਗ-6-ਜਾਣ-ਪਛਾਣ-ਭਰੋਸੇਯੋਗਤਾ-ਸੰਚਾਲਨ-ਅਤੇ-ਸੁਰੱਖਿਆ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "6.1",
+     "title": "ਸੇਵਾ ਪੱਧਰ ਸੂਚਕ, ਟੀਚੇ, ਅਤੇ ਗ਼ਲਤੀ ਬਜਟ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/06-01-ਸੇਵਾ-ਪੱਧਰ-ਸੂਚਕ-ਟੀਚੇ-ਅਤੇ-ਗ਼ਲਤੀ-ਬਜਟ/"
+    },
+    {
+     "number": "6.2",
+     "title": "ਘਟਨਾ ਮੈਟ੍ਰਿਕਸ: ਪਛਾਣ, ਜਵਾਬ, ਅਤੇ ਬਹਾਲੀ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/06-02-ਘਟਨਾ-ਮੈਟ੍ਰਿਕਸ-ਪਛਾਣ-ਜਵਾਬ-ਅਤੇ-ਬਹਾਲੀ/"
+    },
+    {
+     "number": "6.3",
+     "title": "On-call, ਸਮਰੱਥਾ, ਅਤੇ ਕਾਰਜ ਭਾਰ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/06-03-On-call-ਸਮਰੱਥਾ-ਅਤੇ-ਕਾਰਜ-ਭਾਰ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "6.4",
+     "title": "ਸੁਰੱਖਿਆ ਅਤੇ ਕਮਜ਼ੋਰੀ ਪ੍ਰਬੰਧਨ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/06-04-ਸੁਰੱਖਿਆ-ਅਤੇ-ਕਮਜ਼ੋਰੀ-ਪ੍ਰਬੰਧਨ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "7.0",
+     "title": "ਭਾਗ 7 ਜਾਣ-ਪਛਾਣ: AI ਦੇ ਯੁੱਗ ਵਿੱਚ ਮੈਟ੍ਰਿਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/07-00-ਭਾਗ-7-ਜਾਣ-ਪਛਾਣ-AI-ਦੇ-ਯੁੱਗ-ਵਿੱਚ-ਮੈਟ੍ਰਿਕਸ/"
+    },
+    {
+     "number": "7.1",
+     "title": "generative AI ਨਮੂਨਾ-ਤਬਦੀਲੀ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/07-01-generative-AI-ਨਮੂਨਾ-ਤਬਦੀਲੀ/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-ਸਹਾਇਤਾ ਸਾਫ਼ਟਵੇਅਰ ਵਿਕਾਸ ਮਾਪਣਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/07-02-AI-ਸਹਾਇਤਾ-ਸਾਫ਼ਟਵੇਅਰ-ਵਿਕਾਸ-ਮਾਪਣਾ/"
+    },
+    {
+     "number": "7.3",
+     "title": "ਮੈਟ੍ਰਿਕ ਫੁਲਾਵ ਅਤੇ ਗੁਣਵੱਤਾ ਪਤਲਾਪਣ ਖ਼ਤਰੇ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/07-03-ਮੈਟ੍ਰਿਕ-ਫੁਲਾਵ-ਅਤੇ-ਗੁਣਵੱਤਾ-ਪਤਲਾਪਣ-ਖ਼ਤਰੇ/"
+    },
+    {
+     "number": "7.4",
+     "title": "ਨਵੇਂ north star ਵਜੋਂ ਨਤੀਜਾ telemetry",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/07-04-ਨਵੇਂ-north-star-ਵਜੋਂ-ਨਤੀਜਾ-telemetry/"
+    },
+    {
+     "number": "8.0",
+     "title": "ਭਾਗ 8 ਜਾਣ-ਪਛਾਣ: ਮੈਟ੍ਰਿਕਸ programme ਬਣਾਉਣਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-00-ਭਾਗ-8-ਜਾਣ-ਪਛਾਣ-ਮੈਟ੍ਰਿਕਸ-programme-ਬਣਾਉਣਾ/"
+    },
+    {
+     "number": "8.1",
+     "title": "ਇੰਜੀਨੀਅਰਿੰਗ ਮੈਟ੍ਰਿਕਸ ਡੈਸ਼ਬੋਰਡ ਡਿਜ਼ਾਈਨ ਕਰਨਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-01-ਇੰਜੀਨੀਅਰਿੰਗ-ਮੈਟ੍ਰਿਕਸ-ਡੈਸ਼ਬੋਰਡ-ਡਿਜ਼ਾਈਨ-ਕਰਨਾ/"
+    },
+    {
+     "number": "8.2",
+     "title": "ਔਜ਼ਾਰ ਦ੍ਰਿਸ਼: build ਬਨਾਮ buy",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-02-ਔਜ਼ਾਰ-ਦ੍ਰਿਸ਼-build-ਬਨਾਮ-buy/"
+    },
+    {
+     "number": "8.3",
+     "title": "ਡਰ ਪੈਦਾ ਕੀਤੇ ਬਿਨਾਂ ਮੈਟ੍ਰਿਕਸ rollout ਕਰਨਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-03-ਡਰ-ਪੈਦਾ-ਕੀਤੇ-ਬਿਨਾਂ-ਮੈਟ੍ਰਿਕਸ-rollout-ਕਰਨਾ/"
+    },
+    {
+     "number": "8.4",
+     "title": "ਇੰਜੀਨੀਅਰਿੰਗ ਮੈਟ੍ਰਿਕਸ programmes ਲਈ ਪਰਿਪੱਕਤਾ ਮਾਡਲ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-04-ਇੰਜੀਨੀਅਰਿੰਗ-ਮੈਟ੍ਰਿਕਸ-programmes-ਲਈ-ਪਰਿਪੱਕਤਾ-ਮਾਡਲ/"
+    },
+    {
+     "number": "8.5",
+     "title": "ਹੌਲੀ-ਹੌਲੀ ਅਪਣਾਉਣ roadmap",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/08-05-ਹੌਲੀ-ਹੌਲੀ-ਅਪਣਾਉਣ-roadmap/"
+    },
+    {
+     "number": "9.0",
+     "title": "ਅੰਤਿਕੇ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-00-ਅੰਤਿਕੇ/"
+    },
+    {
+     "number": "9.1",
+     "title": "ਸ਼ਬਦਾਵਲੀ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-01-ਸ਼ਬਦਾਵਲੀ/"
+    },
+    {
+     "number": "9.2",
+     "title": "ਮੈਟ੍ਰਿਕ ਪਰਿਭਾਸ਼ਾਵਾਂ ਅਤੇ ਸੂਤਰ ਹਵਾਲਾ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-02-ਮੈਟ੍ਰਿਕ-ਪਰਿਭਾਸ਼ਾਵਾਂ-ਅਤੇ-ਸੂਤਰ-ਹਵਾਲਾ/"
+    },
+    {
+     "number": "9.3",
+     "title": "Checklists",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-03-Checklists/"
+    },
+    {
+     "number": "9.4",
+     "title": "ਖਾਕੇ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-04-ਖਾਕੇ/"
+    },
+    {
+     "number": "9.5",
+     "title": "ਪਰਿਪੱਕਤਾ ਆਪ-ਮੁਲਾਂਕਣ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-05-ਪਰਿਪੱਕਤਾ-ਆਪ-ਮੁਲਾਂਕਣ/"
+    },
+    {
+     "number": "9.6",
+     "title": "ਹਵਾਲੇ ਅਤੇ ਹੋਰ ਪੜ੍ਹਨ ਲਈ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-06-ਹਵਾਲੇ-ਅਤੇ-ਹੋਰ-ਪੜ੍ਹਨ-ਲਈ/"
+    },
+    {
+     "number": "9.7",
+     "title": "ਇੰਡੈਕਸ",
+     "url": "https://software-engineering-metrics.github.io/pa-001/chapters/09-07-ਇੰਡੈਕਸ/"
+    }
+   ]
   }
  ]
 }

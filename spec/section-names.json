@@ -742,6 +742,13 @@
       "examples": "ezempji",
       "contributing": "kontribut",
       "project": "progett"
+    },
+    "pa-001": {
+      "chapters": "ਵਿਸ਼ੇ",
+      "front-matter": "ਮੁੱਢਲੀ-ਜਾਣਕਾਰੀ",
+      "examples": "ਉਦਾਹਰਨਾਂ",
+      "contributing": "ਯੋਗਦਾਨ",
+      "project": "ਪ੍ਰੋਜੈਕਟ"
     }
   }
 }

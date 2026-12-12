@@ -101,7 +101,8 @@ export const LOCALE_LABELS = {
   'mr-in': 'मराठी (भारत)',
   'mr-001': 'मराठी',
   'mt-mt': 'Malti (Malta)',
-  'mt-001': 'Malti'
+  'mt-001': 'Malti',
+  'pa-001': 'ਪੰਜਾਬੀ'
 };
 
 /** @param {string} code */
@@ -215,7 +216,8 @@ const SERVED_LOCALE_CODES = [
   'mr-in',
   'mr-001',
   'mt-mt',
-  'mt-001'
+  'mt-001',
+  'pa-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

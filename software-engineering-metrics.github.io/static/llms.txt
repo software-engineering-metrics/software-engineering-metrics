@@ -209,6 +209,8 @@ The book is published in several locales. The English locale below is the defaul
 - [తెలుగు (te-001)](https://software-engineering-metrics.github.io/te-001/)
 - [Tagalog (Pilipinas) (tl-ph)](https://software-engineering-metrics.github.io/tl-ph/)
 - [Tagalog (tl-001)](https://software-engineering-metrics.github.io/tl-001/)
+- [wuu-cn (wuu-cn)](https://software-engineering-metrics.github.io/wuu-cn/)
+- [wuu-001 (wuu-001)](https://software-engineering-metrics.github.io/wuu-001/)
 
 ## For contributors and agents
 

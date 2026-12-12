@@ -1100,6 +1100,24 @@ export const HERO = {
   "examples": "Mga praktikal na halimbawa",
   "contents": "Talaan ng nilalaman",
   "translations": "Mga salin: "
+ },
+ "wuu-cn": {
+  "headline": "拿软件工程量量好。",
+  "tagline": "免费 · 开放 · 规范驱动",
+  "intro": "一本给做实事个人个工作书：哪能挑反映真结果而非活动个指标，流框架、SPACE 框架、排队论、DORA 指标、代码搭质量指标、产品业务结果、可靠性、安全，以及生成式 AI 哪能改脱搿些数字个意思。",
+  "start": "开始读",
+  "examples": "实用例子",
+  "contents": "目录",
+  "translations": "翻译："
+ },
+ "wuu-001": {
+  "headline": "拿软件工程量量好。",
+  "tagline": "免费 · 开放 · 规范驱动",
+  "intro": "一本给做实事个人个工作书：哪能挑反映真结果而非活动个指标，流框架、SPACE 框架、排队论、DORA 指标、代码搭质量指标、产品业务结果、可靠性、安全，以及生成式 AI 哪能改脱搿些数字个意思。",
+  "start": "开始读",
+  "examples": "实用例子",
+  "contents": "目录",
+  "translations": "翻译："
  }
 };
 
@@ -1225,5 +1243,7 @@ export const ENDONYMS = {
  "te-in": "తెలుగు (భారతదేశం)",
  "te-001": "తెలుగు",
  "tl-ph": "Tagalog (Pilipinas)",
- "tl-001": "Tagalog"
+ "tl-001": "Tagalog",
+ "wuu-cn": "吴语（中国）",
+ "wuu-001": "吴语"
 };

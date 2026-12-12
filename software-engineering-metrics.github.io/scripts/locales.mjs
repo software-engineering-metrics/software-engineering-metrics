@@ -114,7 +114,9 @@ export const LOCALE_LABELS = {
   'te-in': 'తెలుగు (భారతదేశం)',
   'te-001': 'తెలుగు',
   'tl-ph': 'Tagalog (Pilipinas)',
-  'tl-001': 'Tagalog'
+  'tl-001': 'Tagalog',
+  'wuu-cn': '吴语（中国）',
+  'wuu-001': '吴语'
 };
 
 /** @param {string} code */
@@ -241,7 +243,9 @@ const SERVED_LOCALE_CODES = [
   'te-in',
   'te-001',
   'tl-ph',
-  'tl-001'
+  'tl-001',
+  'wuu-cn',
+  'wuu-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

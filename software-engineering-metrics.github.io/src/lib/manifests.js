@@ -108,6 +108,8 @@ import teIn from './manifest/te-in.json';
 import te001 from './manifest/te-001.json';
 import tlPh from './manifest/tl-ph.json';
 import tl001 from './manifest/tl-001.json';
+import wuuCn from './manifest/wuu-cn.json';
+import wuu001 from './manifest/wuu-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -247,7 +249,9 @@ const MANIFESTS = {
   'te-in': teIn,
   'te-001': te001,
   'tl-ph': tlPh,
-  'tl-001': tl001
+  'tl-001': tl001,
+  'wuu-cn': wuuCn,
+  'wuu-001': wuu001
 };
 
 /**

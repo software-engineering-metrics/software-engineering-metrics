@@ -833,6 +833,20 @@
       "examples": "mga-halimbawa",
       "contributing": "pag-aambag",
       "project": "proyekto"
+    },
+    "wuu-cn": {
+      "chapters": "题目",
+      "front-matter": "前言",
+      "examples": "例子",
+      "contributing": "贡献",
+      "project": "项目"
+    },
+    "wuu-001": {
+      "chapters": "题目",
+      "front-matter": "前言",
+      "examples": "例子",
+      "contributing": "贡献",
+      "project": "项目"
     }
   }
 }

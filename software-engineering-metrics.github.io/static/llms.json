@@ -34466,6 +34466,650 @@
      "url": "https://software-engineering-metrics.github.io/tl-001/chapters/09-07-indeks/"
     }
    ]
+  },
+  {
+   "code": "wuu-cn",
+   "label": "wuu-cn",
+   "home": "https://software-engineering-metrics.github.io/wuu-cn/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "第 1 部分介绍：度量个基础",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-00-度量个基础/"
+    },
+    {
+     "number": "1.1",
+     "title": "为啥要度量软件工程",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-01-为啥要度量软件工程/"
+    },
+    {
+     "number": "1.2",
+     "title": "古德哈特定律搭指标个心理学",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-02-古德哈特定律搭指标个心理学/"
+    },
+    {
+     "number": "1.3",
+     "title": "结果胜过产出：选啥来度量",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-03-结果胜过产出选啥来度量/"
+    },
+    {
+     "number": "1.4",
+     "title": "指标治理搭归属",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-04-指标治理搭归属/"
+    },
+    {
+     "number": "1.5",
+     "title": "数据来源搭埋点",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-05-数据来源搭埋点/"
+    },
+    {
+     "number": "1.6",
+     "title": "工程指标个统计素养",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/01-06-工程指标个统计素养/"
+    },
+    {
+     "number": "2.0",
+     "title": "第 2 部分介绍：流指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-00-流指标/"
+    },
+    {
+     "number": "2.1",
+     "title": "流框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-01-流框架/"
+    },
+    {
+     "number": "2.2",
+     "title": "流项：功能、缺陷、风险搭债",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-02-流项功能缺陷风险搭债/"
+    },
+    {
+     "number": "2.3",
+     "title": "流速度搭流分布",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-03-流速度搭流分布/"
+    },
+    {
+     "number": "2.4",
+     "title": "流时间搭流负载",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-04-流时间搭流负载/"
+    },
+    {
+     "number": "2.5",
+     "title": "流效率搭在制品",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-05-流效率搭在制品/"
+    },
+    {
+     "number": "2.6",
+     "title": "周期时间搭组成",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-06-周期时间搭组成/"
+    },
+    {
+     "number": "2.7",
+     "title": "排队论",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-07-排队论/"
+    },
+    {
+     "number": "2.8",
+     "title": "精益价值流指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-08-精益价值流指标/"
+    },
+    {
+     "number": "2.9",
+     "title": "拉取请求搭代码评审指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-09-拉取请求搭代码评审指标/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA 指标框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/02-10-DORA指标框架/"
+    },
+    {
+     "number": "3.0",
+     "title": "第 3 部分介绍：开发者体验搭 SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-00-开发者体验搭SPACE框架/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-01-SPACE框架/"
+    },
+    {
+     "number": "3.2",
+     "title": "满意度搭幸福指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-02-满意度搭幸福指标/"
+    },
+    {
+     "number": "3.3",
+     "title": "绩效指标搭结果代理",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-03-绩效指标搭结果代理/"
+    },
+    {
+     "number": "3.4",
+     "title": "活动指标搭局限",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-04-活动指标搭局限/"
+    },
+    {
+     "number": "3.5",
+     "title": "沟通协作指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-05-沟通协作指标/"
+    },
+    {
+     "number": "3.6",
+     "title": "效率搭流：深度工作搭打断",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-06-效率搭流深度工作搭打断/"
+    },
+    {
+     "number": "3.7",
+     "title": "开发者体验调查搭 DevEx 指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/03-07-开发者体验调查搭DevEx指标/"
+    },
+    {
+     "number": "4.0",
+     "title": "第 4 部分介绍：代码搭质量指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-00-代码搭质量指标/"
+    },
+    {
+     "number": "4.1",
+     "title": "代码复杂度指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-01-代码复杂度指标/"
+    },
+    {
+     "number": "4.2",
+     "title": "测试覆盖搭测试有效性",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-02-测试覆盖搭测试有效性/"
+    },
+    {
+     "number": "4.3",
+     "title": "代码流失搭热点分析",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-03-代码流失搭热点分析/"
+    },
+    {
+     "number": "4.4",
+     "title": "静态分析搭代码异味指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-04-静态分析搭代码异味指标/"
+    },
+    {
+     "number": "4.5",
+     "title": "技术债度量",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-05-技术债度量/"
+    },
+    {
+     "number": "4.6",
+     "title": "文档搭知识指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/04-06-文档搭知识指标/"
+    },
+    {
+     "number": "5.0",
+     "title": "第 5 部分介绍：产品搭业务指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-00-产品搭业务指标/"
+    },
+    {
+     "number": "5.1",
+     "title": "逃逸缺陷率搭质量逃逸",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-01-逃逸缺陷率搭质量逃逸/"
+    },
+    {
+     "number": "5.2",
+     "title": "功能采用搭使用指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-02-功能采用搭使用指标/"
+    },
+    {
+     "number": "5.3",
+     "title": "客户搭业务结果指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-03-客户搭业务结果指标/"
+    },
+    {
+     "number": "5.4",
+     "title": "工程成本搭单位经济学",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-04-工程成本搭单位经济学/"
+    },
+    {
+     "number": "5.5",
+     "title": "工程举措个投资回报",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/05-05-工程举措个投资回报/"
+    },
+    {
+     "number": "6.0",
+     "title": "第 6 部分介绍：可靠性、运维搭安全指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/06-00-可靠性运维搭安全指标/"
+    },
+    {
+     "number": "6.1",
+     "title": "服务水平指标、目标搭错误预算",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/06-01-服务水平指标目标搭错误预算/"
+    },
+    {
+     "number": "6.2",
+     "title": "事故指标：检测、响应搭恢复",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/06-02-事故指标检测响应搭恢复/"
+    },
+    {
+     "number": "6.3",
+     "title": "值班、容量搭运营负载指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/06-03-值班容量搭运营负载指标/"
+    },
+    {
+     "number": "6.4",
+     "title": "安全搭漏洞管理指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/06-04-安全搭漏洞管理指标/"
+    },
+    {
+     "number": "7.0",
+     "title": "第 7 部分介绍：AI 时代个指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/07-00-AI时代个指标/"
+    },
+    {
+     "number": "7.1",
+     "title": "生成式 AI 范式转变",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/07-01-生成式AI范式转变/"
+    },
+    {
+     "number": "7.2",
+     "title": "度量 AI 辅助软件开发",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/07-02-度量AI辅助软件开发/"
+    },
+    {
+     "number": "7.3",
+     "title": "指标膨胀搭质量稀释风险",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/07-03-指标膨胀搭质量稀释风险/"
+    },
+    {
+     "number": "7.4",
+     "title": "结果遥测当新北极星",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/07-04-结果遥测当新北极星/"
+    },
+    {
+     "number": "8.0",
+     "title": "第 8 部分介绍：建指标方案",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-00-建指标方案/"
+    },
+    {
+     "number": "8.1",
+     "title": "设计工程指标看板",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-01-设计工程指标看板/"
+    },
+    {
+     "number": "8.2",
+     "title": "工具版图：自建对购买",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-02-工具版图自建对购买/"
+    },
+    {
+     "number": "8.3",
+     "title": "铺开指标呒要滋生怕",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-03-铺开指标呒要滋生怕/"
+    },
+    {
+     "number": "8.4",
+     "title": "工程指标方案成熟度模型",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-04-工程指标方案成熟度模型/"
+    },
+    {
+     "number": "8.5",
+     "title": "增量采纳路线图",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/08-05-增量采纳路线图/"
+    },
+    {
+     "number": "9.0",
+     "title": "附录",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-00-附录/"
+    },
+    {
+     "number": "9.1",
+     "title": "术语表",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-01-术语表/"
+    },
+    {
+     "number": "9.2",
+     "title": "指标定义搭公式参考",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-02-指标定义搭公式参考/"
+    },
+    {
+     "number": "9.3",
+     "title": "清单",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-03-清单/"
+    },
+    {
+     "number": "9.4",
+     "title": "模板",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-04-模板/"
+    },
+    {
+     "number": "9.5",
+     "title": "成熟度自评",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-05-成熟度自评/"
+    },
+    {
+     "number": "9.6",
+     "title": "参考搭延伸阅读",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-06-参考搭延伸阅读/"
+    },
+    {
+     "number": "9.7",
+     "title": "索引",
+     "url": "https://software-engineering-metrics.github.io/wuu-cn/chapters/09-07-索引/"
+    }
+   ]
+  },
+  {
+   "code": "wuu-001",
+   "label": "wuu-001",
+   "home": "https://software-engineering-metrics.github.io/wuu-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "第 1 部分介绍：度量个基础",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-00-度量个基础/"
+    },
+    {
+     "number": "1.1",
+     "title": "为啥要度量软件工程",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-01-为啥要度量软件工程/"
+    },
+    {
+     "number": "1.2",
+     "title": "古德哈特定律搭指标个心理学",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-02-古德哈特定律搭指标个心理学/"
+    },
+    {
+     "number": "1.3",
+     "title": "结果胜过产出：选啥来度量",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-03-结果胜过产出选啥来度量/"
+    },
+    {
+     "number": "1.4",
+     "title": "指标治理搭归属",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-04-指标治理搭归属/"
+    },
+    {
+     "number": "1.5",
+     "title": "数据来源搭埋点",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-05-数据来源搭埋点/"
+    },
+    {
+     "number": "1.6",
+     "title": "工程指标个统计素养",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/01-06-工程指标个统计素养/"
+    },
+    {
+     "number": "2.0",
+     "title": "第 2 部分介绍：流指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-00-流指标/"
+    },
+    {
+     "number": "2.1",
+     "title": "流框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-01-流框架/"
+    },
+    {
+     "number": "2.2",
+     "title": "流项：功能、缺陷、风险搭债",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-02-流项功能缺陷风险搭债/"
+    },
+    {
+     "number": "2.3",
+     "title": "流速度搭流分布",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-03-流速度搭流分布/"
+    },
+    {
+     "number": "2.4",
+     "title": "流时间搭流负载",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-04-流时间搭流负载/"
+    },
+    {
+     "number": "2.5",
+     "title": "流效率搭在制品",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-05-流效率搭在制品/"
+    },
+    {
+     "number": "2.6",
+     "title": "周期时间搭组成",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-06-周期时间搭组成/"
+    },
+    {
+     "number": "2.7",
+     "title": "排队论",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-07-排队论/"
+    },
+    {
+     "number": "2.8",
+     "title": "精益价值流指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-08-精益价值流指标/"
+    },
+    {
+     "number": "2.9",
+     "title": "拉取请求搭代码评审指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-09-拉取请求搭代码评审指标/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA 指标框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/02-10-DORA指标框架/"
+    },
+    {
+     "number": "3.0",
+     "title": "第 3 部分介绍：开发者体验搭 SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-00-开发者体验搭SPACE框架/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE 框架",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-01-SPACE框架/"
+    },
+    {
+     "number": "3.2",
+     "title": "满意度搭幸福指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-02-满意度搭幸福指标/"
+    },
+    {
+     "number": "3.3",
+     "title": "绩效指标搭结果代理",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-03-绩效指标搭结果代理/"
+    },
+    {
+     "number": "3.4",
+     "title": "活动指标搭局限",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-04-活动指标搭局限/"
+    },
+    {
+     "number": "3.5",
+     "title": "沟通协作指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-05-沟通协作指标/"
+    },
+    {
+     "number": "3.6",
+     "title": "效率搭流：深度工作搭打断",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-06-效率搭流深度工作搭打断/"
+    },
+    {
+     "number": "3.7",
+     "title": "开发者体验调查搭 DevEx 指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/03-07-开发者体验调查搭DevEx指标/"
+    },
+    {
+     "number": "4.0",
+     "title": "第 4 部分介绍：代码搭质量指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-00-代码搭质量指标/"
+    },
+    {
+     "number": "4.1",
+     "title": "代码复杂度指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-01-代码复杂度指标/"
+    },
+    {
+     "number": "4.2",
+     "title": "测试覆盖搭测试有效性",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-02-测试覆盖搭测试有效性/"
+    },
+    {
+     "number": "4.3",
+     "title": "代码流失搭热点分析",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-03-代码流失搭热点分析/"
+    },
+    {
+     "number": "4.4",
+     "title": "静态分析搭代码异味指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-04-静态分析搭代码异味指标/"
+    },
+    {
+     "number": "4.5",
+     "title": "技术债度量",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-05-技术债度量/"
+    },
+    {
+     "number": "4.6",
+     "title": "文档搭知识指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/04-06-文档搭知识指标/"
+    },
+    {
+     "number": "5.0",
+     "title": "第 5 部分介绍：产品搭业务指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-00-产品搭业务指标/"
+    },
+    {
+     "number": "5.1",
+     "title": "逃逸缺陷率搭质量逃逸",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-01-逃逸缺陷率搭质量逃逸/"
+    },
+    {
+     "number": "5.2",
+     "title": "功能采用搭使用指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-02-功能采用搭使用指标/"
+    },
+    {
+     "number": "5.3",
+     "title": "客户搭业务结果指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-03-客户搭业务结果指标/"
+    },
+    {
+     "number": "5.4",
+     "title": "工程成本搭单位经济学",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-04-工程成本搭单位经济学/"
+    },
+    {
+     "number": "5.5",
+     "title": "工程举措个投资回报",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/05-05-工程举措个投资回报/"
+    },
+    {
+     "number": "6.0",
+     "title": "第 6 部分介绍：可靠性、运维搭安全指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/06-00-可靠性运维搭安全指标/"
+    },
+    {
+     "number": "6.1",
+     "title": "服务水平指标、目标搭错误预算",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/06-01-服务水平指标目标搭错误预算/"
+    },
+    {
+     "number": "6.2",
+     "title": "事故指标：检测、响应搭恢复",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/06-02-事故指标检测响应搭恢复/"
+    },
+    {
+     "number": "6.3",
+     "title": "值班、容量搭运营负载指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/06-03-值班容量搭运营负载指标/"
+    },
+    {
+     "number": "6.4",
+     "title": "安全搭漏洞管理指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/06-04-安全搭漏洞管理指标/"
+    },
+    {
+     "number": "7.0",
+     "title": "第 7 部分介绍：AI 时代个指标",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/07-00-AI时代个指标/"
+    },
+    {
+     "number": "7.1",
+     "title": "生成式 AI 范式转变",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/07-01-生成式AI范式转变/"
+    },
+    {
+     "number": "7.2",
+     "title": "度量 AI 辅助软件开发",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/07-02-度量AI辅助软件开发/"
+    },
+    {
+     "number": "7.3",
+     "title": "指标膨胀搭质量稀释风险",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/07-03-指标膨胀搭质量稀释风险/"
+    },
+    {
+     "number": "7.4",
+     "title": "结果遥测当新北极星",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/07-04-结果遥测当新北极星/"
+    },
+    {
+     "number": "8.0",
+     "title": "第 8 部分介绍：建指标方案",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-00-建指标方案/"
+    },
+    {
+     "number": "8.1",
+     "title": "设计工程指标看板",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-01-设计工程指标看板/"
+    },
+    {
+     "number": "8.2",
+     "title": "工具版图：自建对购买",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-02-工具版图自建对购买/"
+    },
+    {
+     "number": "8.3",
+     "title": "铺开指标呒要滋生怕",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-03-铺开指标呒要滋生怕/"
+    },
+    {
+     "number": "8.4",
+     "title": "工程指标方案成熟度模型",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-04-工程指标方案成熟度模型/"
+    },
+    {
+     "number": "8.5",
+     "title": "增量采纳路线图",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/08-05-增量采纳路线图/"
+    },
+    {
+     "number": "9.0",
+     "title": "附录",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-00-附录/"
+    },
+    {
+     "number": "9.1",
+     "title": "术语表",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-01-术语表/"
+    },
+    {
+     "number": "9.2",
+     "title": "指标定义搭公式参考",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-02-指标定义搭公式参考/"
+    },
+    {
+     "number": "9.3",
+     "title": "清单",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-03-清单/"
+    },
+    {
+     "number": "9.4",
+     "title": "模板",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-04-模板/"
+    },
+    {
+     "number": "9.5",
+     "title": "成熟度自评",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-05-成熟度自评/"
+    },
+    {
+     "number": "9.6",
+     "title": "参考搭延伸阅读",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-06-参考搭延伸阅读/"
+    },
+    {
+     "number": "9.7",
+     "title": "索引",
+     "url": "https://software-engineering-metrics.github.io/wuu-001/chapters/09-07-索引/"
+    }
+   ]
   }
  ]
 }

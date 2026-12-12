@@ -830,6 +830,15 @@ export const HERO = {
   "examples": "Razrađeni primjeri",
   "contents": "Sadržaj",
   "translations": "Prijevodi: "
+ },
+ "jv-001": {
+  "headline": "Ngukur rekayasa piranti lunak kanthi apik.",
+  "tagline": "Gratis · Mbukak · Didorong spesifikasi",
+  "intro": "Buku kerja kanggo praktisi babagan milih metrik sing nggambarake asil nyata tinimbang aktivitas: Flow Framework, kerangka SPACE, teori antrean lan metrik DORA, metrik kode lan kualitas, asil produk lan bisnis, keandalan lan keamanan, lan kepriye AI generatif ngowahi makna angka-angka iki.",
+  "start": "Miwiti maca",
+  "examples": "Conto sing wis dikerjakake",
+  "contents": "Dhaptar isi",
+  "translations": "Terjemahan: "
  }
 };
 
@@ -925,5 +934,6 @@ export const ENDONYMS = {
  "ha-ng": "Hausa (Najeriya)",
  "ha-001": "Hausa",
  "hr-hr": "Hrvatski (Hrvatska)",
- "hr-001": "Hrvatski"
+ "hr-001": "Hrvatski",
+ "jv-001": "Basa Jawa"
 };

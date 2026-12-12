@@ -26094,6 +26094,328 @@
      "url": "https://software-engineering-metrics.github.io/hr-001/chapters/09-07-kazalo/"
     }
    ]
+  },
+  {
+   "code": "jv-001",
+   "label": "Basa Jawa",
+   "home": "https://software-engineering-metrics.github.io/jv-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Pambuka Bagian 1: Dhasar Pangukuran",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-00-dhasar-pangukuran/"
+    },
+    {
+     "number": "1.1",
+     "title": "Kenapa ngukur rekayasa piranti lunak",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-01-kenapa-ngukur-rekayasa-piranti-lunak/"
+    },
+    {
+     "number": "1.2",
+     "title": "Hukum Goodhart lan psikologi metrik",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-02-hukum-goodhart-lan-psikologi-metrik/"
+    },
+    {
+     "number": "1.3",
+     "title": "Asil ngungkuli output: milih apa sing diukur",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-03-asil-ngungkuli-output/"
+    },
+    {
+     "number": "1.4",
+     "title": "Tata kelola lan kepemilikan metrik",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-04-tata-kelola-lan-kepemilikan-metrik/"
+    },
+    {
+     "number": "1.5",
+     "title": "Sumber data lan instrumentasi",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-05-sumber-data-lan-instrumentasi/"
+    },
+    {
+     "number": "1.6",
+     "title": "Literasi statistik kanggo metrik rekayasa",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/01-06-literasi-statistik-kanggo-metrik-rekayasa/"
+    },
+    {
+     "number": "2.0",
+     "title": "Pambuka Bagian 2: Metrik Alur",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-00-pambuka-metrik-alur/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-01-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow item: fitur, cacat, risiko, lan utang",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-02-flow-item-fitur-cacat-risiko-lan-utang/"
+    },
+    {
+     "number": "2.3",
+     "title": "Flow velocity lan flow distribution",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-03-flow-velocity-lan-flow-distribution/"
+    },
+    {
+     "number": "2.4",
+     "title": "Flow time lan flow load",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-04-flow-time-lan-flow-load/"
+    },
+    {
+     "number": "2.5",
+     "title": "Flow efficiency lan work in process",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-05-flow-efficiency-lan-work-in-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time lan komponene",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-06-cycle-time-lan-komponene/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teori antrean",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-07-teori-antrean/"
+    },
+    {
+     "number": "2.8",
+     "title": "Metrik aliran nilai Lean",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-08-metrik-aliran-nilai-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metrik pull request lan code review",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-09-metrik-pull-request-lan-code-review/"
+    },
+    {
+     "number": "2.10",
+     "title": "Kerangka metrik DORA",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/02-10-kerangka-metrik-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Pambuka Bagian 3: Pengalaman Pangembang lan Kerangka SPACE",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-00-pambuka-pengalaman-pangembang-lan-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Kerangka SPACE",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-01-kerangka-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metrik kepuasan lan kesejahteraan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-02-metrik-kepuasan-lan-kesejahteraan/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metrik kinerja lan proksi asil",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-03-metrik-kinerja-lan-proksi-asil/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metrik aktivitas lan watesane",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-04-metrik-aktivitas-lan-watesane/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metrik komunikasi lan kolaborasi",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-05-metrik-komunikasi-lan-kolaborasi/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efisiensi lan alur: deep work lan gangguan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-06-efisiensi-lan-alur-deep-work-lan-gangguan/"
+    },
+    {
+     "number": "3.7",
+     "title": "Survei pengalaman pangembang lan metrik DevEx",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/03-07-survei-pengalaman-pangembang-lan-metrik-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Pambuka Bagian 4: Metrik Kode lan Kualitas",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-00-pambuka-metrik-kode-lan-kualitas/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metrik kompleksitas kode",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-01-metrik-kompleksitas-kode/"
+    },
+    {
+     "number": "4.2",
+     "title": "Cakupan tes lan efektivitas tes",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-02-cakupan-tes-lan-efektivitas-tes/"
+    },
+    {
+     "number": "4.3",
+     "title": "Churn kode lan analisis hotspot",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-03-churn-kode-lan-analisis-hotspot/"
+    },
+    {
+     "number": "4.4",
+     "title": "Analisis statis lan metrik code smell",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-04-analisis-statis-lan-metrik-code-smell/"
+    },
+    {
+     "number": "4.5",
+     "title": "Pangukuran utang teknis",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-05-pangukuran-utang-teknis/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metrik dokumentasi lan pengetahuan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/04-06-metrik-dokumentasi-lan-pengetahuan/"
+    },
+    {
+     "number": "5.0",
+     "title": "Pambuka Bagian 5: Metrik Produk lan Bisnis",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-00-pambuka-metrik-produk-lan-bisnis/"
+    },
+    {
+     "number": "5.1",
+     "title": "Laju cacat sing lolos lan kualitas sing lolos",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-01-laju-cacat-sing-lolos-lan-kualitas-sing-lolos/"
+    },
+    {
+     "number": "5.2",
+     "title": "Metrik adopsi lan panggunaan fitur",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-02-metrik-adopsi-lan-panggunaan-fitur/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metrik asil pelanggan lan bisnis",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-03-metrik-asil-pelanggan-lan-bisnis/"
+    },
+    {
+     "number": "5.4",
+     "title": "Biaya lan ekonomi unit rekayasa",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-04-biaya-lan-ekonomi-unit-rekayasa/"
+    },
+    {
+     "number": "5.5",
+     "title": "Bali investasi kanggo inisiatif rekayasa",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/05-05-bali-investasi-kanggo-inisiatif-rekayasa/"
+    },
+    {
+     "number": "6.0",
+     "title": "Pambuka Bagian 6: Metrik Keandalan, Operasi, lan Keamanan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/06-00-pambuka-metrik-keandalan-operasi-lan-keamanan/"
+    },
+    {
+     "number": "6.1",
+     "title": "Service level indicator, objective, lan error budget",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/06-01-service-level-indicator-objective-lan-error-budget/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metrik insiden: deteksi, tanggapan, lan pemulihan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/06-02-metrik-insiden-deteksi-tanggapan-lan-pemulihan/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metrik on-call, kapasitas, lan beban operasional",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/06-03-metrik-on-call-kapasitas-lan-beban-operasional/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metrik manajemen keamanan lan kerentanan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/06-04-metrik-manajemen-keamanan-lan-kerentanan/"
+    },
+    {
+     "number": "7.0",
+     "title": "Pambuka Bagian 7: Metrik ing Jaman AI",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/07-00-pambuka-metrik-ing-jaman-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Pergeseran paradigma AI generatif",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/07-01-pergeseran-paradigma-ai-generatif/"
+    },
+    {
+     "number": "7.2",
+     "title": "Ngukur pangembangan piranti lunak sing dibantu AI",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/07-02-ngukur-pangembangan-piranti-lunak-sing-dibantu-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Risiko inflasi metrik lan pengenceran kualitas",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/07-03-risiko-inflasi-metrik-lan-pengenceran-kualitas/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetri asil minangka lintang lor anyar",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/07-04-telemetri-asil-minangka-lintang-lor-anyar/"
+    },
+    {
+     "number": "8.0",
+     "title": "Pambuka Bagian 8: Mbangun Program Metrik",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-00-pambuka-mbangun-program-metrik/"
+    },
+    {
+     "number": "8.1",
+     "title": "Ngrancang dashboard metrik rekayasa",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-01-ngrancang-dashboard-metrik-rekayasa/"
+    },
+    {
+     "number": "8.2",
+     "title": "Lanskap piranti: bangun versus tuku",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-02-lanskap-piranti-bangun-versus-tuku/"
+    },
+    {
+     "number": "8.3",
+     "title": "Ngluncurake metrik tanpa nuwuhake rasa wedi",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-03-ngluncurake-metrik-tanpa-nuwuhake-rasa-wedi/"
+    },
+    {
+     "number": "8.4",
+     "title": "Model kematangan kanggo program metrik rekayasa",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-04-model-kematangan-kanggo-program-metrik-rekayasa/"
+    },
+    {
+     "number": "8.5",
+     "title": "Peta dalan adopsi incremental",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/08-05-peta-dalan-adopsi-incremental/"
+    },
+    {
+     "number": "9.0",
+     "title": "Lampiran",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-00-lampiran/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glosarium",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-01-glosarium/"
+    },
+    {
+     "number": "9.2",
+     "title": "Rujukan definisi lan rumus metrik",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-02-rujukan-definisi-lan-rumus-metrik/"
+    },
+    {
+     "number": "9.3",
+     "title": "Daftar cek",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-03-daftar-cek/"
+    },
+    {
+     "number": "9.4",
+     "title": "Cithakan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-04-cithakan/"
+    },
+    {
+     "number": "9.5",
+     "title": "Penilaian dhiri kematangan",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-05-penilaian-dhiri-kematangan/"
+    },
+    {
+     "number": "9.6",
+     "title": "Referensi lan bacaan luwih lengkap",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-06-referensi-lan-bacaan-luwih-lengkap/"
+    },
+    {
+     "number": "9.7",
+     "title": "Indeks",
+     "url": "https://software-engineering-metrics.github.io/jv-001/chapters/09-07-indeks/"
+    }
+   ]
   }
  ]
 }

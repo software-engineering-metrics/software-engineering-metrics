@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added Javanese (`jv-001`) as a complete translated locale: all 63 topics and every other section, with matching `.locale-peer-id` sidecars. It is wired into the site and served at `/jv-001/`. This is an AI-generated draft that has not been reviewed by a fluent Javanese speaker.
 - Added Croatian (`hr-hr`) as a complete translated locale, with an identical copy (`hr-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/hr-hr/` and `/hr-001/`. This is an AI-generated draft that has not been reviewed by a fluent Croatian speaker.
 - Added Hausa (`ha-ng`) as a complete translated locale, with an identical copy (`ha-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/ha-ng/` and `/ha-001/`. This is an AI-generated draft that has not been reviewed by a fluent Hausa speaker.
 - Added Gujarati (`gu-in`) as a complete translated locale, with an identical copy (`gu-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/gu-in/` and `/gu-001/`. This is an AI-generated draft that has not been reviewed by a fluent Gujarati speaker.

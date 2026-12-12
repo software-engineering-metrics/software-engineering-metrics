@@ -183,6 +183,7 @@ The book is published in several locales. The English locale below is the defaul
 - [Hausa (ha-001)](https://software-engineering-metrics.github.io/ha-001/)
 - [Hrvatski (Hrvatska) (hr-hr)](https://software-engineering-metrics.github.io/hr-hr/)
 - [Hrvatski (hr-001)](https://software-engineering-metrics.github.io/hr-001/)
+- [Basa Jawa (jv-001)](https://software-engineering-metrics.github.io/jv-001/)
 
 ## For contributors and agents
 

@@ -651,6 +651,13 @@
       "examples": "primjeri",
       "contributing": "doprinos",
       "project": "projekt"
+    },
+    "jv-001": {
+      "chapters": "topik",
+      "front-matter": "pambuka",
+      "examples": "conto",
+      "contributing": "sumbangan",
+      "project": "proyek"
     }
   }
 }

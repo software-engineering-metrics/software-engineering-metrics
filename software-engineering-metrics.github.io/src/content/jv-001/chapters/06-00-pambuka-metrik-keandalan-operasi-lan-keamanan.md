@@ -1,0 +1,20 @@
+# 6.0 Pambuka Bagian 6: Metrik Keandalan, Operasi, lan Keamanan
+
+Bagian 2 nutupi kepriye owah-owahan lunga saka commit menyang produksi; bagian iki nutupi apa sing kedadeyan sawise mlaku ing kono, tanpa wates, ing kondisi nyata sing ora bisa dikontrol tim kanthi lengkap. Metrik keandalan, operasi, lan keamanan iku ing ngendi janji rekayasa piranti lunak ketemu kasunyatan sing lestari: dudu "apa deploy iki kasil" nanging "apa sistem iki terus mlaku, wengi sawise wengi, ing sangisore beban, ing sangisore serangan, lan ing sangisore tekanan rotasi on-call sing kudu lestari pirang-pirang taun, ora mung kanggo insiden sabanjure."
+
+Papat topik bagian iki ngetutake alur sing disengaja. Service level indicator lan objective (topik 6.1) netepake kosakata lan disiplin penetapan target sing dadi gumantungan kabeh liyane ing bagian iki. Metrik insiden (topik 6.2) ngukur apa sing kedadeyan nalika target kuwi ora kecekel. Metrik on-call lan kapasitas (topik 6.3) ngukur biaya manungsa lan infrastruktur kanggo njaga target tetep kecekel. Metrik keamanan lan kerentanan (topik 6.4) nggedhekake disiplin keandalan sing padha menyang risiko sing beda nanging gegandhengan rapet: dudu "apa iki bakal gagal dhewe" nanging "apa ana wong sing bakal nggawe gagal kanthi sengaja." Kabeh papat topik nuduhake disiplin utama buku iki: jenengana metrike, jenengana carane diakali, lan pasangna karo pager pengaman sing nangkep pangakalan kuwi.
+
+Kanggo tim gedhe, metrik bagian iki ing ngendi janji rekayasa dadi kontraktual lan, ing konteks pamarentah, kadhang sacara hukum. Organisasi enterprise nulis service level agreement marang metrik sing dienalake topik 6.1, kanthi denda finansial nyata kanggo ora nyukupi; organisasi pamarentah ngoperasikake infrastruktur publik kritis ing ngendi kegagalan keandalan utawa keamanan nggawa akibat ngluwihi neraca perusahaan siji. Bagian iki nganggep bobot kuwi kanthi serius sajrone.
+
+## Topik ing bagian iki
+
+- **6.1 Service level indicator, objective, lan error budget:** Kosakata lan disiplin penetapan target sing dadi dhasar kabeh site reliability engineering, lan kepriye error budget ngowahi keandalan dadi sumber daya sing bisa dibelanjakake lan diatur tinimbang absolut sing ora bisa dicapai.
+- **6.2 Metrik insiden: deteksi, tanggapan, lan pemulihan:** Ngukur sepira cepet organisasi ngerti, nanggapi, lan ngrampungake kegagalan, lan disiplin tanpa nyalahake sing njaga pangukuran kuwi jujur.
+- **6.3 Metrik on-call, kapasitas, lan beban operasional:** Biaya manungsa lan infrastruktur kanggo njaga keandalan, lan kenapa beban on-call sing ora lestari pungkasane katon minangka masalah keandalan dhewe.
+- **6.4 Metrik manajemen keamanan lan kerentanan:** Nggedhekake pendekatan sing disiplin lan dipasangake pager pengaman sing padha menyang risiko keamanan, saka panemuan kerentanan nganti remediasi.
+
+## Carane topik-topik iki gegandhengan
+
+Topik 6.1 netepake dhasar sing dibangun saben topik sabanjure ing bagian iki: tanpa service level objective sing cetha, "sepira ala insiden iki" (topik 6.2) lan "apa beban on-call kita lestari" (topik 6.3) ora duwe titik rujukan bareng kanggo diukur. Metrik insiden topik 6.2 iku, kanthi nyata, cathetan belanja error-budget sing dienalake topik 6.1; topik 6.3 ngukur kelestarian sistem manungsa sing tanggung jawab njaga belanja kuwi ing njero anggaran; lan topik 6.4 nrapake pamikiran target-lan-anggaran sing padha marang postur keamanan sing, yen ora diukur, cenderung mung nampa perhatian kanthi reaktif, sawise insiden, tinimbang kanthi proaktif.
+
+Bagian iki nyambung langsung bali menyang Bagian 2: change failure rate DORA lan failed deployment recovery time (loro-lorone dibahas ing topik 2.10) iku, kanthi urutan, indikator awal kanggo lan conto saka metrik insiden bagian iki. Uga nyambung maju menyang Bagian 8, ing ngendi pituduh dashboard lan kematangan program ngandelake abot marang model error-budget bagian iki minangka conto kerja kanggo ngowahi tujuan abstrak (keandalan, keamanan) dadi target konkret, bisa dilacak, lan ora absolut sing bisa sejatine diatur tim saben dina.

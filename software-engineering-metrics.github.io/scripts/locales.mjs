@@ -110,7 +110,9 @@ export const LOCALE_LABELS = {
   'sl-si': 'Slovenščina (Slovenija)',
   'sl-001': 'Slovenščina',
   'ta-in': 'தமிழ் (இந்தியா)',
-  'ta-001': 'தமிழ்'
+  'ta-001': 'தமிழ்',
+  'te-in': 'తెలుగు (భారతదేశం)',
+  'te-001': 'తెలుగు'
 };
 
 /** @param {string} code */
@@ -233,7 +235,9 @@ const SERVED_LOCALE_CODES = [
   'sl-si',
   'sl-001',
   'ta-in',
-  'ta-001'
+  'ta-001',
+  'te-in',
+  'te-001'
 ];
 
 export const LOCALES = SERVED_LOCALE_CODES.map((code) => ({ code, label: localeLabel(code) }));

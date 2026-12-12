@@ -104,6 +104,8 @@ import slSi from './manifest/sl-si.json';
 import sl001 from './manifest/sl-001.json';
 import taIn from './manifest/ta-in.json';
 import ta001 from './manifest/ta-001.json';
+import teIn from './manifest/te-in.json';
+import te001 from './manifest/te-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -239,7 +241,9 @@ const MANIFESTS = {
   'sl-si': slSi,
   'sl-001': sl001,
   'ta-in': taIn,
-  'ta-001': ta001
+  'ta-001': ta001,
+  'te-in': teIn,
+  'te-001': te001
 };
 
 /**

@@ -29636,6 +29636,650 @@
      "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-07-अनुक्रमणिका/"
     }
    ]
+  },
+  {
+   "code": "mt-mt",
+   "label": "Malti (Malta)",
+   "home": "https://software-engineering-metrics.github.io/mt-mt/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Introduzzjoni għall-Parti 1: Il-Fundamenti tal-Kejl",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-00-fundamenti-tal-kejl/"
+    },
+    {
+     "number": "1.1",
+     "title": "Għaliex nkejlu l-inġinerija tas-softwer",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-01-ghaliex-nkejlu-l-inginerija-tas-softwer/"
+    },
+    {
+     "number": "1.2",
+     "title": "Il-liġi ta' Goodhart u l-psikoloġija tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-02-il-ligi-ta-goodhart-u-l-psikologija-tal-metriki/"
+    },
+    {
+     "number": "1.3",
+     "title": "Riżultati fuq output: l-għażla ta' x'se nkejlu",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-03-rizultati-fuq-output-l-ghazla-ta-x-se-nkejlu/"
+    },
+    {
+     "number": "1.4",
+     "title": "Governanza u sjieda tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-04-governanza-u-sjieda-tal-metriki/"
+    },
+    {
+     "number": "1.5",
+     "title": "Sorsi tad-data u strumentazzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-05-sorsi-tad-data-u-strumentazzjoni/"
+    },
+    {
+     "number": "1.6",
+     "title": "Litteriżmu statistiku għall-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/01-06-litterizmu-statistiku-ghall-metriki-tal-inginerija/"
+    },
+    {
+     "number": "2.0",
+     "title": "Introduzzjoni għall-Parti 2: Metriki tal-Fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-00-metriki-tal-fluss/"
+    },
+    {
+     "number": "2.1",
+     "title": "Il-Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-01-il-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow items: features, difetti, riskji, u dejn",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-02-flow-items-features-difetti-riskji-u-dejn/"
+    },
+    {
+     "number": "2.3",
+     "title": "Veloċità tal-fluss u distribuzzjoni tal-fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-03-velocita-tal-fluss-u-distribuzzjoni-tal-fluss/"
+    },
+    {
+     "number": "2.4",
+     "title": "Ħin tal-fluss u tagħbija tal-fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-04-hin-tal-fluss-u-tagbija-tal-fluss/"
+    },
+    {
+     "number": "2.5",
+     "title": "Effiċjenza tal-fluss u xogħol fil-proċess",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-05-effici-enza-tal-fluss-u-xoghol-fil-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time u l-komponenti tiegħu",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-06-cycle-time-u-l-komponenti-tieghu/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorija tal-kju",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-07-teorija-tal-kju/"
+    },
+    {
+     "number": "2.8",
+     "title": "Metriki Lean tal-fluss ta' valur",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-08-metriki-lean-tal-fluss-ta-valur/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metriki tal-pull request u tar-reviżjoni tal-kodiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-09-metriki-tal-pull-request-u-tar-rivizjoni-tal-kodici/"
+    },
+    {
+     "number": "2.10",
+     "title": "Il-qafas tal-metriki DORA",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/02-10-il-qafas-tal-metriki-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Introduzzjoni għall-Parti 3: Esperjenza tal-Iżviluppatur u l-Qafas SPACE",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-00-esperjenza-tal-izviluppatur-u-l-qafas-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Il-qafas SPACE",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-01-il-qafas-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metriki tas-sodisfazzjon u tal-benessri",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-02-metriki-tas-sodisfazzjon-u-tal-benessri/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metriki tal-prestazzjoni u proxies tar-riżultati",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-03-metriki-tal-prestazzjoni-u-proxies-tar-rizultati/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metriki tal-attività u l-limiti tagħhom",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-04-metriki-tal-attivita-u-l-limiti-taghhom/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metriki tal-komunikazzjoni u tal-kollaborazzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-05-metriki-tal-komunikazzjoni-u-tal-kollaborazzjoni/"
+    },
+    {
+     "number": "3.6",
+     "title": "Effiċjenza u fluss: xogħol profond u interruzzjonijiet",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-06-efficjenza-u-fluss-xoghol-profond/"
+    },
+    {
+     "number": "3.7",
+     "title": "Stħarriġ dwar l-esperjenza tal-iżviluppatur u metriki DevEx",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/03-07-stharrig-devex-u-metriki-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Introduzzjoni għall-Parti 4: Metriki tal-Kodiċi u tal-Kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-00-metriki-tal-kodici-u-tal-kwalita/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metriki tal-kumplessità tal-kodiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-01-metriki-tal-kumplessita-tal-kodici/"
+    },
+    {
+     "number": "4.2",
+     "title": "Kopertura tat-testijiet u effettività tat-testijiet",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-02-kopertura-u-effettivita-tat-testijiet/"
+    },
+    {
+     "number": "4.3",
+     "title": "Churn tal-kodiċi u analiżi tal-hotspots",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-03-churn-tal-kodici-u-analizi-tal-hotspots/"
+    },
+    {
+     "number": "4.4",
+     "title": "Analiżi statika u metriki tal-code smells",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-04-analizi-statika-u-code-smells/"
+    },
+    {
+     "number": "4.5",
+     "title": "Kejl tad-dejn tekniku",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-05-kejl-tad-dejn-tekniku/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metriki tad-dokumentazzjoni u tal-għarfien",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/04-06-metriki-tad-dokumentazzjoni-u-tal-gharfien/"
+    },
+    {
+     "number": "5.0",
+     "title": "Introduzzjoni għall-Parti 5: Metriki tal-Prodott u tan-Negozju",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-00-metriki-tal-prodott-u-tan-negozju/"
+    },
+    {
+     "number": "5.1",
+     "title": "Rata tal-ħarba tad-difetti u ħarbiet tal-kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-01-rata-tal-harba-tad-difetti/"
+    },
+    {
+     "number": "5.2",
+     "title": "Metriki tal-adozzjoni u l-użu tal-features",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-02-metriki-tal-adozzjoni-u-l-uzu/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metriki tar-riżultati tal-klijenti u tan-negozju",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-03-metriki-tar-rizultati-tal-klijenti-u-tan-negozju/"
+    },
+    {
+     "number": "5.4",
+     "title": "Spiża u ekonomija tal-unità tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-04-spiza-u-ekonomija-tal-unita/"
+    },
+    {
+     "number": "5.5",
+     "title": "Redditu fuq l-investiment għall-inizjattivi tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/05-05-redditu-fuq-l-investiment/"
+    },
+    {
+     "number": "6.0",
+     "title": "Introduzzjoni għall-Parti 6: Metriki tal-Affidabbiltà, l-Operazzjonijiet, u s-Sigurtà",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/06-00-metriki-tal-affidabbilta-operazzjonijiet-u-sigurta/"
+    },
+    {
+     "number": "6.1",
+     "title": "Indikaturi, għanijiet, u baġits tal-iżbalji tal-livell tas-servizz",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/06-01-indikaturi-ghanijiet-u-bagit-tal-izbalji/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metriki tal-inċidenti: detezzjoni, rispons, u rkupru",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/06-02-metriki-tal-incidenti/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metriki tal-on-call, tal-kapaċità, u tat-tagħbija operattiva",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/06-03-metriki-tal-on-call-kapacita-u-tagbija/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metriki tal-ġestjoni tas-sigurtà u tal-vulnerabbiltà",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/06-04-metriki-tas-sigurta-u-vulnerabbilta/"
+    },
+    {
+     "number": "7.0",
+     "title": "Introduzzjoni għall-Parti 7: Metriki fl-Era tal-AI",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/07-00-metriki-fl-era-tal-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Il-bidla ta' paradigma tal-AI ġenerattiva",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/07-01-il-bidla-ta-paradigma-tal-ai-generattiva/"
+    },
+    {
+     "number": "7.2",
+     "title": "Il-kejl tal-iżvilupp tas-softwer assistit mill-AI",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/07-02-il-kejl-tal-izvilupp-assistit-mill-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Riskji tal-inflazzjoni tal-metriki u d-dilwizzjoni tal-kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/07-03-riskji-tal-inflazzjoni-u-d-dilwizzjoni-tal-kwalita/"
+    },
+    {
+     "number": "7.4",
+     "title": "It-telemetrija tar-riżultati bħala l-kewkba polari l-ġdida",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/07-04-it-telemetrija-tar-rizultati-bhala-l-kewkba-polari/"
+    },
+    {
+     "number": "8.0",
+     "title": "Introduzzjoni għall-Parti 8: Il-Bini ta' Programm tal-Metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-00-il-bini-ta-programm-tal-metriki/"
+    },
+    {
+     "number": "8.1",
+     "title": "Id-disinn ta' dashboard tal-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-01-id-disinn-ta-dashboard/"
+    },
+    {
+     "number": "8.2",
+     "title": "Il-pajsaġġ tal-għodda: li tibni kontra li tixtri",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-02-il-pajsagg-tal-ghodda-tibni-jew-tixtri/"
+    },
+    {
+     "number": "8.3",
+     "title": "Il-varar tal-metriki mingħajr ma tqajjem il-biża'",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-03-il-varar-tal-metriki-minghajr-biza/"
+    },
+    {
+     "number": "8.4",
+     "title": "Mudell ta' maturità għall-programmi tal-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-04-mudell-ta-maturita-ghall-programmi-tal-metriki/"
+    },
+    {
+     "number": "8.5",
+     "title": "Pjan direzzjonali inkrementali tal-adozzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/08-05-pjan-direzzjonali-inkrementali-tal-adozzjoni/"
+    },
+    {
+     "number": "9.0",
+     "title": "Introduzzjoni għall-Parti 9: Appendiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-00-introduzzjoni-ghall-parti-9-appendici/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glossarju",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-01-glossarju/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenza tad-definizzjonijiet u l-formuli tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-02-referenza-tad-definizzjonijiet-u-l-formuli/"
+    },
+    {
+     "number": "9.3",
+     "title": "Listi ta' kontroll",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-03-listi-ta-kontroll/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mudelli",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-04-mudelli/"
+    },
+    {
+     "number": "9.5",
+     "title": "Awtoevalwazzjoni tal-maturità",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-05-awtoevalwazzjoni-tal-maturita/"
+    },
+    {
+     "number": "9.6",
+     "title": "Referenzi u qari addizzjonali",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-06-referenzi-u-qari-addizzjonali/"
+    },
+    {
+     "number": "9.7",
+     "title": "Indiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-mt/chapters/09-07-indici/"
+    }
+   ]
+  },
+  {
+   "code": "mt-001",
+   "label": "Malti",
+   "home": "https://software-engineering-metrics.github.io/mt-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Introduzzjoni għall-Parti 1: Il-Fundamenti tal-Kejl",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-00-fundamenti-tal-kejl/"
+    },
+    {
+     "number": "1.1",
+     "title": "Għaliex nkejlu l-inġinerija tas-softwer",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-01-ghaliex-nkejlu-l-inginerija-tas-softwer/"
+    },
+    {
+     "number": "1.2",
+     "title": "Il-liġi ta' Goodhart u l-psikoloġija tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-02-il-ligi-ta-goodhart-u-l-psikologija-tal-metriki/"
+    },
+    {
+     "number": "1.3",
+     "title": "Riżultati fuq output: l-għażla ta' x'se nkejlu",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-03-rizultati-fuq-output-l-ghazla-ta-x-se-nkejlu/"
+    },
+    {
+     "number": "1.4",
+     "title": "Governanza u sjieda tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-04-governanza-u-sjieda-tal-metriki/"
+    },
+    {
+     "number": "1.5",
+     "title": "Sorsi tad-data u strumentazzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-05-sorsi-tad-data-u-strumentazzjoni/"
+    },
+    {
+     "number": "1.6",
+     "title": "Litteriżmu statistiku għall-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/01-06-litterizmu-statistiku-ghall-metriki-tal-inginerija/"
+    },
+    {
+     "number": "2.0",
+     "title": "Introduzzjoni għall-Parti 2: Metriki tal-Fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-00-metriki-tal-fluss/"
+    },
+    {
+     "number": "2.1",
+     "title": "Il-Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-01-il-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Flow items: features, difetti, riskji, u dejn",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-02-flow-items-features-difetti-riskji-u-dejn/"
+    },
+    {
+     "number": "2.3",
+     "title": "Veloċità tal-fluss u distribuzzjoni tal-fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-03-velocita-tal-fluss-u-distribuzzjoni-tal-fluss/"
+    },
+    {
+     "number": "2.4",
+     "title": "Ħin tal-fluss u tagħbija tal-fluss",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-04-hin-tal-fluss-u-tagbija-tal-fluss/"
+    },
+    {
+     "number": "2.5",
+     "title": "Effiċjenza tal-fluss u xogħol fil-proċess",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-05-effici-enza-tal-fluss-u-xoghol-fil-process/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time u l-komponenti tiegħu",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-06-cycle-time-u-l-komponenti-tieghu/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teorija tal-kju",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-07-teorija-tal-kju/"
+    },
+    {
+     "number": "2.8",
+     "title": "Metriki Lean tal-fluss ta' valur",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-08-metriki-lean-tal-fluss-ta-valur/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metriki tal-pull request u tar-reviżjoni tal-kodiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-09-metriki-tal-pull-request-u-tar-rivizjoni-tal-kodici/"
+    },
+    {
+     "number": "2.10",
+     "title": "Il-qafas tal-metriki DORA",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/02-10-il-qafas-tal-metriki-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Introduzzjoni għall-Parti 3: Esperjenza tal-Iżviluppatur u l-Qafas SPACE",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-00-esperjenza-tal-izviluppatur-u-l-qafas-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Il-qafas SPACE",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-01-il-qafas-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metriki tas-sodisfazzjon u tal-benessri",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-02-metriki-tas-sodisfazzjon-u-tal-benessri/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metriki tal-prestazzjoni u proxies tar-riżultati",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-03-metriki-tal-prestazzjoni-u-proxies-tar-rizultati/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metriki tal-attività u l-limiti tagħhom",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-04-metriki-tal-attivita-u-l-limiti-taghhom/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metriki tal-komunikazzjoni u tal-kollaborazzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-05-metriki-tal-komunikazzjoni-u-tal-kollaborazzjoni/"
+    },
+    {
+     "number": "3.6",
+     "title": "Effiċjenza u fluss: xogħol profond u interruzzjonijiet",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-06-efficjenza-u-fluss-xoghol-profond/"
+    },
+    {
+     "number": "3.7",
+     "title": "Stħarriġ dwar l-esperjenza tal-iżviluppatur u metriki DevEx",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/03-07-stharrig-devex-u-metriki-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Introduzzjoni għall-Parti 4: Metriki tal-Kodiċi u tal-Kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-00-metriki-tal-kodici-u-tal-kwalita/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metriki tal-kumplessità tal-kodiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-01-metriki-tal-kumplessita-tal-kodici/"
+    },
+    {
+     "number": "4.2",
+     "title": "Kopertura tat-testijiet u effettività tat-testijiet",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-02-kopertura-u-effettivita-tat-testijiet/"
+    },
+    {
+     "number": "4.3",
+     "title": "Churn tal-kodiċi u analiżi tal-hotspots",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-03-churn-tal-kodici-u-analizi-tal-hotspots/"
+    },
+    {
+     "number": "4.4",
+     "title": "Analiżi statika u metriki tal-code smells",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-04-analizi-statika-u-code-smells/"
+    },
+    {
+     "number": "4.5",
+     "title": "Kejl tad-dejn tekniku",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-05-kejl-tad-dejn-tekniku/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metriki tad-dokumentazzjoni u tal-għarfien",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/04-06-metriki-tad-dokumentazzjoni-u-tal-gharfien/"
+    },
+    {
+     "number": "5.0",
+     "title": "Introduzzjoni għall-Parti 5: Metriki tal-Prodott u tan-Negozju",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-00-metriki-tal-prodott-u-tan-negozju/"
+    },
+    {
+     "number": "5.1",
+     "title": "Rata tal-ħarba tad-difetti u ħarbiet tal-kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-01-rata-tal-harba-tad-difetti/"
+    },
+    {
+     "number": "5.2",
+     "title": "Metriki tal-adozzjoni u l-użu tal-features",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-02-metriki-tal-adozzjoni-u-l-uzu/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metriki tar-riżultati tal-klijenti u tan-negozju",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-03-metriki-tar-rizultati-tal-klijenti-u-tan-negozju/"
+    },
+    {
+     "number": "5.4",
+     "title": "Spiża u ekonomija tal-unità tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-04-spiza-u-ekonomija-tal-unita/"
+    },
+    {
+     "number": "5.5",
+     "title": "Redditu fuq l-investiment għall-inizjattivi tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/05-05-redditu-fuq-l-investiment/"
+    },
+    {
+     "number": "6.0",
+     "title": "Introduzzjoni għall-Parti 6: Metriki tal-Affidabbiltà, l-Operazzjonijiet, u s-Sigurtà",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/06-00-metriki-tal-affidabbilta-operazzjonijiet-u-sigurta/"
+    },
+    {
+     "number": "6.1",
+     "title": "Indikaturi, għanijiet, u baġits tal-iżbalji tal-livell tas-servizz",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/06-01-indikaturi-ghanijiet-u-bagit-tal-izbalji/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metriki tal-inċidenti: detezzjoni, rispons, u rkupru",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/06-02-metriki-tal-incidenti/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metriki tal-on-call, tal-kapaċità, u tat-tagħbija operattiva",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/06-03-metriki-tal-on-call-kapacita-u-tagbija/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metriki tal-ġestjoni tas-sigurtà u tal-vulnerabbiltà",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/06-04-metriki-tas-sigurta-u-vulnerabbilta/"
+    },
+    {
+     "number": "7.0",
+     "title": "Introduzzjoni għall-Parti 7: Metriki fl-Era tal-AI",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/07-00-metriki-fl-era-tal-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Il-bidla ta' paradigma tal-AI ġenerattiva",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/07-01-il-bidla-ta-paradigma-tal-ai-generattiva/"
+    },
+    {
+     "number": "7.2",
+     "title": "Il-kejl tal-iżvilupp tas-softwer assistit mill-AI",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/07-02-il-kejl-tal-izvilupp-assistit-mill-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Riskji tal-inflazzjoni tal-metriki u d-dilwizzjoni tal-kwalità",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/07-03-riskji-tal-inflazzjoni-u-d-dilwizzjoni-tal-kwalita/"
+    },
+    {
+     "number": "7.4",
+     "title": "It-telemetrija tar-riżultati bħala l-kewkba polari l-ġdida",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/07-04-it-telemetrija-tar-rizultati-bhala-l-kewkba-polari/"
+    },
+    {
+     "number": "8.0",
+     "title": "Introduzzjoni għall-Parti 8: Il-Bini ta' Programm tal-Metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-00-il-bini-ta-programm-tal-metriki/"
+    },
+    {
+     "number": "8.1",
+     "title": "Id-disinn ta' dashboard tal-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-01-id-disinn-ta-dashboard/"
+    },
+    {
+     "number": "8.2",
+     "title": "Il-pajsaġġ tal-għodda: li tibni kontra li tixtri",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-02-il-pajsagg-tal-ghodda-tibni-jew-tixtri/"
+    },
+    {
+     "number": "8.3",
+     "title": "Il-varar tal-metriki mingħajr ma tqajjem il-biża'",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-03-il-varar-tal-metriki-minghajr-biza/"
+    },
+    {
+     "number": "8.4",
+     "title": "Mudell ta' maturità għall-programmi tal-metriki tal-inġinerija",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-04-mudell-ta-maturita-ghall-programmi-tal-metriki/"
+    },
+    {
+     "number": "8.5",
+     "title": "Pjan direzzjonali inkrementali tal-adozzjoni",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/08-05-pjan-direzzjonali-inkrementali-tal-adozzjoni/"
+    },
+    {
+     "number": "9.0",
+     "title": "Introduzzjoni għall-Parti 9: Appendiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-00-introduzzjoni-ghall-parti-9-appendici/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glossarju",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-01-glossarju/"
+    },
+    {
+     "number": "9.2",
+     "title": "Referenza tad-definizzjonijiet u l-formuli tal-metriki",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-02-referenza-tad-definizzjonijiet-u-l-formuli/"
+    },
+    {
+     "number": "9.3",
+     "title": "Listi ta' kontroll",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-03-listi-ta-kontroll/"
+    },
+    {
+     "number": "9.4",
+     "title": "Mudelli",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-04-mudelli/"
+    },
+    {
+     "number": "9.5",
+     "title": "Awtoevalwazzjoni tal-maturità",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-05-awtoevalwazzjoni-tal-maturita/"
+    },
+    {
+     "number": "9.6",
+     "title": "Referenzi u qari addizzjonali",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-06-referenzi-u-qari-addizzjonali/"
+    },
+    {
+     "number": "9.7",
+     "title": "Indiċi",
+     "url": "https://software-engineering-metrics.github.io/mt-001/chapters/09-07-indici/"
+    }
+   ]
   }
  ]
 }

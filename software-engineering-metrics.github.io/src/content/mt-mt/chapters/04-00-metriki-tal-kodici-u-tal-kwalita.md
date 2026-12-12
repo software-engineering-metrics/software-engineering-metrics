@@ -1,0 +1,22 @@
+# 4.0 Introduzzjoni għall-Parti 4: Metriki tal-Kodiċi u tal-Kwalità
+
+Il-Partijiet 2 u 3 kejlu kif jiċċaqlaq ix-xogħol u kif qed jgħaddu n-nies li jipproduċuh. Din il-parti ddur fuq l-artefatt innifsu: il-kodiċi, u x'tista' u ma tistax tgħidlek metrika dwar il-kwalità tiegħu. Il-metriki tal-kwalità tal-kodiċi għandhom l-itwal storja minn kwalunkwe familja ta' metriki f'dan il-ktieb, il-kumplessità ċiklomatika tmur lura għall-1976, u l-itwal storja ta' użu ħażin biex tqabbel. Din il-parti tieħu dik l-istorja bis-serjetà: kull suġġett isemmi sinjal ġenwinament utli flimkien mal-mod speċifiku u dokumentat tajjeb li dak is-sinjal jiġi manipulat ladarba jsir mira.
+
+Il-ħajta komuni li tgħaqqad dawn is-sitt suġġetti hija li l-ebda metrika waħda tal-kodiċi ma taqbad il-kwalità waħidha, u diversi mill-aktar popolari attivament iqarrqu meta jiġu segwiti b'mod iżolat. Persentaġġ għoli ta' kopertura tat-testijiet jista' jeżisti flimkien ma' testijiet li ma jivverifikaw xejn sinifikanti. Punteġġ baxx ta' kumplessità jista' jeżisti flimkien ma' kodiċi li huwa teknikament sempliċi iżda kunċettwalment inkoerenti. Is-suġġetti ta' din il-parti kull wieħed iqabbel il-metrika titlu tiegħu mal-kontroll kumplimentari li jaqbad il-punt għomja speċifiku tagħha: il-kumplessità mal-kuntest tal-manutenzjoni, il-kopertura mat-testing tal-mutazzjoni, il-churn mal-analiżi tal-hotspots, l-analiżi statika mal-ġudizzju uman, u d-dejn tekniku mar-rimedju pprijoritizzat aktar milli backlog li dejjem jikber u ma jinħobbx.
+
+Għal timijiet kbar, il-metriki tal-kodiċi u tal-kwalità huma dak li jagħmilha possibbli li timmaniġġja bażi ta' kodiċi kbira wisq biex xi persuna waħda żżommha f'moħħha. Tim ta' ħames persuni jista' jiddependi fuq għarfien taċitu maqsum ta' liema partijiet tas-sistema huma fraġli; organizzazzjoni ta' ħames mitt inġinier li tinfirex fuq għexieren ta' servizzi teħtieġ sinjali strumentati biex issib dik il-fraġilità b'mod sistematiku. L-organizzazzjonijiet tal-intrapriża u tal-gvern, ta' spiss iġorru bażijiet ta' kodiċi mkejla f'deċennji aktar milli snin, jiddependu fuq il-metriki ta' din il-parti biex jipprijoritizzaw fejn investiment limitat fil-manutenzjoni se jagħmel l-aktar ġid.
+
+## Is-suġġetti f'din il-parti
+
+- **4.1 Metriki tal-kumplessità tal-kodiċi:** Il-kumplessità ċiklomatika u l-qraba tagħha, x'fil-fatt ibassru, u r-riskju dokumentat tajjeb ta' manipulazzjoni tagħhom.
+- **4.2 Kopertura tat-testijiet u effettività tat-testijiet:** Għaliex persentaġġ ta' kopertura waħdu jgħidlek inqas milli jidher, u kif it-testing tal-mutazzjoni jagħlaq il-lakuna.
+- **4.3 Churn tal-kodiċi u analiżi tal-hotspots:** Li ssib il-frazzjoni speċifika u żgħira ta' bażi ta' kodiċi responsabbli għal sehem sproporzjonat tad-difetti u tal-ispiża tal-manutenzjoni.
+- **4.4 Analiżi statika u metriki tal-code smells:** Sinjali awtomatizzati tal-kwalità tal-kodiċi, il-valur reali tagħhom, u l-limiti tagħhom kontra l-ġudizzju uman.
+- **4.5 Kejl tad-dejn tekniku:** Li tibdel responsabbiltà inviżibbli u diskussa b'mod informali f'portafoll viżibbli, pprijoritizzat, u mmaniġġjabbli.
+- **4.6 Metriki tad-dokumentazzjoni u tal-għarfien:** Kejl ta' jekk id-dokumentazzjoni fil-fatt tgħin, mhux biss jekk teżistix.
+
+## Kif dawn is-suġġetti jirrelataw ma' xulxin
+
+Dawn is-sitt suġġetti jibnu mill-iżgħar unità ta' kodiċi 'l barra. Is-suġġett 4.1 jibda fil-livell ta' funzjoni jew metodu wieħed; is-suġġett 4.2 jistaqsi jekk it-testijiet fil-fatt jivverifikawx l-imġiba ta' dik l-unità; is-suġġett 4.3 jespandi biex isib liema fajls u moduli fil-bażi ta' kodiċi kollha jixirqilhom attenzjoni l-ewwel; is-suġġett 4.4 iżid it-tabaq ta' għodda awtomatizzata li jiskennja fuq kollox kontinwament; is-suġġett 4.5 ibiddel is-sejbiet akkumulati mill-erbgħa f'backlog immaniġġjat u pprijoritizzat aktar milli tħassib imxerred u mhux indirizzat; u s-suġġett 4.6 jagħlaq il-parti billi jkejjel jekk l-għarfien meħtieġ biex iżomm dan kollu b'mod sigur huwiex fil-fatt dokumentat u li jista' jinstab.
+
+Din il-parti tgħaqqad direttament lura mal-metriki tal-istabbiltà tal-Parti 2: ir-rata tal-falliment tal-bidliet (suġġett 2.10) hija, fil-biċċa l-kbira, konsegwenza downstream tal-kwalità tal-kodiċi li din il-parti tkejjel upstream. Tgħaqqad ukoll 'il quddiem mal-metriki tal-prodott tal-Parti 5, peress li d-difetti li jaħarbu (suġġett 5.1) ta' spiss jistgħu jiġu miġjuba lura eżattament lejn il-hotspots ta' kumplessità u l-lakuni ta' kopertura li din il-parti hija mibnija biex iġġib fil-wiċċ qabel ma jilħqu l-produzzjoni xejn.

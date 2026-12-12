@@ -194,6 +194,8 @@ The book is published in several locales. The English locale below is the defaul
 - [Latviešu (lv-001)](https://software-engineering-metrics.github.io/lv-001/)
 - [मराठी (भारत) (mr-in)](https://software-engineering-metrics.github.io/mr-in/)
 - [मराठी (mr-001)](https://software-engineering-metrics.github.io/mr-001/)
+- [Malti (Malta) (mt-mt)](https://software-engineering-metrics.github.io/mt-mt/)
+- [Malti (mt-001)](https://software-engineering-metrics.github.io/mt-001/)
 
 ## For contributors and agents
 

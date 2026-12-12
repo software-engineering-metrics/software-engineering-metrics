@@ -728,6 +728,20 @@
       "examples": "उदाहरणे",
       "contributing": "योगदान",
       "project": "प्रकल्प"
+    },
+    "mt-mt": {
+      "chapters": "suggetti",
+      "front-matter": "introduzzjoni",
+      "examples": "ezempji",
+      "contributing": "kontribut",
+      "project": "progett"
+    },
+    "mt-001": {
+      "chapters": "suggetti",
+      "front-matter": "introduzzjoni",
+      "examples": "ezempji",
+      "contributing": "kontribut",
+      "project": "progett"
     }
   }
 }

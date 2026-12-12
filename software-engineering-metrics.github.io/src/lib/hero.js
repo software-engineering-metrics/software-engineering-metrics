@@ -929,6 +929,24 @@ export const HERO = {
   "examples": "कार्यरत उदाहरणे",
   "contents": "अनुक्रमणिका",
   "translations": "भाषांतरे: "
+ },
+ "mt-mt": {
+  "headline": "Kejjel sew l-inġinerija tas-softwer.",
+  "tagline": "B'xejn · Miftuħ · Immexxi mill-ispeċifikazzjoni",
+  "intro": "Ktieb ta' ħidma għall-prattikanti dwar kif tagħżel metriki li jirriflettu riżultati reali aktar milli attività: il-Flow Framework, il-qafas SPACE, it-teorija tal-kjuwijiet u l-metriki DORA, il-metriki tal-kodiċi u tal-kwalità, ir-riżultati tal-prodott u tan-negozju, l-affidabbiltà u s-sigurtà, u kif l-AI ġenerattiva qed tibdel xi jfissru dawn in-numri.",
+  "start": "Ibda aqra",
+  "examples": "Eżempji maħduma",
+  "contents": "Werrej",
+  "translations": "Traduzzjonijiet: "
+ },
+ "mt-001": {
+  "headline": "Kejjel sew l-inġinerija tas-softwer.",
+  "tagline": "B'xejn · Miftuħ · Immexxi mill-ispeċifikazzjoni",
+  "intro": "Ktieb ta' ħidma għall-prattikanti dwar kif tagħżel metriki li jirriflettu riżultati reali aktar milli attività: il-Flow Framework, il-qafas SPACE, it-teorija tal-kjuwijiet u l-metriki DORA, il-metriki tal-kodiċi u tal-kwalità, ir-riżultati tal-prodott u tan-negozju, l-affidabbiltà u s-sigurtà, u kif l-AI ġenerattiva qed tibdel xi jfissru dawn in-numri.",
+  "start": "Ibda aqra",
+  "examples": "Eżempji maħduma",
+  "contents": "Werrej",
+  "translations": "Traduzzjonijiet: "
  }
 };
 
@@ -1035,5 +1053,7 @@ export const ENDONYMS = {
  "lv-lv": "Latviešu (Latvija)",
  "lv-001": "Latviešu",
  "mr-in": "मराठी (भारत)",
- "mr-001": "मराठी"
+ "mr-001": "मराठी",
+ "mt-mt": "Malti (Malta)",
+ "mt-001": "Malti"
 };

@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added Maltese (`mt-mt`) and an identical copy (`mt-001`) as complete translated locales, both wired into the site and served.
 - Added Marathi (`mr-in`) as a complete translated locale, with an identical copy (`mr-001`), wired into the site.
 - Added Latvian (`lv-lv`) as a complete translated locale, with an identical copy (`lv-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/lv-lv/` and `/lv-001/`. This is an AI-generated draft that has not been reviewed by a fluent Latvian speaker.
 - Added Lithuanian (`lt-lt`) as a complete translated locale, with an identical copy (`lt-001`): all 63 topics and every other section, with matching `.locale-peer-id` sidecars. Both are wired into the site and served at `/lt-lt/` and `/lt-001/`. This is an AI-generated draft that has not been reviewed by a fluent Lithuanian speaker.

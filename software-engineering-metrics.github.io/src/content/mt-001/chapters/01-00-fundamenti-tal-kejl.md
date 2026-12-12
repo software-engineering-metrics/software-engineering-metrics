@@ -1,0 +1,22 @@
+# 1.0 Introduzzjoni għall-Parti 1: Il-Fundamenti tal-Kejl
+
+Qabel ma dan il-ktieb jagħti isem lil metrika waħda, irid iwieġeb mistoqsija aktar diffiċli: għalxiex inkejlu? Kull tim li qatt bena dashboard rah, eventwalment, numru jjitjieb waqt li dak li suppost jirrappreżenta kien qed imur għall-agħar. Dan mhuwiex falliment tal-għodda. Hija riżultat prevedibbli li tinjora l-fundamenti li din il-parti tkopri: għaliex qed tkejjel xejn, x'jiġri minn metrika malli n-nies jafu li qed tiġi osservata, kif tagħti aktar piż lir-riżultati milli lill-attività, min għandu numru u d-definizzjoni tiegħu, minn fejn tassew jiġu d-data, u kif taqra sinjal bl-istorbju mingħajr ma tqarraq bih innifsek.
+
+Għal timijiet kbar dawn il-fundamenti ma jibqgħux fakultattivi. Tim wieħed jista' jisfrutta numru ad hoc li maniġer iħares lejh darba fil-ġimgħa. Organizzazzjoni b'mijiet ta' inġiniera, għexieren ta' dashboards, u tim ta' mexxejja li jirrapporta 'l fuq ma tistax. F'dik l-iskala, metrika mingħajr sid jew definita ħażin ma tqarraq biss b'tim wieħed, tqarraq b'kull min jinsab 'l isfel u jafdaha mingħajr ma jiċċekkja kif inbniet, u hija għalja biex tiżfarrat malli l-imġieba tkun addattat biex tqarraq biha.
+
+L-organizzazzjonijiet tal-intrapriża u tal-gvern iħossu dan l-aktar, għax il-metriki tagħhom ta' spiss iġorru konsegwenzi lil hinn mit-tim li jipproduċihom: deċiżjonijiet baġitarji, rapporti pubbliċi tal-prestazzjoni, sejbiet ta' awditjar, u kuntratti ma' fornituri. Metrika li tidher bħala konvenjenza interna tal-inġinerija tista' bil-mod il-mod issir input kritiku u mhux mistoqsi għal deċiżjonijiet li jieħdu nies li qatt ma jaraw il-pipeline li ġenerat. Li tagħmel il-fundamenti sew huwa dak li jagħmel dak il-piż jifforma.
+
+## Is-suġġetti f'din il-parti
+
+- **1.1 Għaliex nkejlu l-inġinerija tas-softwer:** L-argument għall-kejl innifsu, x'suppost jikseb, u d-differenza bejn il-kejl biex nitgħallmu u l-kejl biex niġġudikaw.
+- **1.2 Il-liġi ta' Goodhart u l-psikoloġija tal-metriki:** L-idea waħda li tirregola kull suġġett ieħor f'dan il-ktieb: miżura li ssir mira ma tibqax miżura tajba, u l-mekkaniżmi psikoloġiċi li jagħmlu l-manipulazzjoni kważi inevitabbli malli n-nies jafu li qed jiġu osservati.
+- **1.3 Riżultati fuq output: l-għażla ta' x'se nkejlu:** Kif tgħabbi sett ta' metriki lejn ir-riżultati aktar milli lejn l-attività, bl-użu tad-distinzjoni klassika bejn input/output/riżultat u l-mudell tal-istilla tat-tramuntana.
+- **1.4 Governanza u sjieda tal-metriki:** Min jiddeċiedi x'jitkejjel, min għandu definizzjoni, u kif karta tal-metriki żżomm dashboard li qed jikber milli jsir mishmuma bla responsabbiltà.
+- **1.5 Sorsi tad-data u strumentazzjoni:** Minn fejn tassew ġejjin il-metriki tal-inġinerija, strumentazzjoni kontra awtorapport, u l-problemi tal-kwalità tad-data li bil-kwiet jinvalidaw dashboard qabel ma jinduna xi ħadd.
+- **1.6 Litteriżmu statistiku għall-metriki tal-inġinerija:** Il-ġudizzju statistiku minimu li tim jeħtieġ biex jaqra metrika onestament: persentili kontra medji, daqs tal-kampjun, rigressjoni lejn il-medja, u varjabbli konfużanti.
+
+## Kif dawn is-suġġetti jirrelataw ma' xulxin
+
+Dawn is-sitt suġġetti jinbnew f'ordni stretta. Is-suġġett 1.1 jistaqsi għaliex nkejlu xejn, li huwa importanti għax tim li ma weġibx jiġbor numri li ħadd ma jaġixxi fuqhom. Is-suġġett 1.2 huwa l-pern li fuqu jdur il-bqija tal-ktieb: malli taċċetta li kwalunkwe miżura tista' ssir mira u tiġi manipulata, ir-rakkomandazzjonijiet ta' kull suġġett sussegwenti jsegwu mid-disinn kontra dak ir-riskju. Is-suġġett 1.3 jibdel dik l-attenzjoni f'regola pożittiva: agħti piż lejn ir-riżultati, għax huma l-kategorija l-aktar diffiċli biex tiġi manipulata bi spiża baxxa. Is-suġġett 1.4 jagħmel il-governanza konkreta, is-suġġett 1.5 jagħmel id-data konkreta, u s-suġġett 1.6 jagħtik il-ġudizzju statistiku biex ma tiġix mqarraq bl-istorbju anke wara li l-governanza u l-istrumentazzjoni jkunu soda.
+
+Kollox ta' wara jiddependi minn din il-parti. Il-metriki tal-fluss u l-metriki DORA tal-Parti 2, u l-qafas SPACE fil-Parti 3, huma kollha, fil-fatt, eżempji prattiċi tal-prinċipji ta' tgħabbija lejn ir-riżultati u tqabbil ta' garanziji stabbiliti fis-suġġetti 1.2 u 1.3. Il-gwida dwar id-disinn tad-dashboard fis-suġġett 8.1 tassumi l-mudell ta' governanza mis-suġġett 1.4. U l-mudell ta' maturità li jagħlaq kull suġġett f'dan il-ktieb huwa, taħt il-ħames livelli tiegħu, mudell ta' maturità għad-dixxiplina preċiża li tintroduċi din il-parti: tkejjel bis-serjetà, u tiċċekkja x-xogħol tiegħek stess.

@@ -700,6 +700,20 @@
       "examples": "pavyzdziai",
       "contributing": "prisidejimas",
       "project": "projektas"
+    },
+    "lv-lv": {
+      "chapters": "temas",
+      "front-matter": "ievads",
+      "examples": "piemeri",
+      "contributing": "lidzdaliba",
+      "project": "projekts"
+    },
+    "lv-001": {
+      "chapters": "temas",
+      "front-matter": "ievads",
+      "examples": "piemeri",
+      "contributing": "lidzdaliba",
+      "project": "projekts"
     }
   }
 }

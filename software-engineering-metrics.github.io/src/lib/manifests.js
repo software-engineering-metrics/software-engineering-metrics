@@ -89,6 +89,8 @@ import lbLu from './manifest/lb-lu.json';
 import lb001 from './manifest/lb-001.json';
 import ltLt from './manifest/lt-lt.json';
 import lt001 from './manifest/lt-001.json';
+import lvLv from './manifest/lv-lv.json';
+import lv001 from './manifest/lv-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -209,7 +211,9 @@ const MANIFESTS = {
   'lb-lu': lbLu,
   'lb-001': lb001,
   'lt-lt': ltLt,
-  'lt-001': lt001
+  'lt-001': lt001,
+  'lv-lv': lvLv,
+  'lv-001': lv001
 };
 
 /**

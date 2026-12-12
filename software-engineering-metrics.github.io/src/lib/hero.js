@@ -893,6 +893,24 @@ export const HERO = {
   "examples": "Išplėtoti pavyzdžiai",
   "contents": "Turinys",
   "translations": "Vertimai: "
+ },
+ "lv-lv": {
+  "headline": "Programmatūras inženieriju mērīt labi.",
+  "tagline": "Bezmaksas · Atvērta · Specifikācijas vadīta",
+  "intro": "Darba grāmata praktiķiem par to, kā izvēlēties metrikas, kas atspoguļo reālus rezultātus, nevis aktivitāti: Flow Framework, SPACE ietvars, rindu teorija un DORA metrikas, koda un kvalitātes metrikas, produkta un biznesa rezultāti, uzticamība un drošība, kā arī tas, kā ģeneratīvais MI maina šo skaitļu nozīmi.",
+  "start": "Sākt lasīt",
+  "examples": "Izstrādāti piemēri",
+  "contents": "Saturs",
+  "translations": "Tulkojumi: "
+ },
+ "lv-001": {
+  "headline": "Programmatūras inženieriju mērīt labi.",
+  "tagline": "Bezmaksas · Atvērta · Specifikācijas vadīta",
+  "intro": "Darba grāmata praktiķiem par to, kā izvēlēties metrikas, kas atspoguļo reālus rezultātus, nevis aktivitāti: Flow Framework, SPACE ietvars, rindu teorija un DORA metrikas, koda un kvalitātes metrikas, produkta un biznesa rezultāti, uzticamība un drošība, kā arī tas, kā ģeneratīvais MI maina šo skaitļu nozīmi.",
+  "start": "Sākt lasīt",
+  "examples": "Izstrādāti piemēri",
+  "contents": "Saturs",
+  "translations": "Tulkojumi: "
  }
 };
 
@@ -995,5 +1013,7 @@ export const ENDONYMS = {
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
  "lb-001": "Lëtzebuergesch",
  "lt-lt": "Lietuvių (Lietuva)",
- "lt-001": "Lietuvių"
+ "lt-001": "Lietuvių",
+ "lv-lv": "Latviešu (Latvija)",
+ "lv-001": "Latviešu"
 };

@@ -28348,6 +28348,650 @@
      "url": "https://software-engineering-metrics.github.io/lt-001/chapters/09-07-rodykle/"
     }
    ]
+  },
+  {
+   "code": "lv-lv",
+   "label": "Latviešu (Latvija)",
+   "home": "https://software-engineering-metrics.github.io/lv-lv/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "1. daļas ievads: mērīšanas pamati",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-00-1-dalas-ievads-merisanas-pamati/"
+    },
+    {
+     "number": "1.1",
+     "title": "Kāpēc mērīt programmatūras inženieriju",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-01-kapec-merit-programmatura-inzenierija/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharta likums un metriku psiholoģija",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-02-goodharta-likums-un-metriku-psihologija/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rezultāti pār izvadi: ko izvēlēties mērīt",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-03-rezultati-pari-izvadei/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metriku pārvaldība un īpašumtiesības",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-04-metriku-parvaldiba-un-ipasumtiesibas/"
+    },
+    {
+     "number": "1.5",
+     "title": "Datu avoti un instrumentēšana",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-05-datu-avoti-un-instrumentesana/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistiskā pratība inženierijas metrikām",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/01-06-statistiska-pratiba-inzenierijas-metrikam/"
+    },
+    {
+     "number": "2.0",
+     "title": "2. daļas ievads: plūsmas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-00-2-dalas-ievads-plusmas-metrikas/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework (plūsmas sistēma)",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-01-plusmas-sistema-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Plūsmas elementi: funkcijas, defekti, riski un parāds",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-02-plusmas-elementi/"
+    },
+    {
+     "number": "2.3",
+     "title": "Plūsmas ātrums un plūsmas sadalījums",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-03-plusmas-atrums-un-plusmas-sadalijums/"
+    },
+    {
+     "number": "2.4",
+     "title": "Plūsmas laiks un plūsmas slodze",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-04-plusmas-laiks-un-plusmas-slodze/"
+    },
+    {
+     "number": "2.5",
+     "title": "Plūsmas efektivitāte un nepabeigtais darbs",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-05-plusmas-efektivitate-un-nepabeigtais-darbs/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cikla laiks un tā sastāvdaļas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-06-cikla-laiks-un-ta-sastavdalas/"
+    },
+    {
+     "number": "2.7",
+     "title": "Rindu teorija",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-07-rindu-teorija/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean vērtības plūsmas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-08-lean-vertibas-plusmas-metrikas/"
+    },
+    {
+     "number": "2.9",
+     "title": "Izmaiņu pieprasījuma un koda pārskatīšanas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-09-izmainu-pieprasijuma-un-koda-parskatisanas-metrikas/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA metriku ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/02-10-dora-metriku-ietvars/"
+    },
+    {
+     "number": "3.0",
+     "title": "3. daļas ievads: izstrādātāju pieredze un SPACE ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-00-3-dalas-ievads-izstradataju-pieredze-un-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-01-space-ietvars/"
+    },
+    {
+     "number": "3.2",
+     "title": "Apmierinātības un labsajūtas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-02-apmierinatibas-un-labsajutas-metrikas/"
+    },
+    {
+     "number": "3.3",
+     "title": "Snieguma metrikas un rezultātu aizstājēji",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-03-snieguma-metrikas-un-rezultatu-aizstajeji/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktivitātes metrikas un to robežas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-04-aktivitates-metrikas-un-to-robezas/"
+    },
+    {
+     "number": "3.5",
+     "title": "Komunikācijas un sadarbības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-05-komunikacijas-un-sadarbibas-metrikas/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektivitāte un plūsma: dziļais darbs un pārtraukumi",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-06-efektivitate-un-plusma-dzilais-darbs-un-partraukumi/"
+    },
+    {
+     "number": "3.7",
+     "title": "Izstrādātāju pieredzes aptaujas un DevEx metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/03-07-izstradataju-pieredzes-aptaujas-un-devex-metrikas/"
+    },
+    {
+     "number": "4.0",
+     "title": "4. daļas ievads: koda un kvalitātes metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-00-4-dalas-ievads-koda-un-kvalitates-metrikas/"
+    },
+    {
+     "number": "4.1",
+     "title": "Koda sarežģītības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-01-koda-sarezgitibas-metrikas/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testu pārklājums un testu efektivitāte",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-02-testu-parklajums-un-testu-efektivitate/"
+    },
+    {
+     "number": "4.3",
+     "title": "Koda izmaiņu apjoms un karstpunktu analīze",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-03-koda-izmainu-apjoms-un-karstpunktu-analize/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statiskā analīze un koda smaku metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-04-statiska-analize-un-koda-smaku-metrikas/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tehniskā parāda mērīšana",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-05-tehniska-parada-merisana/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentācijas un zināšanu metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/04-06-dokumentacijas-un-zinasanu-metrikas/"
+    },
+    {
+     "number": "5.0",
+     "title": "5. daļas ievads: produkta un biznesa metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-00-5-dalas-ievads-produkta-un-biznesa-metrikas/"
+    },
+    {
+     "number": "5.1",
+     "title": "Izlaisto defektu līmenis un kvalitātes izlaidumi",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-01-izlaisto-defektu-limenis-un-kvalitates-izlaidumi/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funkciju pieņemšanas un lietošanas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-02-funkciju-pienemsanas-un-lietosanas-metrikas/"
+    },
+    {
+     "number": "5.3",
+     "title": "Klientu un biznesa rezultātu metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-03-klientu-un-biznesa-rezultatu-metrikas/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inženierijas izmaksas un vienības ekonomika",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-04-inzenierijas-izmaksas-un-vienibas-ekonomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Inženierijas iniciatīvu ieguldījumu atdeve",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/05-05-ieguldijumu-atdeve-inzenierijas-iniciativam/"
+    },
+    {
+     "number": "6.0",
+     "title": "6. daļas ievads: uzticamības, operāciju un drošības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/06-00-6-dalas-ievads-uzticamibas-operacijas-un-drosibas-metrikas/"
+    },
+    {
+     "number": "6.1",
+     "title": "Pakalpojuma līmeņa rādītāji, mērķi un kļūdu budžeti",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/06-01-pakalpojuma-limena-raditaji-merki-un-kludu-budzeti/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incidentu metrikas: atklāšana, reaģēšana un atkopšana",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/06-02-incidentu-metrikas-atklasana-reagesana-un-atkopsana/"
+    },
+    {
+     "number": "6.3",
+     "title": "Dežūru, kapacitātes un operacionālās slodzes metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/06-03-dezuru-kapacitates-un-operacionalas-slodzes-metrikas/"
+    },
+    {
+     "number": "6.4",
+     "title": "Drošības un ievainojamību pārvaldības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/06-04-drosibas-un-ievainojamibu-parvaldibas-metrikas/"
+    },
+    {
+     "number": "7.0",
+     "title": "7. daļas ievads: metrikas MI laikmetā",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/07-00-7-dalas-ievads-metrikas-mi-laikmeta/"
+    },
+    {
+     "number": "7.1",
+     "title": "Ģeneratīvā MI paradigmas maiņa",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/07-01-generativa-mi-paradigmas-maina/"
+    },
+    {
+     "number": "7.2",
+     "title": "MI atbalstītas programmatūras izstrādes mērīšana",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/07-02-mi-atbalstitas-programmaturas-izstrades-merisana/"
+    },
+    {
+     "number": "7.3",
+     "title": "Metriku uzpūšanās un kvalitātes atšķaidīšanas riski",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/07-03-metriku-uzpusanas-un-kvalitates-atsaldisanas-riski/"
+    },
+    {
+     "number": "7.4",
+     "title": "Rezultātu telemetrija kā jaunā ziemeļzvaigzne",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/07-04-rezultatu-telemetrija-ka-jauna-ziemelzvaigzne/"
+    },
+    {
+     "number": "8.0",
+     "title": "8. daļas ievads: metriku programmas veidošana",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-00-8-dalas-ievads-metriku-programmas-veidosana/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inženierijas metriku informācijas paneļa dizains",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-01-inzenierijas-metriku-informacijas-panela-dizains/"
+    },
+    {
+     "number": "8.2",
+     "title": "Rīku ainava: būvēt pret pirkt",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-02-rinku-ainava-buvet-pret-pirkt/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metriku ieviešana, neradot bailes",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-03-metriku-ieviesana-neradot-bailes/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inženierijas metriku programmu brieduma modelis",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-04-inzenierijas-metriku-programmu-brieduma-modelis/"
+    },
+    {
+     "number": "8.5",
+     "title": "Pakāpeniska ieviešanas ceļa karte",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/08-05-pakapeniska-pienemsanas-cela-karte/"
+    },
+    {
+     "number": "9.0",
+     "title": "Pielikumi",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-00-pielikumi/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glosārijs",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-01-glosarijs/"
+    },
+    {
+     "number": "9.2",
+     "title": "Metriku definīciju un formulu atsauce",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-02-metriku-definiciju-un-formulu-atsauce/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolsaraksti",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-03-kontrolsaraksti/"
+    },
+    {
+     "number": "9.4",
+     "title": "Veidnes",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-04-veidnes/"
+    },
+    {
+     "number": "9.5",
+     "title": "Brieduma pašnovērtējums",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-05-brieduma-pasnovertejums/"
+    },
+    {
+     "number": "9.6",
+     "title": "Avoti un papildu literatūra",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-06-avoti-un-papildu-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Rādītājs",
+     "url": "https://software-engineering-metrics.github.io/lv-lv/chapters/09-07-radditajs/"
+    }
+   ]
+  },
+  {
+   "code": "lv-001",
+   "label": "Latviešu",
+   "home": "https://software-engineering-metrics.github.io/lv-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "1. daļas ievads: mērīšanas pamati",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-00-1-dalas-ievads-merisanas-pamati/"
+    },
+    {
+     "number": "1.1",
+     "title": "Kāpēc mērīt programmatūras inženieriju",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-01-kapec-merit-programmatura-inzenierija/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodharta likums un metriku psiholoģija",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-02-goodharta-likums-un-metriku-psihologija/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rezultāti pār izvadi: ko izvēlēties mērīt",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-03-rezultati-pari-izvadei/"
+    },
+    {
+     "number": "1.4",
+     "title": "Metriku pārvaldība un īpašumtiesības",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-04-metriku-parvaldiba-un-ipasumtiesibas/"
+    },
+    {
+     "number": "1.5",
+     "title": "Datu avoti un instrumentēšana",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-05-datu-avoti-un-instrumentesana/"
+    },
+    {
+     "number": "1.6",
+     "title": "Statistiskā pratība inženierijas metrikām",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/01-06-statistiska-pratiba-inzenierijas-metrikam/"
+    },
+    {
+     "number": "2.0",
+     "title": "2. daļas ievads: plūsmas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-00-2-dalas-ievads-plusmas-metrikas/"
+    },
+    {
+     "number": "2.1",
+     "title": "Flow Framework (plūsmas sistēma)",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-01-plusmas-sistema-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Plūsmas elementi: funkcijas, defekti, riski un parāds",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-02-plusmas-elementi/"
+    },
+    {
+     "number": "2.3",
+     "title": "Plūsmas ātrums un plūsmas sadalījums",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-03-plusmas-atrums-un-plusmas-sadalijums/"
+    },
+    {
+     "number": "2.4",
+     "title": "Plūsmas laiks un plūsmas slodze",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-04-plusmas-laiks-un-plusmas-slodze/"
+    },
+    {
+     "number": "2.5",
+     "title": "Plūsmas efektivitāte un nepabeigtais darbs",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-05-plusmas-efektivitate-un-nepabeigtais-darbs/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cikla laiks un tā sastāvdaļas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-06-cikla-laiks-un-ta-sastavdalas/"
+    },
+    {
+     "number": "2.7",
+     "title": "Rindu teorija",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-07-rindu-teorija/"
+    },
+    {
+     "number": "2.8",
+     "title": "Lean vērtības plūsmas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-08-lean-vertibas-plusmas-metrikas/"
+    },
+    {
+     "number": "2.9",
+     "title": "Izmaiņu pieprasījuma un koda pārskatīšanas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-09-izmainu-pieprasijuma-un-koda-parskatisanas-metrikas/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA metriku ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/02-10-dora-metriku-ietvars/"
+    },
+    {
+     "number": "3.0",
+     "title": "3. daļas ievads: izstrādātāju pieredze un SPACE ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-00-3-dalas-ievads-izstradataju-pieredze-un-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE ietvars",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-01-space-ietvars/"
+    },
+    {
+     "number": "3.2",
+     "title": "Apmierinātības un labsajūtas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-02-apmierinatibas-un-labsajutas-metrikas/"
+    },
+    {
+     "number": "3.3",
+     "title": "Snieguma metrikas un rezultātu aizstājēji",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-03-snieguma-metrikas-un-rezultatu-aizstajeji/"
+    },
+    {
+     "number": "3.4",
+     "title": "Aktivitātes metrikas un to robežas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-04-aktivitates-metrikas-un-to-robezas/"
+    },
+    {
+     "number": "3.5",
+     "title": "Komunikācijas un sadarbības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-05-komunikacijas-un-sadarbibas-metrikas/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektivitāte un plūsma: dziļais darbs un pārtraukumi",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-06-efektivitate-un-plusma-dzilais-darbs-un-partraukumi/"
+    },
+    {
+     "number": "3.7",
+     "title": "Izstrādātāju pieredzes aptaujas un DevEx metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/03-07-izstradataju-pieredzes-aptaujas-un-devex-metrikas/"
+    },
+    {
+     "number": "4.0",
+     "title": "4. daļas ievads: koda un kvalitātes metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-00-4-dalas-ievads-koda-un-kvalitates-metrikas/"
+    },
+    {
+     "number": "4.1",
+     "title": "Koda sarežģītības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-01-koda-sarezgitibas-metrikas/"
+    },
+    {
+     "number": "4.2",
+     "title": "Testu pārklājums un testu efektivitāte",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-02-testu-parklajums-un-testu-efektivitate/"
+    },
+    {
+     "number": "4.3",
+     "title": "Koda izmaiņu apjoms un karstpunktu analīze",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-03-koda-izmainu-apjoms-un-karstpunktu-analize/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statiskā analīze un koda smaku metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-04-statiska-analize-un-koda-smaku-metrikas/"
+    },
+    {
+     "number": "4.5",
+     "title": "Tehniskā parāda mērīšana",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-05-tehniska-parada-merisana/"
+    },
+    {
+     "number": "4.6",
+     "title": "Dokumentācijas un zināšanu metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/04-06-dokumentacijas-un-zinasanu-metrikas/"
+    },
+    {
+     "number": "5.0",
+     "title": "5. daļas ievads: produkta un biznesa metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-00-5-dalas-ievads-produkta-un-biznesa-metrikas/"
+    },
+    {
+     "number": "5.1",
+     "title": "Izlaisto defektu līmenis un kvalitātes izlaidumi",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-01-izlaisto-defektu-limenis-un-kvalitates-izlaidumi/"
+    },
+    {
+     "number": "5.2",
+     "title": "Funkciju pieņemšanas un lietošanas metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-02-funkciju-pienemsanas-un-lietosanas-metrikas/"
+    },
+    {
+     "number": "5.3",
+     "title": "Klientu un biznesa rezultātu metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-03-klientu-un-biznesa-rezultatu-metrikas/"
+    },
+    {
+     "number": "5.4",
+     "title": "Inženierijas izmaksas un vienības ekonomika",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-04-inzenierijas-izmaksas-un-vienibas-ekonomika/"
+    },
+    {
+     "number": "5.5",
+     "title": "Inženierijas iniciatīvu ieguldījumu atdeve",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/05-05-ieguldijumu-atdeve-inzenierijas-iniciativam/"
+    },
+    {
+     "number": "6.0",
+     "title": "6. daļas ievads: uzticamības, operāciju un drošības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/06-00-6-dalas-ievads-uzticamibas-operacijas-un-drosibas-metrikas/"
+    },
+    {
+     "number": "6.1",
+     "title": "Pakalpojuma līmeņa rādītāji, mērķi un kļūdu budžeti",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/06-01-pakalpojuma-limena-raditaji-merki-un-kludu-budzeti/"
+    },
+    {
+     "number": "6.2",
+     "title": "Incidentu metrikas: atklāšana, reaģēšana un atkopšana",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/06-02-incidentu-metrikas-atklasana-reagesana-un-atkopsana/"
+    },
+    {
+     "number": "6.3",
+     "title": "Dežūru, kapacitātes un operacionālās slodzes metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/06-03-dezuru-kapacitates-un-operacionalas-slodzes-metrikas/"
+    },
+    {
+     "number": "6.4",
+     "title": "Drošības un ievainojamību pārvaldības metrikas",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/06-04-drosibas-un-ievainojamibu-parvaldibas-metrikas/"
+    },
+    {
+     "number": "7.0",
+     "title": "7. daļas ievads: metrikas MI laikmetā",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/07-00-7-dalas-ievads-metrikas-mi-laikmeta/"
+    },
+    {
+     "number": "7.1",
+     "title": "Ģeneratīvā MI paradigmas maiņa",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/07-01-generativa-mi-paradigmas-maina/"
+    },
+    {
+     "number": "7.2",
+     "title": "MI atbalstītas programmatūras izstrādes mērīšana",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/07-02-mi-atbalstitas-programmaturas-izstrades-merisana/"
+    },
+    {
+     "number": "7.3",
+     "title": "Metriku uzpūšanās un kvalitātes atšķaidīšanas riski",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/07-03-metriku-uzpusanas-un-kvalitates-atsaldisanas-riski/"
+    },
+    {
+     "number": "7.4",
+     "title": "Rezultātu telemetrija kā jaunā ziemeļzvaigzne",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/07-04-rezultatu-telemetrija-ka-jauna-ziemelzvaigzne/"
+    },
+    {
+     "number": "8.0",
+     "title": "8. daļas ievads: metriku programmas veidošana",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-00-8-dalas-ievads-metriku-programmas-veidosana/"
+    },
+    {
+     "number": "8.1",
+     "title": "Inženierijas metriku informācijas paneļa dizains",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-01-inzenierijas-metriku-informacijas-panela-dizains/"
+    },
+    {
+     "number": "8.2",
+     "title": "Rīku ainava: būvēt pret pirkt",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-02-rinku-ainava-buvet-pret-pirkt/"
+    },
+    {
+     "number": "8.3",
+     "title": "Metriku ieviešana, neradot bailes",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-03-metriku-ieviesana-neradot-bailes/"
+    },
+    {
+     "number": "8.4",
+     "title": "Inženierijas metriku programmu brieduma modelis",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-04-inzenierijas-metriku-programmu-brieduma-modelis/"
+    },
+    {
+     "number": "8.5",
+     "title": "Pakāpeniska ieviešanas ceļa karte",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/08-05-pakapeniska-pienemsanas-cela-karte/"
+    },
+    {
+     "number": "9.0",
+     "title": "Pielikumi",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-00-pielikumi/"
+    },
+    {
+     "number": "9.1",
+     "title": "Glosārijs",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-01-glosarijs/"
+    },
+    {
+     "number": "9.2",
+     "title": "Metriku definīciju un formulu atsauce",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-02-metriku-definiciju-un-formulu-atsauce/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolsaraksti",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-03-kontrolsaraksti/"
+    },
+    {
+     "number": "9.4",
+     "title": "Veidnes",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-04-veidnes/"
+    },
+    {
+     "number": "9.5",
+     "title": "Brieduma pašnovērtējums",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-05-brieduma-pasnovertejums/"
+    },
+    {
+     "number": "9.6",
+     "title": "Avoti un papildu literatūra",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-06-avoti-un-papildu-literatura/"
+    },
+    {
+     "number": "9.7",
+     "title": "Rādītājs",
+     "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-07-radditajs/"
+    }
+   ]
   }
  ]
 }

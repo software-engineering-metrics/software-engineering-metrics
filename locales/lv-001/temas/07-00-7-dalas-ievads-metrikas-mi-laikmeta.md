@@ -1,0 +1,20 @@
+# 7.0 7. daļas ievads: metrikas MI laikmetā
+
+Katra šīs grāmatas metrika līdz šim tika veidota pasaulei, kurā koda rakstīšana bija trūcīgais, piepūli prasošais resurss. Ģeneratīvā MI rīki ir mainījuši šo premisu ātrāk, nekā lielākās daļas organizāciju metrikas ir spējušas panākt. Kad rīks var radīt ticami izskatīgu izmaiņu pieprasījumu sekunžu laikā, vairākas metrikas, ko šī grāmata aptver agrākajās daļās, aktivitātes skaitļi visuzskatāmāk (tēma 3.4) un reālā mērā neapstrādātais izvietošanas biežums (tēma 2.10) un pat testu pārklājums (tēma 4.2), ja to dzenas neuzmanīgi, pārstāj mērīt to, ko tās agrāk mērīja. Šī daļa eksistē, jo metriku programma, kas skaidri neņem vērā šo nobīdi, riskē pārliecināti ziņot skaitļus, kas kluši kļuvuši bezjēdzīgi, vai, vēl ļaunāk, aktīvi kontrproduktīvi.
+
+Šīs daļas četras tēmas seko apzinātai loģikai. Tēma 7.1 nosauc nobīdi tieši un izskaidro, kāpēc tā ir paradigmas maiņa, nevis pakāpeniska korekcija. Tēma 7.2 aptver, kā faktiski izmērīt, vai ar MI atbalstīta izstrāde palīdz, izmantojot rezultātu pār izvadi disciplīnu, ko tēma 1.3 noteica jau no šīs grāmatas paša sākuma. Tēma 7.3 nosauc konkrētos jaunos riskus, ko šī nobīde ievieš: metrikas, kas uzpūšas bez atbilstošas vērtības, un kvalitātes atšķaidīšanu, kas apsteidz nozares pašreizējo spēju to atklāt. Tēma 7.4 noslēdz daļu ar šīs grāmatas atbildi uz visu nobīdi: apzinātu pagriezienu uz rezultātu telemetriju kā metrikām, kas ir vissvarīgākās, tieši tāpēc, ka izvades apjoms, kā šī daļa apgalvo visā tekstā, nekad nebija pareizā lieta, ko optimizēt, un ģeneratīvais MI to ir vienkārši padarījis neiespējamu ignorēt ilgāk.
+
+Lielām komandām šī daļa ir steidzama, nevis spekulatīva. Uzņēmumu organizācijām, kas pieņem MI kodēšanas asistentus mērogā, ātri jāzina, vai to esošās metrikas joprojām nozīmē to, ko tās domā; valsts organizācijām, kas bieži pāriet uz MI pieņemšanu piesardzīgāk, bet saskaras ar to pašu pamatā esošo rīku nobīdi plašākā nozarē, no kuras tās pieņem darbā un pret kuru salīdzinās, vajag šīs daļas norādījumus, lai pareizi interpretētu nozares salīdzinošos rādītājus, kad paši šie rādītāji nobīdās zem tāda paša spiediena.
+
+## Šīs daļas tēmas
+
+- **7.1 Ģeneratīvā MI paradigmas maiņa:** Kāpēc tā ir fundamentāla izmaiņa tajā, ko mēra vairākas esošās metrikas, nevis tikai jauns rīks, ko pievienot rīku kastei.
+- **7.2 MI atbalstītas programmatūras izstrādes mērīšana:** Kā izmērīt, vai MI palīdzība faktiski palīdz, izmantojot rezultātu datus, nevis izvades apjomu.
+- **7.3 Metriku uzpūšanās un kvalitātes atšķaidīšanas riski:** Konkrētie jaunie manipulācijas un kvalitātes riski, ko šī nobīde ievieš, un kā pret tiem sargāties.
+- **7.4 Rezultātu telemetrija kā jaunā ziemeļzvaigzne:** Šīs grāmatas atbilde uz visu nobīdi: apzināts, pastāvīgs pagrieziens uz rezultātu metrikām, izvadei kļūstot lētai.
+
+## Kā šīs tēmas savstarpēji saistītas
+
+Tēma 7.1 nosaka, kāpēc šī daļa vispār eksistē; tēma 7.2 dod praktiskos mērīšanas norādījumus, ko nobīde prasa; tēma 7.3 nosauc konkrētos kļūmju režīmus, pret kuriem organizācijai jāsargājas, pieņemot ar MI atbalstītu izstrādi; un tēma 7.4 vispārina mācību pastāvīgā principā, kas pārdzīvo jebkuru konkrētu rīku vai pārdevēju. Šī daļa ir mazāk patstāvīga metriku saime, tādā veidā, kā 2. līdz 6. daļa katra aptver atšķirīgu jomu, un vairāk objektīvs, kas piemērots atpakaļ visai grāmatai: katras iepriekšējās tēmas aktivitātes, izvades un pat dažas rezultātu metrikas jāpārvērtē caur šīs daļas jautājumiem, ar MI atbalstītai izstrādei kļūstot par standarta praksi, nevis izņēmumu.
+
+Šī daļa savienojas visbiežāk tieši atpakaļ ar tēmas 1.3 rezultātu pār izvadi principu un tēmas 3.4 brīdinājumu pret aktivitātes metrikām, abus šī daļa uztver kā visu laiku pareizus, tagad steidzami pierādītus ar tehnoloģijas nobīdi, kas padara to pretējo, mērīšanu pēc apjoma, aktīvi bīstamu, nevis tikai suboptimālu. Tā arī sagatavo 8. daļas praktiskos norādījumus par metriku programmas veidošanu, jo informācijas panelis, kas izstrādāts pirms šīs nobīdes, prasa apzinātu pārskatīšanu, nevis tikai pakāpenisku korekciju, ņemot vērā to, ko šī daļa aptver.

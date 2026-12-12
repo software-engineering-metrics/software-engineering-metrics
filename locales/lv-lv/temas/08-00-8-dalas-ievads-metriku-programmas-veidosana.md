@@ -1,0 +1,21 @@
+# 8.0 8. daļas ievads: metriku programmas veidošana
+
+Katra iepriekšējā šīs grāmatas daļa ir aptvērusi metriku saimi dziļumā: ko mērīt, kā tā tiek manipulēta un kāda aizsargbarjera pieķer šo manipulāciju. Šī pēdējā būtiskā daļa pāriet no tā, *ko* mērīt, uz to, *kā* izveidot un vadīt organizatorisko programmu, kas visu to ievieš praksē. Organizācijai, kas ir izlasījusi katru šīs grāmatas tēmu, bet nekad neveido informācijas paneli, rīku lēmumu, ieviešanas plānu un brieduma ceļa karti, ko šī daļa aptver, ir lieliskas zināšanas un nav strādājošas metriku programmas. Šī daļa eksistē, lai aizvērtu šo plaisu.
+
+Piecas tēmas šeit seko dabiskajai secībai, kā faktiski izveidot metriku programmu no nulles vai salabot tādu, kas ir novirzījusies no šīs grāmatas principiem. Tēma 8.1 aptver informācijas paneļa dizainu konkrēti, pārvēršot daudzās metrikas no 1. līdz 7. daļai saskaņotā, godīgā, lietojamā skatu kopā. Tēma 8.2 aptver būvēt pret pirkt lēmumu, ar ko galu galā saskaras katra organizācija attiecībā uz savu metriku rīkiem. Tēma 8.3 ir šīs grāmatas visvairāk uz cilvēkiem vērstā tēma, kas tieši risina bailes, ko metriku ieviešana var izraisīt, un kā novērst, ka šīs bailes sabojā tieši tos datus, no kuriem programma ir atkarīga, atbalsojot tēmas 1.2 brīdinājumus visā šajā grāmatā. Tēma 8.4 apvieno katras tēmas piecu līmeņu brieduma modeli vienā, saskaņotā ietvarā organizatoriskai pašnovērtēšanai. Tēma 8.5 noslēdz grāmatas būtisko saturu ar konkrētu, secīgu ieviešanas ceļa karti.
+
+Lielām komandām šī daļa ir vieta, kur šīs grāmatas idejas vai nu kļūst par ilgtspējīgu organizatorisku praksi, vai paliek intelektuāli apmierinošs dokuments, ko neviens faktiski neievieš. Uzņēmumu un valsts organizācijas, ar to mērogu un patieso risku, ka pusdarbi rada sliktākus rezultātus nekā nekāda metriku programma vispār (tēmas 8.3 galvenais brīdinājums), ir atkarīgas no šīs daļas praktiskajiem norādījumiem, lai pārtulkotu šīs grāmatas principus ieviešanā, kas patiesi darbojas, nevis tādā, kas izraisa bailes, rada manipulētus datus un apstiprina katra skeptiķa sliktāko pieņēmumu par to, ko metriku programma dara ar komandu.
+
+## Šīs daļas tēmas
+
+- **8.1 Inženierijas metriku informācijas paneļa dizains:** Šīs grāmatas daudzo metriku pārvēršana saskaņotā, godīgā, rīcībspējīgā skatu kopā dažādām auditorijām.
+- **8.2 Rīku ainava: būvēt pret pirkt:** Patiesie kompromisi metriku rīku izvēlē vai būvēšanā un kā izlemt.
+- **8.3 Metriku ieviešana, neradot bailes:** Vienīgā svarīgākā praktiskā tēma šajā daļā, par to, kā novērst, ka metriku programma izraisa tieši to manipulācijas uzvedību, par ko šī grāmata ir brīdinājusi visā tekstā.
+- **8.4 Inženierijas metriku programmu brieduma modelis:** Apvienots, piecu līmeņu brieduma ietvars, kas savelk kopā katras tēmas individuālo modeli.
+- **8.5 Pakāpeniska ieviešanas ceļa karte:** Konkrēts, posmu, secīgs ceļš no tā, kur jūsu organizācija pašlaik atrodas, līdz nobriedušai metriku programmai.
+
+## Kā šīs tēmas savstarpēji saistītas
+
+Tēma 8.1 ir vieta, kur abstraktās metriku saimes no 1. līdz 7. daļai kļūst par konkrētu artefaktu, informācijas paneli, ko reāli cilvēki faktiski skatās. Tēma 8.2 aptver rīku lēmumu, no kura šis informācijas panelis ir atkarīgs. Tēma 8.3 ir šīs daļas eņģes tēma: tā risina cilvēku un organizatorisko dinamiku, kas nosaka, vai viss, ko šī grāmata ir ieteikusi, rada uzticamus datus vai tiek kluši sabojāts ar bailēm, tieši savienojoties atpakaļ ar tēmas 1.2 Goodharta likuma brīdinājumu, kas atklāja visu šo grāmatu. Tēma 8.4 apvieno novērtēšanas ietvaru, ko katra iepriekšējā tēma jau ir piedāvājusi atsevišķi, un tēma 8.5 pārvērš šo apvienoto novērtējumu faktiskā, secīgā plānā.
+
+Šī daļa ir arī vieta, kur šīs grāmatas pielikumi (9. daļa) kļūst visnoderīgākie tieši: veidnes (tēma 9.4) un kontrolsaraksti (tēma 9.3), ko šī grāmata sniedz, ir veidoti konkrēti, lai atbalstītu ieviešanas darbu, ko šī daļa apraksta, un apvienotā brieduma pašnovērtējums (tēma 9.5) ir tiešais pavadonis tēmas 8.4 ietvaram. Lasiet šo daļu kā šīs grāmatas atbildi uz jautājumu, ko katra iepriekšējā daļa netieši cēla: tagad, kad jūs zināt, ko mērīt un kā to mērīt godīgi, kā jūs faktiski izveidojat organizāciju, kas to dara, ilgtspējīgi, mērogā, bez tā, ka viss pasākums sabrūk zem tā paša manipulācijas spiediena, par ko tēma 1.2 brīdināja jau no pašas pirmās lappuses.

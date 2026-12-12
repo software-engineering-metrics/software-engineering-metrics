@@ -947,11 +947,51 @@ export const HERO = {
   "examples": "Eżempji maħduma",
   "contents": "Werrej",
   "translations": "Traduzzjonijiet: "
+ },
+ "th-001": {
+  "headline": "วัดวิศวกรรมซอฟต์แวร์ให้ดี",
+  "tagline": "ฟรี · เปิด · ขับเคลื่อนด้วยข้อกำหนด",
+  "intro": "หนังสือภาคปฏิบัติว่าด้วยการเลือกตัวชี้วัดที่สะท้อนผลลัพธ์จริงมากกว่ากิจกรรม: Flow Framework, กรอบแนวคิด SPACE, ทฤษฎีการจัดคิว และตัวชี้วัด DORA, ตัวชี้วัดโค้ดและคุณภาพ, ผลลัพธ์ด้านผลิตภัณฑ์และธุรกิจ, ความน่าเชื่อถือและความปลอดภัย และวิธีที่เอไอเชิงสร้างสรรค์กำลังเปลี่ยนความหมายของตัวเลขเหล่านี้",
+  "start": "เริ่มอ่าน",
+  "examples": "ตัวอย่างพร้อมวิธีทำ",
+  "contents": "สารบัญ",
+  "translations": "ฉบับแปล: "
+ },
+ "th-th": {
+  "headline": "วัดวิศวกรรมซอฟต์แวร์ให้ดี",
+  "tagline": "ฟรี · เปิด · ขับเคลื่อนด้วยข้อกำหนด",
+  "intro": "หนังสือภาคปฏิบัติว่าด้วยการเลือกตัวชี้วัดที่สะท้อนผลลัพธ์จริงมากกว่ากิจกรรม: Flow Framework, กรอบแนวคิด SPACE, ทฤษฎีการจัดคิว และตัวชี้วัด DORA, ตัวชี้วัดโค้ดและคุณภาพ, ผลลัพธ์ด้านผลิตภัณฑ์และธุรกิจ, ความน่าเชื่อถือและความปลอดภัย และวิธีที่เอไอเชิงสร้างสรรค์กำลังเปลี่ยนความหมายของตัวเลขเหล่านี้",
+  "start": "เริ่มอ่าน",
+  "examples": "ตัวอย่างพร้อมวิธีทำ",
+  "contents": "สารบัญ",
+  "translations": "ฉบับแปล: "
+ },
+ "tr-001": {
+  "headline": "Yazılım mühendisliğini iyi ölçün.",
+  "tagline": "Ücretsiz · açık · spesifikasyon odaklı",
+  "intro": "Etkinlik yerine gerçek sonuçları yansıtan metrikleri seçmeye dair bir çalışma kitabı: Flow Framework, SPACE çerçevesi, kuyruk kuramı ve DORA metrikleri, kod ve kalite metrikleri, ürün ve iş sonuçları, güvenilirlik ve güvenlik ile üretken yapay zekânın bu sayıların anlamını nasıl yeniden şekillendirdiği.",
+  "start": "Okumaya başlayın",
+  "examples": "Çözümlü örnekler",
+  "contents": "İçindekiler",
+  "translations": "Çeviriler: "
+ },
+ "tr-tr": {
+  "headline": "Yazılım mühendisliğini iyi ölçün.",
+  "tagline": "Ücretsiz · açık · spesifikasyon odaklı",
+  "intro": "Etkinlik yerine gerçek sonuçları yansıtan metrikleri seçmeye dair bir çalışma kitabı: Flow Framework, SPACE çerçevesi, kuyruk kuramı ve DORA metrikleri, kod ve kalite metrikleri, ürün ve iş sonuçları, güvenilirlik ve güvenlik ile üretken yapay zekânın bu sayıların anlamını nasıl yeniden şekillendirdiği.",
+  "start": "Okumaya başlayın",
+  "examples": "Çözümlü örnekler",
+  "contents": "İçindekiler",
+  "translations": "Çeviriler: "
  }
 };
 
 /** @type {Record<string, string>} */
 export const ENDONYMS = {
+ "th-001": "ไทย",
+ "th-th": "ไทย (ประเทศไทย)",
+ "tr-001": "Türkçe",
+ "tr-tr": "Türkçe (Türkiye)",
  "ar-001": "العربية",
  "ar-eg": "العربية (مصر)",
  "ar-dz": "العربية - الجزائر",

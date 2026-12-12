@@ -28992,6 +28992,650 @@
      "url": "https://software-engineering-metrics.github.io/lv-001/chapters/09-07-radditajs/"
     }
    ]
+  },
+  {
+   "code": "mr-in",
+   "label": "मराठी (भारत)",
+   "home": "https://software-engineering-metrics.github.io/mr-in/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "भाग 1 चा परिचय: मापनाचा पाया",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-00-भाग-1-परिचय-मापनाचा-पाया/"
+    },
+    {
+     "number": "1.1",
+     "title": "सॉफ्टवेअर अभियांत्रिकीचे मापन का करावे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-01-सॉफ्टवेअर-अभियांत्रिकीचे-मापन-का-करावे/"
+    },
+    {
+     "number": "1.2",
+     "title": "गुडहार्टचा नियम आणि मेट्रिक्सचे मानसशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-02-गुडहार्टचा-नियम-आणि-मेट्रिक्सचे-मानसशास्त्र/"
+    },
+    {
+     "number": "1.3",
+     "title": "आउटपुटपेक्षा परिणाम: काय मोजायचे ते निवडणे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-03-आउटपुटपेक्षा-परिणाम-काय-मोजायचे-ते-निवडणे/"
+    },
+    {
+     "number": "1.4",
+     "title": "मेट्रिक्स प्रशासन आणि मालकी",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-04-मेट्रिक्स-प्रशासन-आणि-मालकी/"
+    },
+    {
+     "number": "1.5",
+     "title": "डेटा स्रोत आणि इन्स्ट्रुमेंटेशन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-05-डेटा-स्रोत-आणि-इन्स्ट्रुमेंटेशन/"
+    },
+    {
+     "number": "1.6",
+     "title": "अभियांत्रिकी मेट्रिक्ससाठी सांख्यिकी साक्षरता",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/01-06-अभियांत्रिकी-मेट्रिक्ससाठी-सांख्यिकी-साक्षरता/"
+    },
+    {
+     "number": "2.0",
+     "title": "भाग 2 चा परिचय: फ्लो मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-00-भाग-2-परिचय-फ्लो-मेट्रिक्स/"
+    },
+    {
+     "number": "2.1",
+     "title": "फ्लो फ्रेमवर्क",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-01-फ्लो-फ्रेमवर्क/"
+    },
+    {
+     "number": "2.2",
+     "title": "फ्लो आयटम: वैशिष्ट्ये, दोष, जोखीम आणि कर्ज",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-02-फ्लो-आयटम-वैशिष्ट्ये-दोष-जोखीम-आणि-कर्ज/"
+    },
+    {
+     "number": "2.3",
+     "title": "फ्लो व्हेलॉसिटी आणि फ्लो डिस्ट्रिब्यूशन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-03-फ्लो-व्हेलॉसिटी-आणि-फ्लो-डिस्ट्रिब्यूशन/"
+    },
+    {
+     "number": "2.4",
+     "title": "फ्लो टाइम आणि फ्लो लोड",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-04-फ्लो-टाइम-आणि-फ्लो-लोड/"
+    },
+    {
+     "number": "2.5",
+     "title": "फ्लो कार्यक्षमता आणि कार्य प्रगतीत (WIP)",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-05-फ्लो-कार्यक्षमता-आणि-कार्य-प्रगतीत-WIP/"
+    },
+    {
+     "number": "2.6",
+     "title": "सायकल टाइम आणि त्याचे घटक",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-06-सायकल-टाइम-आणि-त्याचे-घटक/"
+    },
+    {
+     "number": "2.7",
+     "title": "रांग सिद्धांत (Queueing theory)",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-07-रांग-सिद्धांत/"
+    },
+    {
+     "number": "2.8",
+     "title": "लीन व्हॅल्यू स्ट्रीम मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-08-लीन-व्हॅल्यू-स्ट्रीम-मेट्रिक्स/"
+    },
+    {
+     "number": "2.9",
+     "title": "पुल रिक्वेस्ट आणि कोड पुनरावलोकन मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-09-पुल-रिक्वेस्ट-आणि-कोड-पुनरावलोकन-मेट्रिक्स/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA मेट्रिक्स चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/02-10-DORA-मेट्रिक्स-चौकट/"
+    },
+    {
+     "number": "3.0",
+     "title": "भाग 3 चा परिचय: डेव्हलपर अनुभव आणि SPACE चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-00-भाग-3-परिचय-डेव्हलपर-अनुभव-आणि-SPACE-चौकट/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-01-SPACE-चौकट/"
+    },
+    {
+     "number": "3.2",
+     "title": "समाधान आणि कल्याण मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-02-समाधान-आणि-कल्याण-मेट्रिक्स/"
+    },
+    {
+     "number": "3.3",
+     "title": "कामगिरी मेट्रिक्स आणि परिणाम प्रॉक्सी",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-03-कामगिरी-मेट्रिक्स-आणि-परिणाम-प्रॉक्सी/"
+    },
+    {
+     "number": "3.4",
+     "title": "क्रियाकलाप मेट्रिक्स आणि त्यांच्या मर्यादा",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-04-क्रियाकलाप-मेट्रिक्स-आणि-त्यांच्या-मर्यादा/"
+    },
+    {
+     "number": "3.5",
+     "title": "संवाद आणि सहकार्य मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-05-संवाद-आणि-सहकार्य-मेट्रिक्स/"
+    },
+    {
+     "number": "3.6",
+     "title": "कार्यक्षमता आणि फ्लो: सखोल काम आणि व्यत्यय",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-06-कार्यक्षमता-आणि-फ्लो-सखोल-काम-आणि-व्यत्यय/"
+    },
+    {
+     "number": "3.7",
+     "title": "डेव्हलपर अनुभव सर्वेक्षणे आणि DevEx मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/03-07-डेव्हलपर-अनुभव-सर्वेक्षणे-आणि-DevEx-मेट्रिक्स/"
+    },
+    {
+     "number": "4.0",
+     "title": "भाग 4 चा परिचय: कोड आणि गुणवत्ता मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-00-भाग-4-परिचय-कोड-आणि-गुणवत्ता-मेट्रिक्स/"
+    },
+    {
+     "number": "4.1",
+     "title": "कोड गुंतागुंत मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-01-कोड-गुंतागुंत-मेट्रिक्स/"
+    },
+    {
+     "number": "4.2",
+     "title": "चाचणी व्याप्ती आणि चाचणी परिणामकारकता",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-02-चाचणी-व्याप्ती-आणि-चाचणी-परिणामकारकता/"
+    },
+    {
+     "number": "4.3",
+     "title": "कोड चर्न आणि हॉटस्पॉट विश्लेषण",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-03-कोड-चर्न-आणि-हॉटस्पॉट-विश्लेषण/"
+    },
+    {
+     "number": "4.4",
+     "title": "स्थिर विश्लेषण आणि कोड स्मेल मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-04-स्थिर-विश्लेषण-आणि-कोड-स्मेल-मेट्रिक्स/"
+    },
+    {
+     "number": "4.5",
+     "title": "तांत्रिक कर्ज मापन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-05-तांत्रिक-कर्ज-मापन/"
+    },
+    {
+     "number": "4.6",
+     "title": "दस्तऐवजीकरण आणि ज्ञान मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/04-06-दस्तऐवजीकरण-आणि-ज्ञान-मेट्रिक्स/"
+    },
+    {
+     "number": "5.0",
+     "title": "भाग 5 चा परिचय: उत्पादन आणि व्यवसाय मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-00-भाग-5-परिचय-उत्पादन-आणि-व्यवसाय-मेट्रिक्स/"
+    },
+    {
+     "number": "5.1",
+     "title": "सुटलेल्या दोषांचा दर आणि गुणवत्ता निसटणे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-01-सुटलेल्या-दोषांचा-दर-आणि-गुणवत्ता-निसटणे/"
+    },
+    {
+     "number": "5.2",
+     "title": "फीचर अंगीकार आणि वापर मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-02-फीचर-अंगीकार-आणि-वापर-मेट्रिक्स/"
+    },
+    {
+     "number": "5.3",
+     "title": "ग्राहक आणि व्यवसाय परिणाम मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-03-ग्राहक-आणि-व्यवसाय-परिणाम-मेट्रिक्स/"
+    },
+    {
+     "number": "5.4",
+     "title": "अभियांत्रिकीची किंमत आणि युनिट अर्थशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-04-अभियांत्रिकीची-किंमत-आणि-युनिट-अर्थशास्त्र/"
+    },
+    {
+     "number": "5.5",
+     "title": "अभियांत्रिकी उपक्रमांसाठी गुंतवणुकीवरील परतावा",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/05-05-अभियांत्रिकी-उपक्रमांसाठी-गुंतवणुकीवरील-परतावा/"
+    },
+    {
+     "number": "6.0",
+     "title": "भाग 6 चा परिचय: विश्वासार्हता, कार्यचालन आणि सुरक्षा मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/06-00-भाग-6-परिचय-विश्वासार्हता-कार्यचालन-आणि-सुरक्षा-मेट्रिक्स/"
+    },
+    {
+     "number": "6.1",
+     "title": "सेवा पातळी निर्देशक, उद्दिष्टे आणि त्रुटी बजेट",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/06-01-सेवा-पातळी-निर्देशक-उद्दिष्टे-आणि-त्रुटी-बजेट/"
+    },
+    {
+     "number": "6.2",
+     "title": "घटना मेट्रिक्स: शोध, प्रतिसाद आणि पुनर्प्राप्ती",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/06-02-घटना-मेट्रिक्स-शोध-प्रतिसाद-आणि-पुनर्प्राप्ती/"
+    },
+    {
+     "number": "6.3",
+     "title": "ऑन-कॉल, क्षमता आणि कार्यचालन भार मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/06-03-ऑन-कॉल-क्षमता-आणि-कार्यचालन-भार-मेट्रिक्स/"
+    },
+    {
+     "number": "6.4",
+     "title": "सुरक्षा आणि असुरक्षितता व्यवस्थापन मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/06-04-सुरक्षा-आणि-असुरक्षितता-व्यवस्थापन-मेट्रिक्स/"
+    },
+    {
+     "number": "7.0",
+     "title": "भाग 7 चा परिचय: AI युगातील मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/07-00-भाग-7-परिचय-AI-युगातील-मेट्रिक्स/"
+    },
+    {
+     "number": "7.1",
+     "title": "जनरेटिव्ह AI मानक-बदल",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/07-01-जनरेटिव्ह-AI-मानक-बदल/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-सहाय्यित सॉफ्टवेअर विकासाचे मापन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/07-02-AI-सहाय्यित-सॉफ्टवेअर-विकासाचे-मापन/"
+    },
+    {
+     "number": "7.3",
+     "title": "मेट्रिक फुगवटा आणि गुणवत्ता पातळ होण्याचे धोके",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/07-03-मेट्रिक-फुगवटा-आणि-गुणवत्ता-पातळ-होण्याचे-धोके/"
+    },
+    {
+     "number": "7.4",
+     "title": "नवा ध्रुवतारा म्हणून परिणाम टेलीमेट्री",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/07-04-नवा-ध्रुवतारा-म्हणून-परिणाम-टेलीमेट्री/"
+    },
+    {
+     "number": "8.0",
+     "title": "भाग 8 चा परिचय: मेट्रिक्स कार्यक्रम उभारणे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-00-भाग-8-परिचय-मेट्रिक्स-कार्यक्रम-उभारणे/"
+    },
+    {
+     "number": "8.1",
+     "title": "अभियांत्रिकी मेट्रिक्स डॅशबोर्डची रचना",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-01-अभियांत्रिकी-मेट्रिक्स-डॅशबोर्डची-रचना/"
+    },
+    {
+     "number": "8.2",
+     "title": "टूलिंग परिदृश्य: बांधा विरुद्ध विकत घ्या",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-02-टूलिंग-परिदृश्य-बांधा-विरुद्ध-विकत-घ्या/"
+    },
+    {
+     "number": "8.3",
+     "title": "भीती न निर्माण करता मेट्रिक्स रोल आउट करणे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-03-भीती-न-निर्माण-करता-मेट्रिक्स-रोल-आउट-करणे/"
+    },
+    {
+     "number": "8.4",
+     "title": "अभियांत्रिकी मेट्रिक्स कार्यक्रमांसाठी परिपक्वता मॉडेल",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-04-अभियांत्रिकी-मेट्रिक्स-कार्यक्रमांसाठी-परिपक्वता-मॉडेल/"
+    },
+    {
+     "number": "8.5",
+     "title": "वाढीव अंगीकार रोडमॅप",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/08-05-वाढीव-अंगीकार-रोडमॅप/"
+    },
+    {
+     "number": "9.0",
+     "title": "परिशिष्टे",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-00-परिशिष्टे/"
+    },
+    {
+     "number": "9.1",
+     "title": "शब्दकोश",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-01-शब्दकोश/"
+    },
+    {
+     "number": "9.2",
+     "title": "मेट्रिक व्याख्या आणि सूत्रे संदर्भ",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-02-मेट्रिक-व्याख्या-आणि-सूत्रे-संदर्भ/"
+    },
+    {
+     "number": "9.3",
+     "title": "चेकलिस्ट्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-03-चेकलिस्ट्स/"
+    },
+    {
+     "number": "9.4",
+     "title": "टेम्पलेट्स",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-04-टेम्पलेट्स/"
+    },
+    {
+     "number": "9.5",
+     "title": "परिपक्वता स्व-मूल्यमापन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-05-परिपक्वता-स्व-मूल्यमापन/"
+    },
+    {
+     "number": "9.6",
+     "title": "संदर्भ आणि अधिक वाचन",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-06-संदर्भ-आणि-अधिक-वाचन/"
+    },
+    {
+     "number": "9.7",
+     "title": "अनुक्रमणिका",
+     "url": "https://software-engineering-metrics.github.io/mr-in/chapters/09-07-अनुक्रमणिका/"
+    }
+   ]
+  },
+  {
+   "code": "mr-001",
+   "label": "मराठी",
+   "home": "https://software-engineering-metrics.github.io/mr-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "भाग 1 चा परिचय: मापनाचा पाया",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-00-भाग-1-परिचय-मापनाचा-पाया/"
+    },
+    {
+     "number": "1.1",
+     "title": "सॉफ्टवेअर अभियांत्रिकीचे मापन का करावे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-01-सॉफ्टवेअर-अभियांत्रिकीचे-मापन-का-करावे/"
+    },
+    {
+     "number": "1.2",
+     "title": "गुडहार्टचा नियम आणि मेट्रिक्सचे मानसशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-02-गुडहार्टचा-नियम-आणि-मेट्रिक्सचे-मानसशास्त्र/"
+    },
+    {
+     "number": "1.3",
+     "title": "आउटपुटपेक्षा परिणाम: काय मोजायचे ते निवडणे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-03-आउटपुटपेक्षा-परिणाम-काय-मोजायचे-ते-निवडणे/"
+    },
+    {
+     "number": "1.4",
+     "title": "मेट्रिक्स प्रशासन आणि मालकी",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-04-मेट्रिक्स-प्रशासन-आणि-मालकी/"
+    },
+    {
+     "number": "1.5",
+     "title": "डेटा स्रोत आणि इन्स्ट्रुमेंटेशन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-05-डेटा-स्रोत-आणि-इन्स्ट्रुमेंटेशन/"
+    },
+    {
+     "number": "1.6",
+     "title": "अभियांत्रिकी मेट्रिक्ससाठी सांख्यिकी साक्षरता",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/01-06-अभियांत्रिकी-मेट्रिक्ससाठी-सांख्यिकी-साक्षरता/"
+    },
+    {
+     "number": "2.0",
+     "title": "भाग 2 चा परिचय: फ्लो मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-00-भाग-2-परिचय-फ्लो-मेट्रिक्स/"
+    },
+    {
+     "number": "2.1",
+     "title": "फ्लो फ्रेमवर्क",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-01-फ्लो-फ्रेमवर्क/"
+    },
+    {
+     "number": "2.2",
+     "title": "फ्लो आयटम: वैशिष्ट्ये, दोष, जोखीम आणि कर्ज",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-02-फ्लो-आयटम-वैशिष्ट्ये-दोष-जोखीम-आणि-कर्ज/"
+    },
+    {
+     "number": "2.3",
+     "title": "फ्लो व्हेलॉसिटी आणि फ्लो डिस्ट्रिब्यूशन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-03-फ्लो-व्हेलॉसिटी-आणि-फ्लो-डिस्ट्रिब्यूशन/"
+    },
+    {
+     "number": "2.4",
+     "title": "फ्लो टाइम आणि फ्लो लोड",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-04-फ्लो-टाइम-आणि-फ्लो-लोड/"
+    },
+    {
+     "number": "2.5",
+     "title": "फ्लो कार्यक्षमता आणि कार्य प्रगतीत (WIP)",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-05-फ्लो-कार्यक्षमता-आणि-कार्य-प्रगतीत-WIP/"
+    },
+    {
+     "number": "2.6",
+     "title": "सायकल टाइम आणि त्याचे घटक",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-06-सायकल-टाइम-आणि-त्याचे-घटक/"
+    },
+    {
+     "number": "2.7",
+     "title": "रांग सिद्धांत (Queueing theory)",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-07-रांग-सिद्धांत/"
+    },
+    {
+     "number": "2.8",
+     "title": "लीन व्हॅल्यू स्ट्रीम मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-08-लीन-व्हॅल्यू-स्ट्रीम-मेट्रिक्स/"
+    },
+    {
+     "number": "2.9",
+     "title": "पुल रिक्वेस्ट आणि कोड पुनरावलोकन मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-09-पुल-रिक्वेस्ट-आणि-कोड-पुनरावलोकन-मेट्रिक्स/"
+    },
+    {
+     "number": "2.10",
+     "title": "DORA मेट्रिक्स चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/02-10-DORA-मेट्रिक्स-चौकट/"
+    },
+    {
+     "number": "3.0",
+     "title": "भाग 3 चा परिचय: डेव्हलपर अनुभव आणि SPACE चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-00-भाग-3-परिचय-डेव्हलपर-अनुभव-आणि-SPACE-चौकट/"
+    },
+    {
+     "number": "3.1",
+     "title": "SPACE चौकट",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-01-SPACE-चौकट/"
+    },
+    {
+     "number": "3.2",
+     "title": "समाधान आणि कल्याण मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-02-समाधान-आणि-कल्याण-मेट्रिक्स/"
+    },
+    {
+     "number": "3.3",
+     "title": "कामगिरी मेट्रिक्स आणि परिणाम प्रॉक्सी",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-03-कामगिरी-मेट्रिक्स-आणि-परिणाम-प्रॉक्सी/"
+    },
+    {
+     "number": "3.4",
+     "title": "क्रियाकलाप मेट्रिक्स आणि त्यांच्या मर्यादा",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-04-क्रियाकलाप-मेट्रिक्स-आणि-त्यांच्या-मर्यादा/"
+    },
+    {
+     "number": "3.5",
+     "title": "संवाद आणि सहकार्य मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-05-संवाद-आणि-सहकार्य-मेट्रिक्स/"
+    },
+    {
+     "number": "3.6",
+     "title": "कार्यक्षमता आणि फ्लो: सखोल काम आणि व्यत्यय",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-06-कार्यक्षमता-आणि-फ्लो-सखोल-काम-आणि-व्यत्यय/"
+    },
+    {
+     "number": "3.7",
+     "title": "डेव्हलपर अनुभव सर्वेक्षणे आणि DevEx मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/03-07-डेव्हलपर-अनुभव-सर्वेक्षणे-आणि-DevEx-मेट्रिक्स/"
+    },
+    {
+     "number": "4.0",
+     "title": "भाग 4 चा परिचय: कोड आणि गुणवत्ता मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-00-भाग-4-परिचय-कोड-आणि-गुणवत्ता-मेट्रिक्स/"
+    },
+    {
+     "number": "4.1",
+     "title": "कोड गुंतागुंत मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-01-कोड-गुंतागुंत-मेट्रिक्स/"
+    },
+    {
+     "number": "4.2",
+     "title": "चाचणी व्याप्ती आणि चाचणी परिणामकारकता",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-02-चाचणी-व्याप्ती-आणि-चाचणी-परिणामकारकता/"
+    },
+    {
+     "number": "4.3",
+     "title": "कोड चर्न आणि हॉटस्पॉट विश्लेषण",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-03-कोड-चर्न-आणि-हॉटस्पॉट-विश्लेषण/"
+    },
+    {
+     "number": "4.4",
+     "title": "स्थिर विश्लेषण आणि कोड स्मेल मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-04-स्थिर-विश्लेषण-आणि-कोड-स्मेल-मेट्रिक्स/"
+    },
+    {
+     "number": "4.5",
+     "title": "तांत्रिक कर्ज मापन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-05-तांत्रिक-कर्ज-मापन/"
+    },
+    {
+     "number": "4.6",
+     "title": "दस्तऐवजीकरण आणि ज्ञान मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/04-06-दस्तऐवजीकरण-आणि-ज्ञान-मेट्रिक्स/"
+    },
+    {
+     "number": "5.0",
+     "title": "भाग 5 चा परिचय: उत्पादन आणि व्यवसाय मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-00-भाग-5-परिचय-उत्पादन-आणि-व्यवसाय-मेट्रिक्स/"
+    },
+    {
+     "number": "5.1",
+     "title": "सुटलेल्या दोषांचा दर आणि गुणवत्ता निसटणे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-01-सुटलेल्या-दोषांचा-दर-आणि-गुणवत्ता-निसटणे/"
+    },
+    {
+     "number": "5.2",
+     "title": "फीचर अंगीकार आणि वापर मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-02-फीचर-अंगीकार-आणि-वापर-मेट्रिक्स/"
+    },
+    {
+     "number": "5.3",
+     "title": "ग्राहक आणि व्यवसाय परिणाम मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-03-ग्राहक-आणि-व्यवसाय-परिणाम-मेट्रिक्स/"
+    },
+    {
+     "number": "5.4",
+     "title": "अभियांत्रिकीची किंमत आणि युनिट अर्थशास्त्र",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-04-अभियांत्रिकीची-किंमत-आणि-युनिट-अर्थशास्त्र/"
+    },
+    {
+     "number": "5.5",
+     "title": "अभियांत्रिकी उपक्रमांसाठी गुंतवणुकीवरील परतावा",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/05-05-अभियांत्रिकी-उपक्रमांसाठी-गुंतवणुकीवरील-परतावा/"
+    },
+    {
+     "number": "6.0",
+     "title": "भाग 6 चा परिचय: विश्वासार्हता, कार्यचालन आणि सुरक्षा मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/06-00-भाग-6-परिचय-विश्वासार्हता-कार्यचालन-आणि-सुरक्षा-मेट्रिक्स/"
+    },
+    {
+     "number": "6.1",
+     "title": "सेवा पातळी निर्देशक, उद्दिष्टे आणि त्रुटी बजेट",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/06-01-सेवा-पातळी-निर्देशक-उद्दिष्टे-आणि-त्रुटी-बजेट/"
+    },
+    {
+     "number": "6.2",
+     "title": "घटना मेट्रिक्स: शोध, प्रतिसाद आणि पुनर्प्राप्ती",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/06-02-घटना-मेट्रिक्स-शोध-प्रतिसाद-आणि-पुनर्प्राप्ती/"
+    },
+    {
+     "number": "6.3",
+     "title": "ऑन-कॉल, क्षमता आणि कार्यचालन भार मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/06-03-ऑन-कॉल-क्षमता-आणि-कार्यचालन-भार-मेट्रिक्स/"
+    },
+    {
+     "number": "6.4",
+     "title": "सुरक्षा आणि असुरक्षितता व्यवस्थापन मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/06-04-सुरक्षा-आणि-असुरक्षितता-व्यवस्थापन-मेट्रिक्स/"
+    },
+    {
+     "number": "7.0",
+     "title": "भाग 7 चा परिचय: AI युगातील मेट्रिक्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/07-00-भाग-7-परिचय-AI-युगातील-मेट्रिक्स/"
+    },
+    {
+     "number": "7.1",
+     "title": "जनरेटिव्ह AI मानक-बदल",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/07-01-जनरेटिव्ह-AI-मानक-बदल/"
+    },
+    {
+     "number": "7.2",
+     "title": "AI-सहाय्यित सॉफ्टवेअर विकासाचे मापन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/07-02-AI-सहाय्यित-सॉफ्टवेअर-विकासाचे-मापन/"
+    },
+    {
+     "number": "7.3",
+     "title": "मेट्रिक फुगवटा आणि गुणवत्ता पातळ होण्याचे धोके",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/07-03-मेट्रिक-फुगवटा-आणि-गुणवत्ता-पातळ-होण्याचे-धोके/"
+    },
+    {
+     "number": "7.4",
+     "title": "नवा ध्रुवतारा म्हणून परिणाम टेलीमेट्री",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/07-04-नवा-ध्रुवतारा-म्हणून-परिणाम-टेलीमेट्री/"
+    },
+    {
+     "number": "8.0",
+     "title": "भाग 8 चा परिचय: मेट्रिक्स कार्यक्रम उभारणे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-00-भाग-8-परिचय-मेट्रिक्स-कार्यक्रम-उभारणे/"
+    },
+    {
+     "number": "8.1",
+     "title": "अभियांत्रिकी मेट्रिक्स डॅशबोर्डची रचना",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-01-अभियांत्रिकी-मेट्रिक्स-डॅशबोर्डची-रचना/"
+    },
+    {
+     "number": "8.2",
+     "title": "टूलिंग परिदृश्य: बांधा विरुद्ध विकत घ्या",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-02-टूलिंग-परिदृश्य-बांधा-विरुद्ध-विकत-घ्या/"
+    },
+    {
+     "number": "8.3",
+     "title": "भीती न निर्माण करता मेट्रिक्स रोल आउट करणे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-03-भीती-न-निर्माण-करता-मेट्रिक्स-रोल-आउट-करणे/"
+    },
+    {
+     "number": "8.4",
+     "title": "अभियांत्रिकी मेट्रिक्स कार्यक्रमांसाठी परिपक्वता मॉडेल",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-04-अभियांत्रिकी-मेट्रिक्स-कार्यक्रमांसाठी-परिपक्वता-मॉडेल/"
+    },
+    {
+     "number": "8.5",
+     "title": "वाढीव अंगीकार रोडमॅप",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/08-05-वाढीव-अंगीकार-रोडमॅप/"
+    },
+    {
+     "number": "9.0",
+     "title": "परिशिष्टे",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-00-परिशिष्टे/"
+    },
+    {
+     "number": "9.1",
+     "title": "शब्दकोश",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-01-शब्दकोश/"
+    },
+    {
+     "number": "9.2",
+     "title": "मेट्रिक व्याख्या आणि सूत्रे संदर्भ",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-02-मेट्रिक-व्याख्या-आणि-सूत्रे-संदर्भ/"
+    },
+    {
+     "number": "9.3",
+     "title": "चेकलिस्ट्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-03-चेकलिस्ट्स/"
+    },
+    {
+     "number": "9.4",
+     "title": "टेम्पलेट्स",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-04-टेम्पलेट्स/"
+    },
+    {
+     "number": "9.5",
+     "title": "परिपक्वता स्व-मूल्यमापन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-05-परिपक्वता-स्व-मूल्यमापन/"
+    },
+    {
+     "number": "9.6",
+     "title": "संदर्भ आणि अधिक वाचन",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-06-संदर्भ-आणि-अधिक-वाचन/"
+    },
+    {
+     "number": "9.7",
+     "title": "अनुक्रमणिका",
+     "url": "https://software-engineering-metrics.github.io/mr-001/chapters/09-07-अनुक्रमणिका/"
+    }
+   ]
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 The book is published in four English spelling-variant locales, each a
 complete copy of every topic, front-matter file, example, contributing guide,
-and project file, differing only in spelling, plus 101 hand-translated locales
+and project file, differing only in spelling, plus 103 hand-translated locales
 (see "Translated locales" below). All four keep identical structure, section order, word
 counts, and file names; see [structure.md](structure.md) and
 [conventions.md](conventions.md), which govern all four equally.
@@ -92,7 +92,7 @@ adding a topic, before `just test`.
 
 ## Translated locales
 
-101 hand-translated locales (a different language, with their own
+103 hand-translated locales (a different language, with their own
 slugs) are complete, eight of them new languages (Bulgarian, Czech, Polish,
 Romanian, Ukrainian, Hebrew, Finnish and Hungarian, with country copies `bg-bg`,
 `cs-cz`, `pl-pl`, `ro-ro`, `fi-fi` and `hu-hu`) and `fr-be`, `fr-lu` and `nl-be` copies of `fr-fr` and `nl-nl`. Each has all 63 topics plus the other four sections,
@@ -135,6 +135,7 @@ titles. None is touched by `tools/localize.py`.
 | Luxembourgish | `lb-lu`, `lb-001` | identical copies; `lb-lu` is the hand translation |
 | Lithuanian | `lt-lt`, `lt-001` | identical copies; `lt-lt` is the hand translation |
 | Latvian | `lv-lv`, `lv-001` | identical copies; `lv-lv` is the hand translation |
+| Marathi | `mr-in`, `mr-001` | identical copies; `mr-in` is the hand translation |
 | Urdu | `ur-001`, `ur-pk` | identical copies; `ur-001` is the hand translation (right-to-left) |
 | Chinese | `zh-001`, `zh-cn` | identical copies; `zh-cn` is the hand translation |
 | Turkish | `tr-001`, `tr-tr` | identical copies; `tr-tr` is the hand translation |
@@ -159,7 +160,7 @@ from. Welsh terminology follows the Welsh Government's TermCymru list.
 
 Every `-001` locale is wired into the site's `SERVED_LOCALE_CODES`
 (`scripts/locales.mjs`), plus `cy-gb`, `zh-cn`, `ja-jp`, `ko-kr`, `is-is`,
-`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr`, `th-th`, `da-dk`, `ur-pk`, `bho-in`, `el-gr`, `el-cy`, `et-ee`, `fa-ir`, `ga-ie`, `gu-in`, `ha-ng`, `hr-hr`, `jv-001`, `kn-in`, `kn-001`, `lb-lu`, `lb-001`, `lt-lt`, `lt-001`, `lv-lv` and `lv-001`. The other country-tagged locales
+`nl-nl`, `sv-se`, `sw-tz`, `id-id`, `it-it`, `hi-in`, `tr-tr`, `th-th`, `da-dk`, `ur-pk`, `bho-in`, `el-gr`, `el-cy`, `et-ee`, `fa-ir`, `ga-ie`, `gu-in`, `ha-ng`, `hr-hr`, `jv-001`, `kn-in`, `kn-001`, `lb-lu`, `lb-001`, `lt-lt`, `lt-001`, `lv-lv`, `lv-001`, `mr-in` and `mr-001`. The other country-tagged locales
 (`ar-eg`, `ar-dz`, `bn-bd`, `bn-in`, `de-de`, `es-es`, `es-mx`, `fr-fr`, `fr-ca`, `id-my`, `pt-pt`, `pt-br`, `ru-ru`, `ru-by`) exist
 on disk but are not served. A missing
 section degrades gracefully on the site (an empty list, or a fallback to

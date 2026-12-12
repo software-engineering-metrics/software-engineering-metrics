@@ -714,6 +714,20 @@
       "examples": "piemeri",
       "contributing": "lidzdaliba",
       "project": "projekts"
+    },
+    "mr-in": {
+      "chapters": "विषय",
+      "front-matter": "प्रस्तावना",
+      "examples": "उदाहरणे",
+      "contributing": "योगदान",
+      "project": "प्रकल्प"
+    },
+    "mr-001": {
+      "chapters": "विषय",
+      "front-matter": "प्रस्तावना",
+      "examples": "उदाहरणे",
+      "contributing": "योगदान",
+      "project": "प्रकल्प"
     }
   }
 }

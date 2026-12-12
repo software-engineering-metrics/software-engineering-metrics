@@ -98,6 +98,8 @@ import mt001 from './manifest/mt-001.json';
 import pa001 from './manifest/pa-001.json';
 import pcmNg from './manifest/pcm-ng.json';
 import pcm001 from './manifest/pcm-001.json';
+import skSk from './manifest/sk-sk.json';
+import sk001 from './manifest/sk-001.json';
 import { DEFAULT_LOCALE } from './locales.js';
 
 /**
@@ -227,7 +229,9 @@ const MANIFESTS = {
   'mt-001': mt001,
   'pa-001': pa001,
   'pcm-ng': pcmNg,
-  'pcm-001': pcm001
+  'pcm-001': pcm001,
+  'sk-sk': skSk,
+  'sk-001': sk001
 };
 
 /**

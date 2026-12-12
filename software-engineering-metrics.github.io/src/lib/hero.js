@@ -1010,6 +1010,24 @@ export const HERO = {
   "examples": "Eksampol wey dey work",
   "contents": "Table of contents",
   "translations": "Translation dem: "
+ },
+ "sk-sk": {
+  "headline": "Merajte softvérové inžinierstvo dobre.",
+  "tagline": "Zadarmo · Otvorené · Riadené špecifikáciou",
+  "intro": "Pracovná kniha pre ľudí, ktorí robia skutočnú prácu: ako vyberať metriky, ktoré odrážajú skutočné výsledky, nie aktivitu, o Flow Framework, rámci SPACE, teórii hromadnej obsluhy a metrikách DORA, metrikách kódu a kvality, produktových a obchodných výsledkoch, spoľahlivosti a bezpečnosti a o tom, ako generatívna AI mení význam týchto čísel.",
+  "start": "Začať čítať",
+  "examples": "Príklady z praxe",
+  "contents": "Obsah",
+  "translations": "Preklady: "
+ },
+ "sk-001": {
+  "headline": "Merajte softvérové inžinierstvo dobre.",
+  "tagline": "Zadarmo · Otvorené · Riadené špecifikáciou",
+  "intro": "Pracovná kniha pre ľudí, ktorí robia skutočnú prácu: ako vyberať metriky, ktoré odrážajú skutočné výsledky, nie aktivitu, o Flow Framework, rámci SPACE, teórii hromadnej obsluhy a metrikách DORA, metrikách kódu a kvality, produktových a obchodných výsledkoch, spoľahlivosti a bezpečnosti a o tom, ako generatívna AI mení význam týchto čísel.",
+  "start": "Začať čítať",
+  "examples": "Príklady z praxe",
+  "contents": "Obsah",
+  "translations": "Preklady: "
  }
 };
 
@@ -1125,5 +1143,7 @@ export const ENDONYMS = {
  "mt-001": "Malti",
  "pa-001": "ਪੰਜਾਬੀ",
  "pcm-ng": "Naijá (Nigeria)",
- "pcm-001": "Naijá"
+ "pcm-001": "Naijá",
+ "sk-sk": "Slovenčina (Slovensko)",
+ "sk-001": "Slovenčina"
 };

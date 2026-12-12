@@ -763,6 +763,20 @@
       "examples": "eksampol-dem",
       "contributing": "helep-out",
       "project": "projekt"
+    },
+    "sk-sk": {
+      "chapters": "temy",
+      "front-matter": "uvodne-casti",
+      "examples": "priklady",
+      "contributing": "prispievanie",
+      "project": "projekt"
+    },
+    "sk-001": {
+      "chapters": "temy",
+      "front-matter": "uvodne-casti",
+      "examples": "priklady",
+      "contributing": "prispievanie",
+      "project": "projekt"
     }
   }
 }

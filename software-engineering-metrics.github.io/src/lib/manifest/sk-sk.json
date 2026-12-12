@@ -1,0 +1,1902 @@
+{
+  "generatedBy": "scripts/generate-manifest.mjs",
+  "locale": "sk-sk",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Foundations of Measurement",
+      "chapters": [
+        {
+          "part": 1,
+          "chapter": 0,
+          "decimal": "1.0",
+          "slug": "01-00-uvod-do-casti-1-zaklady-merania",
+          "title": "Úvod do časti 1: Základy merania",
+          "heading": "1.0 Úvod do časti 1: Základy merania",
+          "file": "chapters/01-00-uvod-do-casti-1-zaklady-merania.md"
+        },
+        {
+          "part": 1,
+          "chapter": 1,
+          "decimal": "1.1",
+          "slug": "01-01-preco-merat-softverove-inzinierstvo",
+          "title": "Prečo merať softvérové inžinierstvo",
+          "heading": "1.1 Prečo merať softvérové inžinierstvo",
+          "file": "chapters/01-01-preco-merat-softverove-inzinierstvo.md"
+        },
+        {
+          "part": 1,
+          "chapter": 2,
+          "decimal": "1.2",
+          "slug": "01-02-goodhartov-zakon-a-psychologia-metrik",
+          "title": "Goodhartov zákon a psychológia metrík",
+          "heading": "1.2 Goodhartov zákon a psychológia metrík",
+          "file": "chapters/01-02-goodhartov-zakon-a-psychologia-metrik.md"
+        },
+        {
+          "part": 1,
+          "chapter": 3,
+          "decimal": "1.3",
+          "slug": "01-03-vysledky-pred-vystupmi-co-merat",
+          "title": "Výsledky pred výstupmi: výber toho, čo merať",
+          "heading": "1.3 Výsledky pred výstupmi: výber toho, čo merať",
+          "file": "chapters/01-03-vysledky-pred-vystupmi-co-merat.md"
+        },
+        {
+          "part": 1,
+          "chapter": 4,
+          "decimal": "1.4",
+          "slug": "01-04-sprava-a-vlastnictvo-metrik",
+          "title": "Správa a vlastníctvo metrík",
+          "heading": "1.4 Správa a vlastníctvo metrík",
+          "file": "chapters/01-04-sprava-a-vlastnictvo-metrik.md"
+        },
+        {
+          "part": 1,
+          "chapter": 5,
+          "decimal": "1.5",
+          "slug": "01-05-zdroje-udajov-a-instrumentacia",
+          "title": "Zdroje údajov a inštrumentácia",
+          "heading": "1.5 Zdroje údajov a inštrumentácia",
+          "file": "chapters/01-05-zdroje-udajov-a-instrumentacia.md"
+        },
+        {
+          "part": 1,
+          "chapter": 6,
+          "decimal": "1.6",
+          "slug": "01-06-statisticka-gramotnost-pre-inzinierske-metriky",
+          "title": "Štatistická gramotnosť pre inžinierske metriky",
+          "heading": "1.6 Štatistická gramotnosť pre inžinierske metriky",
+          "file": "chapters/01-06-statisticka-gramotnost-pre-inzinierske-metriky.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flow Metrics",
+      "chapters": [
+        {
+          "part": 2,
+          "chapter": 0,
+          "decimal": "2.0",
+          "slug": "02-00-uvod-do-casti-2-metriky-toku",
+          "title": "Úvod do časti 2: Metriky toku",
+          "heading": "2.0 Úvod do časti 2: Metriky toku",
+          "file": "chapters/02-00-uvod-do-casti-2-metriky-toku.md"
+        },
+        {
+          "part": 2,
+          "chapter": 1,
+          "decimal": "2.1",
+          "slug": "02-01-ramec-flow-framework",
+          "title": "Rámec Flow Framework",
+          "heading": "2.1 Rámec Flow Framework",
+          "file": "chapters/02-01-ramec-flow-framework.md"
+        },
+        {
+          "part": 2,
+          "chapter": 2,
+          "decimal": "2.2",
+          "slug": "02-02-polozky-toku-funkcie-chyby-rizika-a-dlh",
+          "title": "Položky toku: funkcie, chyby, riziká a dlh",
+          "heading": "2.2 Položky toku: funkcie, chyby, riziká a dlh",
+          "file": "chapters/02-02-polozky-toku-funkcie-chyby-rizika-a-dlh.md"
+        },
+        {
+          "part": 2,
+          "chapter": 3,
+          "decimal": "2.3",
+          "slug": "02-03-rychlost-toku-a-rozdelenie-toku",
+          "title": "Rýchlosť toku a rozdelenie toku",
+          "heading": "2.3 Rýchlosť toku a rozdelenie toku",
+          "file": "chapters/02-03-rychlost-toku-a-rozdelenie-toku.md"
+        },
+        {
+          "part": 2,
+          "chapter": 4,
+          "decimal": "2.4",
+          "slug": "02-04-cas-toku-a-zatazenie-toku",
+          "title": "Čas toku a zaťaženie toku",
+          "heading": "2.4 Čas toku a zaťaženie toku",
+          "file": "chapters/02-04-cas-toku-a-zatazenie-toku.md"
+        },
+        {
+          "part": 2,
+          "chapter": 5,
+          "decimal": "2.5",
+          "slug": "02-05-efektivita-toku-a-rozpracovana-praca",
+          "title": "Efektivita toku a rozpracovaná práca",
+          "heading": "2.5 Efektivita toku a rozpracovaná práca",
+          "file": "chapters/02-05-efektivita-toku-a-rozpracovana-praca.md"
+        },
+        {
+          "part": 2,
+          "chapter": 6,
+          "decimal": "2.6",
+          "slug": "02-06-cycle-time-a-jeho-zlozky",
+          "title": "Cycle time a jeho zložky",
+          "heading": "2.6 Cycle time a jeho zložky",
+          "file": "chapters/02-06-cycle-time-a-jeho-zlozky.md"
+        },
+        {
+          "part": 2,
+          "chapter": 7,
+          "decimal": "2.7",
+          "slug": "02-07-teoria-radov",
+          "title": "Teória radov",
+          "heading": "2.7 Teória radov",
+          "file": "chapters/02-07-teoria-radov.md"
+        },
+        {
+          "part": 2,
+          "chapter": 8,
+          "decimal": "2.8",
+          "slug": "02-08-metriky-hodnotoveho-toku-podla-lean",
+          "title": "Metriky hodnotového toku podľa Lean",
+          "heading": "2.8 Metriky hodnotového toku podľa Lean",
+          "file": "chapters/02-08-metriky-hodnotoveho-toku-podla-lean.md"
+        },
+        {
+          "part": 2,
+          "chapter": 9,
+          "decimal": "2.9",
+          "slug": "02-09-metriky-pull-requestov-a-revizie-kodu",
+          "title": "Metriky pull requestov a revízie kódu",
+          "heading": "2.9 Metriky pull requestov a revízie kódu",
+          "file": "chapters/02-09-metriky-pull-requestov-a-revizie-kodu.md"
+        },
+        {
+          "part": 2,
+          "chapter": 10,
+          "decimal": "2.10",
+          "slug": "02-10-ramec-metrik-dora",
+          "title": "Rámec metrík DORA",
+          "heading": "2.10 Rámec metrík DORA",
+          "file": "chapters/02-10-ramec-metrik-dora.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Developer Experience and the SPACE Framework",
+      "chapters": [
+        {
+          "part": 3,
+          "chapter": 0,
+          "decimal": "3.0",
+          "slug": "03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space",
+          "title": "Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+          "heading": "3.0 Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+          "file": "chapters/03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 1,
+          "decimal": "3.1",
+          "slug": "03-01-ramec-space",
+          "title": "Rámec SPACE",
+          "heading": "3.1 Rámec SPACE",
+          "file": "chapters/03-01-ramec-space.md"
+        },
+        {
+          "part": 3,
+          "chapter": 2,
+          "decimal": "3.2",
+          "slug": "03-02-metriky-spokojnosti-a-pohody",
+          "title": "Metriky spokojnosti a pohody",
+          "heading": "3.2 Metriky spokojnosti a pohody",
+          "file": "chapters/03-02-metriky-spokojnosti-a-pohody.md"
+        },
+        {
+          "part": 3,
+          "chapter": 3,
+          "decimal": "3.3",
+          "slug": "03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov",
+          "title": "Metriky výkonu a zástupné ukazovatele výsledkov",
+          "heading": "3.3 Metriky výkonu a zástupné ukazovatele výsledkov",
+          "file": "chapters/03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov.md"
+        },
+        {
+          "part": 3,
+          "chapter": 4,
+          "decimal": "3.4",
+          "slug": "03-04-metriky-aktivity-a-ich-limity",
+          "title": "Metriky aktivity a ich limity",
+          "heading": "3.4 Metriky aktivity a ich limity",
+          "file": "chapters/03-04-metriky-aktivity-a-ich-limity.md"
+        },
+        {
+          "part": 3,
+          "chapter": 5,
+          "decimal": "3.5",
+          "slug": "03-05-metriky-komunikacie-a-spoluprace",
+          "title": "Metriky komunikácie a spolupráce",
+          "heading": "3.5 Metriky komunikácie a spolupráce",
+          "file": "chapters/03-05-metriky-komunikacie-a-spoluprace.md"
+        },
+        {
+          "part": 3,
+          "chapter": 6,
+          "decimal": "3.6",
+          "slug": "03-06-efektivita-a-tok-hlboka-praca-a-prerusenia",
+          "title": "Efektivita a tok: hlboká práca a prerušenia",
+          "heading": "3.6 Efektivita a tok: hlboká práca a prerušenia",
+          "file": "chapters/03-06-efektivita-a-tok-hlboka-praca-a-prerusenia.md"
+        },
+        {
+          "part": 3,
+          "chapter": 7,
+          "decimal": "3.7",
+          "slug": "03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex",
+          "title": "Prieskumy skúsenosti vývojárov a metriky DevEx",
+          "heading": "3.7 Prieskumy skúsenosti vývojárov a metriky DevEx",
+          "file": "chapters/03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Code and Quality Metrics",
+      "chapters": [
+        {
+          "part": 4,
+          "chapter": 0,
+          "decimal": "4.0",
+          "slug": "04-00-uvod-do-casti-4-metriky-kodu-a-kvality",
+          "title": "Úvod do časti 4: Metriky kódu a kvality",
+          "heading": "4.0 Úvod do časti 4: Metriky kódu a kvality",
+          "file": "chapters/04-00-uvod-do-casti-4-metriky-kodu-a-kvality.md"
+        },
+        {
+          "part": 4,
+          "chapter": 1,
+          "decimal": "4.1",
+          "slug": "04-01-metriky-zlozitosti-kodu",
+          "title": "Metriky zložitosti kódu",
+          "heading": "4.1 Metriky zložitosti kódu",
+          "file": "chapters/04-01-metriky-zlozitosti-kodu.md"
+        },
+        {
+          "part": 4,
+          "chapter": 2,
+          "decimal": "4.2",
+          "slug": "04-02-pokrytie-testmi-a-ucinnost-testov",
+          "title": "Pokrytie testmi a účinnosť testov",
+          "heading": "4.2 Pokrytie testmi a účinnosť testov",
+          "file": "chapters/04-02-pokrytie-testmi-a-ucinnost-testov.md"
+        },
+        {
+          "part": 4,
+          "chapter": 3,
+          "decimal": "4.3",
+          "slug": "04-03-obrat-kodu-a-analyza-horucich-miest",
+          "title": "Obrat kódu a analýza horúcich miest",
+          "heading": "4.3 Obrat kódu a analýza horúcich miest",
+          "file": "chapters/04-03-obrat-kodu-a-analyza-horucich-miest.md"
+        },
+        {
+          "part": 4,
+          "chapter": 4,
+          "decimal": "4.4",
+          "slug": "04-04-staticka-analyza-a-metriky-zapachov-kodu",
+          "title": "Statická analýza a metriky zápachov kódu",
+          "heading": "4.4 Statická analýza a metriky zápachov kódu",
+          "file": "chapters/04-04-staticka-analyza-a-metriky-zapachov-kodu.md"
+        },
+        {
+          "part": 4,
+          "chapter": 5,
+          "decimal": "4.5",
+          "slug": "04-05-meranie-technickeho-dlhu",
+          "title": "Meranie technického dlhu",
+          "heading": "4.5 Meranie technického dlhu",
+          "file": "chapters/04-05-meranie-technickeho-dlhu.md"
+        },
+        {
+          "part": 4,
+          "chapter": 6,
+          "decimal": "4.6",
+          "slug": "04-06-metriky-dokumentacie-a-znalosti",
+          "title": "Metriky dokumentácie a znalostí",
+          "heading": "4.6 Metriky dokumentácie a znalostí",
+          "file": "chapters/04-06-metriky-dokumentacie-a-znalosti.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Product and Business Metrics",
+      "chapters": [
+        {
+          "part": 5,
+          "chapter": 0,
+          "decimal": "5.0",
+          "slug": "05-00-uvod-do-casti-5-produktove-a-obchodne-metriky",
+          "title": "Úvod do časti 5: Produktové a obchodné metriky",
+          "heading": "5.0 Úvod do časti 5: Produktové a obchodné metriky",
+          "file": "chapters/05-00-uvod-do-casti-5-produktove-a-obchodne-metriky.md"
+        },
+        {
+          "part": 5,
+          "chapter": 1,
+          "decimal": "5.1",
+          "slug": "05-01-miera-uniknutych-chyb-a-kvalitove-uniky",
+          "title": "Miera uniknutých chýb a kvalitové úniky",
+          "heading": "5.1 Miera uniknutých chýb a kvalitové úniky",
+          "file": "chapters/05-01-miera-uniknutych-chyb-a-kvalitove-uniky.md"
+        },
+        {
+          "part": 5,
+          "chapter": 2,
+          "decimal": "5.2",
+          "slug": "05-02-metriky-prijatia-a-pouzivania-funkcii",
+          "title": "Metriky prijatia a používania funkcií",
+          "heading": "5.2 Metriky prijatia a používania funkcií",
+          "file": "chapters/05-02-metriky-prijatia-a-pouzivania-funkcii.md"
+        },
+        {
+          "part": 5,
+          "chapter": 3,
+          "decimal": "5.3",
+          "slug": "05-03-metriky-zakaznickych-a-obchodnych-vysledkov",
+          "title": "Metriky zákazníckych a obchodných výsledkov",
+          "heading": "5.3 Metriky zákazníckych a obchodných výsledkov",
+          "file": "chapters/05-03-metriky-zakaznickych-a-obchodnych-vysledkov.md"
+        },
+        {
+          "part": 5,
+          "chapter": 4,
+          "decimal": "5.4",
+          "slug": "05-04-naklady-a-jednotkova-ekonomika-inzinierstva",
+          "title": "Náklady a jednotková ekonomika inžinierstva",
+          "heading": "5.4 Náklady a jednotková ekonomika inžinierstva",
+          "file": "chapters/05-04-naklady-a-jednotkova-ekonomika-inzinierstva.md"
+        },
+        {
+          "part": 5,
+          "chapter": 5,
+          "decimal": "5.5",
+          "slug": "05-05-navratnost-investicii-do-inzinierskych-iniciativ",
+          "title": "Návratnosť investícií do inžinierskych iniciatív",
+          "heading": "5.5 Návratnosť investícií do inžinierskych iniciatív",
+          "file": "chapters/05-05-navratnost-investicii-do-inzinierskych-iniciativ.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Reliability, Operations, and Security Metrics",
+      "chapters": [
+        {
+          "part": 6,
+          "chapter": 0,
+          "decimal": "6.0",
+          "slug": "06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost",
+          "title": "Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+          "heading": "6.0 Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+          "file": "chapters/06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost.md"
+        },
+        {
+          "part": 6,
+          "chapter": 1,
+          "decimal": "6.1",
+          "slug": "06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb",
+          "title": "Ukazovatele a ciele úrovne služby a rozpočty chýb",
+          "heading": "6.1 Ukazovatele a ciele úrovne služby a rozpočty chýb",
+          "file": "chapters/06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb.md"
+        },
+        {
+          "part": 6,
+          "chapter": 2,
+          "decimal": "6.2",
+          "slug": "06-02-metriky-incidentov-detekcia-reakcia-a-obnova",
+          "title": "Metriky incidentov: detekcia, reakcia a obnova",
+          "heading": "6.2 Metriky incidentov: detekcia, reakcia a obnova",
+          "file": "chapters/06-02-metriky-incidentov-detekcia-reakcia-a-obnova.md"
+        },
+        {
+          "part": 6,
+          "chapter": 3,
+          "decimal": "6.3",
+          "slug": "06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze",
+          "title": "Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+          "heading": "6.3 Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+          "file": "chapters/06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze.md"
+        },
+        {
+          "part": 6,
+          "chapter": 4,
+          "decimal": "6.4",
+          "slug": "06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti",
+          "title": "Metriky riadenia bezpečnosti a zraniteľností",
+          "heading": "6.4 Metriky riadenia bezpečnosti a zraniteľností",
+          "file": "chapters/06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Metrics in the Age of AI",
+      "chapters": [
+        {
+          "part": 7,
+          "chapter": 0,
+          "decimal": "7.0",
+          "slug": "07-00-uvod-do-casti-7-metriky-vo-veku-ai",
+          "title": "Úvod do časti 7: Metriky vo veku AI",
+          "heading": "7.0 Úvod do časti 7: Metriky vo veku AI",
+          "file": "chapters/07-00-uvod-do-casti-7-metriky-vo-veku-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 1,
+          "decimal": "7.1",
+          "slug": "07-01-zmena-paradigmy-generativnej-ai",
+          "title": "Zmena paradigmy generatívnej AI",
+          "heading": "7.1 Zmena paradigmy generatívnej AI",
+          "file": "chapters/07-01-zmena-paradigmy-generativnej-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 2,
+          "decimal": "7.2",
+          "slug": "07-02-meranie-vyvoja-softveru-s-pomocou-ai",
+          "title": "Meranie vývoja softvéru s pomocou AI",
+          "heading": "7.2 Meranie vývoja softvéru s pomocou AI",
+          "file": "chapters/07-02-meranie-vyvoja-softveru-s-pomocou-ai.md"
+        },
+        {
+          "part": 7,
+          "chapter": 3,
+          "decimal": "7.3",
+          "slug": "07-03-rizika-inflacie-metrik-a-zriedovania-kvality",
+          "title": "Riziká inflácie metrík a zrieďovania kvality",
+          "heading": "7.3 Riziká inflácie metrík a zrieďovania kvality",
+          "file": "chapters/07-03-rizika-inflacie-metrik-a-zriedovania-kvality.md"
+        },
+        {
+          "part": 7,
+          "chapter": 4,
+          "decimal": "7.4",
+          "slug": "07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda",
+          "title": "Telemetria výsledkov ako nová vodiaca hviezda",
+          "heading": "7.4 Telemetria výsledkov ako nová vodiaca hviezda",
+          "file": "chapters/07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Building a Metrics Program",
+      "chapters": [
+        {
+          "part": 8,
+          "chapter": 0,
+          "decimal": "8.0",
+          "slug": "08-00-uvod-do-casti-8-budovanie-programu-metrik",
+          "title": "Úvod do časti 8: Budovanie programu metrík",
+          "heading": "8.0 Úvod do časti 8: Budovanie programu metrík",
+          "file": "chapters/08-00-uvod-do-casti-8-budovanie-programu-metrik.md"
+        },
+        {
+          "part": 8,
+          "chapter": 1,
+          "decimal": "8.1",
+          "slug": "08-01-navrh-dashboardu-inzinierskych-metrik",
+          "title": "Návrh dashboardu inžinierskych metrík",
+          "heading": "8.1 Návrh dashboardu inžinierskych metrík",
+          "file": "chapters/08-01-navrh-dashboardu-inzinierskych-metrik.md"
+        },
+        {
+          "part": 8,
+          "chapter": 2,
+          "decimal": "8.2",
+          "slug": "08-02-prehlad-nastrojov-postavit-verzus-kupit",
+          "title": "Prehľad nástrojov: postaviť verzus kúpiť",
+          "heading": "8.2 Prehľad nástrojov: postaviť verzus kúpiť",
+          "file": "chapters/08-02-prehlad-nastrojov-postavit-verzus-kupit.md"
+        },
+        {
+          "part": 8,
+          "chapter": 3,
+          "decimal": "8.3",
+          "slug": "08-03-zavadzanie-metrik-bez-sirenia-strachu",
+          "title": "Zavádzanie metrík bez šírenia strachu",
+          "heading": "8.3 Zavádzanie metrík bez šírenia strachu",
+          "file": "chapters/08-03-zavadzanie-metrik-bez-sirenia-strachu.md"
+        },
+        {
+          "part": 8,
+          "chapter": 4,
+          "decimal": "8.4",
+          "slug": "08-04-model-zrelosti-programov-inzinierskych-metrik",
+          "title": "Model zrelosti programov inžinierskych metrík",
+          "heading": "8.4 Model zrelosti programov inžinierskych metrík",
+          "file": "chapters/08-04-model-zrelosti-programov-inzinierskych-metrik.md"
+        },
+        {
+          "part": 8,
+          "chapter": 5,
+          "decimal": "8.5",
+          "slug": "08-05-postupna-mapa-zavadzania",
+          "title": "Postupná mapa zavádzania",
+          "heading": "8.5 Postupná mapa zavádzania",
+          "file": "chapters/08-05-postupna-mapa-zavadzania.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Appendices",
+      "chapters": [
+        {
+          "part": 9,
+          "chapter": 0,
+          "decimal": "9.0",
+          "slug": "09-00-prilohy",
+          "title": "Prílohy",
+          "heading": "9.0 Prílohy",
+          "file": "chapters/09-00-prilohy.md"
+        },
+        {
+          "part": 9,
+          "chapter": 1,
+          "decimal": "9.1",
+          "slug": "09-01-slovnik-pojmov",
+          "title": "Slovník pojmov",
+          "heading": "9.1 Slovník pojmov",
+          "file": "chapters/09-01-slovnik-pojmov.md"
+        },
+        {
+          "part": 9,
+          "chapter": 2,
+          "decimal": "9.2",
+          "slug": "09-02-prehlad-definicii-a-vzorcov-metrik",
+          "title": "Prehľad definícií a vzorcov metrík",
+          "heading": "9.2 Prehľad definícií a vzorcov metrík",
+          "file": "chapters/09-02-prehlad-definicii-a-vzorcov-metrik.md"
+        },
+        {
+          "part": 9,
+          "chapter": 3,
+          "decimal": "9.3",
+          "slug": "09-03-kontrolne-zoznamy",
+          "title": "Kontrolné zoznamy",
+          "heading": "9.3 Kontrolné zoznamy",
+          "file": "chapters/09-03-kontrolne-zoznamy.md"
+        },
+        {
+          "part": 9,
+          "chapter": 4,
+          "decimal": "9.4",
+          "slug": "09-04-sablony",
+          "title": "Šablóny",
+          "heading": "9.4 Šablóny",
+          "file": "chapters/09-04-sablony.md"
+        },
+        {
+          "part": 9,
+          "chapter": 5,
+          "decimal": "9.5",
+          "slug": "09-05-sebahodnotenie-zrelosti",
+          "title": "Sebahodnotenie zrelosti",
+          "heading": "9.5 Sebahodnotenie zrelosti",
+          "file": "chapters/09-05-sebahodnotenie-zrelosti.md"
+        },
+        {
+          "part": 9,
+          "chapter": 6,
+          "decimal": "9.6",
+          "slug": "09-06-odkazy-a-dalsie-citanie",
+          "title": "Odkazy a ďalšie čítanie",
+          "heading": "9.6 Odkazy a ďalšie čítanie",
+          "file": "chapters/09-06-odkazy-a-dalsie-citanie.md"
+        },
+        {
+          "part": 9,
+          "chapter": 7,
+          "decimal": "9.7",
+          "slug": "09-07-register",
+          "title": "Register",
+          "heading": "9.7 Register",
+          "file": "chapters/09-07-register.md"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-uvod-do-casti-1-zaklady-merania",
+      "title": "Úvod do časti 1: Základy merania",
+      "heading": "1.0 Úvod do časti 1: Základy merania",
+      "file": "chapters/01-00-uvod-do-casti-1-zaklady-merania.md"
+    },
+    {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-preco-merat-softverove-inzinierstvo",
+      "title": "Prečo merať softvérové inžinierstvo",
+      "heading": "1.1 Prečo merať softvérové inžinierstvo",
+      "file": "chapters/01-01-preco-merat-softverove-inzinierstvo.md"
+    },
+    {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodhartov-zakon-a-psychologia-metrik",
+      "title": "Goodhartov zákon a psychológia metrík",
+      "heading": "1.2 Goodhartov zákon a psychológia metrík",
+      "file": "chapters/01-02-goodhartov-zakon-a-psychologia-metrik.md"
+    },
+    {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-vysledky-pred-vystupmi-co-merat",
+      "title": "Výsledky pred výstupmi: výber toho, čo merať",
+      "heading": "1.3 Výsledky pred výstupmi: výber toho, čo merať",
+      "file": "chapters/01-03-vysledky-pred-vystupmi-co-merat.md"
+    },
+    {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-sprava-a-vlastnictvo-metrik",
+      "title": "Správa a vlastníctvo metrík",
+      "heading": "1.4 Správa a vlastníctvo metrík",
+      "file": "chapters/01-04-sprava-a-vlastnictvo-metrik.md"
+    },
+    {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-zdroje-udajov-a-instrumentacia",
+      "title": "Zdroje údajov a inštrumentácia",
+      "heading": "1.5 Zdroje údajov a inštrumentácia",
+      "file": "chapters/01-05-zdroje-udajov-a-instrumentacia.md"
+    },
+    {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statisticka-gramotnost-pre-inzinierske-metriky",
+      "title": "Štatistická gramotnosť pre inžinierske metriky",
+      "heading": "1.6 Štatistická gramotnosť pre inžinierske metriky",
+      "file": "chapters/01-06-statisticka-gramotnost-pre-inzinierske-metriky.md"
+    },
+    {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-uvod-do-casti-2-metriky-toku",
+      "title": "Úvod do časti 2: Metriky toku",
+      "heading": "2.0 Úvod do časti 2: Metriky toku",
+      "file": "chapters/02-00-uvod-do-casti-2-metriky-toku.md"
+    },
+    {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-ramec-flow-framework",
+      "title": "Rámec Flow Framework",
+      "heading": "2.1 Rámec Flow Framework",
+      "file": "chapters/02-01-ramec-flow-framework.md"
+    },
+    {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-polozky-toku-funkcie-chyby-rizika-a-dlh",
+      "title": "Položky toku: funkcie, chyby, riziká a dlh",
+      "heading": "2.2 Položky toku: funkcie, chyby, riziká a dlh",
+      "file": "chapters/02-02-polozky-toku-funkcie-chyby-rizika-a-dlh.md"
+    },
+    {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-rychlost-toku-a-rozdelenie-toku",
+      "title": "Rýchlosť toku a rozdelenie toku",
+      "heading": "2.3 Rýchlosť toku a rozdelenie toku",
+      "file": "chapters/02-03-rychlost-toku-a-rozdelenie-toku.md"
+    },
+    {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-cas-toku-a-zatazenie-toku",
+      "title": "Čas toku a zaťaženie toku",
+      "heading": "2.4 Čas toku a zaťaženie toku",
+      "file": "chapters/02-04-cas-toku-a-zatazenie-toku.md"
+    },
+    {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-efektivita-toku-a-rozpracovana-praca",
+      "title": "Efektivita toku a rozpracovaná práca",
+      "heading": "2.5 Efektivita toku a rozpracovaná práca",
+      "file": "chapters/02-05-efektivita-toku-a-rozpracovana-praca.md"
+    },
+    {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-a-jeho-zlozky",
+      "title": "Cycle time a jeho zložky",
+      "heading": "2.6 Cycle time a jeho zložky",
+      "file": "chapters/02-06-cycle-time-a-jeho-zlozky.md"
+    },
+    {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teoria-radov",
+      "title": "Teória radov",
+      "heading": "2.7 Teória radov",
+      "file": "chapters/02-07-teoria-radov.md"
+    },
+    {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-metriky-hodnotoveho-toku-podla-lean",
+      "title": "Metriky hodnotového toku podľa Lean",
+      "heading": "2.8 Metriky hodnotového toku podľa Lean",
+      "file": "chapters/02-08-metriky-hodnotoveho-toku-podla-lean.md"
+    },
+    {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-metriky-pull-requestov-a-revizie-kodu",
+      "title": "Metriky pull requestov a revízie kódu",
+      "heading": "2.9 Metriky pull requestov a revízie kódu",
+      "file": "chapters/02-09-metriky-pull-requestov-a-revizie-kodu.md"
+    },
+    {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-ramec-metrik-dora",
+      "title": "Rámec metrík DORA",
+      "heading": "2.10 Rámec metrík DORA",
+      "file": "chapters/02-10-ramec-metrik-dora.md"
+    },
+    {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space",
+      "title": "Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+      "heading": "3.0 Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+      "file": "chapters/03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-ramec-space",
+      "title": "Rámec SPACE",
+      "heading": "3.1 Rámec SPACE",
+      "file": "chapters/03-01-ramec-space.md"
+    },
+    {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-metriky-spokojnosti-a-pohody",
+      "title": "Metriky spokojnosti a pohody",
+      "heading": "3.2 Metriky spokojnosti a pohody",
+      "file": "chapters/03-02-metriky-spokojnosti-a-pohody.md"
+    },
+    {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov",
+      "title": "Metriky výkonu a zástupné ukazovatele výsledkov",
+      "heading": "3.3 Metriky výkonu a zástupné ukazovatele výsledkov",
+      "file": "chapters/03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov.md"
+    },
+    {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-metriky-aktivity-a-ich-limity",
+      "title": "Metriky aktivity a ich limity",
+      "heading": "3.4 Metriky aktivity a ich limity",
+      "file": "chapters/03-04-metriky-aktivity-a-ich-limity.md"
+    },
+    {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-metriky-komunikacie-a-spoluprace",
+      "title": "Metriky komunikácie a spolupráce",
+      "heading": "3.5 Metriky komunikácie a spolupráce",
+      "file": "chapters/03-05-metriky-komunikacie-a-spoluprace.md"
+    },
+    {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-efektivita-a-tok-hlboka-praca-a-prerusenia",
+      "title": "Efektivita a tok: hlboká práca a prerušenia",
+      "heading": "3.6 Efektivita a tok: hlboká práca a prerušenia",
+      "file": "chapters/03-06-efektivita-a-tok-hlboka-praca-a-prerusenia.md"
+    },
+    {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex",
+      "title": "Prieskumy skúsenosti vývojárov a metriky DevEx",
+      "heading": "3.7 Prieskumy skúsenosti vývojárov a metriky DevEx",
+      "file": "chapters/03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex.md"
+    },
+    {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-uvod-do-casti-4-metriky-kodu-a-kvality",
+      "title": "Úvod do časti 4: Metriky kódu a kvality",
+      "heading": "4.0 Úvod do časti 4: Metriky kódu a kvality",
+      "file": "chapters/04-00-uvod-do-casti-4-metriky-kodu-a-kvality.md"
+    },
+    {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-metriky-zlozitosti-kodu",
+      "title": "Metriky zložitosti kódu",
+      "heading": "4.1 Metriky zložitosti kódu",
+      "file": "chapters/04-01-metriky-zlozitosti-kodu.md"
+    },
+    {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-pokrytie-testmi-a-ucinnost-testov",
+      "title": "Pokrytie testmi a účinnosť testov",
+      "heading": "4.2 Pokrytie testmi a účinnosť testov",
+      "file": "chapters/04-02-pokrytie-testmi-a-ucinnost-testov.md"
+    },
+    {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-obrat-kodu-a-analyza-horucich-miest",
+      "title": "Obrat kódu a analýza horúcich miest",
+      "heading": "4.3 Obrat kódu a analýza horúcich miest",
+      "file": "chapters/04-03-obrat-kodu-a-analyza-horucich-miest.md"
+    },
+    {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staticka-analyza-a-metriky-zapachov-kodu",
+      "title": "Statická analýza a metriky zápachov kódu",
+      "heading": "4.4 Statická analýza a metriky zápachov kódu",
+      "file": "chapters/04-04-staticka-analyza-a-metriky-zapachov-kodu.md"
+    },
+    {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-meranie-technickeho-dlhu",
+      "title": "Meranie technického dlhu",
+      "heading": "4.5 Meranie technického dlhu",
+      "file": "chapters/04-05-meranie-technickeho-dlhu.md"
+    },
+    {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-metriky-dokumentacie-a-znalosti",
+      "title": "Metriky dokumentácie a znalostí",
+      "heading": "4.6 Metriky dokumentácie a znalostí",
+      "file": "chapters/04-06-metriky-dokumentacie-a-znalosti.md"
+    },
+    {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-uvod-do-casti-5-produktove-a-obchodne-metriky",
+      "title": "Úvod do časti 5: Produktové a obchodné metriky",
+      "heading": "5.0 Úvod do časti 5: Produktové a obchodné metriky",
+      "file": "chapters/05-00-uvod-do-casti-5-produktove-a-obchodne-metriky.md"
+    },
+    {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-miera-uniknutych-chyb-a-kvalitove-uniky",
+      "title": "Miera uniknutých chýb a kvalitové úniky",
+      "heading": "5.1 Miera uniknutých chýb a kvalitové úniky",
+      "file": "chapters/05-01-miera-uniknutych-chyb-a-kvalitove-uniky.md"
+    },
+    {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-metriky-prijatia-a-pouzivania-funkcii",
+      "title": "Metriky prijatia a používania funkcií",
+      "heading": "5.2 Metriky prijatia a používania funkcií",
+      "file": "chapters/05-02-metriky-prijatia-a-pouzivania-funkcii.md"
+    },
+    {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-metriky-zakaznickych-a-obchodnych-vysledkov",
+      "title": "Metriky zákazníckych a obchodných výsledkov",
+      "heading": "5.3 Metriky zákazníckych a obchodných výsledkov",
+      "file": "chapters/05-03-metriky-zakaznickych-a-obchodnych-vysledkov.md"
+    },
+    {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-naklady-a-jednotkova-ekonomika-inzinierstva",
+      "title": "Náklady a jednotková ekonomika inžinierstva",
+      "heading": "5.4 Náklady a jednotková ekonomika inžinierstva",
+      "file": "chapters/05-04-naklady-a-jednotkova-ekonomika-inzinierstva.md"
+    },
+    {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-navratnost-investicii-do-inzinierskych-iniciativ",
+      "title": "Návratnosť investícií do inžinierskych iniciatív",
+      "heading": "5.5 Návratnosť investícií do inžinierskych iniciatív",
+      "file": "chapters/05-05-navratnost-investicii-do-inzinierskych-iniciativ.md"
+    },
+    {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost",
+      "title": "Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+      "heading": "6.0 Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+      "file": "chapters/06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost.md"
+    },
+    {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb",
+      "title": "Ukazovatele a ciele úrovne služby a rozpočty chýb",
+      "heading": "6.1 Ukazovatele a ciele úrovne služby a rozpočty chýb",
+      "file": "chapters/06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb.md"
+    },
+    {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-metriky-incidentov-detekcia-reakcia-a-obnova",
+      "title": "Metriky incidentov: detekcia, reakcia a obnova",
+      "heading": "6.2 Metriky incidentov: detekcia, reakcia a obnova",
+      "file": "chapters/06-02-metriky-incidentov-detekcia-reakcia-a-obnova.md"
+    },
+    {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze",
+      "title": "Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+      "heading": "6.3 Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+      "file": "chapters/06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze.md"
+    },
+    {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti",
+      "title": "Metriky riadenia bezpečnosti a zraniteľností",
+      "heading": "6.4 Metriky riadenia bezpečnosti a zraniteľností",
+      "file": "chapters/06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti.md"
+    },
+    {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-uvod-do-casti-7-metriky-vo-veku-ai",
+      "title": "Úvod do časti 7: Metriky vo veku AI",
+      "heading": "7.0 Úvod do časti 7: Metriky vo veku AI",
+      "file": "chapters/07-00-uvod-do-casti-7-metriky-vo-veku-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-zmena-paradigmy-generativnej-ai",
+      "title": "Zmena paradigmy generatívnej AI",
+      "heading": "7.1 Zmena paradigmy generatívnej AI",
+      "file": "chapters/07-01-zmena-paradigmy-generativnej-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-meranie-vyvoja-softveru-s-pomocou-ai",
+      "title": "Meranie vývoja softvéru s pomocou AI",
+      "heading": "7.2 Meranie vývoja softvéru s pomocou AI",
+      "file": "chapters/07-02-meranie-vyvoja-softveru-s-pomocou-ai.md"
+    },
+    {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rizika-inflacie-metrik-a-zriedovania-kvality",
+      "title": "Riziká inflácie metrík a zrieďovania kvality",
+      "heading": "7.3 Riziká inflácie metrík a zrieďovania kvality",
+      "file": "chapters/07-03-rizika-inflacie-metrik-a-zriedovania-kvality.md"
+    },
+    {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda",
+      "title": "Telemetria výsledkov ako nová vodiaca hviezda",
+      "heading": "7.4 Telemetria výsledkov ako nová vodiaca hviezda",
+      "file": "chapters/07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda.md"
+    },
+    {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-uvod-do-casti-8-budovanie-programu-metrik",
+      "title": "Úvod do časti 8: Budovanie programu metrík",
+      "heading": "8.0 Úvod do časti 8: Budovanie programu metrík",
+      "file": "chapters/08-00-uvod-do-casti-8-budovanie-programu-metrik.md"
+    },
+    {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-navrh-dashboardu-inzinierskych-metrik",
+      "title": "Návrh dashboardu inžinierskych metrík",
+      "heading": "8.1 Návrh dashboardu inžinierskych metrík",
+      "file": "chapters/08-01-navrh-dashboardu-inzinierskych-metrik.md"
+    },
+    {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-prehlad-nastrojov-postavit-verzus-kupit",
+      "title": "Prehľad nástrojov: postaviť verzus kúpiť",
+      "heading": "8.2 Prehľad nástrojov: postaviť verzus kúpiť",
+      "file": "chapters/08-02-prehlad-nastrojov-postavit-verzus-kupit.md"
+    },
+    {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-zavadzanie-metrik-bez-sirenia-strachu",
+      "title": "Zavádzanie metrík bez šírenia strachu",
+      "heading": "8.3 Zavádzanie metrík bez šírenia strachu",
+      "file": "chapters/08-03-zavadzanie-metrik-bez-sirenia-strachu.md"
+    },
+    {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-model-zrelosti-programov-inzinierskych-metrik",
+      "title": "Model zrelosti programov inžinierskych metrík",
+      "heading": "8.4 Model zrelosti programov inžinierskych metrík",
+      "file": "chapters/08-04-model-zrelosti-programov-inzinierskych-metrik.md"
+    },
+    {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-postupna-mapa-zavadzania",
+      "title": "Postupná mapa zavádzania",
+      "heading": "8.5 Postupná mapa zavádzania",
+      "file": "chapters/08-05-postupna-mapa-zavadzania.md"
+    },
+    {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-prilohy",
+      "title": "Prílohy",
+      "heading": "9.0 Prílohy",
+      "file": "chapters/09-00-prilohy.md"
+    },
+    {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-slovnik-pojmov",
+      "title": "Slovník pojmov",
+      "heading": "9.1 Slovník pojmov",
+      "file": "chapters/09-01-slovnik-pojmov.md"
+    },
+    {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-prehlad-definicii-a-vzorcov-metrik",
+      "title": "Prehľad definícií a vzorcov metrík",
+      "heading": "9.2 Prehľad definícií a vzorcov metrík",
+      "file": "chapters/09-02-prehlad-definicii-a-vzorcov-metrik.md"
+    },
+    {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontrolne-zoznamy",
+      "title": "Kontrolné zoznamy",
+      "heading": "9.3 Kontrolné zoznamy",
+      "file": "chapters/09-03-kontrolne-zoznamy.md"
+    },
+    {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-sablony",
+      "title": "Šablóny",
+      "heading": "9.4 Šablóny",
+      "file": "chapters/09-04-sablony.md"
+    },
+    {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-sebahodnotenie-zrelosti",
+      "title": "Sebahodnotenie zrelosti",
+      "heading": "9.5 Sebahodnotenie zrelosti",
+      "file": "chapters/09-05-sebahodnotenie-zrelosti.md"
+    },
+    {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-odkazy-a-dalsie-citanie",
+      "title": "Odkazy a ďalšie čítanie",
+      "heading": "9.6 Odkazy a ďalšie čítanie",
+      "file": "chapters/09-06-odkazy-a-dalsie-citanie.md"
+    },
+    {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-register",
+      "title": "Register",
+      "heading": "9.7 Register",
+      "file": "chapters/09-07-register.md"
+    }
+  ],
+  "chaptersByDecimal": {
+    "1.0": {
+      "part": 1,
+      "chapter": 0,
+      "decimal": "1.0",
+      "slug": "01-00-uvod-do-casti-1-zaklady-merania",
+      "title": "Úvod do časti 1: Základy merania",
+      "heading": "1.0 Úvod do časti 1: Základy merania",
+      "file": "chapters/01-00-uvod-do-casti-1-zaklady-merania.md"
+    },
+    "1.1": {
+      "part": 1,
+      "chapter": 1,
+      "decimal": "1.1",
+      "slug": "01-01-preco-merat-softverove-inzinierstvo",
+      "title": "Prečo merať softvérové inžinierstvo",
+      "heading": "1.1 Prečo merať softvérové inžinierstvo",
+      "file": "chapters/01-01-preco-merat-softverove-inzinierstvo.md"
+    },
+    "1.2": {
+      "part": 1,
+      "chapter": 2,
+      "decimal": "1.2",
+      "slug": "01-02-goodhartov-zakon-a-psychologia-metrik",
+      "title": "Goodhartov zákon a psychológia metrík",
+      "heading": "1.2 Goodhartov zákon a psychológia metrík",
+      "file": "chapters/01-02-goodhartov-zakon-a-psychologia-metrik.md"
+    },
+    "1.3": {
+      "part": 1,
+      "chapter": 3,
+      "decimal": "1.3",
+      "slug": "01-03-vysledky-pred-vystupmi-co-merat",
+      "title": "Výsledky pred výstupmi: výber toho, čo merať",
+      "heading": "1.3 Výsledky pred výstupmi: výber toho, čo merať",
+      "file": "chapters/01-03-vysledky-pred-vystupmi-co-merat.md"
+    },
+    "1.4": {
+      "part": 1,
+      "chapter": 4,
+      "decimal": "1.4",
+      "slug": "01-04-sprava-a-vlastnictvo-metrik",
+      "title": "Správa a vlastníctvo metrík",
+      "heading": "1.4 Správa a vlastníctvo metrík",
+      "file": "chapters/01-04-sprava-a-vlastnictvo-metrik.md"
+    },
+    "1.5": {
+      "part": 1,
+      "chapter": 5,
+      "decimal": "1.5",
+      "slug": "01-05-zdroje-udajov-a-instrumentacia",
+      "title": "Zdroje údajov a inštrumentácia",
+      "heading": "1.5 Zdroje údajov a inštrumentácia",
+      "file": "chapters/01-05-zdroje-udajov-a-instrumentacia.md"
+    },
+    "1.6": {
+      "part": 1,
+      "chapter": 6,
+      "decimal": "1.6",
+      "slug": "01-06-statisticka-gramotnost-pre-inzinierske-metriky",
+      "title": "Štatistická gramotnosť pre inžinierske metriky",
+      "heading": "1.6 Štatistická gramotnosť pre inžinierske metriky",
+      "file": "chapters/01-06-statisticka-gramotnost-pre-inzinierske-metriky.md"
+    },
+    "2.0": {
+      "part": 2,
+      "chapter": 0,
+      "decimal": "2.0",
+      "slug": "02-00-uvod-do-casti-2-metriky-toku",
+      "title": "Úvod do časti 2: Metriky toku",
+      "heading": "2.0 Úvod do časti 2: Metriky toku",
+      "file": "chapters/02-00-uvod-do-casti-2-metriky-toku.md"
+    },
+    "2.1": {
+      "part": 2,
+      "chapter": 1,
+      "decimal": "2.1",
+      "slug": "02-01-ramec-flow-framework",
+      "title": "Rámec Flow Framework",
+      "heading": "2.1 Rámec Flow Framework",
+      "file": "chapters/02-01-ramec-flow-framework.md"
+    },
+    "2.2": {
+      "part": 2,
+      "chapter": 2,
+      "decimal": "2.2",
+      "slug": "02-02-polozky-toku-funkcie-chyby-rizika-a-dlh",
+      "title": "Položky toku: funkcie, chyby, riziká a dlh",
+      "heading": "2.2 Položky toku: funkcie, chyby, riziká a dlh",
+      "file": "chapters/02-02-polozky-toku-funkcie-chyby-rizika-a-dlh.md"
+    },
+    "2.3": {
+      "part": 2,
+      "chapter": 3,
+      "decimal": "2.3",
+      "slug": "02-03-rychlost-toku-a-rozdelenie-toku",
+      "title": "Rýchlosť toku a rozdelenie toku",
+      "heading": "2.3 Rýchlosť toku a rozdelenie toku",
+      "file": "chapters/02-03-rychlost-toku-a-rozdelenie-toku.md"
+    },
+    "2.4": {
+      "part": 2,
+      "chapter": 4,
+      "decimal": "2.4",
+      "slug": "02-04-cas-toku-a-zatazenie-toku",
+      "title": "Čas toku a zaťaženie toku",
+      "heading": "2.4 Čas toku a zaťaženie toku",
+      "file": "chapters/02-04-cas-toku-a-zatazenie-toku.md"
+    },
+    "2.5": {
+      "part": 2,
+      "chapter": 5,
+      "decimal": "2.5",
+      "slug": "02-05-efektivita-toku-a-rozpracovana-praca",
+      "title": "Efektivita toku a rozpracovaná práca",
+      "heading": "2.5 Efektivita toku a rozpracovaná práca",
+      "file": "chapters/02-05-efektivita-toku-a-rozpracovana-praca.md"
+    },
+    "2.6": {
+      "part": 2,
+      "chapter": 6,
+      "decimal": "2.6",
+      "slug": "02-06-cycle-time-a-jeho-zlozky",
+      "title": "Cycle time a jeho zložky",
+      "heading": "2.6 Cycle time a jeho zložky",
+      "file": "chapters/02-06-cycle-time-a-jeho-zlozky.md"
+    },
+    "2.7": {
+      "part": 2,
+      "chapter": 7,
+      "decimal": "2.7",
+      "slug": "02-07-teoria-radov",
+      "title": "Teória radov",
+      "heading": "2.7 Teória radov",
+      "file": "chapters/02-07-teoria-radov.md"
+    },
+    "2.8": {
+      "part": 2,
+      "chapter": 8,
+      "decimal": "2.8",
+      "slug": "02-08-metriky-hodnotoveho-toku-podla-lean",
+      "title": "Metriky hodnotového toku podľa Lean",
+      "heading": "2.8 Metriky hodnotového toku podľa Lean",
+      "file": "chapters/02-08-metriky-hodnotoveho-toku-podla-lean.md"
+    },
+    "2.9": {
+      "part": 2,
+      "chapter": 9,
+      "decimal": "2.9",
+      "slug": "02-09-metriky-pull-requestov-a-revizie-kodu",
+      "title": "Metriky pull requestov a revízie kódu",
+      "heading": "2.9 Metriky pull requestov a revízie kódu",
+      "file": "chapters/02-09-metriky-pull-requestov-a-revizie-kodu.md"
+    },
+    "2.10": {
+      "part": 2,
+      "chapter": 10,
+      "decimal": "2.10",
+      "slug": "02-10-ramec-metrik-dora",
+      "title": "Rámec metrík DORA",
+      "heading": "2.10 Rámec metrík DORA",
+      "file": "chapters/02-10-ramec-metrik-dora.md"
+    },
+    "3.0": {
+      "part": 3,
+      "chapter": 0,
+      "decimal": "3.0",
+      "slug": "03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space",
+      "title": "Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+      "heading": "3.0 Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+      "file": "chapters/03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space.md"
+    },
+    "3.1": {
+      "part": 3,
+      "chapter": 1,
+      "decimal": "3.1",
+      "slug": "03-01-ramec-space",
+      "title": "Rámec SPACE",
+      "heading": "3.1 Rámec SPACE",
+      "file": "chapters/03-01-ramec-space.md"
+    },
+    "3.2": {
+      "part": 3,
+      "chapter": 2,
+      "decimal": "3.2",
+      "slug": "03-02-metriky-spokojnosti-a-pohody",
+      "title": "Metriky spokojnosti a pohody",
+      "heading": "3.2 Metriky spokojnosti a pohody",
+      "file": "chapters/03-02-metriky-spokojnosti-a-pohody.md"
+    },
+    "3.3": {
+      "part": 3,
+      "chapter": 3,
+      "decimal": "3.3",
+      "slug": "03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov",
+      "title": "Metriky výkonu a zástupné ukazovatele výsledkov",
+      "heading": "3.3 Metriky výkonu a zástupné ukazovatele výsledkov",
+      "file": "chapters/03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov.md"
+    },
+    "3.4": {
+      "part": 3,
+      "chapter": 4,
+      "decimal": "3.4",
+      "slug": "03-04-metriky-aktivity-a-ich-limity",
+      "title": "Metriky aktivity a ich limity",
+      "heading": "3.4 Metriky aktivity a ich limity",
+      "file": "chapters/03-04-metriky-aktivity-a-ich-limity.md"
+    },
+    "3.5": {
+      "part": 3,
+      "chapter": 5,
+      "decimal": "3.5",
+      "slug": "03-05-metriky-komunikacie-a-spoluprace",
+      "title": "Metriky komunikácie a spolupráce",
+      "heading": "3.5 Metriky komunikácie a spolupráce",
+      "file": "chapters/03-05-metriky-komunikacie-a-spoluprace.md"
+    },
+    "3.6": {
+      "part": 3,
+      "chapter": 6,
+      "decimal": "3.6",
+      "slug": "03-06-efektivita-a-tok-hlboka-praca-a-prerusenia",
+      "title": "Efektivita a tok: hlboká práca a prerušenia",
+      "heading": "3.6 Efektivita a tok: hlboká práca a prerušenia",
+      "file": "chapters/03-06-efektivita-a-tok-hlboka-praca-a-prerusenia.md"
+    },
+    "3.7": {
+      "part": 3,
+      "chapter": 7,
+      "decimal": "3.7",
+      "slug": "03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex",
+      "title": "Prieskumy skúsenosti vývojárov a metriky DevEx",
+      "heading": "3.7 Prieskumy skúsenosti vývojárov a metriky DevEx",
+      "file": "chapters/03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex.md"
+    },
+    "4.0": {
+      "part": 4,
+      "chapter": 0,
+      "decimal": "4.0",
+      "slug": "04-00-uvod-do-casti-4-metriky-kodu-a-kvality",
+      "title": "Úvod do časti 4: Metriky kódu a kvality",
+      "heading": "4.0 Úvod do časti 4: Metriky kódu a kvality",
+      "file": "chapters/04-00-uvod-do-casti-4-metriky-kodu-a-kvality.md"
+    },
+    "4.1": {
+      "part": 4,
+      "chapter": 1,
+      "decimal": "4.1",
+      "slug": "04-01-metriky-zlozitosti-kodu",
+      "title": "Metriky zložitosti kódu",
+      "heading": "4.1 Metriky zložitosti kódu",
+      "file": "chapters/04-01-metriky-zlozitosti-kodu.md"
+    },
+    "4.2": {
+      "part": 4,
+      "chapter": 2,
+      "decimal": "4.2",
+      "slug": "04-02-pokrytie-testmi-a-ucinnost-testov",
+      "title": "Pokrytie testmi a účinnosť testov",
+      "heading": "4.2 Pokrytie testmi a účinnosť testov",
+      "file": "chapters/04-02-pokrytie-testmi-a-ucinnost-testov.md"
+    },
+    "4.3": {
+      "part": 4,
+      "chapter": 3,
+      "decimal": "4.3",
+      "slug": "04-03-obrat-kodu-a-analyza-horucich-miest",
+      "title": "Obrat kódu a analýza horúcich miest",
+      "heading": "4.3 Obrat kódu a analýza horúcich miest",
+      "file": "chapters/04-03-obrat-kodu-a-analyza-horucich-miest.md"
+    },
+    "4.4": {
+      "part": 4,
+      "chapter": 4,
+      "decimal": "4.4",
+      "slug": "04-04-staticka-analyza-a-metriky-zapachov-kodu",
+      "title": "Statická analýza a metriky zápachov kódu",
+      "heading": "4.4 Statická analýza a metriky zápachov kódu",
+      "file": "chapters/04-04-staticka-analyza-a-metriky-zapachov-kodu.md"
+    },
+    "4.5": {
+      "part": 4,
+      "chapter": 5,
+      "decimal": "4.5",
+      "slug": "04-05-meranie-technickeho-dlhu",
+      "title": "Meranie technického dlhu",
+      "heading": "4.5 Meranie technického dlhu",
+      "file": "chapters/04-05-meranie-technickeho-dlhu.md"
+    },
+    "4.6": {
+      "part": 4,
+      "chapter": 6,
+      "decimal": "4.6",
+      "slug": "04-06-metriky-dokumentacie-a-znalosti",
+      "title": "Metriky dokumentácie a znalostí",
+      "heading": "4.6 Metriky dokumentácie a znalostí",
+      "file": "chapters/04-06-metriky-dokumentacie-a-znalosti.md"
+    },
+    "5.0": {
+      "part": 5,
+      "chapter": 0,
+      "decimal": "5.0",
+      "slug": "05-00-uvod-do-casti-5-produktove-a-obchodne-metriky",
+      "title": "Úvod do časti 5: Produktové a obchodné metriky",
+      "heading": "5.0 Úvod do časti 5: Produktové a obchodné metriky",
+      "file": "chapters/05-00-uvod-do-casti-5-produktove-a-obchodne-metriky.md"
+    },
+    "5.1": {
+      "part": 5,
+      "chapter": 1,
+      "decimal": "5.1",
+      "slug": "05-01-miera-uniknutych-chyb-a-kvalitove-uniky",
+      "title": "Miera uniknutých chýb a kvalitové úniky",
+      "heading": "5.1 Miera uniknutých chýb a kvalitové úniky",
+      "file": "chapters/05-01-miera-uniknutych-chyb-a-kvalitove-uniky.md"
+    },
+    "5.2": {
+      "part": 5,
+      "chapter": 2,
+      "decimal": "5.2",
+      "slug": "05-02-metriky-prijatia-a-pouzivania-funkcii",
+      "title": "Metriky prijatia a používania funkcií",
+      "heading": "5.2 Metriky prijatia a používania funkcií",
+      "file": "chapters/05-02-metriky-prijatia-a-pouzivania-funkcii.md"
+    },
+    "5.3": {
+      "part": 5,
+      "chapter": 3,
+      "decimal": "5.3",
+      "slug": "05-03-metriky-zakaznickych-a-obchodnych-vysledkov",
+      "title": "Metriky zákazníckych a obchodných výsledkov",
+      "heading": "5.3 Metriky zákazníckych a obchodných výsledkov",
+      "file": "chapters/05-03-metriky-zakaznickych-a-obchodnych-vysledkov.md"
+    },
+    "5.4": {
+      "part": 5,
+      "chapter": 4,
+      "decimal": "5.4",
+      "slug": "05-04-naklady-a-jednotkova-ekonomika-inzinierstva",
+      "title": "Náklady a jednotková ekonomika inžinierstva",
+      "heading": "5.4 Náklady a jednotková ekonomika inžinierstva",
+      "file": "chapters/05-04-naklady-a-jednotkova-ekonomika-inzinierstva.md"
+    },
+    "5.5": {
+      "part": 5,
+      "chapter": 5,
+      "decimal": "5.5",
+      "slug": "05-05-navratnost-investicii-do-inzinierskych-iniciativ",
+      "title": "Návratnosť investícií do inžinierskych iniciatív",
+      "heading": "5.5 Návratnosť investícií do inžinierskych iniciatív",
+      "file": "chapters/05-05-navratnost-investicii-do-inzinierskych-iniciativ.md"
+    },
+    "6.0": {
+      "part": 6,
+      "chapter": 0,
+      "decimal": "6.0",
+      "slug": "06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost",
+      "title": "Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+      "heading": "6.0 Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+      "file": "chapters/06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost.md"
+    },
+    "6.1": {
+      "part": 6,
+      "chapter": 1,
+      "decimal": "6.1",
+      "slug": "06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb",
+      "title": "Ukazovatele a ciele úrovne služby a rozpočty chýb",
+      "heading": "6.1 Ukazovatele a ciele úrovne služby a rozpočty chýb",
+      "file": "chapters/06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb.md"
+    },
+    "6.2": {
+      "part": 6,
+      "chapter": 2,
+      "decimal": "6.2",
+      "slug": "06-02-metriky-incidentov-detekcia-reakcia-a-obnova",
+      "title": "Metriky incidentov: detekcia, reakcia a obnova",
+      "heading": "6.2 Metriky incidentov: detekcia, reakcia a obnova",
+      "file": "chapters/06-02-metriky-incidentov-detekcia-reakcia-a-obnova.md"
+    },
+    "6.3": {
+      "part": 6,
+      "chapter": 3,
+      "decimal": "6.3",
+      "slug": "06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze",
+      "title": "Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+      "heading": "6.3 Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+      "file": "chapters/06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze.md"
+    },
+    "6.4": {
+      "part": 6,
+      "chapter": 4,
+      "decimal": "6.4",
+      "slug": "06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti",
+      "title": "Metriky riadenia bezpečnosti a zraniteľností",
+      "heading": "6.4 Metriky riadenia bezpečnosti a zraniteľností",
+      "file": "chapters/06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti.md"
+    },
+    "7.0": {
+      "part": 7,
+      "chapter": 0,
+      "decimal": "7.0",
+      "slug": "07-00-uvod-do-casti-7-metriky-vo-veku-ai",
+      "title": "Úvod do časti 7: Metriky vo veku AI",
+      "heading": "7.0 Úvod do časti 7: Metriky vo veku AI",
+      "file": "chapters/07-00-uvod-do-casti-7-metriky-vo-veku-ai.md"
+    },
+    "7.1": {
+      "part": 7,
+      "chapter": 1,
+      "decimal": "7.1",
+      "slug": "07-01-zmena-paradigmy-generativnej-ai",
+      "title": "Zmena paradigmy generatívnej AI",
+      "heading": "7.1 Zmena paradigmy generatívnej AI",
+      "file": "chapters/07-01-zmena-paradigmy-generativnej-ai.md"
+    },
+    "7.2": {
+      "part": 7,
+      "chapter": 2,
+      "decimal": "7.2",
+      "slug": "07-02-meranie-vyvoja-softveru-s-pomocou-ai",
+      "title": "Meranie vývoja softvéru s pomocou AI",
+      "heading": "7.2 Meranie vývoja softvéru s pomocou AI",
+      "file": "chapters/07-02-meranie-vyvoja-softveru-s-pomocou-ai.md"
+    },
+    "7.3": {
+      "part": 7,
+      "chapter": 3,
+      "decimal": "7.3",
+      "slug": "07-03-rizika-inflacie-metrik-a-zriedovania-kvality",
+      "title": "Riziká inflácie metrík a zrieďovania kvality",
+      "heading": "7.3 Riziká inflácie metrík a zrieďovania kvality",
+      "file": "chapters/07-03-rizika-inflacie-metrik-a-zriedovania-kvality.md"
+    },
+    "7.4": {
+      "part": 7,
+      "chapter": 4,
+      "decimal": "7.4",
+      "slug": "07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda",
+      "title": "Telemetria výsledkov ako nová vodiaca hviezda",
+      "heading": "7.4 Telemetria výsledkov ako nová vodiaca hviezda",
+      "file": "chapters/07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda.md"
+    },
+    "8.0": {
+      "part": 8,
+      "chapter": 0,
+      "decimal": "8.0",
+      "slug": "08-00-uvod-do-casti-8-budovanie-programu-metrik",
+      "title": "Úvod do časti 8: Budovanie programu metrík",
+      "heading": "8.0 Úvod do časti 8: Budovanie programu metrík",
+      "file": "chapters/08-00-uvod-do-casti-8-budovanie-programu-metrik.md"
+    },
+    "8.1": {
+      "part": 8,
+      "chapter": 1,
+      "decimal": "8.1",
+      "slug": "08-01-navrh-dashboardu-inzinierskych-metrik",
+      "title": "Návrh dashboardu inžinierskych metrík",
+      "heading": "8.1 Návrh dashboardu inžinierskych metrík",
+      "file": "chapters/08-01-navrh-dashboardu-inzinierskych-metrik.md"
+    },
+    "8.2": {
+      "part": 8,
+      "chapter": 2,
+      "decimal": "8.2",
+      "slug": "08-02-prehlad-nastrojov-postavit-verzus-kupit",
+      "title": "Prehľad nástrojov: postaviť verzus kúpiť",
+      "heading": "8.2 Prehľad nástrojov: postaviť verzus kúpiť",
+      "file": "chapters/08-02-prehlad-nastrojov-postavit-verzus-kupit.md"
+    },
+    "8.3": {
+      "part": 8,
+      "chapter": 3,
+      "decimal": "8.3",
+      "slug": "08-03-zavadzanie-metrik-bez-sirenia-strachu",
+      "title": "Zavádzanie metrík bez šírenia strachu",
+      "heading": "8.3 Zavádzanie metrík bez šírenia strachu",
+      "file": "chapters/08-03-zavadzanie-metrik-bez-sirenia-strachu.md"
+    },
+    "8.4": {
+      "part": 8,
+      "chapter": 4,
+      "decimal": "8.4",
+      "slug": "08-04-model-zrelosti-programov-inzinierskych-metrik",
+      "title": "Model zrelosti programov inžinierskych metrík",
+      "heading": "8.4 Model zrelosti programov inžinierskych metrík",
+      "file": "chapters/08-04-model-zrelosti-programov-inzinierskych-metrik.md"
+    },
+    "8.5": {
+      "part": 8,
+      "chapter": 5,
+      "decimal": "8.5",
+      "slug": "08-05-postupna-mapa-zavadzania",
+      "title": "Postupná mapa zavádzania",
+      "heading": "8.5 Postupná mapa zavádzania",
+      "file": "chapters/08-05-postupna-mapa-zavadzania.md"
+    },
+    "9.0": {
+      "part": 9,
+      "chapter": 0,
+      "decimal": "9.0",
+      "slug": "09-00-prilohy",
+      "title": "Prílohy",
+      "heading": "9.0 Prílohy",
+      "file": "chapters/09-00-prilohy.md"
+    },
+    "9.1": {
+      "part": 9,
+      "chapter": 1,
+      "decimal": "9.1",
+      "slug": "09-01-slovnik-pojmov",
+      "title": "Slovník pojmov",
+      "heading": "9.1 Slovník pojmov",
+      "file": "chapters/09-01-slovnik-pojmov.md"
+    },
+    "9.2": {
+      "part": 9,
+      "chapter": 2,
+      "decimal": "9.2",
+      "slug": "09-02-prehlad-definicii-a-vzorcov-metrik",
+      "title": "Prehľad definícií a vzorcov metrík",
+      "heading": "9.2 Prehľad definícií a vzorcov metrík",
+      "file": "chapters/09-02-prehlad-definicii-a-vzorcov-metrik.md"
+    },
+    "9.3": {
+      "part": 9,
+      "chapter": 3,
+      "decimal": "9.3",
+      "slug": "09-03-kontrolne-zoznamy",
+      "title": "Kontrolné zoznamy",
+      "heading": "9.3 Kontrolné zoznamy",
+      "file": "chapters/09-03-kontrolne-zoznamy.md"
+    },
+    "9.4": {
+      "part": 9,
+      "chapter": 4,
+      "decimal": "9.4",
+      "slug": "09-04-sablony",
+      "title": "Šablóny",
+      "heading": "9.4 Šablóny",
+      "file": "chapters/09-04-sablony.md"
+    },
+    "9.5": {
+      "part": 9,
+      "chapter": 5,
+      "decimal": "9.5",
+      "slug": "09-05-sebahodnotenie-zrelosti",
+      "title": "Sebahodnotenie zrelosti",
+      "heading": "9.5 Sebahodnotenie zrelosti",
+      "file": "chapters/09-05-sebahodnotenie-zrelosti.md"
+    },
+    "9.6": {
+      "part": 9,
+      "chapter": 6,
+      "decimal": "9.6",
+      "slug": "09-06-odkazy-a-dalsie-citanie",
+      "title": "Odkazy a ďalšie čítanie",
+      "heading": "9.6 Odkazy a ďalšie čítanie",
+      "file": "chapters/09-06-odkazy-a-dalsie-citanie.md"
+    },
+    "9.7": {
+      "part": 9,
+      "chapter": 7,
+      "decimal": "9.7",
+      "slug": "09-07-register",
+      "title": "Register",
+      "heading": "9.7 Register",
+      "file": "chapters/09-07-register.md"
+    }
+  },
+  "order": [
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.0",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "5.0",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.0",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "8.0",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "9.0",
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7"
+  ],
+  "frontMatter": [
+    {
+      "slug": "introduction",
+      "title": "Úvod",
+      "file": "front-matter/introduction.md"
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "Obsah",
+      "file": "front-matter/table-of-contents.md"
+    },
+    {
+      "slug": "what-are-software-engineering-metrics",
+      "title": "Čo sú metriky softvérového inžinierstva?",
+      "file": "front-matter/what-are-software-engineering-metrics.md"
+    }
+  ],
+  "examples": [
+    {
+      "slug": "dashboard-spec-example",
+      "title": "Príklad: špecifikácia dashboardu pre metriky dodávania",
+      "file": "examples/dashboard-spec-example.md"
+    },
+    {
+      "slug": "metrics-charter-example",
+      "title": "Príklad: charta metrík pre tím platobnej platformy",
+      "file": "examples/metrics-charter-example.md"
+    }
+  ],
+  "contributing": [
+    {
+      "slug": "authoring",
+      "title": "Písanie: tvorba a úprava tém",
+      "file": "contributing/authoring.md"
+    },
+    {
+      "slug": "chapter-template",
+      "title": "Šablóna témy (spoločná)",
+      "file": "contributing/chapter-template.md"
+    },
+    {
+      "slug": "navigation",
+      "title": "Navigácia: ako fungujú generované súbory",
+      "file": "contributing/navigation.md"
+    },
+    {
+      "slug": "part-index",
+      "title": "Register častí (spoločná pomôcka)",
+      "file": "contributing/part-index.md"
+    },
+    {
+      "slug": "style-rules",
+      "title": "Pravidlá štýlu (spoločné, vynútiteľné)",
+      "file": "contributing/style-rules.md"
+    },
+    {
+      "slug": "testing",
+      "title": "Testovanie: overovacia sada",
+      "file": "contributing/testing.md"
+    }
+  ],
+  "project": [
+    {
+      "slug": "changelog",
+      "title": "Zoznam zmien",
+      "file": "project/changelog.md"
+    }
+  ],
+  "totals": {
+    "parts": 9,
+    "chapters": 63
+  }
+}

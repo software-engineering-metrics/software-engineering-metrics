@@ -7,6 +7,7 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Changed
 
+- Added the Slovak locales `sk-sk` (Slovakia) and `sk-001`: all 63 topics, front matter, examples, contributing and project pages, served on the site. The translation is an AI-generated draft that has not had human review.
 - Added the Nigerian Pidgin locales `pcm-ng` and `pcm-001` (all five sections, home page and table of contents).
 - Added the Punjabi (Gurmukhi) locale `pa-001`: 63 topics, locale peer IDs, front matter, examples, contributing and project sections, served at `/pa-001/`. An AI-generated draft, not yet reviewed by a human.
 - Added Maltese (`mt-mt`) and an identical copy (`mt-001`) as complete translated locales, both wired into the site and served.

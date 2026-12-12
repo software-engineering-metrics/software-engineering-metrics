@@ -31246,6 +31246,650 @@
      "url": "https://software-engineering-metrics.github.io/pcm-001/chapters/09-07-index/"
     }
    ]
+  },
+  {
+   "code": "sk-sk",
+   "label": "Slovenčina (Slovensko)",
+   "home": "https://software-engineering-metrics.github.io/sk-sk/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Úvod do časti 1: Základy merania",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-00-uvod-do-casti-1-zaklady-merania/"
+    },
+    {
+     "number": "1.1",
+     "title": "Prečo merať softvérové inžinierstvo",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-01-preco-merat-softverove-inzinierstvo/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhartov zákon a psychológia metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-02-goodhartov-zakon-a-psychologia-metrik/"
+    },
+    {
+     "number": "1.3",
+     "title": "Výsledky pred výstupmi: výber toho, čo merať",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-03-vysledky-pred-vystupmi-co-merat/"
+    },
+    {
+     "number": "1.4",
+     "title": "Správa a vlastníctvo metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-04-sprava-a-vlastnictvo-metrik/"
+    },
+    {
+     "number": "1.5",
+     "title": "Zdroje údajov a inštrumentácia",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-05-zdroje-udajov-a-instrumentacia/"
+    },
+    {
+     "number": "1.6",
+     "title": "Štatistická gramotnosť pre inžinierske metriky",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/01-06-statisticka-gramotnost-pre-inzinierske-metriky/"
+    },
+    {
+     "number": "2.0",
+     "title": "Úvod do časti 2: Metriky toku",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-00-uvod-do-casti-2-metriky-toku/"
+    },
+    {
+     "number": "2.1",
+     "title": "Rámec Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-01-ramec-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Položky toku: funkcie, chyby, riziká a dlh",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-02-polozky-toku-funkcie-chyby-rizika-a-dlh/"
+    },
+    {
+     "number": "2.3",
+     "title": "Rýchlosť toku a rozdelenie toku",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-03-rychlost-toku-a-rozdelenie-toku/"
+    },
+    {
+     "number": "2.4",
+     "title": "Čas toku a zaťaženie toku",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-04-cas-toku-a-zatazenie-toku/"
+    },
+    {
+     "number": "2.5",
+     "title": "Efektivita toku a rozpracovaná práca",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-05-efektivita-toku-a-rozpracovana-praca/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time a jeho zložky",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-06-cycle-time-a-jeho-zlozky/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teória radov",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-07-teoria-radov/"
+    },
+    {
+     "number": "2.8",
+     "title": "Metriky hodnotového toku podľa Lean",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-08-metriky-hodnotoveho-toku-podla-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metriky pull requestov a revízie kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-09-metriky-pull-requestov-a-revizie-kodu/"
+    },
+    {
+     "number": "2.10",
+     "title": "Rámec metrík DORA",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/02-10-ramec-metrik-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Rámec SPACE",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-01-ramec-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metriky spokojnosti a pohody",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-02-metriky-spokojnosti-a-pohody/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metriky výkonu a zástupné ukazovatele výsledkov",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metriky aktivity a ich limity",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-04-metriky-aktivity-a-ich-limity/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metriky komunikácie a spolupráce",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-05-metriky-komunikacie-a-spoluprace/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektivita a tok: hlboká práca a prerušenia",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-06-efektivita-a-tok-hlboka-praca-a-prerusenia/"
+    },
+    {
+     "number": "3.7",
+     "title": "Prieskumy skúsenosti vývojárov a metriky DevEx",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Úvod do časti 4: Metriky kódu a kvality",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-00-uvod-do-casti-4-metriky-kodu-a-kvality/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metriky zložitosti kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-01-metriky-zlozitosti-kodu/"
+    },
+    {
+     "number": "4.2",
+     "title": "Pokrytie testmi a účinnosť testov",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-02-pokrytie-testmi-a-ucinnost-testov/"
+    },
+    {
+     "number": "4.3",
+     "title": "Obrat kódu a analýza horúcich miest",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-03-obrat-kodu-a-analyza-horucich-miest/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statická analýza a metriky zápachov kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-04-staticka-analyza-a-metriky-zapachov-kodu/"
+    },
+    {
+     "number": "4.5",
+     "title": "Meranie technického dlhu",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-05-meranie-technickeho-dlhu/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metriky dokumentácie a znalostí",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/04-06-metriky-dokumentacie-a-znalosti/"
+    },
+    {
+     "number": "5.0",
+     "title": "Úvod do časti 5: Produktové a obchodné metriky",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-00-uvod-do-casti-5-produktove-a-obchodne-metriky/"
+    },
+    {
+     "number": "5.1",
+     "title": "Miera uniknutých chýb a kvalitové úniky",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-01-miera-uniknutych-chyb-a-kvalitove-uniky/"
+    },
+    {
+     "number": "5.2",
+     "title": "Metriky prijatia a používania funkcií",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-02-metriky-prijatia-a-pouzivania-funkcii/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metriky zákazníckych a obchodných výsledkov",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-03-metriky-zakaznickych-a-obchodnych-vysledkov/"
+    },
+    {
+     "number": "5.4",
+     "title": "Náklady a jednotková ekonomika inžinierstva",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-04-naklady-a-jednotkova-ekonomika-inzinierstva/"
+    },
+    {
+     "number": "5.5",
+     "title": "Návratnosť investícií do inžinierskych iniciatív",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/05-05-navratnost-investicii-do-inzinierskych-iniciativ/"
+    },
+    {
+     "number": "6.0",
+     "title": "Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost/"
+    },
+    {
+     "number": "6.1",
+     "title": "Ukazovatele a ciele úrovne služby a rozpočty chýb",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metriky incidentov: detekcia, reakcia a obnova",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/06-02-metriky-incidentov-detekcia-reakcia-a-obnova/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metriky riadenia bezpečnosti a zraniteľností",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti/"
+    },
+    {
+     "number": "7.0",
+     "title": "Úvod do časti 7: Metriky vo veku AI",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/07-00-uvod-do-casti-7-metriky-vo-veku-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Zmena paradigmy generatívnej AI",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/07-01-zmena-paradigmy-generativnej-ai/"
+    },
+    {
+     "number": "7.2",
+     "title": "Meranie vývoja softvéru s pomocou AI",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/07-02-meranie-vyvoja-softveru-s-pomocou-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Riziká inflácie metrík a zrieďovania kvality",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/07-03-rizika-inflacie-metrik-a-zriedovania-kvality/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetria výsledkov ako nová vodiaca hviezda",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda/"
+    },
+    {
+     "number": "8.0",
+     "title": "Úvod do časti 8: Budovanie programu metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-00-uvod-do-casti-8-budovanie-programu-metrik/"
+    },
+    {
+     "number": "8.1",
+     "title": "Návrh dashboardu inžinierskych metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-01-navrh-dashboardu-inzinierskych-metrik/"
+    },
+    {
+     "number": "8.2",
+     "title": "Prehľad nástrojov: postaviť verzus kúpiť",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-02-prehlad-nastrojov-postavit-verzus-kupit/"
+    },
+    {
+     "number": "8.3",
+     "title": "Zavádzanie metrík bez šírenia strachu",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-03-zavadzanie-metrik-bez-sirenia-strachu/"
+    },
+    {
+     "number": "8.4",
+     "title": "Model zrelosti programov inžinierskych metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-04-model-zrelosti-programov-inzinierskych-metrik/"
+    },
+    {
+     "number": "8.5",
+     "title": "Postupná mapa zavádzania",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/08-05-postupna-mapa-zavadzania/"
+    },
+    {
+     "number": "9.0",
+     "title": "Prílohy",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-00-prilohy/"
+    },
+    {
+     "number": "9.1",
+     "title": "Slovník pojmov",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-01-slovnik-pojmov/"
+    },
+    {
+     "number": "9.2",
+     "title": "Prehľad definícií a vzorcov metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-02-prehlad-definicii-a-vzorcov-metrik/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolné zoznamy",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-03-kontrolne-zoznamy/"
+    },
+    {
+     "number": "9.4",
+     "title": "Šablóny",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-04-sablony/"
+    },
+    {
+     "number": "9.5",
+     "title": "Sebahodnotenie zrelosti",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-05-sebahodnotenie-zrelosti/"
+    },
+    {
+     "number": "9.6",
+     "title": "Odkazy a ďalšie čítanie",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-06-odkazy-a-dalsie-citanie/"
+    },
+    {
+     "number": "9.7",
+     "title": "Register",
+     "url": "https://software-engineering-metrics.github.io/sk-sk/chapters/09-07-register/"
+    }
+   ]
+  },
+  {
+   "code": "sk-001",
+   "label": "Slovenčina",
+   "home": "https://software-engineering-metrics.github.io/sk-001/",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Úvod do časti 1: Základy merania",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-00-uvod-do-casti-1-zaklady-merania/"
+    },
+    {
+     "number": "1.1",
+     "title": "Prečo merať softvérové inžinierstvo",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-01-preco-merat-softverove-inzinierstvo/"
+    },
+    {
+     "number": "1.2",
+     "title": "Goodhartov zákon a psychológia metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-02-goodhartov-zakon-a-psychologia-metrik/"
+    },
+    {
+     "number": "1.3",
+     "title": "Výsledky pred výstupmi: výber toho, čo merať",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-03-vysledky-pred-vystupmi-co-merat/"
+    },
+    {
+     "number": "1.4",
+     "title": "Správa a vlastníctvo metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-04-sprava-a-vlastnictvo-metrik/"
+    },
+    {
+     "number": "1.5",
+     "title": "Zdroje údajov a inštrumentácia",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-05-zdroje-udajov-a-instrumentacia/"
+    },
+    {
+     "number": "1.6",
+     "title": "Štatistická gramotnosť pre inžinierske metriky",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/01-06-statisticka-gramotnost-pre-inzinierske-metriky/"
+    },
+    {
+     "number": "2.0",
+     "title": "Úvod do časti 2: Metriky toku",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-00-uvod-do-casti-2-metriky-toku/"
+    },
+    {
+     "number": "2.1",
+     "title": "Rámec Flow Framework",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-01-ramec-flow-framework/"
+    },
+    {
+     "number": "2.2",
+     "title": "Položky toku: funkcie, chyby, riziká a dlh",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-02-polozky-toku-funkcie-chyby-rizika-a-dlh/"
+    },
+    {
+     "number": "2.3",
+     "title": "Rýchlosť toku a rozdelenie toku",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-03-rychlost-toku-a-rozdelenie-toku/"
+    },
+    {
+     "number": "2.4",
+     "title": "Čas toku a zaťaženie toku",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-04-cas-toku-a-zatazenie-toku/"
+    },
+    {
+     "number": "2.5",
+     "title": "Efektivita toku a rozpracovaná práca",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-05-efektivita-toku-a-rozpracovana-praca/"
+    },
+    {
+     "number": "2.6",
+     "title": "Cycle time a jeho zložky",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-06-cycle-time-a-jeho-zlozky/"
+    },
+    {
+     "number": "2.7",
+     "title": "Teória radov",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-07-teoria-radov/"
+    },
+    {
+     "number": "2.8",
+     "title": "Metriky hodnotového toku podľa Lean",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-08-metriky-hodnotoveho-toku-podla-lean/"
+    },
+    {
+     "number": "2.9",
+     "title": "Metriky pull requestov a revízie kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-09-metriky-pull-requestov-a-revizie-kodu/"
+    },
+    {
+     "number": "2.10",
+     "title": "Rámec metrík DORA",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/02-10-ramec-metrik-dora/"
+    },
+    {
+     "number": "3.0",
+     "title": "Úvod do časti 3: Skúsenosť vývojárov a rámec SPACE",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-00-uvod-do-casti-3-skusenost-vyvojarov-a-ramec-space/"
+    },
+    {
+     "number": "3.1",
+     "title": "Rámec SPACE",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-01-ramec-space/"
+    },
+    {
+     "number": "3.2",
+     "title": "Metriky spokojnosti a pohody",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-02-metriky-spokojnosti-a-pohody/"
+    },
+    {
+     "number": "3.3",
+     "title": "Metriky výkonu a zástupné ukazovatele výsledkov",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-03-metriky-vykonu-a-zastupne-ukazovatele-vysledkov/"
+    },
+    {
+     "number": "3.4",
+     "title": "Metriky aktivity a ich limity",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-04-metriky-aktivity-a-ich-limity/"
+    },
+    {
+     "number": "3.5",
+     "title": "Metriky komunikácie a spolupráce",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-05-metriky-komunikacie-a-spoluprace/"
+    },
+    {
+     "number": "3.6",
+     "title": "Efektivita a tok: hlboká práca a prerušenia",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-06-efektivita-a-tok-hlboka-praca-a-prerusenia/"
+    },
+    {
+     "number": "3.7",
+     "title": "Prieskumy skúsenosti vývojárov a metriky DevEx",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/03-07-prieskumy-skusenosti-vyvojarov-a-metriky-devex/"
+    },
+    {
+     "number": "4.0",
+     "title": "Úvod do časti 4: Metriky kódu a kvality",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-00-uvod-do-casti-4-metriky-kodu-a-kvality/"
+    },
+    {
+     "number": "4.1",
+     "title": "Metriky zložitosti kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-01-metriky-zlozitosti-kodu/"
+    },
+    {
+     "number": "4.2",
+     "title": "Pokrytie testmi a účinnosť testov",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-02-pokrytie-testmi-a-ucinnost-testov/"
+    },
+    {
+     "number": "4.3",
+     "title": "Obrat kódu a analýza horúcich miest",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-03-obrat-kodu-a-analyza-horucich-miest/"
+    },
+    {
+     "number": "4.4",
+     "title": "Statická analýza a metriky zápachov kódu",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-04-staticka-analyza-a-metriky-zapachov-kodu/"
+    },
+    {
+     "number": "4.5",
+     "title": "Meranie technického dlhu",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-05-meranie-technickeho-dlhu/"
+    },
+    {
+     "number": "4.6",
+     "title": "Metriky dokumentácie a znalostí",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/04-06-metriky-dokumentacie-a-znalosti/"
+    },
+    {
+     "number": "5.0",
+     "title": "Úvod do časti 5: Produktové a obchodné metriky",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-00-uvod-do-casti-5-produktove-a-obchodne-metriky/"
+    },
+    {
+     "number": "5.1",
+     "title": "Miera uniknutých chýb a kvalitové úniky",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-01-miera-uniknutych-chyb-a-kvalitove-uniky/"
+    },
+    {
+     "number": "5.2",
+     "title": "Metriky prijatia a používania funkcií",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-02-metriky-prijatia-a-pouzivania-funkcii/"
+    },
+    {
+     "number": "5.3",
+     "title": "Metriky zákazníckych a obchodných výsledkov",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-03-metriky-zakaznickych-a-obchodnych-vysledkov/"
+    },
+    {
+     "number": "5.4",
+     "title": "Náklady a jednotková ekonomika inžinierstva",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-04-naklady-a-jednotkova-ekonomika-inzinierstva/"
+    },
+    {
+     "number": "5.5",
+     "title": "Návratnosť investícií do inžinierskych iniciatív",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/05-05-navratnost-investicii-do-inzinierskych-iniciativ/"
+    },
+    {
+     "number": "6.0",
+     "title": "Úvod do časti 6: Metriky spoľahlivosti, prevádzky a bezpečnosti",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/06-00-uvod-do-casti-6-spolahlivost-prevadzka-a-bezpecnost/"
+    },
+    {
+     "number": "6.1",
+     "title": "Ukazovatele a ciele úrovne služby a rozpočty chýb",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/06-01-ukazovatele-a-ciele-urovne-sluzby-a-rozpocty-chyb/"
+    },
+    {
+     "number": "6.2",
+     "title": "Metriky incidentov: detekcia, reakcia a obnova",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/06-02-metriky-incidentov-detekcia-reakcia-a-obnova/"
+    },
+    {
+     "number": "6.3",
+     "title": "Metriky pohotovosti, kapacity a prevádzkovej záťaže",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/06-03-metriky-pohotovosti-kapacity-a-prevadzkovej-zataze/"
+    },
+    {
+     "number": "6.4",
+     "title": "Metriky riadenia bezpečnosti a zraniteľností",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/06-04-metriky-riadenia-bezpecnosti-a-zranitelnosti/"
+    },
+    {
+     "number": "7.0",
+     "title": "Úvod do časti 7: Metriky vo veku AI",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/07-00-uvod-do-casti-7-metriky-vo-veku-ai/"
+    },
+    {
+     "number": "7.1",
+     "title": "Zmena paradigmy generatívnej AI",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/07-01-zmena-paradigmy-generativnej-ai/"
+    },
+    {
+     "number": "7.2",
+     "title": "Meranie vývoja softvéru s pomocou AI",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/07-02-meranie-vyvoja-softveru-s-pomocou-ai/"
+    },
+    {
+     "number": "7.3",
+     "title": "Riziká inflácie metrík a zrieďovania kvality",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/07-03-rizika-inflacie-metrik-a-zriedovania-kvality/"
+    },
+    {
+     "number": "7.4",
+     "title": "Telemetria výsledkov ako nová vodiaca hviezda",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/07-04-telemetria-vysledkov-ako-nova-vodiaca-hviezda/"
+    },
+    {
+     "number": "8.0",
+     "title": "Úvod do časti 8: Budovanie programu metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-00-uvod-do-casti-8-budovanie-programu-metrik/"
+    },
+    {
+     "number": "8.1",
+     "title": "Návrh dashboardu inžinierskych metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-01-navrh-dashboardu-inzinierskych-metrik/"
+    },
+    {
+     "number": "8.2",
+     "title": "Prehľad nástrojov: postaviť verzus kúpiť",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-02-prehlad-nastrojov-postavit-verzus-kupit/"
+    },
+    {
+     "number": "8.3",
+     "title": "Zavádzanie metrík bez šírenia strachu",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-03-zavadzanie-metrik-bez-sirenia-strachu/"
+    },
+    {
+     "number": "8.4",
+     "title": "Model zrelosti programov inžinierskych metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-04-model-zrelosti-programov-inzinierskych-metrik/"
+    },
+    {
+     "number": "8.5",
+     "title": "Postupná mapa zavádzania",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/08-05-postupna-mapa-zavadzania/"
+    },
+    {
+     "number": "9.0",
+     "title": "Prílohy",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-00-prilohy/"
+    },
+    {
+     "number": "9.1",
+     "title": "Slovník pojmov",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-01-slovnik-pojmov/"
+    },
+    {
+     "number": "9.2",
+     "title": "Prehľad definícií a vzorcov metrík",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-02-prehlad-definicii-a-vzorcov-metrik/"
+    },
+    {
+     "number": "9.3",
+     "title": "Kontrolné zoznamy",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-03-kontrolne-zoznamy/"
+    },
+    {
+     "number": "9.4",
+     "title": "Šablóny",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-04-sablony/"
+    },
+    {
+     "number": "9.5",
+     "title": "Sebahodnotenie zrelosti",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-05-sebahodnotenie-zrelosti/"
+    },
+    {
+     "number": "9.6",
+     "title": "Odkazy a ďalšie čítanie",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-06-odkazy-a-dalsie-citanie/"
+    },
+    {
+     "number": "9.7",
+     "title": "Register",
+     "url": "https://software-engineering-metrics.github.io/sk-001/chapters/09-07-register/"
+    }
+   ]
   }
  ]
 }

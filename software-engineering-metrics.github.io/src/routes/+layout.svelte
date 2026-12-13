@@ -6,7 +6,6 @@
   // The picker menus' option lists are left empty while prerendering: written
   // into every page they bloat the build past GitHub Pages' 1 GB limit.
   import { browser } from '$app/env';
-  import Sidebar from '#lib/Sidebar.svelte';
   import { LOCALE_CODES, LOCALE_LABELS, DEFAULT_LOCALE, localePrefix } from '#lib/locales.js';
   import { ui } from '#lib/i18n.js';
 
@@ -64,9 +63,6 @@
   ]);
 
   let pathname = $derived(page.url.pathname);
-  let pathAfterLocale = $derived(prefix && pathname.startsWith(prefix) ? pathname.slice(prefix.length) || '/' : pathname);
-  let showSidebar = $derived(pathAfterLocale.startsWith('/chapters/') || pathAfterLocale.startsWith('/front-matter/'));
-  let currentSlug = $derived(showSidebar ? (pathAfterLocale.split('/').filter(Boolean).pop() ?? null) : null);
 
   /** @param {string} href */
   function isCurrent(href) {
@@ -118,10 +114,7 @@
   </div>
 </header>
 
-<main id="main" class="site-main" class:has-sidebar={showSidebar}>
-  {#if showSidebar}
-    <Sidebar {currentSlug} />
-  {/if}
+<main id="main" class="site-main">
   <div class="site-content">
     <SearchGate {children} />
   </div>

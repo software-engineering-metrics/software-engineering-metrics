@@ -76,11 +76,11 @@ they never need to be committed stale — though they are committed, since
   entries for it).
 - `src/routes/table-of-contents/` : the full contents page with client-side
   filtering.
-- `src/lib/Sidebar.svelte`, `Breadcrumb.svelte`, `ChapterPager.svelte` : the
+- `src/lib/Breadcrumb.svelte`, `ChapterPager.svelte` : the
   book chrome. The header's theme/locale/text-size/share picker bar is
   `@lilydesignsystem/svelte-picker-bar`, wired up directly in
   `+layout.svelte` (see `AGENTS.md`).
-- `src/lib/i18n.js` : UI chrome strings (nav, sidebar, pager, picker bar,
+- `src/lib/i18n.js` : UI chrome strings (nav, pager, picker bar,
   footer), looked up per locale via `ui(locale)`.
 - `static/assets/themes/{light,dark}.css` : Lily's real light and dark
   themes, synced verbatim from the pinned `@lilydesignsystem/themes@0.1.0`

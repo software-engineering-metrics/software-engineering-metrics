@@ -1,5 +1,5 @@
 // UI chrome strings (not page content): header/footer/nav labels, aria
-// labels, and the sidebar/pager/picker microcopy that appears identically on
+// labels, and the pager/picker microcopy that appears identically on
 // every page regardless of what chapter is open. Page content itself (the
 // home page's hero and body copy, chapter text) is not here; it is
 // mdsvex-compiled Markdown per locale, so it is translated by translating
@@ -31,11 +31,6 @@ const en = {
     help: 'Help',
     github: 'GitHub',
     ariaLabel: 'Main'
-  },
-  sidebar: {
-    ariaLabel: 'Topics',
-    filterPlaceholder: 'Filter topics…',
-    filterAriaLabel: 'Filter topics'
   },
   chapterPager: {
     ariaLabel: 'Topic navigation'

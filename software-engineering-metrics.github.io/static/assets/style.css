@@ -2,7 +2,7 @@
  *
  * Built on the Lily Design System class-hook conventions
  * (see https://lilydesignsystem.com/) plus book-specific additions for
- * the sidebar, breadcrumbs, and chapter pager.
+ * breadcrumbs, and chapter pager.
  *
  * assets/themes/{light,dark}.css are the two real theme stylesheets from
  * the pinned @lilydesignsystem/themes package (synced verbatim by
@@ -39,7 +39,6 @@
   --lily-tint: color-mix(in oklab, var(--color-primary) 12%, var(--color-base-100));
   --lily-content-max: 78rem;
   --lily-prose-max: 42rem;
-  --lily-sidebar-width: 18rem;
 }
 
 /* @lilydesignsystem/svelte-text-size-picker's seven-step scale
@@ -399,13 +398,6 @@ kbd {
   padding: 3rem 1.5rem;
 }
 
-.site-main.has-sidebar {
-  display: grid;
-  grid-template-columns: var(--lily-sidebar-width) minmax(0, 1fr);
-  gap: 3rem;
-  align-items: start;
-}
-
 .prose { max-width: var(--lily-prose-max); }
 .prose ul, .prose ol { padding-left: 1.5rem; }
 .prose li { margin-bottom: 0.25rem; }
@@ -641,75 +633,6 @@ details.faq-item p { margin-top: 0.75rem; }
 .callout-warning { background: color-mix(in oklab, var(--color-warning) 12%, var(--color-base-100)); border-left-color: var(--color-warning); }
 .callout-success { background: color-mix(in oklab, var(--color-success) 12%, var(--color-base-100)); border-left-color: var(--color-success); }
 
-/* ---------------------------------------------------------------------- */
-/* Book-specific: sidebar navigation                                      */
-/* ---------------------------------------------------------------------- */
-
-.sidebar {
-  position: sticky;
-  top: 5.5rem;
-  max-height: calc(100vh - 7rem);
-  overflow-y: auto;
-  font-size: 0.9rem;
-  padding-right: 0.5rem;
-}
-.sidebar-search {
-  display: block;
-  width: 100%;
-  font: inherit;
-  font-size: 0.9rem;
-  padding: 0.5rem 0.75rem;
-  border: 2px solid var(--lily-border-strong);
-  border-radius: var(--lily-radius-md);
-  margin-bottom: 1rem;
-  background: var(--lily-surface-alt);
-}
-.sidebar-search:focus { outline: none; border-color: var(--color-primary); }
-
-.sidebar-part {
-  border: none;
-  margin-bottom: 0.25rem;
-}
-.sidebar-part summary {
-  cursor: pointer;
-  list-style: none;
-  font-weight: 700;
-  padding: 0.4rem 0.5rem;
-  border-radius: var(--lily-radius-md);
-  color: var(--lily-text);
-}
-.sidebar-part summary::-webkit-details-marker { display: none; }
-.sidebar-part summary:hover { background: var(--lily-border); }
-.sidebar-part summary .part-number {
-  display: inline-block;
-  min-width: 1.5rem;
-  color: var(--color-primary);
-}
-
-.sidebar-chapter-list {
-  list-style: none;
-  margin: 0.15rem 0 0.75rem;
-  padding: 0 0 0 0.5rem;
-  border-left: 2px solid var(--lily-border);
-}
-.sidebar-chapter-list li { margin: 0; }
-.sidebar-chapter-list a {
-  display: block;
-  padding: 0.3rem 0.6rem;
-  border-radius: var(--lily-radius-md);
-  color: var(--lily-text-muted);
-  text-decoration: none;
-  line-height: 1.35;
-}
-.sidebar-chapter-list a:hover { background: var(--lily-border); color: var(--lily-text); }
-.sidebar-chapter-list a[aria-current="page"] {
-  background: var(--lily-tint);
-  color: var(--color-primary);
-  font-weight: 600;
-}
-.sidebar-chapter-list .decimal { color: var(--lily-text-subtle); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
-.sidebar-part[data-current="true"] summary { color: var(--color-primary); }
-
 /* Book-specific: breadcrumb, chapter meta, pager */
 
 .breadcrumb {
@@ -801,19 +724,6 @@ details.faq-item p { margin-top: 0.75rem; }
 .toc-chapter-list[hidden] { display: none; }
 
 /* Responsive helpers */
-
-@media (max-width: 900px) {
-  .site-main.has-sidebar {
-    grid-template-columns: 1fr;
-  }
-  .sidebar {
-    position: static;
-    max-height: none;
-    border-bottom: 1px solid var(--lily-border);
-    padding-bottom: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-}
 
 @media (max-width: 640px) {
   .site-nav { width: 100%; justify-content: flex-start; }

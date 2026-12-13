@@ -81,7 +81,7 @@ A tensão central é **simplicidade versus rigor**. As médias e as comparaçõe
 
 ## Argumento de negócio: motivações, ROI, e TCO
 
-O retorno da literacia estatística é o desvio evitado: uma organização que atribui corretamente uma melhoria, ou reconhece corretamente o ruído como ruído, gasta o seu próximo investimento onde realmente vai ajudar em vez de perseguir um efeito fantasma. O exemplo retalhista acima é típico: uma empresa que acreditava que a sua política de revisão sozinha impulsionou uma melhoria de 25% poderia subinvestir noutros contribuintes reais, ou exagerar o valor da política de uma forma que induz em erro decisões futuras.
+O retorno da literacia estatística é o desvio evitado: uma organização que atribui corretamente uma melhoria, ou reconhece corretamente o ruído como ruído, gasta o seu próximo investimento onde realmente vai ajudar em vez de perseguir um efeito fantasma. O exemplo acima é típico: uma empresa que acreditava que a sua política de revisão sozinha impulsionou uma melhoria de 25% poderia subinvestir noutros contribuintes reais, ou exagerar o valor da política de uma forma que induz em erro decisões futuras.
 
 O custo total do rigor estatístico é maioritariamente uma mudança de hábito em vez de novas ferramentas: escolher uma mediana em vez de uma média, verificar um tamanho de amostra antes de reagir, traçar uma linha de base mais longa antes de declarar vitória. Estes hábitos custam pouco a adotar e previnem o custo muito maior e mais difícil de detetar de decisões tomadas com base em conclusões confiantes e erradas.
 

@@ -241,8 +241,7 @@ mwy amddiffynadwy, i'r system newydd yn benodol.
 Camgyfeirio a osgowyd yw'r enillion ar lythrennedd ystadegol: mae
 sefydliad sy'n priodoli gwelliant yn gywir, neu'n cydnabod sŵn fel sŵn yn
 gywir, yn treulio ei fuddsoddiad nesaf ble bydd mewn gwirionedd yn
-helpu yn hytrach na erlid effaith rithiol. Mae'r enghraifft fanwerthu
-uchod yn nodweddiadol: gallai cwmni a gredai fod ei bolisi adolygu ei
+helpu yn hytrach na erlid effaith rithiol. Mae'r enghraifft uchod yn nodweddiadol: gallai cwmni a gredai fod ei bolisi adolygu ei
 hun wedi gyrru gwelliant o 25% dan-fuddsoddi mewn cyfranwyr gwirioneddol
 eraill, neu orddweud gwerth y polisi mewn ffordd sy'n camarwain
 penderfyniadau'r dyfodol.

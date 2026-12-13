@@ -219,7 +219,7 @@ skromnejšie, ale lepšie obhájiteľné zlepšenie.
 Návratom štatistickej gramotnosti je predídené nesprávne nasmerovanie:
 organizácia, ktorá zlepšenie správne pripíše alebo šum správne rozpozná ako
 šum, investuje ďalšie prostriedky tam, kde skutočne pomôžu, namiesto naháňania
-fantómového efektu. Maloobchodný príklad vyššie je typický: firma, ktorá
+fantómového efektu. Príklad uvedený vyššie je typický: firma, ktorá
 verila, že samotná politika revízie priniesla 25-percentné zlepšenie, by mohla
 podinvestovať iné skutočné faktory alebo nadhodnotiť hodnotu politiky tak, že
 to zavádza budúce rozhodnutia.

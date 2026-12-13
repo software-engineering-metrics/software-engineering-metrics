@@ -81,7 +81,7 @@ D'zentral Spannung ass **Einfachheet versus Rigueur**. Duerchschnëtter an eenze
 
 ## Businesscase: Motivatiounen, ROI an TCO
 
-De Retour vu statistescher Kompetenz ass vermidde Feelrichtung: eng Organisatioun, déi eng Verbesserung korrekt zouschreift, oder Rausch korrekt als Rausch erkennt, gëtt hir nächst Investitioun do aus, wou se wierklech hëlleft, amplaz engem Phantomeffekt nozejoen. D'Retail-Beispill hei driwwer ass typesch: eng Firma, déi geglaubt huet, hir Review-Policy eleng hätt eng Verbesserung vun 25% gedriwwen, kéint an aner reell Beiträger ënnerinvestéieren, oder de Wäert vun der Policy op eng Aart iwwerschätzen, déi zukünfteg Entscheedungen irreféiert.
+De Retour vu statistescher Kompetenz ass vermidde Feelrichtung: eng Organisatioun, déi eng Verbesserung korrekt zouschreift, oder Rausch korrekt als Rausch erkennt, gëtt hir nächst Investitioun do aus, wou se wierklech hëlleft, amplaz engem Phantomeffekt nozejoen. D'Beispill hei driwwer ass typesch: eng Firma, déi geglaubt huet, hir Review-Policy eleng hätt eng Verbesserung vun 25% gedriwwen, kéint an aner reell Beiträger ënnerinvestéieren, oder de Wäert vun der Policy op eng Aart iwwerschätzen, déi zukünfteg Entscheedungen irreféiert.
 
 D'Gesamtbesëtzkäschte (TCO) vun der statistescher Rigueur sinn meeschtens eng Verréckelung vun der Gewunnecht amplaz nei Tooling: e Median virun engem Duerchschnëtt wielen, eng Stichprouwegréisst kontrolléieren, ier een reagéiert, eng méi laang Baseline plotten, ier een de Sieg erkläert. Dës Gewunnechte kaschten wéineg, fir se unzehuelen, a verhënneren déi vill gréisser, méi schwéier z'entdeckend Käschte vun Entscheedungen, déi op selbstséiere, falschen Konklusioune gemaach ginn.
 

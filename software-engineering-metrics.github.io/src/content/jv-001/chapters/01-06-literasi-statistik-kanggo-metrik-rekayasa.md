@@ -81,7 +81,7 @@ Ketegangan utama yaiku **kasederhanan versus ketat**. Rata-rata lan perbandhinga
 
 ## Dasar bisnis: motivasi, ROI, lan TCO
 
-Bali saka literasi statistik yaiku ngindhari salah arah: organisasi sing bener ngatributake paningkatan, utawa bener ngenali gangguan minangka gangguan, ngentekake investasi sabanjure ing ngendi bener-bener mbantu tinimbang ngoyak efek hantu. Conto ritel ing ndhuwur iku khas: perusahaan sing percaya kebijakan review piyambak nyopir paningkatan 25% bisa kurang investasi ing kontributor nyata liyane, utawa ngluwihi nilai kebijakan kanthi cara sing nyasarake keputusan mbesuk.
+Bali saka literasi statistik yaiku ngindhari salah arah: organisasi sing bener ngatributake paningkatan, utawa bener ngenali gangguan minangka gangguan, ngentekake investasi sabanjure ing ngendi bener-bener mbantu tinimbang ngoyak efek hantu. Conto ing ndhuwur iku khas: perusahaan sing percaya kebijakan review piyambak nyopir paningkatan 25% bisa kurang investasi ing kontributor nyata liyane, utawa ngluwihi nilai kebijakan kanthi cara sing nyasarake keputusan mbesuk.
 
 Total biaya ketat statistik umume owah kebiasaan tinimbang piranti anyar: milih median tinimbang rata-rata, mriksa ukuran sampel sadurunge nanggapi, ngplot garis dasar sing luwih dawa sadurunge ngumumake kemenangan. Kebiasaan iki regane sithik kanggo diadopsi lan nyegah biaya sing luwih gedhe lan luwih angel dideteksi saka keputusan sing digawe ing kesimpulan yakin nanging salah.
 

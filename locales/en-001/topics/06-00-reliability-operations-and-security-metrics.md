@@ -61,8 +61,7 @@ rather than proactively.
 This part connects directly back to Part 2: DORA's change failure rate and
 failed deployment recovery time (both covered in topic 2.10) are,
 respectively, a leading indicator for and an instance of this part's
-incident metrics. It
-also connects forward to Part 8, where the dashboard and program-maturity
+incident metrics. It also connects forward to Part 8, where the dashboard and program-maturity
 guidance draws heavily on this part's error-budget model as a worked example
 of turning an abstract goal (reliability, security) into a concrete, trackable,
 non-absolute target that a team can actually manage day to day.

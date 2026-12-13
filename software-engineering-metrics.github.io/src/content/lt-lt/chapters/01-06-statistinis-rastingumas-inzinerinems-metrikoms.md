@@ -81,7 +81,7 @@ Pagrindinė įtampa yra **paprastumas prieš griežtumą**. Vidurkius ir pavieni
 
 ## Verslo pagrindimas: motyvacija, ROI ir TCO
 
-Grąža už statistinį raštingumą yra išvengtas klaidingas nukreipimas: organizacija, teisingai priskirianti pagerėjimą arba teisingai atpažįstanti triukšmą kaip triukšmą, išleidžia savo kitą investiciją ten, kur ji iš tikrųjų padės, o ne vejasi fantominį efektą. Aukščiau pateiktas mažmeninės prekybos pavyzdys yra tipiškas: bendrovė, tikėjusi, kad vien jos peržiūros politika lėmė 25 % pagerėjimą, galėjo nepakankamai investuoti į kitus tikrus prisidedančius veiksnius arba pervertinti politikos vertę taip, kad suklaidintų būsimus sprendimus.
+Grąža už statistinį raštingumą yra išvengtas klaidingas nukreipimas: organizacija, teisingai priskirianti pagerėjimą arba teisingai atpažįstanti triukšmą kaip triukšmą, išleidžia savo kitą investiciją ten, kur ji iš tikrųjų padės, o ne vejasi fantominį efektą. Aukščiau pateiktas pavyzdys yra tipiškas: bendrovė, tikėjusi, kad vien jos peržiūros politika lėmė 25 % pagerėjimą, galėjo nepakankamai investuoti į kitus tikrus prisidedančius veiksnius arba pervertinti politikos vertę taip, kad suklaidintų būsimus sprendimus.
 
 Statistinio griežtumo bendra kaina daugiausia yra įpročio pasikeitimas, o ne nauji įrankiai: rinktis medianą, o ne vidurkį, patikrinti imties dydį prieš reaguojant, nubraižyti ilgesnę bazinę liniją prieš skelbiant pergalę. Šiuos įpročius pigu priimti, ir jie užkerta kelią daug didesnei, sunkiau aptinkamai sprendimų, priimtų remiantis užtikrintomis, klaidingomis išvadomis, kainai.
 

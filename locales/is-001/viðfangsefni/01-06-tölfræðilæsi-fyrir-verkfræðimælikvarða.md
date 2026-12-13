@@ -81,7 +81,7 @@ Aðalspennan er **einfaldleiki á móti strangleika**. Meðaltöl og stakir fyri
 
 ## Viðskiptarök: hvatar, ávöxtun fjárfestingar og heildareignarkostnaður
 
-Ávöxtun tölfræðilæsis er forðuð misbeining: skipulagsheild sem eignar framför rétt, eða þekkir hávaða sem hávaða, ver næstu fjárfestingu þar sem hún hjálpar í raun frekar en að elta draugaáhrif. Smásöludæmið hér að ofan er dæmigert: fyrirtæki sem trúði að yfirferðarstefna ein hefði knúið 25% framför gæti vanfjárfest í öðrum raunverulegum framlagsþáttum, eða oftalið virði stefnunnar á þann hátt sem villir framtíðarákvarðanir.
+Ávöxtun tölfræðilæsis er forðuð misbeining: skipulagsheild sem eignar framför rétt, eða þekkir hávaða sem hávaða, ver næstu fjárfestingu þar sem hún hjálpar í raun frekar en að elta draugaáhrif. Dæmið hér að ofan er dæmigert: fyrirtæki sem trúði að yfirferðarstefna ein hefði knúið 25% framför gæti vanfjárfest í öðrum raunverulegum framlagsþáttum, eða oftalið virði stefnunnar á þann hátt sem villir framtíðarákvarðanir.
 
 Heildarkostnaður tölfræðilegs strangleika er aðallega venjubreyting frekar en ný tól: að velja miðgildi fram yfir meðaltal, athuga úrtaksstærð áður en brugðist er við, teikna lengra grunngildi áður en sigri er lýst yfir. Þessar venjur kosta lítið að taka upp og koma í veg fyrir langtum stærri, erfiðari-að-greina kostnað ákvarðana teknar á sjálfsöruggum, röngum ályktunum.
 

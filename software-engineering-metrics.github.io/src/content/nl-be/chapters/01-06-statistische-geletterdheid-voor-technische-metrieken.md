@@ -81,7 +81,7 @@ De centrale spanning is **eenvoud versus rigor**. Gemiddelden en enkele voor-en-
 
 ## Zakelijke onderbouwing: motivatie, ROI en TCO
 
-Het rendement van statistische geletterdheid is vermeden misleiding: een organisatie die een verbetering correct toeschrijft, of ruis correct erkent als ruis, besteedt zijn volgende investering waar het daadwerkelijk zal helpen in plaats van een fantoomeffect te jagen. Het detailhandelsvoorbeeld hierboven is typisch: een bedrijf dat geloofde dat zijn reviewbeleid alleen een verbetering van 25% dreef, zou kunnen onderinvesteren in andere echte bijdragers, of de waarde van het beleid overdrijven op een manier die toekomstige beslissingen misleidt.
+Het rendement van statistische geletterdheid is vermeden misleiding: een organisatie die een verbetering correct toeschrijft, of ruis correct erkent als ruis, besteedt zijn volgende investering waar het daadwerkelijk zal helpen in plaats van een fantoomeffect te jagen. Het voorbeeld hierboven is typisch: een bedrijf dat geloofde dat zijn reviewbeleid alleen een verbetering van 25% dreef, zou kunnen onderinvesteren in andere echte bijdragers, of de waarde van het beleid overdrijven op een manier die toekomstige beslissingen misleidt.
 
 De totale kost van statistische rigor is vooral een verschuiving in gewoonte in plaats van nieuwe tooling: een mediaan kiezen boven een gemiddelde, een steekproefgrootte controleren voordat je reageert, een langere baseline plotten voordat je overwinning verklaart. Deze gewoontes kosten weinig om aan te nemen en voorkomen de veel grotere, moeilijker-te-detecteren kost van beslissingen gemaakt op zelfverzekerde, verkeerde conclusies.
 

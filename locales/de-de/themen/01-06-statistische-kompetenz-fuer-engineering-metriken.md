@@ -81,7 +81,7 @@ Die zentrale Spannung ist **Einfachheit gegen Strenge**. Durchschnitte und einze
 
 ## Business Case: Motivation, ROI und TCO
 
-Die Rendite statistischer Kompetenz ist vermiedene Fehlleitung: Eine Organisation, die eine Verbesserung korrekt zuschreibt oder Rauschen korrekt als Rauschen erkennt, investiert ihre nächste Investition dort, wo sie tatsächlich hilft, statt einem Phantomeffekt hinterherzujagen. Das Einzelhandelsbeispiel oben ist typisch: Ein Unternehmen, das glaubte, seine Review-Richtlinie allein habe eine Verbesserung von 25 % bewirkt, investiert womöglich zu wenig in andere echte Beitragende oder überschätzt den Wert der Richtlinie auf eine Weise, die künftige Entscheidungen irreführt.
+Die Rendite statistischer Kompetenz ist vermiedene Fehlleitung: Eine Organisation, die eine Verbesserung korrekt zuschreibt oder Rauschen korrekt als Rauschen erkennt, investiert ihre nächste Investition dort, wo sie tatsächlich hilft, statt einem Phantomeffekt hinterherzujagen. Das Beispiel oben ist typisch: Ein Unternehmen, das glaubte, seine Review-Richtlinie allein habe eine Verbesserung von 25 % bewirkt, investiert womöglich zu wenig in andere echte Beitragende oder überschätzt den Wert der Richtlinie auf eine Weise, die künftige Entscheidungen irreführt.
 
 Die Gesamtkosten statistischer Strenge sind größtenteils eine Gewohnheitsänderung, kein neues Tooling: einen Median statt eines Durchschnitts wählen, eine Stichprobengröße prüfen, bevor reagiert wird, eine längere Baseline plotten, bevor ein Erfolg erklärt wird. Diese Gewohnheiten kosten wenig in der Einführung und verhindern die weit größeren, schwerer zu erkennenden Kosten von Entscheidungen, die auf selbstsicheren, falschen Schlussfolgerungen beruhen.
 

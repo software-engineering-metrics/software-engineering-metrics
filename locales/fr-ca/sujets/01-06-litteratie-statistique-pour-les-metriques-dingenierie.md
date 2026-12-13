@@ -81,7 +81,7 @@ La tension centrale est **simplicité contre rigueur**. Les moyennes et les simp
 
 ## Argumentaire économique : motivations, ROI et TCO
 
-Le retour de la littératie statistique est la mauvaise direction évitée : une organisation qui attribue correctement une amélioration, ou reconnaît correctement le bruit comme du bruit, dépense son prochain investissement là où il aidera réellement plutôt que de poursuivre un effet fantôme. L'exemple de la vente au détail ci-dessus est typique : une entreprise qui croyait que sa seule politique de revue avait conduit une amélioration de 25 % pourrait sous-investir dans d'autres contributeurs réels, ou surestimer la valeur de la politique d'une manière qui induit en erreur les décisions futures.
+Le retour de la littératie statistique est la mauvaise direction évitée : une organisation qui attribue correctement une amélioration, ou reconnaît correctement le bruit comme du bruit, dépense son prochain investissement là où il aidera réellement plutôt que de poursuivre un effet fantôme. L'exemple ci-dessus est typique : une entreprise qui croyait que sa seule politique de revue avait conduit une amélioration de 25 % pourrait sous-investir dans d'autres contributeurs réels, ou surestimer la valeur de la politique d'une manière qui induit en erreur les décisions futures.
 
 Le coût total de la rigueur statistique est principalement un changement d'habitude plutôt qu'un nouvel outillage : choisir une médiane plutôt qu'une moyenne, vérifier une taille d'échantillon avant de réagir, tracer une référence plus longue avant de déclarer victoire. Ces habitudes coûtent peu à adopter et préviennent le coût bien plus grand et difficile à détecter de décisions prises sur des conclusions confiantes et fausses.
 

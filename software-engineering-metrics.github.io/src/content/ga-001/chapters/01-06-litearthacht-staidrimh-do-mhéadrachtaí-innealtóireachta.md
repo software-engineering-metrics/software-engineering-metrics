@@ -81,7 +81,7 @@ Is í an phríomhtheannas **simplíocht in aghaidh déine**. Is fusa meáin agus
 
 ## Cás gnó: spreagadh, ROI, agus TCO
 
-Is é an toradh ar litearthacht staidrimh míthreorú a sheachaint: eagraíocht a chuireann feabhas i leith na cúise cirte, nó a aithníonn callán mar challán, caitheann sí a céad infheistíocht eile san áit a gcuideoidh sí i ndáiríre seachas a bheith ag tóraíocht éifeachta taibhsí. Is tipiciúil an sampla miondíola thuas: cuideachta a chreid gur thiomáin a beartas athbhreithnithe amháin feabhas 25% d'fhéadfadh sí tearc-infheistiú i rannchuiditheoirí fíora eile, nó luach an bheartais a mhóradh ar bhealach a chuireann cinntí amach anseo amú.
+Is é an toradh ar litearthacht staidrimh míthreorú a sheachaint: eagraíocht a chuireann feabhas i leith na cúise cirte, nó a aithníonn callán mar challán, caitheann sí a céad infheistíocht eile san áit a gcuideoidh sí i ndáiríre seachas a bheith ag tóraíocht éifeachta taibhsí. Is tipiciúil an sampla thuas: cuideachta a chreid gur thiomáin a beartas athbhreithnithe amháin feabhas 25% d'fhéadfadh sí tearc-infheistiú i rannchuiditheoirí fíora eile, nó luach an bheartais a mhóradh ar bhealach a chuireann cinntí amach anseo amú.
 
 Is athrú nóis den chuid is mó é costas iomlán na déine staidrimh seachas uirlisiú nua: airmheán a roghnú thar mheán, méid sampla a sheiceáil sula bhfrithghníomhaíonn tú, bunlíne níos faide a bhreacadh sula ndearbhaíonn tú bua. Is beag a chosnaíonn na nósanna seo a ghlacadh agus coscann siad an costas i bhfad níos mó, níos deacra a bhrath, ar chinntí a rinneadh ar chonclúidí muiníneacha, míchearta.
 

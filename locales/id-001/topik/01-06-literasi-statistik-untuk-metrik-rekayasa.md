@@ -243,7 +243,7 @@ khusus.
 Imbal hasil dari literasi statistik adalah salah arah yang terhindarkan:
 organisasi yang mengatribusikan perbaikan dengan benar, atau mengenali derau
 sebagai derau dengan benar, membelanjakan investasi berikutnya di tempat yang
-akan benar-benar membantu alih-alih mengejar efek semu. Contoh ritel di atas
+akan benar-benar membantu alih-alih mengejar efek semu. Contoh di atas
 khas: perusahaan yang yakin kebijakan tinjauannya saja yang mendorong
 perbaikan 25% bisa kurang berinvestasi pada kontributor nyata lainnya, atau
 melebih-lebihkan nilai kebijakan itu dengan cara yang menyesatkan keputusan

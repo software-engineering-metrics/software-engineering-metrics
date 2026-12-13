@@ -225,7 +225,7 @@ defensible, improvement to the new system specifically.
 The return on statistical literacy is avoided misdirection: an organisation
 that correctly attributes an improvement, or correctly recognises noise as
 noise, spends its next investment where it will actually help rather than
-chasing a phantom effect. The retail example above is typical: a company
+chasing a phantom effect. The example above is typical: a company
 that believed its review policy alone drove a 25% improvement might
 underinvest in other real contributors, or overstate the policy's value in a
 way that misleads future decisions.

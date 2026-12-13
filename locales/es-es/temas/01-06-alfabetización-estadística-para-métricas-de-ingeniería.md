@@ -253,8 +253,7 @@ modesta, pero más defendible, específicamente al nuevo sistema.
 El retorno de la alfabetización estadística es el desvío de esfuerzo que se
 evita: una organización que atribuye correctamente una mejora, o reconoce
 correctamente el ruido como ruido, gasta su próxima inversión donde
-realmente ayudará en lugar de perseguir un efecto fantasma. El ejemplo
-minorista de arriba es típico: una empresa que creyó que su política de
+realmente ayudará en lugar de perseguir un efecto fantasma. El ejemplo de arriba es típico: una empresa que creyó que su política de
 revisión por sí sola impulsó una mejora del 25% podría subinvertir en otros
 factores reales, o exagerar el valor de la política de una forma que
 distorsiona decisiones futuras.

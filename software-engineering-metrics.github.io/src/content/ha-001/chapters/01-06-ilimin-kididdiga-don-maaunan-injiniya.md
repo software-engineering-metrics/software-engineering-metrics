@@ -180,7 +180,7 @@ shekaru da yawa ya jingina gyaran da ya fi matsakaici, amma mafi karewa, ga sabo
 
 Ribar ilimin ƙididdiga ita ce karkatar hanya da aka kauce: ƙungiyar da ta jingina gyara daidai, ko ta gane
 hayaniya a matsayin hayaniya, tana kashe jarinta na gaba inda zai taimaka gaske maimakon bin tasirin
-fatalwa. Misalin kantuna na sama na yau da kullum ne: kamfanin da ya gaskata manufar bitarsa kaɗai ta haifar
+fatalwa. Misalin da ke sama na yau da kullum ne: kamfanin da ya gaskata manufar bitarsa kaɗai ta haifar
 da gyaran kashi 25% zai iya rage jari a sauran masu ba da gudummawa na gaske, ko ya zuguiguta darajar
 manufar ta yadda zai ɓatar da shawarwarin gaba.
 

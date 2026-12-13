@@ -186,8 +186,8 @@ engineering capacity.
 **Enterprise.** A financial technology company's engineering leadership
 noticed a persistent gap between commit activity and the team's ability to
 ship genuinely complex features on schedule. Calendar analysis found the
-median engineer had fewer than three hours of uninterrupted two-hour blocks
-available per week, fragmented across a schedule of recurring status
+median engineer had less than three hours a week in uninterrupted blocks of
+two hours or more, fragmented across a schedule of recurring status
 meetings, many of which had been added incrementally over two years with no
 single decision to add that much total meeting load. The company
 instituted two mandatory, organization-wide meeting-free afternoons per

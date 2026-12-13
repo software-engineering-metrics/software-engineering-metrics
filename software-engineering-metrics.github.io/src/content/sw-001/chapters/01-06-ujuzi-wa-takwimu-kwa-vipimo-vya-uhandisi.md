@@ -81,7 +81,7 @@ Mvutano wa kati ni **urahisi dhidi ya ukali**. Wastani na ulinganisho mmoja wa k
 
 ## Kesi ya biashara: sababu, ROI, na TCO
 
-Faida ya ujuzi wa takwimu ni kuelekezwa vibaya kulikoepukwa: shirika linalogawa kwa usahihi uboreshaji, au kutambua kwa usahihi kelele kama kelele, linatumia uwekezaji wake unaofuata mahali litakapokusaidia kweli badala ya kukimbiza athari ya kufikirika. Mfano wa rejareja hapo juu ni wa kawaida: kampuni iliyoamini sera yake ya mapitio pekee iliendesha uboreshaji wa asilimia 25 inaweza kuwekeza pungufu katika wachangiaji wengine halisi, au kukuza thamani ya sera kwa njia inayopotosha maamuzi ya baadaye.
+Faida ya ujuzi wa takwimu ni kuelekezwa vibaya kulikoepukwa: shirika linalogawa kwa usahihi uboreshaji, au kutambua kwa usahihi kelele kama kelele, linatumia uwekezaji wake unaofuata mahali litakapokusaidia kweli badala ya kukimbiza athari ya kufikirika. Mfano ulio hapo juu ni wa kawaida: kampuni iliyoamini sera yake ya mapitio pekee iliendesha uboreshaji wa asilimia 25 inaweza kuwekeza pungufu katika wachangiaji wengine halisi, au kukuza thamani ya sera kwa njia inayopotosha maamuzi ya baadaye.
 
 Jumla ya gharama ya ukali wa kitakwimu kwa kiasi kikubwa ni mabadiliko ya tabia badala ya zana mpya: kuchagua wastani wa kati badala ya wastani, kukagua ukubwa wa sampuli kabla ya kuitikia, kuchora msingi mrefu zaidi kabla ya kutangaza ushindi. Tabia hizi zinagharimu kidogo kupokea na kuzuia gharama kubwa zaidi, ngumu zaidi kugundua ya maamuzi yaliyofanywa kwa hitimisho la ujasiri, lisilo sahihi.
 

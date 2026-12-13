@@ -210,7 +210,7 @@ more defendable, improvement to di new system specifically.
 Di return for statistics literacy na misdirection wey you avoid: organization
 wey attribute improvement correctly, or recognize noise as noise correctly,
 spend im next investment where e go really help instead of to chase phantom
-effect. Di retail eksampol above dey typical: company wey believe say im review
+effect. Di eksampol above dey typical: company wey believe say im review
 policy alone drive 25% improvement fit under-invest for oda real contributor,
 or over-state di policy value in way wey mislead future decision.
 

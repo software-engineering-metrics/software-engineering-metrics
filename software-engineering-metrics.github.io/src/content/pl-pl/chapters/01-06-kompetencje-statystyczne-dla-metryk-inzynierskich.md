@@ -228,7 +228,7 @@ obrony poprawę.
 Zwrotem z kompetencji statystycznych jest uniknięte błądzenie: organizacja,
 która poprawnie przypisuje poprawę albo poprawnie rozpoznaje szum jako szum,
 wydaje następną inwestycję tam, gdzie faktycznie pomoże, zamiast gonić
-fantomowy efekt. Powyższy przykład z handlu detalicznego jest typowy: firma,
+fantomowy efekt. Powyższy przykład jest typowy: firma,
 która wierzyła, że sama polityka przeglądu napędziła 25% poprawę, mogłaby
 niedoinwestować inne realne czynniki albo zawyżyć wartość polityki w sposób
 wprowadzający w błąd przy przyszłych decyzjach.

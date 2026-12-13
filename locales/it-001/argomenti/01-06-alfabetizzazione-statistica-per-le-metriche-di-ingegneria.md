@@ -240,7 +240,7 @@ difendibile.
 Il ritorno dell'alfabetizzazione statistica è la cattiva direzione evitata: un'organizzazione
 che attribuisce correttamente un miglioramento, o riconosce correttamente il
 rumore come rumore, spende il proprio prossimo investimento dove aiuterà davvero
-anziché inseguire un effetto fantasma. L'esempio del commercio qui sopra è
+anziché inseguire un effetto fantasma. L'esempio qui sopra è
 tipico: un'azienda convinta che la sola policy di revisione avesse prodotto un
 miglioramento del 25% potrebbe sottoinvestire in altri contributi reali, o
 sopravvalutare il valore della policy in un modo che fuorvia le decisioni

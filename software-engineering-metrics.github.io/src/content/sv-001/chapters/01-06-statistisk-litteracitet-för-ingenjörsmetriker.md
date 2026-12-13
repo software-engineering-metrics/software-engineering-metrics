@@ -81,7 +81,7 @@ Den centrala spänningen är **enkelhet kontra rigör**. Genomsnitt och enskilda
 
 ## Verksamhetsnytta: motiv, ROI och TCO
 
-Avkastningen på statistisk litteracitet är undviken felriktning: en organisation som korrekt tillskriver en förbättring, eller korrekt erkänner brus som brus, spenderar sin nästa investering där den faktiskt hjälper snarare än att jaga en fantomeffekt. Detaljhandelsexemplet ovan är typiskt: ett företag som trodde att dess granskningspolicy ensam drev en 25-procentig förbättring kan underinvestera i andra verkliga bidragsgivare, eller överskatta policyns värde på ett sätt som vilseleder framtida beslut.
+Avkastningen på statistisk litteracitet är undviken felriktning: en organisation som korrekt tillskriver en förbättring, eller korrekt erkänner brus som brus, spenderar sin nästa investering där den faktiskt hjälper snarare än att jaga en fantomeffekt. Exemplet ovan är typiskt: ett företag som trodde att dess granskningspolicy ensam drev en 25-procentig förbättring kan underinvestera i andra verkliga bidragsgivare, eller överskatta policyns värde på ett sätt som vilseleder framtida beslut.
 
 Den totala kostnaden för statistisk rigör är mestadels ett skifte i vana snarare än nytt verktyg: att välja en median framför ett genomsnitt, kontrollera en urvalsstorlek innan man reagerar, plotta en längre baslinje innan man förklarar seger. De här vanorna kostar lite att anta och förhindrar den mycket större, svårare-att-upptäcka kostnaden för beslut fattade på självsäkra, felaktiga slutsatser.
 

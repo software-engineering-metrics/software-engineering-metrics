@@ -81,7 +81,7 @@ Galvenā spriedze ir **vienkāršība pret stingrību**. Vidējos un atsevišķu
 
 ## Biznesa pamatojums: motivācija, ROI un TCO
 
-Statistiskās pratības atdeve ir novērsta maldināšana: organizācija, kas pareizi attiecina uzlabojumu vai pareizi atpazīst troksni kā troksni, savu nākamo ieguldījumu iegulda tur, kur tas patiešām palīdzēs, nevis dzenoties pēc fantoma efekta. Mazumtirdzniecības piemērs iepriekš ir tipisks: uzņēmums, kas uzskatīja, ka tā pārskatīšanas politika vien radīja 25% uzlabojumu, varētu nepietiekami ieguldīt citos reālos veicinātājos vai pārvērtēt politikas vērtību tādā veidā, kas maldina turpmākos lēmumus.
+Statistiskās pratības atdeve ir novērsta maldināšana: organizācija, kas pareizi attiecina uzlabojumu vai pareizi atpazīst troksni kā troksni, savu nākamo ieguldījumu iegulda tur, kur tas patiešām palīdzēs, nevis dzenoties pēc fantoma efekta. Iepriekš minētais piemērs ir tipisks: uzņēmums, kas uzskatīja, ka tā pārskatīšanas politika vien radīja 25% uzlabojumu, varētu nepietiekami ieguldīt citos reālos veicinātājos vai pārvērtēt politikas vērtību tādā veidā, kas maldina turpmākos lēmumus.
 
 Statistiskās stingrības kopējās izmaksas galvenokārt ir ieraduma maiņa, nevis jauni rīki: izvēlēties mediānu nevis vidējo, pārbaudīt izlases lielumu pirms reaģēt, attēlot ilgāku bāzlīniju pirms uzvaras paziņošanas. Šie ieradumi maksā maz, lai tos pieņemtu, un novērš daudz lielākās, grūtāk pamanāmās izmaksas lēmumiem, kas pieņemti uz pārliecinošiem, nepareiziem secinājumiem.
 

@@ -92,6 +92,26 @@ TERMS = ["DORA","SPACE","Goodhart's law","deployment frequency","lead time for c
  "State of DevOps","control chart","percentile","median","outlier"]
 
 
+# Every topic carries the same template sections and cites the same books, so
+# for these terms a match there does not show that the topic covers them.
+SKIP_SECTION = {
+    "TCO": "Business case",
+    "total cost of ownership": "Business case",
+    "ROI": "Business case",
+    "return on investment": "Business case",
+    "maturity model": "Maturity model",
+    "Lean": "References and further reading",
+    "Accelerate": "References and further reading",
+}
+CASE_SENSITIVE_TERMS = {"Lean", "Accelerate"}
+
+
+def without_section(text, heading):
+    if heading is None:
+        return text
+    return re.sub(r'(?ms)^## ' + re.escape(heading) + r'.*?(?=^## |\Z)', '', text)
+
+
 def localize_for(locale, text):
     if locale == REFERENCE_LOCALE:
         return text
@@ -194,8 +214,10 @@ each part). See also the [Introduction](introduction.md).
     idxchap = [f for f in files if dec(f)[1] >= 1 and dec(f)[0] <= 8]
     entries = {}
     for term in TERMS:
-        pat = re.compile(r'(?i)(?<![A-Za-z])' + re.escape(term) + r'(?![A-Za-z])')
-        hits = [f"{dec(f)[0]}.{dec(f)[1]}" for f in idxchap if pat.search(read(f))]
+        flags = 0 if term in CASE_SENSITIVE_TERMS else re.I
+        pat = re.compile(r'(?<![A-Za-z])' + re.escape(term) + r'(?![A-Za-z])', flags)
+        hits = [f"{dec(f)[0]}.{dec(f)[1]}" for f in idxchap
+                if pat.search(without_section(read(f), SKIP_SECTION.get(term)))]
         if hits: entries[term] = hits
     out = ["# 9.7 Index", "", "A subject index of key concepts and the topics that cover them.",
            "Terms are defined in the Glossary (topic 9.1).", ""]

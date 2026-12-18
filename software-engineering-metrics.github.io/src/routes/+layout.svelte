@@ -100,7 +100,7 @@
       linkProps={{ navigate: goto }}
       searchProps={{ navigate: goto }}
       themesUrl="/assets/themes/"
-      themes={browser ? ['light', 'dark'] : []}
+      themes={browser ? undefined : []}
       themeProps={{ storageKey: 'lily-theme', detectFromSystem: true }}
       locales={browser ? LOCALE_CODES : []}
       localeProps={{ value: pickerLocale, onChange: onLocaleChange, localeLabels: LOCALE_LABELS }}

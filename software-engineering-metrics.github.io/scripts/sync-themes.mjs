@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copies this site's two theme stylesheets from the pinned
+// Copies every full theme stylesheet from the pinned
 // @lilydesignsystem/themes package into static/assets/themes/, so
 // ThemePicker's themesUrl can serve them as plain static files (it fetches
 // them at runtime via a <link>, so they must be on disk under static/, not
@@ -7,7 +7,7 @@
 // script exists to regenerate them after a version bump. Never hand-edit
 // files under static/assets/themes/; bump the dependency in package.json
 // and re-run `pnpm run themes` instead.
-import { existsSync, copyFileSync } from 'node:fs';
+import { existsSync, copyFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -16,21 +16,23 @@ const root = path.resolve(here, '..');
 const packageDist = path.resolve(root, 'node_modules/@lilydesignsystem/themes/dist');
 const targetThemes = path.resolve(root, 'static/assets/themes');
 
-const THEMES = ['light', 'dark'];
-
 if (!existsSync(packageDist)) {
   console.error(`@lilydesignsystem/themes is not installed: ${packageDist} not found.`);
   console.error('Run `pnpm install` first.');
   process.exit(1);
 }
 
-for (const theme of THEMES) {
-  const from = path.join(packageDist, `${theme}.css`);
-  const to = path.join(targetThemes, `${theme}.css`);
-  if (!existsSync(from)) {
-    console.error(`Missing theme in package: ${theme} (${from})`);
-    process.exit(1);
-  }
-  copyFileSync(from, to);
-  console.log(`Synced static/assets/themes/${theme}.css from @lilydesignsystem/themes`);
+// Only the full sheets (dist/<theme>.css), not the per-entry cuts in
+// dist/<theme>/. The picker lists svelte-picker-bar's own DEFAULT_THEMES, so
+// every slug there must have a file here.
+const cssFiles = (dir) => readdirSync(dir).filter((name) => name.endsWith('.css'));
+const themes = cssFiles(packageDist);
+
+mkdirSync(targetThemes, { recursive: true });
+for (const name of cssFiles(targetThemes)) {
+  if (!themes.includes(name)) rmSync(path.join(targetThemes, name));
 }
+for (const name of themes) {
+  copyFileSync(path.join(packageDist, name), path.join(targetThemes, name));
+}
+console.log(`Synced ${themes.length} themes to static/assets/themes/ from @lilydesignsystem/themes`);

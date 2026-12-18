@@ -4,7 +4,7 @@
  * (see https://lilydesignsystem.com/) plus book-specific additions for
  * breadcrumbs, and chapter pager.
  *
- * assets/themes/{light,dark}.css are the two real theme stylesheets from
+ * assets/themes/*.css are the real theme stylesheets from
  * the pinned @lilydesignsystem/themes package (synced verbatim by
  * `pnpm run themes`; never hand-edited — see scripts/sync-themes.mjs),
  * loaded by @lilydesignsystem/svelte-theme-picker (wired up in
@@ -22,7 +22,7 @@
  * tint of the primary colour) are computed here, from the same per-theme
  * `--color-*` primitives, so they still switch automatically with the
  * active theme. Every other rule below reads a token via var(...); it
- * never sets one Lily already provides, so it works under either theme
+ * never sets one Lily already provides, so it works under any theme
  * unmodified.
  */
 
@@ -68,11 +68,11 @@ body {
 }
 
 a {
-  color: var(--color-primary);
+  color: var(--lily-link);
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
-a:hover { color: var(--lily-primary-hover); }
+a:hover { color: var(--lily-link-hover); }
 a:focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 2px;
@@ -99,7 +99,7 @@ code {
   /* --color-neutral is Lily's own token for exactly this: "footer bars,
      code blocks, tooltips" (see its doc comment in the theme file). */
   background: color-mix(in oklab, var(--color-neutral) 12%, var(--color-base-100));
-  color: var(--color-neutral);
+  color: var(--lily-text);
   padding: 0.1em 0.35em;
   border-radius: 4px;
 }
@@ -178,7 +178,7 @@ kbd {
   color: var(--lily-text);
   text-decoration: none;
 }
-.site-brand:hover { color: var(--color-primary); }
+.site-brand:hover { color: var(--lily-link); }
 .site-brand-mark { width: 1.75rem; height: 1.75rem; display: inline-block; vertical-align: middle; }
 
 .site-nav {
@@ -196,7 +196,7 @@ kbd {
 }
 .site-nav a:hover { background: var(--lily-border); color: var(--lily-text); }
 .site-nav a[aria-current="page"] {
-  color: var(--color-primary);
+  color: var(--lily-link);
   font-weight: 600;
   background: var(--lily-tint);
 }
@@ -239,7 +239,7 @@ kbd {
   outline-offset: 1px;
 }
 .theme-picker-button[aria-expanded="true"], .locale-picker-button[aria-expanded="true"], .text-size-picker-button[aria-expanded="true"], .share-picker-button[aria-expanded="true"], .search-picker-button[aria-expanded="true"], .link-picker-button[aria-expanded="true"] {
-  color: var(--color-primary);
+  color: var(--lily-link);
   border-color: var(--color-primary);
 }
 .theme-picker-icon, .locale-picker-icon, .text-size-picker-icon, .share-picker-icon, .search-picker-icon, .link-picker-icon {
@@ -277,7 +277,7 @@ kbd {
   background: var(--lily-border);
 }
 .theme-picker-option[aria-selected="true"], .locale-picker-option[aria-selected="true"], .text-size-picker-option[aria-selected="true"] {
-  color: var(--color-primary);
+  color: var(--lily-link);
   font-weight: 600;
 }
 /* The search picker's panel holds an input and a submit button in a row. */
@@ -417,7 +417,7 @@ kbd {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--color-primary);
+  color: var(--lily-link);
   background: var(--lily-tint);
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
@@ -430,7 +430,7 @@ kbd {
 }
 .hero-tagline {
   font-size: 1.25rem;
-  color: var(--lily-text-muted);
+  color: inherit;
   margin: 0 auto 2rem;
   max-width: 40rem;
 }
@@ -461,7 +461,7 @@ kbd {
 }
 .button-secondary {
   background: var(--lily-surface-alt);
-  color: var(--color-primary);
+  color: var(--lily-link);
   border-color: var(--color-primary);
 }
 .button-secondary:hover {
@@ -534,7 +534,7 @@ a.card:hover { color: inherit; }
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--color-primary);
+  color: var(--lily-link);
   margin: 0 0 0.5rem;
 }
 .section-heading h2 {
@@ -577,7 +577,7 @@ a.card:hover { color: inherit; }
   display: inline-block;
   font-size: 0.8125rem;
   background: var(--lily-tint);
-  color: var(--color-primary);
+  color: var(--lily-link);
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
   font-weight: 600;
@@ -599,7 +599,7 @@ details.faq-item summary::after {
   content: "+";
   float: right;
   font-size: 1.25rem;
-  color: var(--color-primary);
+  color: var(--lily-link);
   font-weight: 400;
 }
 details.faq-item[open] summary::after { content: "−"; }
@@ -644,7 +644,7 @@ details.faq-item p { margin-top: 0.75rem; }
   margin-bottom: 1rem;
 }
 .breadcrumb a { color: var(--lily-text-subtle); text-decoration: none; }
-.breadcrumb a:hover { color: var(--color-primary); text-decoration: underline; }
+.breadcrumb a:hover { color: var(--lily-link); text-decoration: underline; }
 .breadcrumb .sep { color: var(--lily-border-strong); }
 
 .chapter-decimal {
@@ -652,7 +652,7 @@ details.faq-item p { margin-top: 0.75rem; }
   font-family: var(--lily-font-mono);
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--lily-link);
   background: var(--lily-tint);
   padding: 0.15rem 0.6rem;
   border-radius: 9999px;
@@ -708,7 +708,7 @@ details.faq-item p { margin-top: 0.75rem; }
 }
 .toc-part-heading .part-number {
   margin-right: 0.6rem;
-  color: var(--color-primary);
+  color: var(--lily-link);
   font-weight: 700;
 }
 .toc-chapter-list { list-style: none; margin: 1rem 0 0; padding: 0; }
@@ -770,14 +770,18 @@ details.faq-item p { margin-top: 0.75rem; }
   white-space: nowrap;
 }
 .link-picker-link:hover, .link-picker-link:focus-visible { background: var(--lily-border); }
-.link-picker-link[aria-current="page"] { color: var(--color-primary); font-weight: 600; }
+.link-picker-link[aria-current="page"] { color: var(--lily-link); font-weight: 600; }
 
 /* Home hero: the list of translations under the buttons. */
 .hero-translations {
   margin-top: var(--lily-space-md);
   font-size: 0.875em;
-  color: var(--lily-text-muted);
+  color: inherit;
 }
+
+/* The hero is filled with the primary colour, so its links take the hero's
+ * own text colour, not the page's link colour. */
+.hero-translations a, .hero-translations a:hover { color: inherit; }
 
 .hero-translations a[aria-current='page'] {
   font-weight: 700;

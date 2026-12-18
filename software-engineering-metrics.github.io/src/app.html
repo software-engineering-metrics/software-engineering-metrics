@@ -8,15 +8,25 @@
       Runs before first paint so a returning visitor's stored theme/text-size
       (set by @lilydesignsystem/svelte-theme-picker and -text-size-picker in
       +layout.svelte) applies immediately, with no flash of the data-theme="light"
-      default above. Both themes are preloaded below (not just the active one)
-      per ThemePicker's "zero-flicker switching" guidance, so this only ever
-      flips an attribute, never triggers a stylesheet fetch.
+      default above. Light and dark, the first-visit defaults, are always loaded
+      below. Any other stored theme gets its own render-blocking <link> here,
+      marked so that ThemePicker adopts it instead of adding a second one.
     -->
     <script>
       (function () {
         try {
           var theme = localStorage.getItem('lily-theme');
-          if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+          if (theme && /^[a-z0-9-]+$/.test(theme)) {
+            document.documentElement.setAttribute('data-theme', theme);
+            if (theme !== 'light' && theme !== 'dark') {
+              var link = document.createElement('link');
+              link.rel = 'stylesheet';
+              link.setAttribute('blocking', 'render');
+              link.setAttribute('data-lily-theme-picker', 'theme');
+              link.href = '%sveltekit.assets%/assets/themes/' + theme + '.css';
+              document.head.appendChild(link);
+            }
+          }
           var textSize = localStorage.getItem('lily-text-size');
           if (textSize) document.documentElement.setAttribute('data-text-size', textSize);
         } catch (e) {}
